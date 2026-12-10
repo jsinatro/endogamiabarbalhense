@@ -122,9 +122,9 @@ function nodeSvg(n, tier) {
     return `<text x="12" y="${19+i*16}" fill="${colors.text}" font-size="${font}" font-weight="650"${fit}>${escapeHtml(line)}</text>`;
   }).join("");
   const sub=n.restrita?"Ficha protegida":[n.birthYear||"?",n.isLiving?"Presente":n.deathYear||"?"].join(" – ");
-  if(tier===1)return `<g class="node-card" data-id="${id}" data-key="${key}" role="button" tabindex="-1" aria-label="${name}" transform="translate(${x},${y})"><title>${name}</title><rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${c}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${titleLines}</g>`;
+  if(tier===1)return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="-1" aria-label="${name}" transform="translate(${x},${y})"><title>${name}</title><rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${c}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${titleLines}<text x="12" y="70" fill="${colors.meta}" font-size="12">${escapeHtml(sub)}</text></g>`;
   const role=n.note || (n.repeated?"Repetição · mesma pessoa":n.role==="ego"?"Pessoa em foco":n.role==="spouse"?"Cônjuge / progenitor":"");
-  return `<g class="node-card" data-id="${id}" data-key="${key}" role="button" tabindex="-1" aria-label="${name}" transform="translate(${x},${y})">
+  return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="-1" aria-label="${name}" transform="translate(${x},${y})">
     <title>${name}${role?" · "+escapeHtml(role):""}</title>
     <rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${n.role==="ego"?"#252a30":c}" stroke-width="${n.role==="ego"?3:1.5}" vector-effect="non-scaling-stroke"/>
     ${portrait?`<image href="${escapeHtml(photoURL(portrait))}" x="168" y="8" width="43" height="46" preserveAspectRatio="xMidYMid slice" pointer-events="none"/>`:photoCount?`<g transform="translate(174,10)" pointer-events="none"><rect x="0" y="5" width="28" height="21" rx="4" fill="none" stroke="${colors.meta}"/><circle cx="14" cy="15" r="5" fill="none" stroke="${colors.meta}"/><text x="14" y="38" text-anchor="middle" fill="${colors.meta}" font-size="10">${photoCount} foto(s)</text></g>`:""}
@@ -553,6 +553,7 @@ function profile(id) {
   const p = data.pessoas[id],
     box = $("perfil");
   selected = id;
+  requestDraw(true);
   updateWhatsAppLink(id);
   box.replaceChildren(
     el("h2", p.name),

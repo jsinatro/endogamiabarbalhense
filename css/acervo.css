@@ -124,3 +124,58 @@ html[data-portal-theme=dark] #contato.site-footer{--footer-bg:#192a33;--footer-r
   #contato.site-footer .contact-links{grid-template-columns:repeat(2,minmax(0,1fr))}
   #contato.site-footer .footer-bottom{flex-wrap:wrap}
 }
+
+/* Leque: área de trabalho, seleção contextual e geometria independente do tamanho da tela. */
+main>#leque{max-width:1320px;width:100%}
+main:has(#leque:not([hidden])){width:min(1360px,96%);padding-top:16px}
+#leque>h1{margin-bottom:5px}#leque>h1+p{margin:0 0 12px;max-width:none}
+#leque .fan-search{display:flex;align-items:end;gap:10px;margin:12px 0}
+#leque .fan-search label{flex:1;max-width:650px;min-width:0;font-size:.78rem;font-weight:650}
+#leque .fan-search input{width:100%;min-height:44px}
+#leque .fan-search button{min-height:44px}
+.fan-workspace{--fan-male:#dce9f1;--fan-female:#f2e0e7;--fan-neutral:#e5e9e8;--fan-empty:#f3f5f6;--fan-private:#dfe3e6;--fan-paternal:#dce9f1;--fan-maternal:#e6e2f3;--fan-stroke:#fff;--fan-repeat:#a76b13;--fan-selected:#24677a;--fan-path:#538b9b;--fan-text:#233744;--fan-muted:#4f6370;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:140px}
+html[data-portal-theme=dark] .fan-workspace{--fan-male:#284654;--fan-female:#533b4a;--fan-neutral:#35464a;--fan-empty:#202b33;--fan-private:#37434b;--fan-paternal:#284654;--fan-maternal:#423c58;--fan-stroke:#18252d;--fan-repeat:#e8b766;--fan-selected:#9cd8e7;--fan-path:#70afc1;--fan-text:#f0f5f6;--fan-muted:#c0d0d8}
+.fan-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;padding:10px 14px;border-bottom:1px solid var(--line)}
+#leque .fan-toolbar label{display:flex;align-items:center;gap:6px;margin:0;font-size:.75rem;color:var(--muted);font-weight:600}
+#leque .fan-toolbar select{width:auto;min-width:55px;min-height:34px;margin:0;padding:4px 8px;font-size:.77rem;background:var(--card);color:var(--ink)}
+.fan-zoom{display:flex;align-items:center;gap:5px;margin-left:auto;flex-wrap:wrap}
+#leque .fan-zoom button,#leque .fan-actions button{min-height:34px;padding:4px 9px;font-size:.75rem}
+.fan-zoom output{font-size:.72rem;min-width:44px;text-align:center;color:var(--muted)}
+.fan-inspector{padding:10px 14px;background:var(--paper);border-bottom:1px solid var(--line)}
+.fan-inspector-main{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#leque .fan-eyebrow{font-size:.62rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin:0 0 2px}
+#leque #fan-selection-title{font-size:1.08rem;line-height:1.2;margin:0 0 3px;color:var(--ink)}
+#fan-selection-meta{font-size:.72rem;color:var(--muted);margin:0;max-width:none}
+.fan-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.fan-profile{font-size:.76rem;font-weight:650;padding:5px 8px}
+.fan-lineage,.fan-repeats{display:flex;flex-wrap:wrap;align-items:center;gap:3px 6px;font-size:.7rem;margin-top:7px;color:var(--muted)}
+#leque .fan-lineage button,#leque .fan-repeats button{min-height:27px;font-size:.7rem;padding:3px 6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:5px}
+.fan-repeats[hidden],.fan-profile[hidden]{display:none!important}
+.fan-chart{border:0;border-radius:0;overflow:hidden;touch-action:none;cursor:grab;background:var(--card);height:clamp(380px,65vh,720px);min-height:0}
+.fan-chart:active{cursor:grabbing}
+.fan-chart svg{width:100%;height:100%;min-width:0;display:block;user-select:none}
+.fan-sector{cursor:pointer;outline:none}
+.fan-shape{fill:var(--fan-neutral);stroke:var(--fan-stroke);stroke-width:2;stroke-linejoin:round}
+.fan-male .fan-shape{fill:var(--fan-male)}.fan-female .fan-shape{fill:var(--fan-female)}.fan-empty .fan-shape{fill:var(--fan-empty);stroke:var(--line);stroke-width:.65}.fan-private .fan-shape{fill:var(--fan-private)}.fan-paternal .fan-shape{fill:var(--fan-paternal)}.fan-maternal .fan-shape{fill:var(--fan-maternal)}.fan-root .fan-shape{fill:var(--card);stroke:var(--fan-selected);stroke-width:3}
+.fan-label{fill:var(--fan-text);font-family:Arial,sans-serif}.fan-date{fill:var(--fan-muted);font-weight:400}
+.fan-branch-label{fill:var(--fan-muted);font-family:Arial,sans-serif;font-weight:700;letter-spacing:1.8px}
+.fan-sector.fan-repeat .fan-shape,.fan-sector.fan-match .fan-shape{stroke:var(--fan-repeat);stroke-width:2.8}
+.fan-sector.fan-path .fan-shape{stroke:var(--fan-path);stroke-width:3.5}
+.fan-sector.fan-selected .fan-shape,.fan-sector:focus-visible .fan-shape,.fan-sector:hover .fan-shape{stroke:var(--fan-selected);stroke-width:4}
+.fan-sector.fan-dim{opacity:.28}
+.fan-caption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 14px;border-top:1px solid var(--line);font-size:.67rem;color:var(--muted)}
+#leque-resumo{font-size:.8rem;color:var(--muted);max-width:none}
+#leque-lista details{margin:6px 0}#leque-lista button{font-size:.78rem;text-align:left;border:0;background:transparent;min-height:34px;color:var(--action);padding:4px;white-space:normal}
+body.fan-open{overflow:hidden}
+.fan-workspace.fan-expanded{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;border-radius:0;overflow:auto}
+.fan-expanded .fan-chart{flex:1 1 auto;height:auto;min-height:240px}
+.fan-expanded .fan-toolbar,.fan-expanded .fan-inspector,.fan-expanded .fan-caption{flex:none}
+@media(max-width:800px){#leque .fan-search{align-items:stretch;flex-wrap:wrap}.fan-search label{flex-basis:100%!important}.fan-zoom{margin-left:0}.fan-chart{height:clamp(320px,55vh,530px)}.fan-toolbar{gap:6px 9px}.fan-inspector{padding:8px 10px}.fan-caption{font-size:.63rem}.fan-expanded .fan-chart{min-height:220px}.fan-workspace{scroll-margin-top:75px}}
+/* Clássica: leitura mais clara e identificação de vínculos. */
+.engine .node-card text{font-family:Arial,sans-serif}
+.engine .tree-relationship-key{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;width:min(1120px,96%);margin:0 auto 8px;color:var(--muted);font-size:.72rem}
+.tree-relationship-key i{display:inline-block;width:22px;border-top:2px solid var(--family-edge);vertical-align:middle;margin-right:5px}
+.tree-relationship-key .uncertain{border-top:2px dashed #b77724}
+.engine .node-card:hover rect:first-of-type,.engine .node-card.is-selected rect:first-of-type{stroke:var(--action);stroke-width:3}
+.engine .family-label{paint-order:stroke;stroke:var(--paper);stroke-width:3;stroke-linejoin:round}
+@media(max-width:800px){.engine .tree-relationship-key{font-size:.63rem;margin-bottom:4px;gap:4px 8px}}
