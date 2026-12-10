@@ -1,8 +1,11 @@
 import { photoForPerson, photosForPerson, photoURL, renderPhotoLinks } from "./fotos-acervo.js";
 import { carregar, catalogo, autocomplete } from "./catalogo.js";
-import { CARD_W, CARD_H, gruposFamilia, layoutFamilia } from "./layout-familia.js?v=20261209-15";
+import { CARD_W as BASE_W, CARD_H, gruposFamilia, layoutFamilia } from "./layout-familia.js?v=20261209-15";
 import {createFamilyExplorer} from "./explorador.js?v=1";
 const $ = (id) => document.getElementById(id);
+const compact=matchMedia("(max-width: 600px)").matches;
+const CARD_W=compact?178:BASE_W;
+const minZoom=()=>document.documentElement.classList.contains("grande")?1:.86;
 const AppState = {
   individuals: Object.create(null),
   rootId: null,
@@ -56,6 +59,7 @@ function renderGraph() {
   const { nodes, edges, info } = AppState.route
     ? routeGraph()
     : extractEgoSubgraph(AppState.rootId, AppState.depth, AppState.ancestorDepth);
+  if(compact)for(const n of nodes)n.x*=196/258;
   const nodeById = Object.create(null);
   let minX = Infinity,
     maxX = -Infinity,
@@ -68,6 +72,20 @@ function renderGraph() {
     if (n.y - CARD_H / 2 < minY) minY = n.y - CARD_H / 2;
     if (n.y + CARD_H / 2 > maxY) maxY = n.y + CARD_H / 2;
   });
+  for(const e of edges){
+    if(e.type!=="family")continue;
+    const a=nodeById[e.from],b=nodeById[e.to];
+    if(!a)continue;
+    if(b?.role==="spouse"){
+      b.relationship=a.spouseIds?.includes(b.id)?(b.sex==="F"?"Esposa":b.sex==="M"?"Esposo":"Cônjuge"):"Outro genitor";
+    }
+    for(const id of e.children){
+      const child=nodeById[id];
+      if(child?.role!=="descendant"||e.uncertain)continue;
+      const parents=[a,b].filter(Boolean).map(q=>q.restrita?"…":q.name.split(" ")[0]);
+      child.relationship=(child.sex==="M"?"Filho":child.sex==="F"?"Filha":"Filho(a)")+" de "+parents.join(" e ");
+    }
+  }
   AppState.graph = {
     nodes,
     edges,
@@ -110,7 +128,7 @@ function nodeSvg(n, tier) {
   const id=escapeHtml(n.id), key=escapeHtml(n.key||n.id), name=escapeHtml(n.name);
   const portrait=!custom&&!n.restrita?photoForPerson(n.id):null;
   const photoCount=!custom&&!n.restrita?photosForPerson(n.id).length:0;
-  const large=document.documentElement.classList.contains("grande"),font=large?15:14,maxWidth=photoCount?145:196;
+  const large=document.documentElement.classList.contains("grande"),font=large?16:15,maxWidth=compact?153:photoCount?145:192;
   const measure=(str)=>{if(!cardMeasure)return str.length*font*.65;cardMeasure.font="650 "+font+"px Arial, sans-serif";return cardMeasure.measureText(str).width;};
   const trim=(str)=>{if(measure(str)<=maxWidth)return str;const chars=Array.from(str);while(chars.length&&measure(chars.join("")+"…")>maxWidth)chars.pop();return chars.join("")+"…";};
   const lines=[];
@@ -121,16 +139,16 @@ function nodeSvg(n, tier) {
   if(lines.length>3){lines[2]=lines.slice(2).join(" ");lines.length=3;}
   const titleLines=lines.map((line,i)=>`<text x="12" y="${19+i*16}" fill="${colors.text}" font-size="${font}" font-weight="650">${escapeHtml(trim(line))}</text>`).join("");
   const sub=n.restrita?"Ficha protegida":[n.birthYear||"?",n.isLiving?"Presente":n.deathYear||"?"].join(" – ");
-  if(tier===1)return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="0" aria-label="${name}" transform="translate(${x},${y})"><title>${name}</title><rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${c}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${titleLines}<text x="12" y="70" fill="${colors.meta}" font-size="12">${escapeHtml(sub)}</text></g>`;
+  if(tier===1)return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="0" aria-label="${name}" transform="translate(${x},${y})"><title>${name}</title><rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${c}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${titleLines}<text x="12" y="66" fill="${colors.meta}" font-size="12">${escapeHtml(sub)}</text></g>`;
   const rootPerson=AppState.individuals[AppState.rootId];
-  const role=n.note || (n.repeated?"Repetição · mesma pessoa":n.role==="ego"?"Pessoa em foco":n.role==="spouse"?"Cônjuge / progenitor":n.role==="ancestor"?(n.y===-174&&n.id===rootPerson?.fatherId?"Pai":n.y===-174&&n.id===rootPerson?.motherId?"Mãe":"Ascendente"):n.role==="descendant"?(n.y===174?"Filho(a)":"Descendente"):"");
-  return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="0" aria-label="${name}" transform="translate(${x},${y})">
+  const role=n.relationship || n.note || (n.repeated?"Repetição · mesma pessoa":n.role==="ego"?"Pessoa em foco":n.role==="spouse"?"Cônjuge / progenitor":n.role==="ancestor"?(n.y===-174&&n.id===rootPerson?.fatherId?"Pai":n.y===-174&&n.id===rootPerson?.motherId?"Mãe":"Ascendente"):n.role==="descendant"?(n.y===174?"Filho(a)":"Descendente"):"");
+  return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="0" aria-label="${name}${role?" · "+escapeHtml(role):""}" transform="translate(${x},${y})">
     <title>${name}${role?" · "+escapeHtml(role):""}</title>
     <rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${n.role==="ego"?"#252a30":c}" stroke-width="${n.role==="ego"?3:1.5}" vector-effect="non-scaling-stroke"/>
-    ${portrait?`<image href="${escapeHtml(photoURL(portrait))}" x="168" y="8" width="43" height="46" preserveAspectRatio="xMidYMid slice" pointer-events="none"/>`:photoCount?`<g transform="translate(174,10)" pointer-events="none"><rect x="0" y="5" width="28" height="21" rx="4" fill="none" stroke="${colors.meta}"/><circle cx="14" cy="15" r="5" fill="none" stroke="${colors.meta}"/><text x="14" y="38" text-anchor="middle" fill="${colors.meta}" font-size="10">${photoCount} foto(s)</text></g>`:""}
-    ${titleLines}<text x="12" y="70" fill="${colors.meta}" font-size="12">${escapeHtml(sub)}</text>
-    ${role?`<text x="12" y="82" fill="${colors.meta}" font-size="10">${escapeHtml(role)}</text>`:""}
-    ${n.hidden?`<text x="208" y="70" text-anchor="end" fill="${colors.meta}" font-size="11">+${n.hidden} ${n.role==="ancestor"?"↑":"↓"}</text>`:""}
+    ${compact?"":portrait?`<image href="${escapeHtml(photoURL(portrait))}" x="168" y="8" width="43" height="46" preserveAspectRatio="xMidYMid slice" pointer-events="none"/>`:photoCount?`<g transform="translate(174,10)" pointer-events="none"><rect x="0" y="5" width="28" height="21" rx="4" fill="none" stroke="${colors.meta}"/><circle cx="14" cy="15" r="5" fill="none" stroke="${colors.meta}"/><text x="14" y="38" text-anchor="middle" fill="${colors.meta}" font-size="10">${photoCount} foto(s)</text></g>`:""}
+    ${titleLines}<text x="12" y="66" fill="${colors.meta}" font-size="12">${escapeHtml(sub)}</text>
+    ${role?`<text x="12" y="82" fill="${colors.text}" font-size="12" font-weight="600" ${role.length>(compact?23:30)?`textLength="${CARD_W-24}" lengthAdjust="spacingAndGlyphs"`:""}>${escapeHtml(role.length>35?role.slice(0,33)+"…":role)}</text>`:""}
+    ${n.hidden?`<text x="${CARD_W-10}" y="66" text-anchor="end" fill="${colors.meta}" font-size="11">+${n.hidden} ${n.role==="ancestor"?"↑":"↓"}</text>`:""}
   </g>`;
 }
 
@@ -248,7 +266,7 @@ function requestDraw(force) {
 
 function zoomAt(f, cx, cy) {
   const t = AppState.transform;
-  const ns = Math.min(3, Math.max(0.003, t.scale * f)),
+  const ns = Math.min(3, Math.max(minZoom(), t.scale * f)),
     k = ns / t.scale;
   AppState.transform = {
     scale: ns,
@@ -266,7 +284,7 @@ function fitAll() {
     pad = 48;
   const bw = Math.max(1, b.maxX - b.minX),
     bh = Math.max(1, b.maxY - b.minY);
-  const s = Math.max(0.003, Math.min(1, (v.w - pad * 2) / bw, (v.h - pad * 2) / bh));
+  const s = Math.max(minZoom(), Math.min(1, (v.w - pad * 2) / bw, (v.h - pad * 2) / bh));
   AppState.transform = {
     scale: s,
     x: v.w / 2 - (b.minX + bw / 2) * s,
@@ -297,7 +315,7 @@ function focusFamily(i){
   const desktop=v.w>800;
   const kids=e.children.map(k=>g.nodeById[k]).filter(Boolean);
   const horizontal=kids.length?Math.max(width,Math.max(...kids.map(k=>k.x))-Math.min(...kids.map(k=>k.x))+CARD_W):width;
-  const scale=desktop?Math.max(.72,Math.min(1.12,(v.w-130)/horizontal,(v.h-28)/(CARD_H+348))):Math.min(1.1,Math.max(.58,(v.w-26)/width));
+  const scale=Math.max(minZoom(),desktop?Math.min(1.12,(v.w-130)/horizontal,(v.h-28)/(CARD_H+348)):Math.min(1.1,(v.w-8)/width));
   AppState.transform={scale,x:v.w/2-center*scale,y:v.h*(desktop?.50:.43)-a.y*scale};
   requestDraw(true);
   return true;
@@ -312,8 +330,7 @@ if(expandButton)expandButton.onclick=()=>{
   requestAnimationFrame(()=>goToRoot(1));
 };
 function goToRoot(scale) {
-  if($("familia-foco"))$("familia-foco").value="0";
-  if(focusFamily(0))return;
+  if(!AppState.route&&focusFamily(Number($("familia-foco")?.value)||0))return;
   const v = currentView();
   AppState.transform = { scale: v.w <= 800 ? 1.1 : scale || 1, x: v.w / 2, y: v.h * (v.w <= 800 ? 0.5 : 0.42) };
   requestDraw(true);
@@ -332,7 +349,7 @@ function fitGraphViewport() {
     (v.h - pad * 2) / Math.max(1, b.maxY - b.minY),
   );
   if (!AppState.route && AppState.families?.length) return goToRoot(1);
-  if (AppState.route || fit >= 0.9) fitAll();
+  if (fit >= minZoom()) fitAll();
   else goToRoot(1);
 }
 
@@ -404,7 +421,36 @@ function setupGraphInteractions() {
   document
     .getElementById("btn-reset-view")
     .addEventListener("click", () => goToRoot(1));
-  document.getElementById("btn-fit-all").addEventListener("click", fitAll);
+  const all=$("btn-fit-all");
+  all.textContent="Lista";all.title="Ver todos os vínculos por família";
+  all.onclick=()=>{
+    const g=AppState.graph;if(!g)return;
+    const d=document.createElement("dialog");
+    d.className="family-list";d.setAttribute("aria-label","Famílias e filhos");
+    d.style.cssText="width:min(96vw,580px);max-height:88dvh;overflow:auto;background:var(--card,#fff);color:var(--ink);padding:16px;border:1px solid var(--line);border-radius:14px";
+    const close=button("Fechar",()=>d.close());close.style.cssText="position:sticky;top:0;float:right;z-index:1";
+    d.append(close,el("h2",AppState.route?"Caminho de parentesco":"Famílias e filhos"));
+    function person(q){
+      if(!q)return;
+      const b=button(q.name+(q.birthYear?" · "+q.birthYear:""),()=>{d.close();profile(q.id)});
+      b.style.cssText="display:block;width:100%;margin:5px 0;text-align:left;white-space:normal";d.append(b);
+    }
+    const groups=g.edges.filter(e=>e.type==="family").sort((x,y)=>Number(g.nodeById[y.from]?.id===AppState.rootId)-Number(g.nodeById[x.from]?.id===AppState.rootId));
+    if(!groups.length)g.nodes.forEach(person);
+    groups.forEach(e=>{
+      const a=g.nodeById[e.from],b=g.nodeById[e.to];
+      const h=el("h3",e.label);h.style.cssText="margin-top:22px;font-size:1.1rem";d.append(h);
+      person(a);person(b);
+      let kids=e.children.map(k=>g.nodeById[k]).filter(Boolean);
+      if(a.id===AppState.rootId){
+        const group=gruposFamilia(a,data.pessoas).find(v=>v.partner==b?.id&&!!v.uncertain===!!e.uncertain);
+        if(group)kids=group.kids.map(k=>data.pessoas[k]);
+      }
+      d.append(el("p",kids.length?(e.uncertain?"Filiação a confirmar":kids.length===1?"Filho ou filha":"Filhos e filhas")+" · "+kids.length:"Sem filhos exibidos"));
+      kids.forEach(person);
+    });
+    d.onclose=()=>d.remove();document.body.append(d);d.showModal();
+  };
   window.addEventListener("resize", () => {if(advanced&&AppState.graph)requestDraw(true);});
 
   gc.addEventListener(
@@ -738,6 +784,7 @@ function clearRoutes() {
 function root(id, push) {
   if (!data?.pessoas[id]) return;
   clearRoutes();
+  if($("familia-foco"))$("familia-foco").value="0";
   AppState.rootId = id;
   const fanLink=$("tree-fan-link");
   if(fanLink){fanLink.hidden=custom;fanLink.href=custom?"../#leque":"../#leque/"+encodeURIComponent(data.pessoas[id].restrita?"0":id);}
@@ -942,7 +989,7 @@ function adjustFont(large){
   document.documentElement.classList.toggle("grande",large);
   fontButton?.setAttribute("aria-pressed",String(large));
   try{localStorage.setItem("eb-fonte",large?"1":"0")}catch{}
-  if (advanced&&AppState.graph) requestDraw(true);
+  if (advanced&&AppState.graph) goToRoot(1);
 }
 if(fontButton){
   try{adjustFont(localStorage.getItem("eb-fonte")==="1")}catch{}
