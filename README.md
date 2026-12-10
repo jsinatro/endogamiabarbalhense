@@ -25,7 +25,7 @@ node tests/tree-layout.mjs
 python3 tests/audit_portal.py
 ```
 
-Acesse http://127.0.0.1:8000/ no navegador. Consulte [PORTAL.md](PORTAL.md) para detalhes técnicos e metodologia.
+Acesse http://127.0.0.1:8000/ no navegador. Consulte [PORTAL.md](PORTAL.md) para detalhes técnicos e metodologia e [MANUTENCAO.md](MANUTENCAO.md) para alimentação, extração e publicação dos dados.
 
 ## Privacidade e contribuição
 
