@@ -1,5 +1,5 @@
 import { caminhosAscendentes } from './linhagem.js';
-import { createFan } from './leque.js?v=1';
+import { createFan } from './leque.js?v=2';
 import { carregar, autocomplete, normal } from '../familiasousa/assets/catalogo.js';
 import { renderProfileSections } from "../familiasousa/assets/perfil-familia.js?v=20261210-3";
 import { fotosAcervo, photoById, photoForPerson, photoURL } from "../familiasousa/assets/fotos-acervo.js";
@@ -380,8 +380,8 @@ try{
   };
   const fan=createFan(db,{profileHref:ficha,onRoot:id=>{const hash='#leque/'+encodeURIComponent(id);if(location.hash===hash)fan.setRoot(id);else location.hash=hash;}});
   syncFanRoute=id=>fan.setRoot(id??fan.root);
-  $('nome-leque').disabled=false;autocomplete($('nome-leque'),$('hits-leque'),()=>db,id=>{location.hash='#leque/'+encodeURIComponent(id);});
-  $('leque-reinaldo').onclick=()=>{location.hash='#leque/0';};
+  $('nome-leque').disabled=false;autocomplete($('nome-leque'),$('hits-leque'),()=>db,id=>{const hash='#leque/'+encodeURIComponent(id);if(location.hash===hash)fan.setRoot(id);else location.hash=hash;});
+  $('leque-reinaldo').onclick=()=>{if(location.hash==='#leque/0')fan.setRoot('0');else location.hash='#leque/0';};
   $('busca-inicio').disabled=false;autocomplete($('busca-inicio'),$('hits-inicio'),()=>db,id=>location.hash=ficha(id));
   ['a','b'].forEach((k,i)=>{const input=$('nome-'+k);input.oninput=()=>{selecionados[i]=null;$('calcular').disabled=true;limparCalculo();};autocomplete(input,$('hits-'+k),()=>db,id=>{limparCalculo();choose(i,db.pessoas[id]);});});
   $('comparar').onsubmit=comparar;$('mais-caminhos').onclick=()=>{if(worker){$('mais-caminhos').hidden=true;worker.postMessage({next:true});}};

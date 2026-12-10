@@ -1,5 +1,5 @@
 import { pedigree } from './linhagem.js';
-import { sector, polar, lineage, fitLabel, fitsSector } from './leque-geometria.js?v=1';
+import { sector, polar, lineage, fitLabel, fitsSector } from './leque-geometria.js?v=2';
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
 const svgEl=(tag,attrs={},text)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!=null)e.textContent=text;return e;};
@@ -39,7 +39,8 @@ export function createFan(db,{onRoot,profileHref}){
     if(focus){const g=groups.get(n);if(g){g.focus({preventScroll:true});const s=row.g?sector(row.g,row.index):null;const center=s?polar((s.ri+s.ro)/2,s.mid):[0,0];if(scale<2){scale=2;view={w:base.w/2,h:base.h/2,x:center[0]-base.w/4,y:center[1]-base.h/4};}else{view.x=center[0]-view.w/2;view.y=center[1]-view.h/2;}apply();}}
   }
   function label(g,fit){const {center,rot,size,lines,date}=fit;const text=svgEl('g',{transform:'translate('+center.join(' ')+') rotate('+rot+')',class:'fan-label','pointer-events':'none'});const lh=size*1.17,total=lines.length*lh+(date?size*.95:0);lines.forEach((s,i)=>text.append(svgEl('text',{x:0,y:-total/2+lh*(i+.5),'font-size':size,'dominant-baseline':'central','text-anchor':'middle','font-weight':600},s)));if(date)text.append(svgEl('text',{x:0,y:total/2-size*.43,'font-size':size*.78,'dominant-baseline':'central','text-anchor':'middle',class:'fan-date'},date));g.append(text);}
-  function render(){
+  function render(preserveView=false){
+    const previous=preserveView&&view?{...view}:null,previousScale=scale;
     const depth=+$('prof-leque').value;rows=pedigree(db.pessoas,root,depth).map(r=>({...r,sosa:2**r.g+r.index}));bySosa=new Map(rows.map(r=>[r.sosa,r]));groups=new Map();seen=new Map();
     for(const r of rows){const p=rowPerson(r);if(p&&!p.restrita)seen.set(p.id,(seen.get(p.id)||0)+1);}
     const R=92+depth*124; base={x:-R-28,y:-R-66,w:2*R+56,h:R+190};svg=svgEl('svg',{role:'group','aria-label':'Árvore em leque de '+name(db.pessoas[root]),preserveAspectRatio:'xMidYMid meet'});
@@ -56,7 +57,8 @@ export function createFan(db,{onRoot,profileHref}){
     const short=lines.length>3?[lines[0],lines[1],lines.slice(2).join(' ')]:lines;
     const rootSize=Math.max(10,Math.min(17,144/Math.max(...short.map(s=>measure(s,17)))*17));
     label(g,{center:[0,0],rot:0,size:rootSize,lines:short,date:dates(p)});groups.set(1,g);svg.append(g);
-    host.replaceChildren(svg);fit();select(bySosa.has(selected)?selected:1);
+    host.replaceChildren(svg);if(previous){view=previous;scale=previousScale;apply();}else fit();select(bySosa.has(selected)?selected:1);
+    const legend=$('fan-legend');legend.replaceChildren();for(const [cls,txt] of (mode==='branch'?[['fan-paternal','Paterno'],['fan-maternal','Materno']]:[['fan-male','Masculino'],['fan-female','Feminino']]).concat([['fan-private','Protegido'],['fan-empty','Não registrado']])){const item=el('span');item.append(el('i',null,cls),document.createTextNode(txt));legend.append(item);}
     $('tree-classic-link').href='./familiasousa/?ego='+encodeURIComponent(root);
     const ancestors=rows.filter(r=>r.g&&r.id!=null),pub=ancestors.filter(r=>!rowPerson(r).restrita),unique=new Set(pub.map(r=>r.id));
     $('leque-resumo').textContent=ancestors.length+' de '+(2**(depth+1)-2)+' posições registradas · '+unique.size+' antepassados públicos distintos · '+[...seen.values()].filter(v=>v>1).length+' ancestrais públicos repetidos';
@@ -70,7 +72,7 @@ export function createFan(db,{onRoot,profileHref}){
   host.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey&&!expanded)return;e.preventDefault();zoom(Math.exp(-e.deltaY*.003),e.clientX,e.clientY);},{passive:false});
   host.addEventListener('keydown',e=>{const n=e.target.closest('[data-sosa]');if(n&&['Enter',' '].includes(e.key)){e.preventDefault();select(+n.dataset.sosa);return;}const d={ArrowLeft:[60,0],ArrowRight:[-60,0],ArrowUp:[0,60],ArrowDown:[0,-60]}[e.key];if(d){e.preventDefault();pan(...d);}else if(['+','=','-','0'].includes(e.key)){e.preventDefault();e.key==='0'?fit():zoom(e.key==='-'?1/1.3:1.3);}});
   $('fan-in').onclick=()=>zoom(1.35);$('fan-out').onclick=()=>zoom(1/1.35);$('fan-fit').onclick=fit;$('fan-full').onclick=()=>setExpanded(!expanded);$('fan-clear').onclick=()=>select(1);
-  $('prof-leque').onchange=()=>{selected=1;render();};$('fan-color').onchange=render;$('fan-branch').onchange=()=>select(selected);
+  $('prof-leque').onchange=()=>{selected=1;render();};$('fan-color').onchange=()=>render(true);$('fan-branch').onchange=()=>select(selected);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&expanded)setExpanded(false);});
   window.addEventListener('hashchange',()=>{if(expanded&&!location.hash.startsWith('#leque'))setExpanded(false);});
   return {setRoot(id){root=publicId(id);selected=1;$('nome-leque').value=name(db.pessoas[root]);render();},get root(){return root;}};

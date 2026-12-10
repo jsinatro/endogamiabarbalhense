@@ -25,7 +25,8 @@ export function fitLabel(s,name,dates,measure){
   const arc=(s.b-s.a)*RAD*(s.ri+s.ro)/2;
   const orientations=arc>150?[tangent,radial]:[radial,tangent];
   const words=name.trim().split(/\s+/),short=words.length>2?[words[0],...words.slice(1,-1).map(w=>w[0]+'.'),words.at(-1)].join(' '):name;
-  for(const candidate of [...new Set([name,short])])for(const size of [19,17,15,13,11])for(const rot of orientations){
+  const compact=words.length>1?[words[0]+' '+words.at(-1),words[0][0]+'. '+words.at(-1),words[0]]:[name];
+  for(const candidate of [...new Set([name,short,...compact])])for(const size of [19,17,15,13,11])for(const rot of orientations){
     for(const width of [210,170,135,110,90,70,50,35]){
       const lines=wrap(candidate,width,measure,size);if(!lines||lines.length>3)continue;
       for(const date of dates?[dates,'']:['']){

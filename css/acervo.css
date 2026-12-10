@@ -179,3 +179,9 @@ body.fan-open{overflow:hidden}
 .engine .node-card:hover rect:first-of-type,.engine .node-card.is-selected rect:first-of-type{stroke:var(--action);stroke-width:3}
 .engine .family-label{paint-order:stroke;stroke:var(--paper);stroke-width:3;stroke-linejoin:round}
 @media(max-width:800px){.engine .tree-relationship-key{font-size:.63rem;margin-bottom:4px;gap:4px 8px}}
+
+.fan-legend{display:flex;align-items:center;flex-wrap:wrap;gap:5px 12px;flex-basis:100%}
+.fan-legend span{display:inline-flex;align-items:center;gap:5px}
+.fan-legend i{width:12px;height:12px;border-radius:3px;border:1px solid var(--line)}
+.fan-legend .fan-male{background:var(--fan-male)}.fan-legend .fan-female{background:var(--fan-female)}.fan-legend .fan-private{background:var(--fan-private)}.fan-legend .fan-empty{background:var(--fan-empty)}.fan-legend .fan-paternal{background:var(--fan-paternal)}.fan-legend .fan-maternal{background:var(--fan-maternal)}
+.engine .node-card:focus-visible rect:first-of-type{stroke:var(--action);stroke-width:3}

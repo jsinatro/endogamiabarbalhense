@@ -103,28 +103,27 @@ function currentView() {
 function lodTier(s) {
   return s >= 0.75 ? 2 : 1;
 }
+const cardMeasure=document.createElement('canvas').getContext('2d');
 function nodeSvg(n, tier) {
   const colors=colorsFor(n), c=colors.accent, x=n.x-CARD_W/2, y=n.y-CARD_H/2;
   const id=escapeHtml(n.id), key=escapeHtml(n.key||n.id), name=escapeHtml(n.name);
   const portrait=!custom&&!n.restrita?photoForPerson(n.id):null;
   const photoCount=!custom&&!n.restrita?photosForPerson(n.id).length:0;
-  const titleLimit=photoCount?19:25;
+  const large=document.documentElement.classList.contains("grande"),font=large?15:14,maxWidth=photoCount?145:196;
+  const measure=(str)=>{if(!cardMeasure)return str.length*font*.65;cardMeasure.font="650 "+font+"px Arial, sans-serif";return cardMeasure.measureText(str).width;};
+  const trim=(str)=>{if(measure(str)<=maxWidth)return str;const chars=Array.from(str);while(chars.length&&measure(chars.join("")+"…")>maxWidth)chars.pop();return chars.join("")+"…";};
   const lines=[];
   for(const word of n.name.split(/\s+/)){
-    if(!lines.length || (lines.at(-1)+" "+word).length>titleLimit) lines.push(word);
+    if(!lines.length||measure(lines.at(-1)+" "+word)>maxWidth)lines.push(word);
     else lines[lines.length-1]+=" "+word;
   }
   if(lines.length>3){lines[2]=lines.slice(2).join(" ");lines.length=3;}
-  const large=document.documentElement.classList.contains("grande");
-  const font=large?15:14;
-  const titleLines=lines.map((line,i)=> {
-    const fit=line.length>titleLimit?' textLength="'+(photoCount?146:196)+'" lengthAdjust="spacingAndGlyphs"':'';
-    return `<text x="12" y="${19+i*16}" fill="${colors.text}" font-size="${font}" font-weight="650"${fit}>${escapeHtml(line)}</text>`;
-  }).join("");
+  const titleLines=lines.map((line,i)=>`<text x="12" y="${19+i*16}" fill="${colors.text}" font-size="${font}" font-weight="650">${escapeHtml(trim(line))}</text>`).join("");
   const sub=n.restrita?"Ficha protegida":[n.birthYear||"?",n.isLiving?"Presente":n.deathYear||"?"].join(" – ");
-  if(tier===1)return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="-1" aria-label="${name}" transform="translate(${x},${y})"><title>${name}</title><rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${c}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${titleLines}<text x="12" y="70" fill="${colors.meta}" font-size="12">${escapeHtml(sub)}</text></g>`;
-  const role=n.note || (n.repeated?"Repetição · mesma pessoa":n.role==="ego"?"Pessoa em foco":n.role==="spouse"?"Cônjuge / progenitor":"");
-  return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="-1" aria-label="${name}" transform="translate(${x},${y})">
+  if(tier===1)return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="0" aria-label="${name}" transform="translate(${x},${y})"><title>${name}</title><rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${c}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${titleLines}<text x="12" y="70" fill="${colors.meta}" font-size="12">${escapeHtml(sub)}</text></g>`;
+  const rootPerson=AppState.individuals[AppState.rootId];
+  const role=n.note || (n.repeated?"Repetição · mesma pessoa":n.role==="ego"?"Pessoa em foco":n.role==="spouse"?"Cônjuge / progenitor":n.role==="ancestor"?(n.y===-174&&n.id===rootPerson?.fatherId?"Pai":n.y===-174&&n.id===rootPerson?.motherId?"Mãe":"Ascendente"):n.role==="descendant"?(n.y===174?"Filho(a)":"Descendente"):"");
+  return `<g class="node-card${n.id===selected?" is-selected":""}" data-id="${id}" data-key="${key}" role="button" tabindex="0" aria-label="${name}" transform="translate(${x},${y})">
     <title>${name}${role?" · "+escapeHtml(role):""}</title>
     <rect width="${CARD_W}" height="${CARD_H}" rx="9" fill="${colors.fill}" stroke="${n.role==="ego"?"#252a30":c}" stroke-width="${n.role==="ego"?3:1.5}" vector-effect="non-scaling-stroke"/>
     ${portrait?`<image href="${escapeHtml(photoURL(portrait))}" x="168" y="8" width="43" height="46" preserveAspectRatio="xMidYMid slice" pointer-events="none"/>`:photoCount?`<g transform="translate(174,10)" pointer-events="none"><rect x="0" y="5" width="28" height="21" rx="4" fill="none" stroke="${colors.meta}"/><circle cx="14" cy="15" r="5" fill="none" stroke="${colors.meta}"/><text x="14" y="38" text-anchor="middle" fill="${colors.meta}" font-size="10">${photoCount} foto(s)</text></g>`:""}
@@ -160,7 +159,8 @@ function drawGraph() {
       const children=e.children.map(k=>g.nodeById[k]).filter(Boolean);
       const xs=[a.x,...(b?[b.x]:[]),...children.map(c=>c.x)], ys=[cy,...children.map(c=>c.y)];
       if(Math.max(...xs)+hw<reg.minX || Math.min(...xs)-hw>reg.maxX || Math.max(...ys)+hh<reg.minY || Math.min(...ys)-hh>reg.maxY)return;
-      const color=e.uncertain?"#b77724":"var(--family-edge,#647681)";
+      const active=[a,b,...children].some(n=>n?.id===selected);
+      const color=e.uncertain?"#b77724":active?"var(--action)":"var(--family-edge,#647681)";
       const dash=e.uncertain?' stroke-dasharray="5 4"':'';
       if(b){
         const left=Math.min(a.x,b.x),right=Math.max(a.x,b.x);
@@ -168,7 +168,7 @@ function drawGraph() {
       }
       if(children.length){
         const x1=Math.min(cx,...children.map(c=>c.x)), x2=Math.max(cx,...children.map(c=>c.x));
-        eh+=`<path class="family-branch" d="M ${cx} ${b?cy:bottom} V ${joinY} M ${x1} ${joinY} H ${x2} ${children.map(c=>`M ${c.x} ${joinY} V ${c.y-hh}`).join(" ")}" fill="none" stroke="${color}" stroke-width="1.8" vector-effect="non-scaling-stroke"${dash}/>`;
+        eh+=`<path class="family-branch" d="M ${cx} ${b?cy:bottom} V ${joinY} M ${x1} ${joinY} H ${x2} ${children.map(c=>`M ${c.x} ${joinY} V ${c.y-hh}`).join(" ")}" fill="none" stroke="${color}" stroke-width="${active?2.8:1.8}" vector-effect="non-scaling-stroke"${dash}/>`;
       }
       if(b||children.length){
         eh+=`<circle cx="${cx}" cy="${b?cy:bottom}" r="4" fill="${color}"/><text class="family-label" x="${cx}" y="${b?cy-hh-7:bottom+16}" text-anchor="middle" font-size="11" fill="${color}">${escapeHtml(e.label)}</text>`;
@@ -386,7 +386,7 @@ function setupGraphInteractions() {
     const delta={ArrowLeft:[80,0],ArrowRight:[-80,0],ArrowUp:[0,80],ArrowDown:[0,-80]}[e.key];
     if(delta){e.preventDefault();AppState.transform.x+=delta[0];AppState.transform.y+=delta[1];requestDraw();}
     else if(["+","=","-"].includes(e.key)){e.preventDefault();const c=center();zoomAt(e.key==="-"?1/1.35:1.35,c.x,c.y);}
-    else if(e.key==="Enter"&&data){e.preventDefault();profile(AppState.rootId);}
+    else if((e.key==="Enter"||e.key===" ")&&data){e.preventDefault();profile(e.target.closest(".node-card")?.dataset.id||AppState.rootId);}
   });
   const center = () => {
     const r = gc.getBoundingClientRect();
