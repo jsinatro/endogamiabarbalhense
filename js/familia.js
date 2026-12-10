@@ -33,7 +33,7 @@ const sobrenomes = [
 let db, lista, descendentes, grupos, eventos, worker, selecionados=[null,null], foto=0;
 let fichasSobrenome = new Map();
 let syncFanRoute = null;
-const navGroup={pessoa:'familias',pessoas:'familias',ramos:'familias',parentesco:'familias',raizes:'familias',leque:'tree',historia:'memorias',documentos:'ferramentas',biblioteca:'ferramentas',numeros:'ferramentas',sobre:'colabore',contato:'colabore'};
+const navGroup={pessoa:'familias',pessoas:'familias',ramos:'familias',parentesco:'familias',raizes:'familias',leque:'tree',historia:'memorias',documentos:'ferramentas',numeros:'ferramentas',sobre:'colabore',contato:'colabore'};
 function markNav(id){const target=navGroup[id]||id;for(const a of document.querySelectorAll('.site-nav a')){const active=target==='tree'?a.getAttribute('href').startsWith('./familiasousa/'):a.hash==='#'+target;if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}}
 const op = (select, value, text) => select.add(new Option(text,value));
 function painel(id) {
@@ -294,7 +294,9 @@ visor.addEventListener('close',()=>{if(location.hash.startsWith('#fotos/'))histo
 function decodificar(s){try{return decodeURIComponent(s)}catch{return s}}
 function rota(foco=false){
   if (foco && "speechSynthesis" in window) speechSynthesis.cancel();
-  const [raw,id]=location.hash.slice(1).split('/');
+  let [raw,id]=location.hash.slice(1).split('/');
+  // Endereços antigos da biblioteca continuam funcionando.
+  if(raw==='biblioteca'){raw='memorias';id=undefined;history.replaceState(null,'','#memorias');}
   if(raw==='contato'){
     const footer=$('contato');
     markNav('contato');
