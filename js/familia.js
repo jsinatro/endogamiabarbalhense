@@ -1,3 +1,4 @@
+import { caminhosAscendentes, pedigree } from './linhagem.js';
 import { carregar, autocomplete, normal } from '../familiasousa/assets/catalogo.js';
 import { renderProfileSections } from "../familiasousa/assets/perfil-familia.js?v=20261210-3";
 import { fotosAcervo, photoById, photoForPerson, photoURL } from "../familiasousa/assets/fotos-acervo.js";
@@ -220,7 +221,7 @@ function pintarEstat(){
   const box=$('estatisticas');box.replaceChildren();
   const idades=ps.filter(p=>p.birthYear&&p.deathYear&&p.deathYear>=p.birthYear);
   const cards=painel('estatisticas');
-  for(const [n,label] of [[nf(ps.length),'Pessoas distintas'],[nf(ps.filter(p=>p.isLiving).length),'Registradas como vivas'],[idades.length?Math.round(idades.reduce((s,p)=>s+p.deathYear-p.birthYear,0)/idades.length)+' anos':'—','Idade média ao falecer']]){
+  for(const [n,label] of [[nf(ps.length),'Pessoas distintas'],[nf(ps.filter(p=>p.isLiving).length),'Registros protegidos'],[idades.length?Math.round(idades.reduce((s,p)=>s+p.deathYear-p.birthYear,0)/idades.length)+' anos':'—','Idade média ao falecer']]){
     const c=make('div',null,'stat');c.append(make('strong',n),make('span',label));cards.append(c);}
   box.append(make('p','Idade estimada pela diferença entre os anos de nascimento e óbito em '+nf(idades.length)+' fichas.','count'));
   const counts=new Map(), places=new Map();
@@ -363,14 +364,41 @@ try{
   autocomplete($('nome-raizes'),$('hits-raizes'),()=>db,id=>{raizEscolhida=id;$('nome-raizes').value=db.pessoas[id].name;$('calcular-raizes').disabled=false});
   $('form-raizes').onsubmit=e=>{
     e.preventDefault();const out=$('raizes-resultado');out.replaceChildren();if(raizEscolhida==null)return;
-    const stack=[[raizEscolhida]],paths=[];let steps=0,limited=false;
-    while(stack.length){if(++steps>50000||paths.length>=30){limited=true;break}const path=stack.pop(),id=path.at(-1);if(id==='0'){paths.push(path);continue}if(path.length>=17){limited=true;continue}const p=db.pessoas[id];if(!p)continue;for(const parent of new Set([p.fatherId,p.motherId]))if(parent!=null&&db.pessoas[parent]&&!path.includes(parent))stack.push([...path,parent]);}
-    paths.sort((a,b)=>a.length-b.length);
+    const {paths,limited}=caminhosAscendentes(db.pessoas,raizEscolhida);
     if(!paths.length){out.append(make('p','Nenhum caminho de ascendência encontrado nos limites da pesquisa.'));if(limited)out.append(make('p','Pesquisa limitada a 16 gerações e 50 mil etapas.'));return}
     out.append(make('h2',paths.length+' caminho(s) de ascendência até Reinaldo'));
     for(const path of paths){const grau=+$('grau-raizes').value+path.length-1,d=make('details',null,'acervo-note');d.open=path===paths[0];d.append(make('summary',grau+' gerações entre você e Reinaldo (vínculo inicial informado)'));const ol=make('ol');ol.append(make('li','Você · '+$('grau-raizes').selectedOptions[0].text+' como ponto de partida'));for(const id of path){const li=make('li');li.append(link(db.pessoas[id].name,ficha(id)));ol.append(li)}d.append(ol);out.append(d)}
     if(limited)out.append(make('p','Exibição limitada a 30 caminhos, 16 gerações e 50 mil etapas. Outros caminhos podem existir.'));
   };
+  let fanRoot='0';
+  const svgEl=(tag,attrs,text)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!=null)e.textContent=text;return e};
+  function renderFan(){
+    const depth=+$('prof-leque').value,rows=pedigree(db.pessoas,fanRoot,depth),root=db.pessoas[fanRoot],seen=new Map();
+    for(const row of rows)if(row.id!=null)seen.set(row.id,(seen.get(row.id)||0)+1);
+    const svg=svgEl('svg',{viewBox:'0 0 900 550',role:'group','aria-label':'Árvore em leque de '+root.name});
+    const cx=450,cy=475,r0=46,step=400/(depth+0.5),start=-170,end=-10;
+    const point=(r,a)=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];
+    svg.append(svgEl('circle',{cx,cy,r:r0,fill:'var(--card)',stroke:'var(--action)','stroke-width':2}),svgEl('text',{x:cx,y:cy-4,'text-anchor':'middle','font-size':12,fill:'var(--ink)'},root.name.split(' ').slice(0,2).join(' ')),svgEl('text',{x:cx,y:cy+12,'text-anchor':'middle','font-size':10,fill:'var(--muted)'},root.birthYear||''));
+    const list=$('leque-lista');list.replaceChildren();
+    for(let g=1;g<=depth;g++){
+      const group=rows.filter(x=>x.g===g),ul=make('ul');list.append(make('h3',g+'ª geração ascendente'),ul);
+      for(const row of group){
+        const p=row.id==null?null:db.pessoas[row.id],a=start+(end-start)*row.index/2**g,b=start+(end-start)*(row.index+1)/2**g,mid=(a+b)/2,ri=r0+(g-1)*step,ro=r0+g*step;
+        const [x1,y1]=point(ri,a),[x2,y2]=point(ro,a),[x3,y3]=point(ro,b),[x4,y4]=point(ri,b);
+        const repeated=p&&(seen.get(p.id)||0)>1,fill=!p?'var(--paper)':p.restrita?'var(--line)':p.sex==='F'?'#a86d88':p.sex==='M'?'#527d9b':'#7b8b81';
+        const sector=svgEl('path',{d:'M '+x1+' '+y1+' L '+x2+' '+y2+' A '+ro+' '+ro+' 0 0 1 '+x3+' '+y3+' L '+x4+' '+y4+' A '+ri+' '+ri+' 0 0 0 '+x1+' '+y1+' Z',fill,'fill-opacity':p?.restrita?0.65:p?0.25:1,stroke:repeated?'#b7791f':'var(--line)','stroke-width':repeated?2:1});
+        const label=p?p.name:row.cycle?'Ciclo a revisar':'Não registrado';sector.append(svgEl('title',{},label+(repeated?' · ancestral repetido':'')));
+        if(p&&!p.restrita){const aEl=svgEl('a',{href:ficha(p.id),'aria-label':label});aEl.append(sector);svg.append(aEl)}else svg.append(sector);
+        const [tx,ty]=point((ri+ro)/2,mid),arc=(b-a)*Math.PI/180*(ri+ro)/2;
+        if(p&&arc>17){const limit=Math.max(5,Math.floor(step/5)),short=p.name.length>limit?p.name.slice(0,limit-1)+'…':p.name;let rot=mid;if(rot<-90)rot+=180;svg.append(svgEl('text',{x:tx,y:ty,transform:'rotate('+rot+' '+tx+' '+ty+')','text-anchor':'middle','dominant-baseline':'middle','font-size':Math.min(11,arc*.55),fill:'var(--ink)','pointer-events':'none'},short))}
+        const li=make('li');if(p&&!p.restrita)li.append(link(p.name,ficha(p.id)));else li.textContent=label;if(repeated)li.append(document.createTextNode(' · ancestral repetido'));ul.append(li);
+      }
+    }
+    $('leque-grafico').replaceChildren(svg);$('leque-resumo').textContent=root.name+' · '+rows.filter(r=>r.g>0&&r.id!=null).length+' posições conhecidas · '+[...seen.values()].filter(n=>n>1).length+' ancestrais repetidos.';
+  }
+  $('nome-leque').disabled=false;autocomplete($('nome-leque'),$('hits-leque'),()=>db,id=>{fanRoot=id;$('nome-leque').value=db.pessoas[id].name;renderFan()});
+  $('prof-leque').onchange=renderFan;$('leque-reinaldo').onclick=()=>{fanRoot='0';$('nome-leque').value=db.pessoas['0'].name;renderFan()};
+  $('nome-leque').value=db.pessoas['0'].name;renderFan();
   $('busca-inicio').disabled=false;autocomplete($('busca-inicio'),$('hits-inicio'),()=>db,id=>location.hash=ficha(id));
   ['a','b'].forEach((k,i)=>{const input=$('nome-'+k);input.oninput=()=>{selecionados[i]=null;$('calcular').disabled=true;limparCalculo();};autocomplete(input,$('hits-'+k),()=>db,id=>{limparCalculo();choose(i,db.pessoas[id]);});});
   $('comparar').onsubmit=comparar;$('mais-caminhos').onclick=()=>{if(worker){$('mais-caminhos').hidden=true;worker.postMessage({next:true});}};
