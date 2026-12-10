@@ -126,7 +126,7 @@ html[data-portal-theme=dark] #contato.site-footer{--footer-bg:#192a33;--footer-r
 }
 
 /* Leque: área de trabalho, seleção contextual e geometria independente do tamanho da tela. */
-main>#leque{max-width:1320px;width:100%}
+main>section#leque{max-width:1320px;width:100%}
 main:has(#leque:not([hidden])){width:min(1360px,96%);padding-top:16px}
 #leque>h1{margin-bottom:5px}#leque>h1+p{margin:0 0 12px;max-width:none}
 #leque .fan-search{display:flex;align-items:end;gap:10px;margin:12px 0}
@@ -151,7 +151,7 @@ html[data-portal-theme=dark] .fan-workspace{--fan-male:#284654;--fan-female:#533
 .fan-lineage,.fan-repeats{display:flex;flex-wrap:wrap;align-items:center;gap:3px 6px;font-size:.7rem;margin-top:7px;color:var(--muted)}
 #leque .fan-lineage button,#leque .fan-repeats button{min-height:27px;font-size:.7rem;padding:3px 6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:5px}
 .fan-repeats[hidden],.fan-profile[hidden]{display:none!important}
-.fan-chart{border:0;border-radius:0;overflow:hidden;touch-action:none;cursor:grab;background:var(--card);height:clamp(380px,65vh,720px);min-height:0}
+.fan-chart{border:0;border-radius:0;overflow:hidden;touch-action:none;cursor:grab;background:var(--card);height:clamp(440px,52vw,760px);min-height:0}
 .fan-chart:active{cursor:grabbing}
 .fan-chart svg{width:100%;height:100%;min-width:0;display:block;user-select:none}
 .fan-sector{cursor:pointer;outline:none}
