@@ -32,7 +32,7 @@ body.engine{padding:0;background:var(--paper);font-family:var(--family-type)}
 .engine .site-nav{display:block}
 .engine .site-header .brand{gap:.62rem}
 .engine .site-header .bar{flex-wrap:nowrap}
-.engine .site-header .nav-item{border:0}
+
 .engine .tree-info,.engine .toolbar,.engine .scene,.engine .zoom{width:min(1120px,92%);max-width:none;margin:0 auto}
 .engine .tree-info{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0}
 .tree-info h1{font-size:1.5rem;font-weight:650;letter-spacing:-.045em;color:var(--brand-deep);white-space:nowrap}
@@ -81,7 +81,7 @@ body.engine{padding-bottom:calc(57px + env(safe-area-inset-bottom))}
 .engine .toolbar{grid-template-columns:1fr auto auto;padding:4px 0}
 .engine .toolbar .lookup{grid-column:1}
 .engine .toolbar>button{font-size:12px}
-.engine .site-header .bar{display:none}
+
 }
 /* Controles de gerações da árvore principal: visíveis também em tela cheia. */
 .engine .generation-controls{display:flex;align-items:center;justify-content:flex-start;gap:8px 13px;flex-wrap:wrap;width:calc(100% - 22px);margin:0 11px;padding:3px 0 5px;flex:none;color:var(--muted);font-size:.83rem}
@@ -90,7 +90,16 @@ body.engine{padding-bottom:calc(57px + env(safe-area-inset-bottom))}
 .engine .generation-heading{font-weight:700;color:var(--brand-deep)}
 .engine .generation-status{font-size:.72rem;color:var(--muted);margin-left:auto}
 @media(max-width:800px){.engine .generation-controls{width:96%;margin:0 auto;gap:6px 9px;font-size:.73rem}.engine .generation-controls select{min-height:40px;min-width:44px}.engine .generation-heading,.engine .generation-status{display:none}}
-</style><link rel="stylesheet" href="./assets/inicio-limpo.css?v=20261209-15"><script>try{document.documentElement.dataset.portalTheme=localStorage.getItem("eb-portal-tema")==="dark"?"dark":"light"}catch{document.documentElement.dataset.portalTheme="light"}</script><link rel="stylesheet" href="./assets/portal-identidade.css?v=20261209-14"><script defer src="./assets/portal-tema.js?v=20261209-13"></script><link rel="stylesheet" href="assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="../css/acervo.css?v=9"><link rel="stylesheet" href="../css/explorador.css?v=1"><style id="menu-unificado">.site-nav{width:100%;box-sizing:border-box}.site-nav .site-nav-inner{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:5px;max-width:1120px;margin:auto;padding:6px 12px;box-sizing:border-box}.site-nav .nav-item{display:flex!important;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:44px;padding:4px;border:1px solid #81939b55;border-radius:8px;text-decoration:none;color:inherit;font:600 14px system-ui;box-sizing:border-box}.site-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;flex-shrink:0}.site-nav .nav-item[aria-current]{background:#81939b33}@media(max-width:700px){.site-nav .site-nav-inner{gap:3px;padding:5px 8px}.site-nav .nav-item{flex-direction:column;font-size:clamp(9px,2.5vw,12px);gap:3px;padding:3px 0;white-space:nowrap}}</style></head>
+</style><link rel="stylesheet" href="./assets/inicio-limpo.css?v=20261209-15"><script>try{document.documentElement.dataset.portalTheme=localStorage.getItem("eb-portal-tema")==="dark"?"dark":"light"}catch{document.documentElement.dataset.portalTheme="light"}</script><link rel="stylesheet" href="./assets/portal-identidade.css?v=20261209-14"><script defer src="./assets/portal-tema.js?v=20261209-13"></script><link rel="stylesheet" href="assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="../css/acervo.css?v=9"><link rel="stylesheet" href="../css/explorador.css?v=1"><style id="menu-unificado">.site-nav{width:100%;box-sizing:border-box}.site-nav .site-nav-inner{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:5px;max-width:1120px;margin:auto;padding:6px 12px;box-sizing:border-box}.site-nav .nav-item{display:flex!important;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:44px;padding:4px;border:1px solid #81939b55;border-radius:8px;text-decoration:none;color:inherit;font:600 14px system-ui;box-sizing:border-box}.site-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;flex-shrink:0}.site-nav .nav-item[aria-current]{background:#81939b33}@media(max-width:700px){.site-nav .site-nav-inner{gap:3px;padding:5px 8px}.site-nav .nav-item{flex-direction:column;font-size:clamp(9px,2.5vw,12px);gap:3px;padding:3px 0;white-space:nowrap}}</style><style id="portal-header-final">
+body .site-header{width:100%;box-sizing:border-box;flex:none}
+body .site-header .bar{display:flex!important;align-items:center;justify-content:space-between;width:min(1120px,calc(100% - 32px))!important;max-width:1120px!important;margin:0 auto!important;padding:12px 0!important;box-sizing:border-box}
+body .site-header .site-nav{display:block!important;width:100%;box-sizing:border-box}
+body .site-header .site-nav-inner{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;grid-template-rows:auto!important;gap:6px!important;width:min(1120px,calc(100% - 32px))!important;max-width:1120px!important;margin:0 auto!important;padding:6px 0!important;box-sizing:border-box}
+body .site-header .site-nav-inner>.nav-item{display:flex!important;grid-row:auto!important;grid-column:auto!important;align-items:center!important;justify-content:center!important;gap:6px!important;width:100%!important;height:auto!important;min-height:44px!important;margin:0!important;padding:6px 2px!important;border:1px solid var(--line,#81939b55)!important;border-radius:8px!important;background:var(--card,#fff);color:var(--ink,#24333b);font:600 14px system-ui!important;box-sizing:border-box;white-space:nowrap}
+body .site-header .site-nav-inner>.nav-item[aria-current="page"]{background:var(--pale,#e5eef0)!important;color:var(--brand-deep,#263b46)!important}
+body .site-header .site-nav-inner>.nav-item svg{width:20px!important;height:20px!important;flex:0 0 20px!important}
+@media(max-width:800px){body .site-header .site-nav-inner{width:calc(100% - 12px)!important;gap:3px!important;padding:4px 0!important}body .site-header .site-nav-inner>.nav-item{flex-direction:column!important;gap:3px!important;min-height:48px!important;font-size:clamp(9px,2.5vw,12px)!important}body .site-header .bar{padding:8px 0!important}}
+</style></head>
   <body class="engine family-simple">
     <header class="site-header">
   <div class="bar">
