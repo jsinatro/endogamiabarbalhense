@@ -88,10 +88,6 @@ body .family-landing .clean-actions .clean-secondary{color:var(--home-accent)}
 .family-landing .family-card{background:var(--home-surface);border:1px solid var(--home-line);border-radius:15px;padding:16px 16px 12px;min-width:0;box-shadow:0 8px 28px #182f3809}
 .family-landing .family-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 8px;border-bottom:1px solid var(--home-line);padding-bottom:10px}
 .family-landing .family-header strong{font-size:.79rem;color:var(--home-ink)}.family-landing .family-header span{font-size:.65rem;color:var(--home-muted)}
-.family-landing .family-map{display:block;width:100%;height:auto;margin:7px auto 0}
-.family-landing .family-map .edge{stroke:var(--home-edge);stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.family-landing .family-map .card{stroke:var(--home-line);stroke-width:1.2;fill:var(--home-surface)}.family-landing .family-map .center{fill:var(--home-tint);stroke:var(--home-edge);stroke-width:1.4}
-.family-landing .family-map text{fill:var(--home-ink);font-family:system-ui,sans-serif;font-size:11.5px;font-weight:650}.family-landing .family-map .small{fill:var(--home-muted);font-size:9px;font-weight:500}.family-landing .family-map .accent{fill:var(--home-accent)}.family-landing .family-map .soft{fill:var(--home-blue)}.family-landing .family-map .warm{fill:var(--home-peach)}.family-landing .family-map .pale{fill:var(--home-tint)}.family-landing .family-map .person{stroke:var(--home-edge);stroke-width:1.5;fill:none;stroke-linecap:round}
 .family-landing .family-card-bottom{text-align:center;border-top:1px solid var(--home-line);padding-top:9px}.family-landing .family-card-bottom a{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:var(--home-accent);font-weight:650;min-height:30px}
 .family-landing .family-intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(15px,3vw,30px);margin-top:20px;padding:19px 22px;border:1px solid var(--home-line);background:var(--home-surface);border-radius:13px}
 .family-landing .family-intro .family-feature{border-left:1px solid var(--home-line);padding-left:clamp(12px,3vw,30px)}
@@ -101,7 +97,7 @@ body .family-landing .clean-actions .clean-secondary{color:var(--home-accent)}
 .family-landing .family-intro p:not(.family-eyebrow){font-size:.84rem;line-height:1.5;color:var(--home-muted);margin:0}
 .family-landing .clean-section-title h2::before{background:var(--home-accent)}
 @media(max-width:800px){body .clean-home.family-landing .clean-hero,html[data-portal-theme=dark] body .clean-home.family-landing .clean-hero{grid-template-columns:1fr;padding:18px;gap:20px}body .family-landing h1{font-size:clamp(2.2rem,9vw,3.1rem);max-width:14ch}.family-landing .family-card{max-width:500px;width:100%;margin:0 auto}.family-landing .family-intro{grid-template-columns:1fr;padding:16px;gap:14px}.family-landing .family-intro .family-feature{border-left:0;border-top:1px solid var(--home-line);padding:14px 0 0}.family-landing .family-card-bottom a{min-height:44px}}
-</style><link rel="stylesheet" href="./familiasousa/assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="css/acervo.css?v=3"></head><body>
+</style><link rel="stylesheet" href="./familiasousa/assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="css/acervo.css?v=4"></head><body>
 <a class="skip" href="#principal">Pular para o conteúdo</a>
 <header class="site-header">
   <div class="bar">
@@ -115,15 +111,22 @@ body .family-landing .clean-actions .clean-secondary{color:var(--home-accent)}
     <div class="site-nav-inner">
       <a class="nav-item" href="#inicio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3.5 10 8.5-7 8.5 7M5.5 9v11h13V9M9.5 20v-6h5v6"/></svg><span>Início</span></a>
       <a class="nav-item" href="#pessoas"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M17 7h4M17 12h4M17 17h4"/></svg><span>Pessoas</span></a>
+      <a class="nav-item nav-desktop" href="#familias" aria-label="Famílias e sobrenomes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Famílias</span></a>
       <a class="nav-item" href="#parentesco"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.3"/><circle cx="19" cy="5" r="2.3"/><circle cx="19" cy="19" r="2.3"/><path d="m7.1 10.9 9.8-4.8M7.1 13.1l9.8 4.8"/></svg><span>Parentesco</span></a>
       <a class="nav-item" href="./familiasousa/?ego=0"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.2"/><circle cx="6" cy="18.5" r="2.2"/><circle cx="18" cy="18.5" r="2.2"/><path d="M12 6.8v5.2M6 16v-2h12v2M6 14v2.2M18 14v2.2"/></svg><span>Árvore</span></a>
-
-      <a class="nav-item nav-desktop" href="#calendario"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h.1M12 13h.1M16 13h.1M8 17h.1M12 17h.1"/></svg><span>Aniversários</span></a>
-
-
-      <a class="nav-item nav-desktop" href="#numeros"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg><span>Estatísticas</span></a>
+      <a class="nav-item nav-desktop" href="#leque" aria-label="Árvore em leque"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20a9 9 0 1 1 18 0zM7 20a5 5 0 1 1 10 0M12 20V3"/></svg><span>Árvore em leque</span></a>
+      <a class="nav-item nav-desktop" href="#ramos" aria-label="Descendência de Reinaldo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Descendência</span></a>
+      <a class="nav-item nav-desktop" href="#raizes" aria-label="Descubra suas raízes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Suas raízes</span></a>
       <a class="nav-item nav-desktop" href="#fotos"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9" r="1.6"/><path d="m4 17 5-4 3 2 3.5-4 4.5 5"/></svg><span>Galeria de fotos</span></a>
+      <a class="nav-item nav-desktop" href="#documentos" aria-label="Documentos"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Documentos</span></a>
+      <a class="nav-item nav-desktop" href="#historia" aria-label="Cronologia"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Cronologia</span></a>
+      <a class="nav-item nav-desktop" href="#calendario"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h.1M12 13h.1M16 13h.1M8 17h.1M12 17h.1"/></svg><span>Aniversários</span></a>
+      <a class="nav-item nav-desktop" href="#numeros"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg><span>Estatísticas</span></a>
+      <a class="nav-item nav-desktop" href="#memorias" aria-label="Causos e memórias"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Causos e memórias</span></a>
+      <a class="nav-item nav-desktop" href="#biblioteca" aria-label="Biblioteca"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Biblioteca</span></a>
       <a class="nav-item nav-desktop" href="#ferramentas"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg><span>Links e ferramentas</span></a>
+      <a class="nav-item nav-desktop" href="#colabore" aria-label="Colabore"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Colabore</span></a>
+      <a class="nav-item nav-desktop" href="#sobre" aria-label="Sobre o acervo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Sobre o acervo</span></a>
       <a class="nav-item nav-desktop" href="#contato"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Contato</span></a>
       <details class="nav-more" id="nav-more">
         <summary class="nav-item" aria-label="Mais opções de navegação"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg><span>Mais</span></summary>
@@ -173,21 +176,17 @@ body .family-landing .clean-actions .clean-secondary{color:var(--home-accent)}
         <a href="#raizes" class="clean-secondary">Descubra suas raízes <span aria-hidden="true">→</span></a>
       </div>
     </div>
-    <div class="family-card">
-      <div class="family-header"><strong>De uma família a muitas famílias</strong><span>Barbalha · Cariri</span></div>
-      <svg class="family-map" viewBox="0 0 440 304" role="img" aria-labelledby="map-title map-desc" xmlns="http://www.w3.org/2000/svg">
-<title id="map-title">A rede de conexões da família Alves de Sousa</title><desc id="map-desc">Diagrama conceitual: a pesquisa começa no capitão Reinaldo e se expande por seus descendentes, famílias aparentadas e parentescos entre gerações.</desc>
-<g class="edge"><path d="M220 89v30M73 119h294M73 119v26m147-26v26m147-26v26M73 209v16m147-16v16m147-16v16M73 225h294M220 225v17"/></g>
-<rect class="center" x="88" y="14" width="264" height="75" rx="12"/>
-<circle class="soft" cx="117" cy="51" r="19"/><g class="person"><circle cx="117" cy="46" r="5"/><path d="M108 60c0-8 18-8 18 0"/></g>
-<text x="145" y="39" class="small">PONTO DE PARTIDA</text><text x="145" y="54">Capitão Reinaldo Alves de Sousa</text><text x="145" y="69" class="small">Família Alves de Sousa</text>
-<g><rect class="card" x="9" y="145" width="128" height="64" rx="10"/><rect class="pale" x="18" y="153" width="24" height="24" rx="7"/><g class="person"><circle cx="30" cy="160" r="3"/><path d="M24 172c0-6 12-6 12 0"/></g><text x="19" y="189">Descendentes</text><text x="19" y="201" class="small">Novas gerações</text></g>
-<g><rect class="card" x="156" y="145" width="128" height="64" rx="10"/><rect class="soft" x="165" y="153" width="24" height="24" rx="7"/><g class="person"><circle cx="177" cy="160" r="3"/><path d="M171 172c0-6 12-6 12 0"/></g><text x="166" y="189">Ramos familiares</text><text x="166" y="201" class="small">Outros sobrenomes</text></g>
-<g><rect class="card" x="303" y="145" width="128" height="64" rx="10"/><rect class="warm" x="312" y="153" width="24" height="24" rx="7"/><g class="person"><circle cx="324" cy="160" r="3"/><path d="M318 172c0-6 12-6 12 0"/></g><text x="313" y="189">Famílias afins</text><text x="313" y="201" class="small">Laços de parentesco</text></g>
-<circle class="accent" cx="73" cy="119" r="3.5"/><circle class="accent" cx="220" cy="119" r="3.5"/><circle class="accent" cx="367" cy="119" r="3.5"/><rect class="center" x="96" y="242" width="248" height="47" rx="10"/><text x="220" y="262" text-anchor="middle">Histórias que se conectam</text><text x="220" y="277" class="small" text-anchor="middle">Pessoas, famílias e biografias</text>
-</svg>
-      <div class="family-card-bottom"><a href="#pessoa/0">Conheça o capitão Reinaldo <span aria-hidden="true">→</span></a></div>
-    </div>
+    <figure class="family-card heraldic-card" aria-labelledby="heraldic-title">
+      <div class="heraldic-heading"><span>Identidade do acervo</span><span>Barbalha · Cariri</span></div>
+      <div class="heraldic-stage">
+        <img class="heraldic-crest" src="images/brasao-sousa-transparente.webp" width="320" height="320" alt="Brasão da família Sousa, com escudo, elmo, pássaro, ramos e lema Armis Lucis Pugnemus" fetchpriority="high">
+      </div>
+      <figcaption class="heraldic-caption">
+        <p class="heraldic-eyebrow">Memória · Origem · Pertencimento</p>
+        <h2 id="heraldic-title">Família Sousa</h2>
+        <a href="#pessoa/0">Conheça o capitão Reinaldo <span aria-hidden="true">→</span></a>
+      </figcaption>
+    </figure>
   </div>
   <div class="family-intro">
     <div><p class="family-eyebrow">Nossa origem</p><h2>Os Alves de Sousa e suas conexões.</h2><p>A pesquisa de João Sinatro começou em 2021, na própria família. A cada geração, novos sobrenomes e vínculos ampliam o acervo e ajudam a entender como as famílias de Barbalha se encontram.</p></div>

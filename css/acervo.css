@@ -1,5 +1,5 @@
 /* Navegação e acervo: extensão do sistema visual oficial. */
-@media(min-width:801px){body .site-header .nav-more{display:block!important}body .site-header .nav-desktop{display:none!important}body .site-header .nav-desktop[href$="#fotos"],body .site-header .nav-desktop[href$="#ferramentas"]{display:inline-flex!important}.nav-popover{max-height:70vh;overflow:auto}}
+
 .acervo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:1rem 0 1.5rem}
 .acervo-card{display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:1.15rem;color:var(--ink);min-width:0}
 .acervo-card h2,.acervo-card h3{margin:0;font-size:1.15rem;line-height:1.35}.acervo-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.55}.acervo-card a{margin-top:auto;font-weight:650;color:var(--action);text-decoration:underline;text-underline-offset:3px}
@@ -13,3 +13,79 @@ html[data-portal-theme=dark] .acervo-card,html[data-portal-theme=dark] .acervo-f
 
 /* Contraste dos resultados de busca nas novas ferramentas. */
 html[data-portal-theme=dark] .acervo-form .lookup>[role=listbox]:not([hidden]){background:var(--card);color:var(--ink);border-color:var(--line)}
+
+/* Navegação integral no computador: nenhuma rota fica escondida em um menu. */
+@media(min-width:801px){
+  body .site-header .site-nav-inner{
+    --nav-width:calc((100% - 20px)/6);
+    display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;
+    width:min(1320px,96%);gap:4px;padding:5px 0 7px;overflow:visible;
+  }
+  body .site-header .nav-more{display:none!important}
+  body .site-header .nav-desktop{display:inline-flex!important}
+  body .site-header .site-nav-inner>.nav-item{
+    flex:0 0 var(--nav-width);min-width:0;min-height:36px;
+    padding:5px 4px;gap:5px;white-space:normal;line-height:1.16;
+    font-size:clamp(.72rem,.95vw,.84rem);border:1px solid transparent;border-radius:7px;
+    text-align:center;
+  }
+  body .site-header .site-nav-inner>.nav-item svg{width:16px;height:16px;flex:0 0 16px}
+  body .site-header .site-nav-inner>.nav-item span{min-width:0;overflow-wrap:normal}
+  body .site-header .site-nav-inner>.nav-item[aria-current="page"]{border-color:var(--line);box-shadow:inset 0 -2px 0 var(--action)}
+  body .site-header .site-nav-inner>.nav-item:focus-visible{outline:2px solid var(--action);outline-offset:1px}
+}
+@media(min-width:1000px){body .site-header .site-nav-inner{--nav-width:calc((100% - 28px)/8)}}
+@media(min-width:1200px){body .site-header .site-nav-inner{--nav-width:calc((100% - 36px)/10)}}
+@media(max-width:800px){
+  body .site-header .nav-desktop{display:none!important}
+  body .site-header .nav-more{display:block!important}
+  body .site-header .site-nav-inner{overflow:visible}
+  body .site-header .site-nav{overflow:visible;backdrop-filter:none}
+  body .site-header .nav-popover{
+    position:fixed;top:auto;right:max(.5rem,env(safe-area-inset-right));
+    bottom:calc(60px + env(safe-area-inset-bottom) + .5rem);
+    width:min(440px,calc(100vw - 1rem));max-height:min(72dvh,calc(100dvh - 90px));
+    overflow:auto;overscroll-behavior:contain;z-index:50;
+  }
+  body .site-header .nav-popover .nav-option{justify-content:flex-start;text-align:left;white-space:normal}
+}
+/* O brasão existente é apresentado sem filtros, recortes ou alterações gráficas. */
+.family-landing .heraldic-card{
+  margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;
+  padding:14px 18px 15px;text-align:center;
+}
+.family-landing .heraldic-heading{
+  display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;
+  border-bottom:1px solid var(--home-line);padding-bottom:10px;
+  font-size:.66rem;font-weight:650;letter-spacing:.065em;text-transform:uppercase;color:var(--home-muted);
+}
+.family-landing .heraldic-stage{
+  position:relative;display:grid;place-items:center;flex:1;min-width:0;
+  padding:14px 0 8px;isolation:isolate;
+  background:radial-gradient(ellipse at center,#b39a5620 0%,#b39a560c 42%,transparent 72%);
+}
+.family-landing .heraldic-stage::before{
+  content:"";position:absolute;z-index:-1;width:min(88%,292px);aspect-ratio:1;
+  border:1px solid #b39a5635;border-radius:50%;box-shadow:0 0 0 8px #b39a560b;
+}
+.family-landing .heraldic-crest{
+  display:block;width:min(100%,280px);height:auto;object-fit:contain;aspect-ratio:1;
+}
+.family-landing .heraldic-caption{border-top:1px solid var(--home-line);padding-top:12px}
+.family-landing .heraldic-eyebrow{
+  margin:0 0 2px;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--home-muted);font-weight:650;
+}
+.family-landing .heraldic-caption h2{
+  margin:0 0 4px;font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:clamp(1.65rem,2.6vw,2.1rem);font-weight:600;line-height:1.15;color:var(--home-ink);
+}
+.family-landing .heraldic-caption a{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  min-height:32px;font-size:.78rem;font-weight:650;color:var(--home-accent);
+}
+@media(max-width:800px){
+  .family-landing .heraldic-card{padding:13px 14px}
+  .family-landing .heraldic-crest{width:min(100%,240px)}
+  .family-landing .heraldic-stage::before{width:min(88%,250px)}
+  .family-landing .heraldic-caption a{min-height:44px}
+}
