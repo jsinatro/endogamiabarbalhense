@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {caminhosAscendentes,pedigree} from '../js/linhagem.js';
+const sample={'0':{},a:{fatherId:'0'},b:{motherId:'0'},c:{fatherId:'a',motherId:'b'},d:{fatherId:'d'}};
+assert.equal(caminhosAscendentes(sample,'c').paths.length,2);
+assert.equal(caminhosAscendentes(sample,'d').paths.length,0);
+assert.equal(pedigree(sample,'c',2).filter(x=>x.id==='0').length,2);
+assert.equal(pedigree(sample,'d',2).filter(x=>x.cycle).length,1);
+const db=JSON.parse(fs.readFileSync(new URL('../familiasousa/familia.json',import.meta.url))).individuals;
+assert.equal(caminhosAscendentes(db,'0').paths.length,1);
+assert.equal(pedigree(db,'0',5).length,63);
+console.log('OK: caminhos, repetição, ciclos e posições do leque.');

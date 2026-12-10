@@ -307,7 +307,9 @@ function rota(foco=false){
   for(const a of document.querySelectorAll('.site-nav a')){if(a.hash===rotaNav)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
   if(db && section.id==='pessoa')perfil(decodificar(id||'0'));
   if(db && section.id==='familias')pintarFamilias(id||null);
-  document.title=(section.id==='inicio'?'Genealogia e memória familiar':section.querySelector('h1')?.textContent||'Ficha genealógica')+' · Endogamia Barbalhense';
+  const pessoaTitulo=section.id==='pessoa'&&db?db.pessoas[decodificar(id||'0')]:null;
+  const titulo=pessoaTitulo&&!pessoaTitulo.restrita?pessoaTitulo.name+(pessoaTitulo.birthYear||pessoaTitulo.deathYear?' ('+(pessoaTitulo.birthYear||'?')+'–'+(pessoaTitulo.deathYear||'?')+')':''):section.id==='inicio'?'Genealogia e memória familiar':section.querySelector('h1')?.textContent||'Ficha genealógica';
+  document.title=titulo+' · Endogamia Barbalhense';
   atualizarCompartilhamento();
   window.scrollTo(0,0);if(foco)$('principal').focus({preventScroll:true});
 }
