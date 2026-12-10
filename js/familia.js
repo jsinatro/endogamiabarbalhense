@@ -1,5 +1,5 @@
 import { carregar, autocomplete, normal } from '../familiasousa/assets/catalogo.js';
-import { renderProfileSections } from "../familiasousa/assets/perfil-familia.js?v=20261210-2";
+import { renderProfileSections } from "../familiasousa/assets/perfil-familia.js?v=20261210-3";
 import { fotosAcervo, photoById, photoForPerson, photoURL } from "../familiasousa/assets/fotos-acervo.js";
 import { gruposFamilia } from "../familiasousa/assets/layout-familia.js";
 
@@ -23,7 +23,11 @@ const sobrenomes = [
   {id:'saraiva', nome:'Saraiva', busca:'Saraiva', tipo:'Sobrenome pesquisado'},
   {id:'viardo', nome:'Viardo', busca:'Viardo', tipo:'Rota Gênova · Cariri'},
   {id:'vidal-de-lima', nome:'Vidal de Lima', busca:'Vidal de Lima', tipo:'Sobrenome pesquisado'},
-  {id:'silva-caldas', nome:'Silva Caldas', busca:'Silva Caldas', tipo:'Sobrenome pesquisado'}
+  {id:'silva-caldas', nome:'Caldas', busca:'Caldas', tipo:'Família relacionada'},
+  {id:'vieira-cavalcante',nome:'Vieira Cavalcante',busca:'Vieira Cavalcante',tipo:'Família relacionada'},
+  {id:'goncalves',nome:'Gonçalves',busca:'Gonçalves',tipo:'Família relacionada'},
+  {id:'lima',nome:'Lima',busca:'Lima',tipo:'Família relacionada'},
+  {id:'melo',nome:'Melo',busca:'Melo',tipo:'Família relacionada'}
 ];
 let db, lista, descendentes, grupos, eventos, worker, selecionados=[null,null], foto=0;
 let fichasSobrenome = new Map();
@@ -108,11 +112,16 @@ function perfil(id){
   box.append(actions);
   renderProfileSections(box,p,db,'./familiasousa/?ego='+encodeURIComponent(id));
 }
-function pintarPessoas(){const q=$('diretorio').value.trim();paginar($('lista-pessoas'),q?db.buscar(q,lista.length).sort(porNome):lista,p=>linha(p));}
+function pintarPessoas(){
+ const q=$('diretorio').value.trim(),de=+$('filtro-de').value,ate=+$('filtro-ate').value,local=normal($('filtro-local').value),parente=normal($('filtro-parente').value);
+ const candidatos=q?db.buscar(q,lista.length).sort(porNome):lista;
+ const filtered=candidatos.filter(p=>!p.restrita&&(!de||p.birthYear>=de)&&(!ate||(p.birthYear&&p.birthYear<=ate))&&(!local||normal([p.place,p.birthPlace,p.deathPlace].join(' ')).includes(local))&&(!parente||[p.fatherId,p.motherId,...p.spouseIds].some(id=>db.pessoas[id]&&!db.pessoas[id].restrita&&normal(db.pessoas[id].name).includes(parente))));
+ paginar($('lista-pessoas'),filtered,p=>linha(p));
+}
 function indexarSobrenomes(){
   fichasSobrenome = new Map(sobrenomes.map(item=>[
     item.id,
-    lista.filter(p=>!p.restrita&&normal(p.name).includes(normal(item.busca))).sort(porNome)
+    lista.filter(p=>!p.restrita&&(' '+normal(p.name).replace(/[^\p{L}\p{N}]+/gu,' ')+' ').includes(' '+normal(item.busca)+' ')).sort(porNome)
   ]));
 }
 function cartoesSobrenome(destino){
@@ -131,7 +140,7 @@ function pintarFamilias(id=null){
   const item=sobrenomes.find(x=>x.id===id);
   detail.hidden=!item;list.hidden=!!item;
   $('texto-familias').hidden=!!item;
-  if(!item){$('titulo-familias').textContent='Famílias de Barbalha';return;}
+  if(!item){$('titulo-familias').textContent='Famílias e sobrenomes';return;}
   const fichas=fichasSobrenome.get(item.id)||[];
   $('titulo-familias').textContent='Sobrenomes no arquivo';
   $('nome-sobrenome').textContent=item.nome;
@@ -297,7 +306,7 @@ function rota(foco=false){
   for(const a of document.querySelectorAll('.site-nav a')){if(a.hash===rotaNav)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
   if(db && section.id==='pessoa')perfil(decodificar(id||'0'));
   if(db && section.id==='familias')pintarFamilias(id||null);
-  document.title=(section.querySelector('h1')?.textContent||'Início')+' · Endogamia Barbalhense';
+  document.title=(section.id==='inicio'?'Genealogia e memória familiar':section.querySelector('h1')?.textContent||'Ficha genealógica')+' · Endogamia Barbalhense';
   atualizarCompartilhamento();
   window.scrollTo(0,0);if(foco)$('principal').focus({preventScroll:true});
 }
@@ -317,6 +326,7 @@ for(const [i,n] of fotos.entries()){
  b.onclick=()=>mostrarFoto(i);$('album').append(b);
 }
 const totalFotos=$('total-fotos');if(totalFotos)totalFotos.textContent=fotos.length+' fotos';
+$('filtro-fotos').oninput=()=>{const q=normal($('filtro-fotos').value);let n=0;[...$('album').children].forEach((b,i)=>{const p=photoById(fotos[i]);b.hidden=!!q&&!normal([p.title,p.description,...p.people.map(x=>x.name)].join(' ')).includes(q);if(!b.hidden)n++});totalFotos.textContent=n+' de '+fotos.length+' fotos';};
 $('anterior').onclick=()=>mostrarFoto(foto-1);$('seguinte').onclick=()=>mostrarFoto(foto+1);$('fechar-foto').onclick=()=>$('foto-ampliada').close();
 function tamanho(grande){document.documentElement.classList.toggle('grande',grande);$('letra').setAttribute('aria-pressed',String(grande));try{localStorage.setItem('eb-fonte',grande?'1':'0');}catch{}}
 try{tamanho(localStorage.getItem('eb-fonte')==='1');}catch{}
@@ -346,7 +356,21 @@ try{
   for(const g of gruposFamilia(raiz,db.pessoas))if(g.kids.length)grupos.set(g.partner??(g.uncertain?'@unconfirmed':''),g.kids);
   for(const [id,ids] of grupos)op($('ramo'),id,(db.pessoas[id]?.name||(id==='@unconfirmed'?'Filiação a confirmar':'Outro progenitor não informado'))+' · '+ids.length+(ids.length===1?' filho':' filhos'));
   $('descricao-ramos').textContent='A partir dos '+raiz.childrenIds.length+' filhos de Reinaldo Alves de Sousa, o cadastro chega a '+descendentes.flat().length+' descendentes distintos. Escolha uma família e depois uma geração.';
-  $('ramo').onchange=pintarRamo;pintarRamo();$('diretorio').oninput=pintarPessoas;pintarPessoas();
+  $('ramo').onchange=pintarRamo;pintarRamo();$('diretorio').oninput=pintarPessoas;for(const id of ['filtro-de','filtro-ate','filtro-local','filtro-parente'])$(id).oninput=pintarPessoas;$('limpar-filtros').onclick=()=>{for(const id of ['filtro-de','filtro-ate','filtro-local','filtro-parente'])$(id).value='';pintarPessoas()};pintarPessoas();
+  let raizEscolhida=null;
+  $('nome-raizes').disabled=false;
+  $('nome-raizes').addEventListener('input',()=>{raizEscolhida=null;$('calcular-raizes').disabled=true;$('raizes-resultado').replaceChildren()});
+  autocomplete($('nome-raizes'),$('hits-raizes'),()=>db,id=>{raizEscolhida=id;$('nome-raizes').value=db.pessoas[id].name;$('calcular-raizes').disabled=false});
+  $('form-raizes').onsubmit=e=>{
+    e.preventDefault();const out=$('raizes-resultado');out.replaceChildren();if(raizEscolhida==null)return;
+    const stack=[[raizEscolhida]],paths=[];let steps=0,limited=false;
+    while(stack.length){if(++steps>50000||paths.length>=30){limited=true;break}const path=stack.pop(),id=path.at(-1);if(id==='0'){paths.push(path);continue}if(path.length>=17){limited=true;continue}const p=db.pessoas[id];if(!p)continue;for(const parent of new Set([p.fatherId,p.motherId]))if(parent!=null&&db.pessoas[parent]&&!path.includes(parent))stack.push([...path,parent]);}
+    paths.sort((a,b)=>a.length-b.length);
+    if(!paths.length){out.append(make('p','Nenhum caminho de ascendência encontrado nos limites da pesquisa.'));if(limited)out.append(make('p','Pesquisa limitada a 16 gerações e 50 mil etapas.'));return}
+    out.append(make('h2',paths.length+' caminho(s) de ascendência até Reinaldo'));
+    for(const path of paths){const grau=+$('grau-raizes').value+path.length-1,d=make('details',null,'acervo-note');d.open=path===paths[0];d.append(make('summary',grau+' gerações entre você e Reinaldo (vínculo inicial informado)'));const ol=make('ol');ol.append(make('li','Você · '+$('grau-raizes').selectedOptions[0].text+' como ponto de partida'));for(const id of path){const li=make('li');li.append(link(db.pessoas[id].name,ficha(id)));ol.append(li)}d.append(ol);out.append(d)}
+    if(limited)out.append(make('p','Exibição limitada a 30 caminhos, 16 gerações e 50 mil etapas. Outros caminhos podem existir.'));
+  };
   $('busca-inicio').disabled=false;autocomplete($('busca-inicio'),$('hits-inicio'),()=>db,id=>location.hash=ficha(id));
   ['a','b'].forEach((k,i)=>{const input=$('nome-'+k);input.oninput=()=>{selecionados[i]=null;$('calcular').disabled=true;limparCalculo();};autocomplete(input,$('hits-'+k),()=>db,id=>{limparCalculo();choose(i,db.pessoas[id]);});});
   $('comparar').onsubmit=comparar;$('mais-caminhos').onclick=()=>{if(worker){$('mais-caminhos').hidden=true;worker.postMessage({next:true});}};

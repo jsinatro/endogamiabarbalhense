@@ -42,3 +42,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 ## Próxima etapa recomendada
 
 Criar uma ferramenta de administração offline para importar GEDCOM, manter uma tabela estável de IDs, auditar mudanças, editar histórias e imagens, exportar dados privados e gerar exclusivamente os arquivos públicos revisados para publicação. O GitHub deve continuar sendo o destino do portal, não o arquivo mestre da genealogia.
+
+
+## Acervo e contribuições
+
+O portal público é um acervo familiar com revisão editorial pelo responsável. Os formulários existentes recebem informações, fotos, documentos e relatos; não alteram o catálogo automaticamente. A revisão das filiações, datas, homônimos e classificação de privacidade deve ocorrer no arquivo mestre antes da próxima exportação. Não use a projeção pública como mestre. As seções `#documentos`, `#memorias`, `#biblioteca` e `#colabore` organizam a publicação editorial; `#raizes` procura caminhos ascendentes pelos campos de pai e mãe, sem cadastrar visitantes. Os capítulos antigos não foram reintegrados ao menu enquanto aguardam revisão editorial e de privacidade.

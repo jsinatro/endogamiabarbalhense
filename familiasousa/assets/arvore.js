@@ -264,7 +264,7 @@ function fitAll() {
     pad = 48;
   const bw = Math.max(1, b.maxX - b.minX),
     bh = Math.max(1, b.maxY - b.minY);
-  const s = Math.max(0.003, Math.min(1, (v.w - pad * 2) / bw, (v.h - pad * 2) / bh));
+  const s = Math.max(0.35, Math.min(1, (v.w - pad * 2) / bw, (v.h - pad * 2) / bh));
   AppState.transform = {
     scale: s,
     x: v.w / 2 - (b.minX + bw / 2) * s,
@@ -623,6 +623,7 @@ function profile(id) {
     }),
   );
   if (!custom) {
+    const fullProfile=el("a","Abrir ficha completa","button");fullProfile.href="../#pessoa/"+encodeURIComponent(id);controls.append(fullProfile);
     const link = el("a", "Link desta ficha ↗", "button");
     const url = new URL(location.href);
     url.searchParams.set("ego", id);

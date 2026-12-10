@@ -73,10 +73,15 @@ export function renderProfileSections(box,p,db,treeHref){
   else timeline.append(make('p','Nenhum evento datado registrado.','profile-empty'));
   const photos=!p.restrita?photosForPerson(p.id):[];
   if(photos.length){const gallery=section('Fotografias','fotografias');gallery.append(renderPhotoLinks(photos));}
-  const notes=section('Notas','notas');
-  notes.append(make('p','Nenhuma nota individual cadastrada nesta ficha.','profile-empty'));
+  const notes=section('Histórias e memórias','notas');
+  const memoriaIds=new Set(['0','I1.1','I0018','I0022','I0016','I0020','I0012','I0033','I0196','I0006']);
+  if(!p.restrita&&memoriaIds.has(p.id)){const a=make('a','Consultar seleção histórica de Maria Avelina de Sousa');a.href='livro/maria-avelina.html';notes.append(a)}else notes.append(make('p','Nenhuma história individual vinculada nesta ficha.','profile-empty'));
   const sources=section('Fontes e registros','fontes');
-  sources.append(make('p',p.fonteNascimento||'Nenhuma fonte documental citada nesta ficha.','profile-meta'));
+  sources.append(make('p',p.fonteNascimento||'Nenhuma referência documental individual cadastrada nesta ficha.','profile-meta'));
+  if(p.id==='0'){const a=make('a','Registro de batismo de 1840 — manuscrito');a.href='images/reinaldo.webp';sources.append(a)}
+  const citation=make('p','Endogamia Barbalhense. '+p.name+' (ID '+p.id+'). Consulta em '+new Date().toLocaleDateString('pt-BR')+'. '+location.origin+location.pathname+'#pessoa/'+encodeURIComponent(p.id),'profile-meta');sources.append(citation);
+  const copy=make('button','Copiar referência');copy.type='button';copy.onclick=async()=>{try{await navigator.clipboard.writeText(citation.textContent);copy.textContent='Referência copiada'}catch{copy.textContent='Selecione e copie o texto acima'}};sources.append(copy);
+  const contribute=make('a','Sugerir correção ou enviar fonte');contribute.href='#colabore';const contribution=make('p');contribution.append(contribute);sources.append(contribution);
   const tree=section('Árvore genealógica · até os avós','ascendencia');tree.append(ancestry(p,db));
   const full=make('a','Explorar a árvore completa','profile-tree-link');full.href=treeHref;tree.append(full);
   for(const [label,el] of sections){const b=make('button',label);b.type='button';b.onclick=()=>el.scrollIntoView({behavior:'smooth',block:'start'});nav.append(b)}
