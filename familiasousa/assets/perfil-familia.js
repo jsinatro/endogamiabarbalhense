@@ -75,7 +75,9 @@ export function renderProfileSections(box,p,db,treeHref){
   if(photos.length){const gallery=section('Fotografias','fotografias');gallery.append(renderPhotoLinks(photos));}
   const notes=section('Histórias e memórias','notas');
   const memoriaIds=new Set(['0','I1.1','I0018','I0022','I0016','I0020','I0012','I0033','I0196','I0006']);
-  if(!p.restrita&&memoriaIds.has(p.id)){const a=make('a','Consultar seleção histórica de Maria Avelina de Sousa');a.href='livro/maria-avelina.html';notes.append(a)}else notes.append(make('p','Nenhuma história individual vinculada nesta ficha.','profile-empty'));
+  const stories=!p.restrita?[...document.querySelectorAll('#memorias .memory-entry[data-person-ids]')].filter(a=>a.dataset.personIds.split(' ').includes(p.id)):[];
+  for(const story of stories){const article=make('article',null,'profile-memory-article');article.append(make('h3',story.querySelector('h2').textContent));const detail=story.querySelector('details').cloneNode(true);detail.open=true;detail.querySelector('summary')?.remove();article.append(detail);notes.append(article)}
+  if(!p.restrita&&memoriaIds.has(p.id)){const a=make('a','Consultar seleção histórica de Maria Avelina de Sousa');a.href='livro/maria-avelina.html';notes.append(a)}else if(!stories.length)notes.append(make('p','Nenhuma história individual vinculada nesta ficha.','profile-empty'));
   const sources=section('Fontes e registros','fontes');
   sources.append(make('p',p.fonteNascimento||'Nenhuma referência documental individual cadastrada nesta ficha.','profile-meta'));
   if(p.id==='0'){const a=make('a','Registro de batismo de 1840 — manuscrito');a.href='images/reinaldo.webp';sources.append(a)}
