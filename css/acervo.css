@@ -10,3 +10,6 @@
 html[data-portal-theme=dark] .acervo-card,html[data-portal-theme=dark] .acervo-form,html[data-portal-theme=dark] .acervo-note{background:var(--card);color:var(--ink)}
 
 .fan-chart{overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}.fan-chart svg{display:block;width:100%;min-width:650px;height:auto}.fan-chart svg a:hover path,.fan-chart svg a:focus path{stroke:var(--action);stroke-width:3}.fan-chart svg a:focus{outline:none}#leque-lista ul{columns:2;column-gap:2rem}#leque-lista li{break-inside:avoid;padding:.2rem}@media(max-width:600px){#leque-lista ul{columns:1}}
+
+/* Contraste dos resultados de busca nas novas ferramentas. */
+html[data-portal-theme=dark] .acervo-form .lookup>[role=listbox]:not([hidden]){background:var(--card);color:var(--ink);border-color:var(--line)}

@@ -20,15 +20,15 @@ const meses = Array.from({length:12}, (_,i)=>new Intl.DateTimeFormat('pt-BR',{mo
 const generacoes = ['Filhos','Netos','Bisnetos','Trinetos','Tetranetos'];
 const porNome = (a,b) => a.name.localeCompare(b.name,'pt-BR');
 const sobrenomes = [
-  {id:'alves-de-sousa', nome:'Alves de Sousa', busca:'Alves de Sousa', tipo:'Ramo inicial'},
-  {id:'saraiva', nome:'Saraiva', busca:'Saraiva', tipo:'Sobrenome pesquisado'},
-  {id:'viardo', nome:'Viardo', busca:'Viardo', tipo:'Rota Gênova · Cariri'},
-  {id:'vidal-de-lima', nome:'Vidal de Lima', busca:'Vidal de Lima', tipo:'Sobrenome pesquisado'},
-  {id:'silva-caldas', nome:'Caldas', busca:'Caldas', tipo:'Família relacionada'},
-  {id:'vieira-cavalcante',nome:'Vieira Cavalcante',busca:'Vieira Cavalcante',tipo:'Família relacionada'},
-  {id:'goncalves',nome:'Gonçalves',busca:'Gonçalves',tipo:'Família relacionada'},
-  {id:'lima',nome:'Lima',busca:'Lima',tipo:'Família relacionada'},
-  {id:'melo',nome:'Melo',busca:'Melo',tipo:'Família relacionada'}
+  {id:'alves-de-sousa', nome:'Sousa', busca:'Sousa', tipo:'Família central · Alves de Sousa'},
+  {id:'saraiva', nome:'Saraiva', busca:'Saraiva', tipo:'Família prioritária'},
+  {id:'viardo', nome:'Viardo', busca:'Viardo', tipo:'Família prioritária'},
+  {id:'vidal-de-lima', nome:'Vidal de Lima', busca:'Vidal de Lima', tipo:'Família prioritária'},
+  {id:'silva-caldas', nome:'Caldas', busca:'Caldas', tipo:'Família prioritária'},
+  {id:'vieira-cavalcante',nome:'Vieira Cavalcante',busca:'Vieira Cavalcante',tipo:'Família prioritária'},
+  {id:'goncalves',nome:'Gonçalves',busca:'Gonçalves',tipo:'Família prioritária'},
+  {id:'lima',nome:'Lima',busca:'Lima',tipo:'Família prioritária'},
+  {id:'melo',nome:'Melo',busca:'Melo',tipo:'Família prioritária'}
 ];
 let db, lista, descendentes, grupos, eventos, worker, selecionados=[null,null], foto=0;
 let fichasSobrenome = new Map();
@@ -303,7 +303,7 @@ function rota(foco=false){
   for(const s of document.querySelectorAll('main>section'))s.hidden=s!==section;
   if(section.id==='fotos' && fotos.includes(id))mostrarFoto(fotos.indexOf(id));
   else if(visor.open)visor.close();
-  const rotaNav = section.id==='pessoa'||section.id==='familias' ? '#pessoas' : '#'+section.id;
+  const rotaNav = section.id==='pessoa' ? '#pessoas' : '#'+section.id;
   for(const a of document.querySelectorAll('.site-nav a')){if(a.hash===rotaNav)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
   if(db && section.id==='pessoa')perfil(decodificar(id||'0'));
   if(db && section.id==='familias')pintarFamilias(id||null);

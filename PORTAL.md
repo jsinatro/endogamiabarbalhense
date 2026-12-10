@@ -36,3 +36,7 @@ Abra http://127.0.0.1:8000/ ou http://127.0.0.1:8000/familiasousa/?ego=0 para co
 - A leitura diplomática do batismo é provisória e identifica os trechos incertos. O capítulo 5 e o briefing divergem sobre o ano da morte de Frei Murilo.
 
 A descrição da numeração pode ser confrontada com a apresentação dos Archives départementales de la Charente-Maritime em https://la.charente-maritime.fr/actualites/genealogie-partez-recherche-vos-ancetres .
+
+## Famílias prioritárias
+
+Sousa, Saraiva, Viardo, Vidal de Lima, Caldas, Vieira Cavalcante, Gonçalves, Lima e Melo. A seleção por sobrenome é uma porta de entrada para o catálogo, não uma prova de parentesco. A filiação e as fontes devem ser conferidas nas fichas. A revisão do GEDCOM mestre é uma etapa separada da manutenção editorial do portal.
