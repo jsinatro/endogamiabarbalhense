@@ -97,7 +97,33 @@ body .family-landing .clean-actions .clean-secondary{color:var(--home-accent)}
 .family-landing .family-intro p:not(.family-eyebrow){font-size:.84rem;line-height:1.5;color:var(--home-muted);margin:0}
 .family-landing .clean-section-title h2::before{background:var(--home-accent)}
 @media(max-width:800px){body .clean-home.family-landing .clean-hero,html[data-portal-theme=dark] body .clean-home.family-landing .clean-hero{grid-template-columns:1fr;padding:18px;gap:20px}body .family-landing h1{font-size:clamp(2.2rem,9vw,3.1rem);max-width:14ch}.family-landing .family-card{max-width:500px;width:100%;margin:0 auto}.family-landing .family-intro{grid-template-columns:1fr;padding:16px;gap:14px}.family-landing .family-intro .family-feature{border-left:0;border-top:1px solid var(--home-line);padding:14px 0 0}.family-landing .family-card-bottom a{min-height:44px}}
-</style><link rel="stylesheet" href="./familiasousa/assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="css/acervo.css?v=9"><link rel="stylesheet" href="css/explorador.css?v=2"></head><body>
+</style><link rel="stylesheet" href="./familiasousa/assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="css/acervo.css?v=9"><link rel="stylesheet" href="css/explorador.css?v=2"><style id="portal-layout-unificado">
+:root{--portal-max:1120px;--portal-gutter:clamp(16px,4vw,32px);--portal-width:min(var(--portal-max),calc(100% - 2 * var(--portal-gutter)))}
+body .site-header .bar,body .site-header .site-nav-inner,body main#principal,body main#principal:has(#pessoa:not([hidden])),body #contato.site-footer .footer-inner{width:var(--portal-width);max-width:var(--portal-max);margin-inline:auto;box-sizing:border-box}
+body main#principal>section{width:100%;max-width:none!important;min-width:0;margin-inline:0;box-sizing:border-box}
+body main#principal{padding-inline:0;padding-block:clamp(20px,3vw,40px)}
+body main#principal>section:not(#inicio)>h1{font-size:clamp(1.85rem,4vw,2.8rem);line-height:1.15}
+body main#principal>section:not(#inicio)>.section-tabs{margin-inline:0}
+body .site-header .site-nav-inner{padding-inline:0}
+body .site-header .site-nav-inner>.nav-item{justify-content:center}
+body .site-header .site-nav-inner>.nav-item:first-child{justify-content:flex-start}
+body .site-header .site-nav-inner>.nav-item:last-child{justify-content:flex-end}
+@media(max-width:800px){
+:root{--portal-gutter:16px}
+body main#principal{padding-block:18px 24px}
+body .site-header .site-nav-inner{width:100%;max-width:none;padding-inline:max(4px,env(safe-area-inset-left));grid-template-columns:repeat(5,minmax(0,1fr))!important}
+body .site-header .site-nav-inner>.nav-item{justify-content:center}
+body main#principal .section-tabs{display:flex;flex-wrap:wrap;gap:6px}
+body main#principal .section-tabs a{min-height:44px;display:inline-flex;align-items:center}
+body main#principal :is(input:not([type=checkbox]):not([type=radio]),select,textarea){font-size:16px;max-width:100%;box-sizing:border-box}
+body main#principal .controls{gap:10px}
+body main#principal .controls>*{min-width:0;max-width:100%}
+body main#principal .clean-memory{flex-wrap:wrap;gap:12px}
+body main#principal .surname-cards a{min-height:44px;align-content:center}
+body main#principal .clean-hero{min-width:0}
+body main#principal .family-card{min-width:0;box-sizing:border-box}
+}
+</style></head><body>
 <a class="skip" href="#principal">Pular para o conteúdo</a>
 <header class="site-header">
   <div class="bar">
