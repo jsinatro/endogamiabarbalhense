@@ -23,7 +23,7 @@ const meses = Array.from({length:12}, (_,i)=>new Intl.DateTimeFormat('pt-BR',{mo
 const generacoes = ['Filhos','Netos','Bisnetos','Trinetos','Tetranetos'];
 const porNome = (a,b) => a.name.localeCompare(b.name,'pt-BR');
 const sobrenomes = [
-  {id:'alves-de-sousa', nome:'Sousa', busca:'Sousa', tipo:'Família central · Alves de Sousa'},
+  {id:'alves-de-sousa', nome:'Alves de Sousa', busca:'Sousa', tipo:'Família central · Alves de Sousa'},
   {id:'saraiva', nome:'Saraiva', busca:'Saraiva', tipo:'Família prioritária'},
   {id:'viardo', nome:'Viardo', busca:'Viardo', tipo:'Família prioritária'},
   {id:'vidal-de-lima', nome:'Vidal de Lima', busca:'Vidal de Lima', tipo:'Família prioritária'},
@@ -36,7 +36,7 @@ const sobrenomes = [
 let db, lista, descendentes, grupos, eventos, worker, selecionados=[null,null], foto=0;
 let fichasSobrenome = new Map();
 let syncFanRoute = null;
-const navGroup={pessoa:'familias',pessoas:'familias',ramos:'familias',parentesco:'familias',raizes:'familias',leque:'tree',historia:'memorias',documentos:'ferramentas',numeros:'ferramentas',sobre:'colabore',contato:'colabore'};
+const navGroup={calendario:'ferramentas',pessoa:'familias',pessoas:'familias',ramos:'familias',parentesco:'familias',raizes:'familias',leque:'tree',historia:'memorias',documentos:'ferramentas',numeros:'ferramentas',sobre:'colabore',contato:'colabore'};
 function markNav(id){const target=navGroup[id]||id;for(const a of document.querySelectorAll('.site-nav a')){const active=target==='tree'?a.getAttribute('href').startsWith('./familiasousa/'):a.hash==='#'+target;if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}}
 const op = (select, value, text) => select.add(new Option(text,value));
 function painel(id) {
@@ -75,7 +75,9 @@ function familiares(p) {
   const irmaos=new Set(pais.flatMap(k=>db.pessoas[k].childrenIds));irmaos.delete(p.id);
   return [['Pais',pais],['Irmãos e irmãs',[...irmaos]],['Companheiros e companheiras',p.spouseIds],...gruposFamilia(p,db.pessoas).map(g=>['Filhos e filhas · '+(g.partner?db.pessoas[g.partner].name:g.uncertain?'Filiação a confirmar':'Outro progenitor não informado'),g.kids])];
 }
+let pararVoz=()=>{};
 function perfil(id){
+  pararVoz();
   const box=$('ficha');box.replaceChildren();const p=db.pessoas[id];
   if(!p){box.append(make('h1','Pessoa não encontrada'));return;}
   box.dataset.sex = p.sex || 'U';
@@ -98,25 +100,57 @@ function perfil(id){
   if(p.place||p.birthPlace)life.append(make('span',[p.place||p.birthPlace].filter(Boolean).join('')));
   if(life.childElementCount)box.append(life);
   const sosa=db.sosa.get(id);
-  if(sosa)box.append(make('p','Número Sosa-Stradonitz · '+sosa.join(', '),'person-sosa'));
+  if(sosa){
+    const linha=make('p','Número Sosa-Stradonitz · '+sosa.join(', '),'person-sosa');
+    const dica=make('button','Como ler?','ajuda-termo');
+    dica.dataset.info='A pessoa de referência é o número 1. Para cada pessoa, o pai recebe o dobro do número e a mãe, o dobro mais um. Assim, 2 e 3 são os pais de Reinaldo. Dois números na mesma ficha indicam caminhos diferentes até esse antepassado.';
+    linha.append(' ',dica);box.append(linha);
+  }
   const actions=make('div',null,'person-actions');const btn=make('button','Comparar parentesco');
   btn.onclick=()=>{choose(0,p);resetComparison(1);location.hash='parentesco';};
   actions.append(link('Ver na árvore','./familiasousa/?ego='+encodeURIComponent(id),'btn primary'),btn);
-  if ('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window) {
-    const ler=make('button','Ouvir esta ficha');
-    ler.onclick=()=>{
-      if(ler.getAttribute('aria-pressed')==='true'){speechSynthesis.cancel();ler.setAttribute('aria-pressed','false');ler.textContent='Ouvir a ficha';return;}
-      speechSynthesis.cancel();
-      const relacoes=familiares(p).flatMap(([label,ids])=>{
-        const nomes=ids.map(k=>db.pessoas[k]?.name).filter(Boolean);
-        return nomes.length?[label+': '+nomes.join(', ')]:[];
-      });
-      const voz=new SpeechSynthesisUtterance([p.name,...datas,...relacoes].join('. '));voz.lang='pt-BR';voz.rate=.93;
-      voz.onend=voz.onerror=()=>{ler.textContent='Ouvir a ficha';ler.setAttribute('aria-pressed','false');};
-      ler.textContent='Parar leitura';ler.setAttribute('aria-pressed','true');speechSynthesis.speak(voz);
-    };actions.append(ler);
+  const ler=make('button','Ouvir esta ficha'),aviso=make('small','');
+  aviso.setAttribute('role','status');aviso.style.display='block';
+  let ativo=false,atual,timer;
+  const synth=window.speechSynthesis;
+  function fim(msg=''){
+    ativo=false;atual=null;clearTimeout(timer);ler.textContent='Ouvir esta ficha';ler.setAttribute('aria-pressed','false');aviso.textContent=msg;
   }
-  box.append(actions);
+  pararVoz=()=>{if(ativo){fim();synth.cancel()}};
+  ler.onclick=()=>{
+    if(ativo){pararVoz();return}
+    if(!synth||!window.SpeechSynthesisUtterance){fim('Leitura indisponível neste navegador. Tente outro navegador com voz em português.');return}
+    const falha=()=>{fim('Não foi possível iniciar a leitura. Confira o volume de mídia e se há uma voz em português instalada no aparelho.');synth.cancel()};
+    const textos=[p.name,...dates,p.place||p.birthPlace];
+    for(const [label,ids] of familiares(p)){
+      const nomes=ids.map(k=>db.pessoas[k]?.name).filter(Boolean);
+      if(nomes.length)textos.push(label,...nomes);
+    }
+    const partes=textos.filter(Boolean).reduce((a,t)=>{
+      if(a.length&&a.at(-1).length+t.length<145)a[a.length-1]+='. '+t;
+      else a.push(t);return a;
+    },[]);
+    ativo=true;ler.textContent='Parar leitura';ler.setAttribute('aria-pressed','true');
+    function proxima(){
+      if(!ativo)return;
+      if(!partes.length){fim();return}
+      try{
+        const u=atual=new SpeechSynthesisUtterance(partes.shift());
+        const vozes=synth.getVoices(),voz=vozes.find(v=>/^pt[-_]br/i.test(v.lang))||vozes.find(v=>/^pt/i.test(v.lang));
+        if(voz)u.voice=voz;u.lang=voz?.lang||'pt-BR';u.rate=.93;u.volume=1;
+        aviso.textContent='Preparando leitura…';
+        timer=setTimeout(()=>{if(atual===u)falha()},8000);
+        u.onstart=()=>{if(atual===u){clearTimeout(timer);aviso.textContent='Lendo a ficha em voz alta.'}};
+        u.onerror=()=>{if(atual===u)falha()};
+        u.onend=()=>{if(atual===u){clearTimeout(timer);proxima()}};
+        if(synth.paused)synth.resume();synth.speak(u);
+      }catch{falha()}
+    }
+    proxima();
+  };
+  actions.append(ler);
+  box.append(actions,aviso);
+  if(id==='0')box.append(link('Ler a biografia do capitão Reinaldo →','memorias/ler.html?id=capitao-reinaldo'));
   renderProfileSections(box,p,db,'./familiasousa/?ego='+encodeURIComponent(id));
 }
 function pintarPessoas(){
@@ -296,7 +330,7 @@ visor.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.ke
 visor.addEventListener('close',()=>{if(location.hash.startsWith('#fotos/'))history.replaceState(null,'','#fotos');atualizarCompartilhamento()});
 function decodificar(s){try{return decodeURIComponent(s)}catch{return s}}
 function rota(foco=false){
-  if (foco && "speechSynthesis" in window) speechSynthesis.cancel();
+  if(foco)pararVoz();
   let [raw,id]=location.hash.slice(1).split('/');
   // Endereços antigos da biblioteca continuam funcionando.
   if(raw==='biblioteca'){raw='memorias';id=undefined;history.replaceState(null,'','#memorias');}
@@ -311,6 +345,7 @@ function rota(foco=false){
   for(const s of document.querySelectorAll('main>section'))s.hidden=s!==section;
   if(section.id==='fotos' && fotos.includes(id))mostrarFoto(fotos.indexOf(id));
   else if(visor.open)visor.close();
+  if(section.id==='fotos')for(const img of document.querySelectorAll('#album button:nth-child(-n+3) img')){img.loading='eager';img.fetchPriority='high'}
   markNav(section.id);
   if(section.id==='leque' && syncFanRoute)syncFanRoute(id?decodificar(id):null);
   if(db && section.id==='pessoa')perfil(decodificar(id||'0'));
@@ -330,8 +365,9 @@ function atualizarCompartilhamento(){
 for(const [i,n] of fotos.entries()){
  const b=make('button'),img=make('img');
  const entry=photoById(n);
- img.src=photoURL(entry);
- img.loading='lazy';img.alt=entry.title;
+ img.decoding='async';img.loading=(i<3&&location.hash.startsWith('#fotos'))?'eager':'lazy';
+ img.fetchPriority=i<3?'auto':'low';img.src=photoURL(entry);
+ img.alt=entry.title;
  b.append(img);
  if(entry){b.setAttribute('aria-label','Ampliar: '+entry.title);b.append(make('span',entry.title,'gallery-caption'));}
  b.onclick=()=>mostrarFoto(i);$('album').append(b);
@@ -421,3 +457,20 @@ function jogar(){
 }
 $('jogo').addEventListener('toggle',()=>{if($('jogo').open&&!partida)jogar();});$('reiniciar').onclick=jogar;
 
+
+const nota=document.createElement('div');nota.id='explica-termo';nota.hidden=true;nota.role='tooltip';document.body.append(nota);
+let origem;
+function esconder(){nota.hidden=true;origem?.removeAttribute('aria-describedby');origem=null}
+function explicar(b){
+  if(!b)return;
+  esconder();origem=b;nota.textContent=b.dataset.info;b.setAttribute('aria-describedby',nota.id);nota.hidden=false;
+  const r=b.getBoundingClientRect(),w=nota.offsetWidth,h=nota.offsetHeight;
+  nota.style.left=Math.max(10,Math.min(r.left,innerWidth-w-10))+'px';
+  nota.style.top=Math.max(8,r.bottom+h+12<innerHeight?r.bottom+8:r.top-h-8)+'px';
+}
+document.addEventListener('pointerover',e=>{if(e.pointerType==='mouse')explicar(e.target.closest('.ajuda-termo'))});
+document.addEventListener('pointerout',e=>{if(e.pointerType==='mouse'&&origem===e.target&&document.activeElement!==origem)esconder()});
+document.addEventListener('focusin',e=>{const b=e.target.closest('.ajuda-termo');if(b)explicar(b);else esconder()});
+document.addEventListener('click',e=>{const b=e.target.closest('.ajuda-termo');if(b)explicar(b);else esconder()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')esconder()});
+window.addEventListener('scroll',esconder);window.addEventListener('hashchange',esconder);
