@@ -63,3 +63,40 @@ html[data-portal-theme=dark] .fx-primary{color:var(--paper)!important}
 .fx-roots{display:block;padding:8px 0}
 @media(max-width:800px){.fx-modebar{gap:6px;margin:3px auto}.fx-modebar>a{font-size:.7rem}.fx-mode-buttons button{font-size:.75rem;padding:6px 9px;min-height:40px}.engine.family-simple #status{display:none}.engine.family-simple .tree-info h1{font-size:1.12rem}.fx-layout{grid-template-columns:1fr;gap:12px}.fx-explorer{padding:8px 10px 24px}.fx-tree{padding:10px}.fx-person{gap:7px;padding:8px;min-height:75px}.fx-avatar{width:38px;height:38px;flex-basis:38px;font-size:.75rem}.fx-name{font-size:.82rem}.fx-role{font-size:.6rem}.fx-life{font-size:.68rem}.fx-parents{gap:7px}.fx-couple{gap:5px}.fx-couple .fx-person{flex-direction:column;align-items:flex-start}.fx-children{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}.fx-history{gap:4px}.fx-crumbs{flex-basis:100%}.fx-summary{align-items:flex-start;text-align:left}.fx-summary>.fx-avatar{width:58px;height:58px;flex-basis:58px}}
 @media(prefers-reduced-motion:reduce){button.fx-person{transition:none}}
+
+.fan-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.fan-heading h1{font-size:clamp(1.7rem,3vw,2.6rem);margin:0}.fan-heading p{font-size:.85rem;margin:4px 0}
+.fan-history,.fan-depth{display:flex;align-items:center;gap:5px}.fan-toolbar button{min-height:36px;padding:5px 10px;font-size:.78rem}
+.fan-branch-bar{display:flex;justify-content:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--paper)}
+.fan-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,285px);min-height:0}
+.fan-visual{position:relative;min-width:0;display:flex;flex-direction:column}
+#leque .fan-chart{height:clamp(380px,43vw,680px);flex:1 0 auto;min-height:0}
+#leque .fan-chart svg{width:100%;height:100%}
+.fan-inspector{border-bottom:0;border-left:1px solid var(--line);padding:16px;min-width:0;overflow-wrap:anywhere}
+#fan-avatar{margin-bottom:8px}#fan-avatar .fx-avatar{width:66px;height:66px;flex-basis:66px;font-size:1.2rem}
+#leque #fan-selection-title{font-size:1.3rem;margin:0 0 6px}
+#leque #fan-selection-meta{font-size:.78rem;line-height:1.5}
+#leque .fan-actions{display:grid;gap:6px;margin:12px 0}
+#leque .fan-actions .fx-primary{min-height:42px}
+#leque .fan-actions a{font-size:.78rem;text-align:center}
+#leque .fan-actions [hidden]{display:none!important}
+#leque .fan-inspector h3{font:700 .77rem/1.3 var(--family-type);margin:14px 0 6px;color:var(--muted)}
+.fan-lineage{display:flex;flex-direction:column;align-items:stretch;gap:3px}
+#leque .fan-lineage button{font-size:.75rem;text-align:left;white-space:normal;padding:7px}
+.fan-arrow{text-align:center;line-height:1;color:var(--action)}
+#fan-relatives{display:grid;gap:6px}
+#fan-relatives .fx-person{min-height:54px;padding:7px;gap:6px}
+#fan-relatives .fx-avatar{width:34px;height:34px;flex-basis:34px;font-size:.7rem}
+#fan-relatives .fx-name{font-size:.78rem}
+.fan-tooltip{position:absolute;z-index:3;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;box-shadow:0 4px 18px #18252d30;max-width:240px;font-size:.78rem;display:grid;gap:3px}
+.fan-tooltip small{color:var(--muted);font-size:.68rem}.fan-tooltip[hidden]{display:none}
+.fan-advanced{padding:12px 15px;border-top:1px solid var(--line);font-size:.8rem}
+.fan-advanced summary{cursor:pointer;font-weight:650;color:var(--action)}
+.fan-advanced-controls{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.fan-advanced-controls label{display:flex;flex-direction:column;gap:4px;font-size:.75rem;flex:1;min-width:140px}
+.fan-advanced-controls select,.fan-advanced-controls input{width:100%;min-height:38px;font-size:.8rem}
+#fan-find-results button{margin:3px;font-size:.75rem}
+#leque .fan-expanded .fan-body{flex:1 1 auto;overflow:auto}
+#leque .fan-expanded .fan-visual{min-height:0}
+#leque .fan-expanded .fan-chart{height:auto;flex:1 1 auto;min-height:300px}
+#leque .fan-expanded .fan-inspector{overflow:auto}
+@media(max-width:800px){.fan-heading{display:block}.fan-heading .fx-roots{font-size:.72rem}.fan-body{grid-template-columns:1fr}.fan-inspector{border-left:0;border-top:1px solid var(--line)}#leque .fan-chart{height:clamp(300px,70vw,490px)}.fan-toolbar{gap:6px;padding:8px}.fan-branch-bar{padding:6px;gap:4px}.fan-branch-bar button{flex:1;padding:6px 3px;font-size:.7rem}.fan-zoom{margin-left:0}.fan-inspector #fan-avatar{float:left;margin:0 10px 5px 0}#leque .fan-inspector h3{clear:both}.fan-lineage{flex-direction:row;flex-wrap:wrap;align-items:center}.fan-arrow{transform:rotate(90deg)}#leque .fan-expanded .fan-body{display:block;overflow:visible}#leque .fan-expanded .fan-chart{height:48dvh;min-height:260px}}
