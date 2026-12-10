@@ -2,6 +2,36 @@
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173631"><meta name="description" content="Atlas das Linhagens — exploração independente de um acervo genealógico"><title>Atlas das Linhagens | Arquivo Genealógico</title>
 <style>
 :root{--ink:#193a34;--muted:#6b786f;--cream:#f5f3ec;--border:#d9ddd1;--gold:#d5b778}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.6 system-ui,Arial,sans-serif}button,input{font:inherit}.top{background:#fffcf5;display:flex;align-items:center;gap:36px;padding:16px 5%;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:3}.logo{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:11px}.seal{width:46px;height:46px;display:grid;place-items:center;border:1px solid #b28c4c;font:22px Georgia,serif}.logo b{font-size:12px;letter-spacing:.13em;display:block}.logo small{font-size:10px;display:block;color:var(--muted)}nav{display:flex;gap:26px;margin-left:auto}nav a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:650}nav a:hover{color:#af8d4c}.status{font-size:11px;color:var(--muted);border-left:1px solid var(--border);padding-left:17px}.hero{background:radial-gradient(circle at 85% 45%,#365e4e 0,transparent 39%),linear-gradient(120deg,#142c29,#20483e);color:#fff;padding:75px 7% 40px}.tag{color:#d5ba87;font-size:11px;font-weight:bold;letter-spacing:.2em}.hero h1{font:clamp(43px,6vw,82px)/1.06 Georgia,serif;letter-spacing:-.03em;margin:21px 0}.hero h1 em{color:#e2c89a;font-weight:normal}.hero p{max-width:580px;color:#ccdbd3;font-size:16px}.action{display:inline-flex;align-items:center;gap:48px;background:#dfc99f;color:#173631;padding:12px 18px;text-decoration:none;margin-top:20px;font-size:13px;font-weight:700}.stats{display:flex;gap:55px;border-top:1px solid #ffffff30;margin-top:70px;padding-top:25px;flex-wrap:wrap}.stats b{display:block;font:29px Georgia,serif}.stats small{font-size:12px;color:#c5d5cd}.app{display:grid;grid-template-columns:minmax(280px,340px) minmax(0,1fr);min-height:630px}.browse{background:#fffcf7;border-right:1px solid var(--border);padding:38px 25px 30px 7%}.browse h2,.about h2{font:37px/1.13 Georgia,serif;margin:14px 0}.browse p{font-size:13px;color:var(--muted)}label{font-size:11px;letter-spacing:.12em;font-weight:750;display:block;margin:25px 0 8px}input{background:white;padding:12px;width:100%;border:1px solid #abbeb2;border-radius:0;font-size:13px;outline:none}input:focus{border-color:#285345;box-shadow:0 0 0 2px #28534525}.res-head{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);font-size:10px;font-weight:750;letter-spacing:.13em;margin-top:29px;padding-bottom:8px}.results{max-height:460px;overflow:auto}.person-result{width:100%;display:block;text-align:left;padding:13px 5px;background:transparent;border:0;border-bottom:1px solid #e8e7df;cursor:pointer}.person-result:hover,.person-result.selected{background:#eaf0e9}.person-result b{display:block;font:16px Georgia,serif}.person-result small{display:block;color:var(--muted);font-size:11px}.profile{min-width:0;padding:45px clamp(25px,5vw,90px)}.empty{max-width:480px;margin:100px auto;text-align:center}.empty span{font:80px Georgia,serif;color:#b99b61}.empty h2{font:38px Georgia,serif}.empty p{color:var(--muted)}.person-header{display:flex;align-items:center;gap:19px}.avatar{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;background:#e3ece5;border:1px solid #b7c8bb;font:30px Georgia,serif;flex-shrink:0}.avatar.f{background:#f0e4e2;color:#925c61}.person-header small{font-size:10px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase}.person-header h2{font:clamp(27px,4vw,44px)/1.15 Georgia,serif;margin:6px 0}.yearline{color:var(--muted);font-size:13px}.rule{border-top:1px solid var(--border);margin:26px 0}.subheading{font-size:11px;font-weight:bold;letter-spacing:.15em;color:#5e7568;text-transform:uppercase;margin:27px 0 12px}.bio{font:19px/1.7 Georgia,serif;max-width:740px}.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.fact{border:1px solid var(--border);background:#fffdf7;padding:12px}.fact small{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}.fact strong{font-size:13px;overflow-wrap:anywhere}.kin{display:grid;grid-template-columns:1fr 1fr;gap:16px}.kin h4{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 9px}.kinbox{border-top:1px solid var(--border);padding-top:12px}.link-person{display:block;text-align:left;width:100%;padding:9px 10px;margin-bottom:5px;background:#fffcf7;border:1px solid var(--border);color:var(--ink);cursor:pointer;font-size:13px}.link-person:hover{border-color:#1b463c}.link-person:disabled{color:#9da49e;cursor:default}.none{color:#89948b;font-size:13px}.warn{border-left:3px solid #b89b63;background:#e9eee7;padding:12px;font-size:12px;margin-top:26px;color:#53695c}.about{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;padding:75px 7%;border-top:1px solid var(--border)}.about p{color:#54675d;font-size:14px}.about a{color:#315d4c}footer{background:#142f2a;color:#c6d5c9;padding:24px 7%;display:flex;justify-content:space-between;gap:25px;font-size:10px;letter-spacing:.1em}@media(max-width:850px){nav,.status{display:none}.app,.about{grid-template-columns:1fr}.browse{padding:25px;border-bottom:1px solid var(--border)}.profile{padding:30px 24px}.results{max-height:250px}.about{gap:5px}.hero{padding:55px 25px 30px}.stats{gap:24px}}@media(max-width:520px){.hero h1{font-size:45px}.facts,.kin{grid-template-columns:1fr}.person-header h2{font-size:30px}.stats{margin-top:50px}footer{display:block}}
+
+/* Árvores genealógicas do Atlas */
+.tree-section{margin:34px 0 10px;min-width:0;scroll-margin-top:84px}
+.tree-title{font:30px/1.2 Georgia,serif;margin:0 0 6px}
+.tree-intro{font-size:13px;color:var(--muted);margin:0 0 15px}
+.tree-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 12px}
+.tree-tabs{display:flex;flex-wrap:wrap;gap:4px;padding:3px;border:1px solid var(--border);background:#eceee6;border-radius:6px}
+.tree-tab{border:0;border-radius:3px;padding:8px 13px;font-size:12px;font-weight:700;background:transparent;color:var(--ink);cursor:pointer}
+.tree-tab[aria-pressed=true]{background:var(--ink);color:white}
+.tree-tools label{margin:0 0 0 auto;font-size:11px;letter-spacing:0}
+.tree-tools select{font:inherit;font-size:12px;background:#fffdf7;color:var(--ink);border:1px solid var(--border);padding:8px;border-radius:4px}
+.tree-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:var(--muted);margin:7px 0 10px}
+.tree-legend span{display:inline-flex;align-items:center;gap:5px}.tree-dot{display:inline-block;width:11px;height:11px;border-radius:2px;border:1px solid #9aa7a0}
+.tree-dot.m{background:#dce8f4;border-color:#84a5c2}.tree-dot.f{background:#f4dce5;border-color:#cb91ad}.tree-dot.u{background:#ecece5}
+.tree-viewport{overflow:auto;max-height:570px;min-height:180px;border:1px solid var(--border);background:#fdfbf5;background-image:radial-gradient(#a8b3a53a 1px,transparent 1px);background-size:18px 18px;border-radius:5px;padding:24px}
+.tree-canvas{display:flex;align-items:center;width:max-content;min-width:100%;padding:4px 8px 4px 0;}
+.tree-node{display:flex;align-items:center;flex-shrink:0;width:max-content;position:relative}
+.tree-card{display:flex;flex-direction:column;justify-content:center;flex:none;width:172px;min-height:74px;padding:10px 12px;background:#ecece5;border:1px solid #b8bdb0;border-left:4px solid #999f91;color:#243b35;font:inherit;text-align:left;cursor:pointer;border-radius:5px;box-shadow:0 2px 5px #18332c0b;overflow-wrap:anywhere}
+.tree-card.m{background:#e3edf7;border-color:#9db8cf;border-left-color:#5c87ae}.tree-card.f{background:#f8e5ec;border-color:#d8afc0;border-left-color:#b66e93}
+.tree-card:hover{box-shadow:0 0 0 2px #ad915f}.tree-card:focus-visible,.tree-tab:focus-visible{outline:3px solid #b28c4c;outline-offset:2px}
+.tree-card.root{outline:2px solid #9b793b;outline-offset:3px;cursor:default}.tree-card strong{font:600 13px/1.28 system-ui,sans-serif}.tree-card small{font-size:10px;color:#5f716a;margin-top:4px}
+.tree-children{display:flex;flex-direction:column;position:relative;padding-left:20px;align-self:stretch;justify-content:center;}
+.tree-children::before{content:"";position:absolute;left:0;top:50%;width:20px;border-top:1px solid #88998d}
+.tree-branch{position:relative;display:flex;align-items:center;padding:5px 0 5px 20px;}
+.tree-branch::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1px solid #88998d}
+.tree-branch:first-child::before{top:50%}.tree-branch:last-child::before{bottom:50%}.tree-branch:only-child::before{display:none}
+.tree-branch::after{content:"";position:absolute;left:0;top:50%;width:20px;border-top:1px solid #88998d}
+.tree-foot{font-size:11px;color:var(--muted);margin-top:9px;line-height:1.6}
+.tree-message{font-size:13px;color:var(--muted);max-width:400px;padding:15px}
+@media(max-width:520px){.tree-tools label{margin-left:0}.tree-viewport{padding:16px;max-height:475px}.tree-card{width:145px;min-height:67px;padding:8px}.tree-card strong{font-size:12px}.tree-branch{padding-left:14px}.tree-branch::after{width:14px}.tree-children{padding-left:14px}.tree-children::before{width:14px}}
 </style></head>
 <body><header class="top"><a class="logo" href="#inicio"><span class="seal">A·L</span><span><b>ATLAS DAS LINHAGENS</b><small>Arquivo genealógico independente</small></span></a><nav><a href="#inicio">Visão geral</a><a href="#pesquisa">Explorar pessoas</a><a href="#metodo">O projeto</a></nav><span class="status" id="status">Preparando acervo…</span></header>
 <main><section class="hero" id="inicio"><div class="tag">ARQUIVO DE FAMÍLIA · PILOTO 01</div><h1>Uma história familiar.<br><em>Milhares de caminhos.</em></h1><p>Um arquivo para explorar pessoas, gerações e vínculos documentados em uma única coleção genealógica. Sem rede social, sem reprodução do FamilySearch.</p><a class="action" href="#pesquisa">Explorar o acervo <span>↗</span></a><div class="stats"><div><b id="total">—</b><small>pessoas catalogadas</small></div><div><b id="families">—</b><small>núcleos familiares</small></div><div><b>GEDCOM</b><small>origem do acervo</small></div></div></section>
@@ -16,7 +46,73 @@ const isPublic=p=>p&&!privatePerson(p);
 function showResults(){const q=norm(S.value.trim());const found=(q?visiblePeople.filter(p=>norm([p.name,p.place,p.birthPlace,p.deathPlace].join(' ')).includes(q)):visiblePeople).slice(0,80);$('#count').textContent=q?found.length+(found.length===80?'+':''):'80 primeiras';R.replaceChildren();if(!found.length){R.innerHTML='<p>Nenhum resultado encontrado.</p>';return}for(const p of found){const b=document.createElement('button');b.className='person-result'+(selected===p.id?' selected':'');b.innerHTML='<b>'+esc(p.name)+'</b><small>'+esc((p.birthYear||'?')+' — '+(p.deathYear||'?'))+' · '+esc(p.birthPlace||p.place||'Local não informado')+'</small>';b.onclick=()=>showPerson(p.id);R.appendChild(b)}}
 function chips(ids){const known=[...new Set((ids||[]).map(String))].filter(id=>people[id]);return known.length?known.slice(0,50).map(id=>'<button class="link-person" data-id="'+esc(id)+'" '+(isPublic(people[id])?'':'disabled')+'>'+esc(isPublic(people[id])?people[id].name:'Pessoa protegida')+'</button>').join(''):'<span class="none">Não informado</span>'}
 const fact=(title,value)=>'<div class="fact"><small>'+esc(title)+'</small><strong>'+esc(value||'Não informado')+'</strong></div>';
-function showPerson(id){const p=people[id];if(!isPublic(p))return;selected=id;const where=p.birthPlace||p.place||'';const bio=p.name+(p.birthYear?' nasceu em '+p.birthYear:' possui nascimento sem data registrada')+(where?' em '+where:'')+'. '+(p.deathYear?'O falecimento está registrado em '+p.deathYear+'.':'O catálogo não informa uma data de falecimento.')+' Esta descrição foi gerada automaticamente a partir do registro genealógico.';P.innerHTML='<div class="person-header"><div class="avatar '+(p.sex==='F'?'f':'')+'">'+esc(p.name.charAt(0))+'</div><div><small>FICHA DE PESQUISA · '+esc(id)+'</small><h2>'+esc(p.name)+'</h2><div class="yearline">'+esc((p.birthYear||'?')+' — '+(p.deathYear||'?'))+'</div></div></div><div class="rule"></div><div class="subheading">Biografia a partir do GEDCOM</div><p class="bio">'+esc(bio)+'</p><div class="subheading">Marcos da trajetória</div><div class="facts">'+fact('Nascimento',p.birthYear)+fact('Falecimento',p.deathYear)+fact('Local de nascimento',where)+fact('Local de falecimento',p.deathPlace)+'</div><div class="subheading">Vínculos familiares</div><div class="kin"><div class="kinbox"><h4>Pais</h4>'+chips([p.fatherId,p.motherId].filter(Boolean))+'</div><div class="kinbox"><h4>Cônjuges</h4>'+chips(p.spouseIds)+'</div><div class="kinbox"><h4>Filhos</h4>'+chips(p.childrenIds)+'</div><div class="kinbox"><h4>Identificador na coleção</h4><span class="none">'+esc(id)+'</span></div></div><div class="warn">As relações refletem o catálogo, não uma prova documental individual. Registros de pessoas protegidas não podem ser abertos.</div>';P.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>showPerson(b.dataset.id));showResults();history.replaceState(null,'','#pessoa='+encodeURIComponent(id));P.scrollIntoView({block:'start',behavior:'smooth'})}
+
+let treeMode='ancestors',treeDepth=3;
+const treeLimit=240;
+// Não expandir na árvore pessoas sem evidência temporal suficiente, mesmo que
+// o catálogo antigo as tenha marcado incorretamente como não vivas.
+function treePublic(p){
+  if(!isPublic(p))return false;
+  const death=Number(p.deathYear),birth=Number(p.birthYear),year=new Date().getFullYear();
+  return (death>0&&death<=year)|| (birth>0&&birth<year-110);
+}
+function treeRelatives(p,mode){
+  const ids=mode==='ancestors'?[p.fatherId,p.motherId]:Array.isArray(p.childrenIds)?p.childrenIds:[];
+  return [...new Set(ids.filter(x=>x!==null&&x!==undefined&&x!=='').map(String))].filter(id=>treePublic(people[id]));
+}
+function buildTree(id,mode,depth){
+  const state={count:0,truncated:false,cycles:0};
+  function walk(key,level,path){
+    const p=people[key];
+    if(!treePublic(p))return null;
+    if(path.has(key)){state.cycles++;return null;}
+    if(state.count>=treeLimit){state.truncated=true;return null;}
+    state.count++;
+    const node={person:p,level,children:[]};
+    if(level<depth){
+      const next=new Set(path);next.add(key);
+      for(const rid of treeRelatives(p,mode)){
+        const branch=walk(rid,level+1,next);
+        if(branch)node.children.push(branch);
+        if(state.truncated)break;
+      }
+    }
+    return node;
+  }
+  return {root:walk(String(id),0,new Set()),...state};
+}
+function treeNodeHtml(n){
+  const p=n.person,sex=p.sex==='M'?'m':p.sex==='F'?'f':'u';
+  const attrs=n.level===0?' aria-current="true" disabled':' data-tree-id="'+esc(p.id)+'"';
+  const dates=(p.birthYear||'?')+' — '+(p.deathYear||'?');
+  return '<div class="tree-node"><button type="button" class="tree-card '+sex+(n.level===0?' root':'')+'"'+attrs+'><strong>'+esc(p.name)+'</strong><small>'+esc(dates)+'</small></button>'+(n.children.length?'<div class="tree-children">'+n.children.map(c=>'<div class="tree-branch">'+treeNodeHtml(c)+'</div>').join('')+'</div>':'')+'</div>';
+}
+function treeMarkup(){
+  return '<section class="tree-section" id="genealogical-tree" aria-label="Árvores genealógicas"><h3 class="tree-title">Árvores genealógicas</h3><p class="tree-intro">Explore as gerações a partir desta pessoa. Clique em um parente para abrir sua ficha e sua própria árvore.</p><div class="tree-tools"><div class="tree-tabs" role="group" aria-label="Tipo de árvore"><button type="button" class="tree-tab" data-mode="ancestors">Ascendência</button><button type="button" class="tree-tab" data-mode="descendants">Descendência</button></div><label for="tree-depth">Gerações:</label><select id="tree-depth" aria-label="Gerações a partir da pessoa">'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'"'+(n===treeDepth?' selected':'')+'>'+n+'</option>').join('')+'</select></div><div class="tree-legend"><span><i class="tree-dot m"></i> Masculino</span><span><i class="tree-dot f"></i> Feminino</span><span><i class="tree-dot u"></i> Não informado</span></div><div class="tree-viewport" tabindex="0" aria-label="Árvore interativa com rolagem horizontal e vertical"><div class="tree-canvas"></div></div><div class="tree-foot" aria-live="polite"></div></section>';
+}
+function renderTree(){
+  const section=P.querySelector('#genealogical-tree');if(!section)return;
+  section.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===treeMode)));
+  const result=buildTree(selected,treeMode,treeDepth),canvas=section.querySelector('.tree-canvas');
+  canvas.innerHTML=result.root?treeNodeHtml(result.root):'<p class="tree-message">Árvore indisponível para este registro: não há informação temporal suficiente para exibir seus vínculos com segurança.</p>';
+  const parts=[result.root?(result.count-1)+' ocorrências de parentes exibidas · '+(treeMode==='ancestors'?'pais, avós e antepassados':'filhos, netos e descendentes'):'Nenhuma árvore exibida'];
+  if(result.root&&result.count===1)parts.push('Não há parentes elegíveis nesta direção.');
+  if(result.truncated)parts.push('Limite visual de '+treeLimit+' cartões atingido. Reduza as gerações ou abra uma ramificação.');
+  if(result.cycles)parts.push('Vínculos circulares omitidos.');
+  parts.push('Pessoas protegidas ou sem evidência temporal suficiente são omitidas. Repetições legítimas em ramos distintos são preservadas.');
+  section.querySelector('.tree-foot').textContent=parts.join(' ');
+  canvas.querySelectorAll('[data-tree-id]').forEach(b=>b.onclick=()=>{showPerson(b.dataset.treeId);P.querySelector('#genealogical-tree')?.scrollIntoView({block:'start',behavior:'smooth'});});
+  const viewport=section.querySelector('.tree-viewport');viewport.scrollLeft=0;viewport.scrollTop=0;const rootCard=canvas.querySelector('.tree-card.root');if(rootCard)viewport.scrollTop=Math.max(0,rootCard.getBoundingClientRect().top-viewport.getBoundingClientRect().top-viewport.clientHeight/2+rootCard.offsetHeight/2);
+}
+function mountTree(){
+  const section=P.querySelector('#genealogical-tree');
+  if(!section)return;
+  section.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{treeMode=b.dataset.mode;renderTree();});
+  section.querySelector('#tree-depth').onchange=e=>{treeDepth=Number(e.target.value);renderTree();};
+  renderTree();
+}
+
+function showPerson(id){const p=people[id];if(!isPublic(p))return;selected=id;const where=p.birthPlace||p.place||'';const bio=p.name+(p.birthYear?' nasceu em '+p.birthYear:' possui nascimento sem data registrada')+(where?' em '+where:'')+'. '+(p.deathYear?'O falecimento está registrado em '+p.deathYear+'.':'O catálogo não informa uma data de falecimento.')+' Esta descrição foi gerada automaticamente a partir do registro genealógico.';P.innerHTML='<div class="person-header"><div class="avatar '+(p.sex==='F'?'f':'')+'">'+esc(p.name.charAt(0))+'</div><div><small>FICHA DE PESQUISA · '+esc(id)+'</small><h2>'+esc(p.name)+'</h2><div class="yearline">'+esc((p.birthYear||'?')+' — '+(p.deathYear||'?'))+'</div></div></div><div class="rule"></div><div class="subheading">Biografia a partir do GEDCOM</div><p class="bio">'+esc(bio)+'</p><div class="subheading">Marcos da trajetória</div><div class="facts">'+fact('Nascimento',p.birthYear)+fact('Falecimento',p.deathYear)+fact('Local de nascimento',where)+fact('Local de falecimento',p.deathPlace)+'</div><div class="subheading">Vínculos familiares</div><div class="kin"><div class="kinbox"><h4>Pais</h4>'+chips([p.fatherId,p.motherId].filter(Boolean))+'</div><div class="kinbox"><h4>Cônjuges</h4>'+chips(p.spouseIds)+'</div><div class="kinbox"><h4>Filhos</h4>'+chips(p.childrenIds)+'</div><div class="kinbox"><h4>Identificador na coleção</h4><span class="none">'+esc(id)+'</span></div></div>'+treeMarkup()+'<div class="warn">As relações refletem o catálogo, não uma prova documental individual. Registros de pessoas protegidas não podem ser abertos.</div>';P.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>showPerson(b.dataset.id));mountTree();showResults();history.replaceState(null,'','#pessoa='+encodeURIComponent(id));P.scrollIntoView({block:'start',behavior:'smooth'})}
 async function init(){try{const response=await fetch('../familiasousa/familia.json');if(!response.ok)throw Error('Catálogo público indisponível');const raw=await response.json();people=Object.fromEntries(Object.entries(raw.individuals||{}).map(([id,p])=>[String(p.id??id),{...p,id:String(p.id??id)}]));visiblePeople=Object.values(people).filter(isPublic).sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'));$('#total').textContent=Object.keys(people).length.toLocaleString('pt-BR');$('#families').textContent=Number(raw.meta?.totalFamilies||0).toLocaleString('pt-BR');$('#status').textContent='Catálogo disponível';showResults();const id=decodeURIComponent(location.hash.startsWith('#pessoa=')?location.hash.slice(8):'0');if(isPublic(people[id]))showPerson(id);else if(visiblePeople.length)showPerson(visiblePeople[0].id)}catch(e){$('#status').textContent='Erro de catálogo';R.textContent='Não foi possível abrir o catálogo público: '+e.message}}
 S.addEventListener('input',showResults);init();
 if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
