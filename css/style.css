@@ -1,0 +1,1321 @@
+@import url("../familiasousa/assets/design-system.css") layer(arquivo);
+/* ==========================================================================
+   PROJETO ENDOGAMIA BARBALHENSE - TEMA CLARO 
+   ========================================================================== */
+
+/* -------------------------------------------------------------------------- */
+/* [1] FUNDAÇÃO: Variáveis e Estilos Globais                                  */
+/* -------------------------------------------------------------------------- */
+
+/* :root é onde definimos as "variáveis" globais do site. 
+   É o DNA do design. Mudar uma cor ou fonte aqui afeta o site inteiro. */
+:root {
+    /* Paleta de Cores */
+    --color-background: #ffffff; /* Cor de fundo principal da página (branco) */
+    --color-surface: #f9f9f9;    /* Um cinza muito leve para superfícies como o rodapé */
+    --color-text: #222222;       /* Cor principal para textos (preto/grafite) */
+    --color-text-muted: #555555; /* Cor para textos secundários, menos importantes */
+    --color-accent: #222222;     /* Cor de destaque (o azul-acinzentado) para links */
+    --color-button: #444444;     /* Cor de destaque (o bord⁻vinho) para botões */
+    /*--color-accent: #274c72;     */
+    /*--color-button: #9B2226;     */
+    --color-border: #dddddd;     /* Cor para bordas e linhas divisórias */
+    
+    /* Tipografia */
+    --font-heading: 'EB Garamond', serif; /* Fonte para títulos (H1, H2, etc.) */
+    --font-body: 'Lato', sans-serif;      /* Fonte para o corpo do texto (parágrafos) */
+    
+    --color-background: var(--paper);
+    --color-surface: var(--card);
+    --color-text: var(--ink);
+    --color-text-muted: var(--muted);
+    --color-accent: var(--terra);
+    --color-button: var(--indigo);
+    --color-border: var(--rule);
+    --font-heading: var(--display);
+    --font-body: var(--ui);
+    /* Animações */
+    --transition: all 0.3s ease; /* Transição padrão para efeitos suaves (ex: hover) */
+}
+
+/* Reset universal: Remove margens e preenchimentos padrão de todos os elementos.
+   O `box-sizing: border-box` garante que o padding e a borda sejam incluídos 
+   na largura e altura totais do elemento, facilitando o layout. */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ativa a rolagem suave quando clicamos em um link que leva para outra parte da mesma página. */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos base para todo o corpo da página. */
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.7; /* Altura da linha para melhor legibilidade */
+    font-size: 16px;
+    border-top: 5px solid var(--color-accent); /* Detalhe colorido no topo da página */
+}
+
+/* Contêiner principal que centraliza o conteúdo e limita sua largura máxima em telas grandes. */
+.container {
+    max-width: 1200px;
+    margin: 0 auto; /* O 'auto' nas laterais centraliza o contêiner */
+    padding: 0 1.5rem; /* Evita que o conteúdo cole nas bordas da tela */
+}
+
+/* Estilo padrão para todos os links (tags <a>). */
+a {
+    color: var(--color-accent);
+    text-decoration: none; /* Remove o sublinhado padrão */
+    transition: var(--transition);
+}
+
+/* Efeito ao passar o mouse sobre um link. */
+a:hover {
+    text-decoration: underline; /* Adiciona sublinhado no hover */
+}
+
+.search-highlight {
+    background: #ffeb3b;
+    padding: 0 2px;
+    border-radius: 3px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* [FONTE] Componente reutilizável para citações de fontes                    */
+/* Como usar (recolhível):
+<details class="fonte">
+  <summary class="fonte__titulo">Fonte</summary>
+  <div class="fonte__conteudo">
+    <ul class="fonte__lista">
+      <li class="fonte__item">Referência textual já presente no conteúdo.</li>
+    </ul>
+  </div>
+</details>
+
+Como usar (simples, sem details):
+<div class="fonte" role="note" aria-label="Fonte">
+  <p class="fonte__titulo">Fonte</p>
+  <ul class="fonte__lista">
+    <li class="fonte__item">Referência textual já presente no conteúdo.</li>
+  </ul>
+</div>
+*/
+.fonte {
+    margin: 1rem 0 1.5rem;
+    border: 1px solid var(--color-border);
+    border-left: 3px solid color-mix(in srgb, var(--color-text-muted) 45%, white);
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--color-surface) 75%, white);
+}
+
+.fonte__titulo {
+    list-style: none;
+    margin: 0;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+details.fonte .fonte__titulo {
+    cursor: pointer;
+}
+
+details.fonte .fonte__titulo::-webkit-details-marker {
+    display: none;
+}
+
+details.fonte .fonte__titulo::before {
+    content: '▸';
+    display: inline-block;
+    margin-right: 0.45rem;
+    color: var(--color-text-muted);
+    transform-origin: center;
+    transition: transform 0.2s ease;
+}
+
+details.fonte[open] .fonte__titulo::before {
+    transform: rotate(90deg);
+}
+
+.fonte__conteudo {
+    padding: 0 0.9rem 0.9rem;
+}
+
+.fonte__lista {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.fonte__item {
+    margin-top: 0.2rem;
+    color: var(--color-text-muted);
+    font-size: 0.92rem;
+    line-height: 1.55;
+}
+
+.fonte__link {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    word-break: break-word;
+}
+
+@media (max-width: 768px) {
+    .fonte {
+        margin: 0.9rem 0 1.2rem;
+    }
+
+    .fonte__titulo,
+    .fonte__conteudo {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+}
+
+
+/* Estilo padrão para todos os títulos. */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-text);
+    line-height: 1.3;
+}
+
+/* -------------------------------------------------------------------------- */
+/* [2] CABEÇALHO E NAVEGAÇÃO                                                  */
+/* -------------------------------------------------------------------------- */
+
+/* Estilo do cabeçalho principal. */
+.site-header {
+    background-color: var(--color-accent); /* Fundo com a cor de destaque (cores invertidas) */
+    border-bottom-color: #1e2b38; /* Borda inferior um pouco mais escura que o fundo */
+    padding: 1.5rem 0;
+    position: sticky; /* Faz o cabeçalho "grudar" no topo ao rolar a página */
+    top: 0;
+    z-index: 1000; /* Garante que o cabeçalho fique sobreposto a outros elementos */
+}
+
+/* Alinhamento do conteúdo do cabeçalho (título à esquerda, menu à direita). */
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Permite que o menu quebre a linha em telas muito pequenas */
+}
+
+/* Título principal do site. */
+.site-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Cor do link do título (branco, por causa do fundo escuro). */
+.site-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Descrição/subtítulo abaixo do título principal. */
+.site-description {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8); /* Branco com leve transparência */
+    margin: 0;
+}
+
+/* Estilo da lista do menu de navegação. */
+.main-navigation ul {
+    display: flex; /* Alinha os itens do menu horizontalmente */
+    list-style: none; /* Remove as "bolinhas" da lista */
+    gap: 1.5rem; /* Espaçamento entre os itens do menu */
+}
+
+/* Estilo dos links do menu. */
+.main-navigation a {
+    color: rgba(255, 255, 255, 0.85); /* Branco com leve transparência */
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase; /* Deixa o texto em maiúsculas */
+    letter-spacing: 1px; /* Espaçamento entre as letras */
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent; /* Borda inferior para o efeito hover */
+    text-decoration: none;
+}
+
+/* Efeito ao passar o mouse sobre os links do menu. */
+.main-navigation a:hover {
+    color: #ffffff; /* Cor do texto fica branco puro */
+    border-bottom-color: rgba(255, 255, 255, 0.5); /* Borda inferior aparece */
+    text-decoration: none;
+}
+
+/* -------------------------------------------------------------------------- */
+/* [3] LAYOUT PRINCIPAL E SIDEBAR                                             */
+/* -------------------------------------------------------------------------- */
+
+/* Espaçamento da área de conteúdo principal. */
+.main-content-area {
+    padding: 3rem 0; /* 3rem de espaçamento vertical */
+}
+
+/* Define o layout de duas colunas (conteúdo principal + sidebar). */
+.page-with-sidebar {
+    display: grid; /* Usa CSS Grid para o layout */
+    grid-template-columns: 2fr 1fr; /* O conteúdo principal (2fr) é 2x mais largo que a sidebar (1fr) */
+    gap: 3rem; /* Espaço entre as duas colunas */
+}
+
+/* -------------------------------------------------------------------------- */
+/* [4] CONTEÚDO: Botões e Posts                                               */
+/* -------------------------------------------------------------------------- */
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.5rem; /* <-- VALORES DIMINUÍDOS */
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    font-size: 0.85rem; /* <-- FONTE SUTILMENTE MENOR */
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    text-align: center;
+    transition: var(--transition);
+    text-decoration: none;
+}
+
+/* Estilo do botão primário (usa a nova cor de botão) */
+.btn-primary {
+    background-color: var(--color-button);
+    color: #fff;
+    border: 2px solid var(--color-button);
+}
+
+/* Efeito hover do botão primário (escurece a nova cor) */
+.btn-primary:hover {
+    background-color: color-mix(in srgb, var(--color-button) 85%, black);
+    border-color: color-mix(in srgb, var(--color-button) 85%, black);
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Estilo do botão secundário (usa a nova cor de botão) */
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-button);
+    border: 2px solid var(--color-button);
+}
+
+/* Efeito hover do botão secundário (preenche com a nova cor) */
+.btn-secondary:hover {
+    background-color: var(--color-button);
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Contêiner para os dois botões principais na página inicial. */
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* Estilo para o contêiner de um post de blog padrão. */
+.post {
+    border-bottom: 1px solid var(--color-border); /* Linha que separa os posts */
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Título do post. */
+.post-title {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.post-title a {
+    color: var(--color-text);
+    text-decoration: none;
+}
+.post-title a:hover {
+    color: var(--color-accent);
+}
+
+/* Metadados do post (autor, data). */
+.post-meta {
+    display: flex;
+    gap: 1.5rem;
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Ícones dentro dos metadados. */
+.post-meta i {
+    margin-right: 0.5rem;
+}
+
+/* Parágrafos dentro do conteúdo de um post. */
+.post-content p {
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+/* Link "Continue lendo". */
+.read-more {
+    font-weight: 700;
+}
+
+/* -------------------------------------------------------------------------- */
+/* [5] SIDEBAR E WIDGETS                                                      */
+/* -------------------------------------------------------------------------- */
+
+/* Contêiner da barra lateral. */
+.sidebar {
+    display: flex;
+    flex-direction: column; /* Organiza os widgets verticalmente */
+    gap: 2rem; /* Espaço entre os widgets */
+}
+
+/* Estilo de cada "caixa" (widget) dentro da sidebar. */
+.widget {
+    border: 2px solid var(--color-border);
+    border-style: outset;
+    padding: 1.5rem;
+    border-radius: 10px; /* define o arredondamento dos cantos */
+}
+
+/* Título de um widget. */
+.widget-title {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--color-border);
+}
+/* Texto de um widgets */
+.widget p {
+    text-align: justify;
+}
+
+/* Formulário de pesquisa. */
+.search-form {
+    display: flex; /* Alinha o campo de input e o botão lado a lado */
+}
+
+/* Campo de texto da pesquisa. */
+.search-form input {
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    padding: 0.75rem;
+    border-radius: 4px 0 0 4px; /* Arredonda só os cantos da esquerda */
+}
+
+/* Botão de pesquisa. */
+.search-form button {
+    background-color: var(--color-accent);
+    color: #fff;
+    border: none;
+    padding: 0 1rem;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0; /* Arredonda só os cantos da direita */
+}
+
+/* Contêiner dos métodos de contribuição na sidebar. */
+.contribution-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Cada item de contribuição (Fotografias, Documentos, etc.). */
+.contribution-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    text-align: justify;
+}
+
+.contribution-item:hover {
+    background-color: var(--color-surface);
+    border-color: var(--color-accent);
+    text-decoration: none;
+}
+
+/* Ícone de um item de contribuição. */
+.contribution-icon {
+    font-size: 1.5rem;
+    color: var(--color-accent);
+}
+
+/* Título (H4) de um item de contribuição. */
+.contribution-text h4 {
+    color: var(--color-text);
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/* [6] RODAPÉ                                                                 */
+/* -------------------------------------------------------------------------- */
+
+/* Estilo geral do rodapé. */
+.site-footer {
+    background-color: var(--color-surface);
+    color: var(--color-text-muted);
+    padding: 4rem 0 2rem;
+    margin-top: 3rem;
+    border-top: 1px solid var(--color-border);
+}
+
+/* Layout em grid para os widgets do rodapé. */
+.footer-widgets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Grid responsivo */
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+/* Campos do formulário de contato no rodapé. */
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+}
+
+
+
+/* Links diretos de contato no rodapé. */
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.contact-link {
+    text-decoration: none;
+    display: inline-flex;
+    gap: 0.6rem;
+    align-items: center;
+    color: var(--color-text-muted);
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+    color: var(--color-accent);
+}
+
+/* Ícones das redes sociais. */
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.social-icons a {
+    color: var(--color-text-muted);
+    font-size: 1.2rem;
+}
+
+.social-icons a:hover {
+    color: var(--color-accent);
+}
+
+/* Texto de copyright no final da página. */
+.copyright {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.85rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/* [7] ESTILO "PÁGINA DE LIVRO" (Específico para a classe .page-book)         */
+/* -------------------------------------------------------------------------- */
+/* Este bloco de estilos SÓ funciona em páginas que têm a classe "page-book" na tag <body>. */
+
+/* Estilo principal do post na página do livro (efeito de papel antigo). */
+.page-book .post {
+    background-color: #F5F5F5; /* Fundo bege claro para simular papel antigo */
+    border: 1px solid #e9d8d8; /* Borda clara para simular papel antigo */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1); /* Sombra que dá profundidade */
+    padding: 2.5rem 3rem;
+    border-bottom: none; /* Remove a borda padrão que separa posts */
+}
+
+/* Título do post na página do livro (centralizado). */
+.page-book .post-title {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+/* Metadados na página do livro. */
+.page-book .post-meta {
+    justify-content: center;
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Conteúdo do texto na página do livro. */
+.page-book .post-content {
+    font-family: var(--font-heading); /* Usa a fonte de título (serifada) para parecer um livro */
+    font-size: 1.1rem;
+    color: #333; /* Cor de texto um pouco mais suave */
+}
+
+/* Parágrafos na página do livro (justificados e com recuo). */
+.page-book .post-content p {
+    text-align: justify; /* Alinhamento justificado, como em livros */
+    text-indent: 2.5em; /* Recuo na primeira linha de cada parágrafo */
+    margin-bottom: 0;
+}
+
+/* Remove o recuo do primeiro parágrafo, pois ele não é necessário. */
+.page-book .post-content p:first-of-type {
+    text-indent: 0;
+}
+
+/*
+/* Efeito de LETRA CAPITULAR (Drop Cap) - COMENTADO/DESATIVADO.
+   Para reativar, remova o e o  que envolvem esta regra. 
+.page-book .post-content p:first-of-type::first-letter {
+    font-size: 4.5em;
+    font-weight: bold;
+    float: left;
+    line-height: 0.8;
+    padding-right: 0.15em;
+    padding-bottom: 0.05em;
+    color: var(--color-accent);
+}*/
+
+
+/* Link "Continue lendo" na página do livro (estilo clássico). */
+.page-book .read-more {
+    display: block;
+    text-align: right;
+    margin-top: 1.5rem;
+    font-family: var(--font-heading);
+    font-variant: small-caps; /* Estilo de letra "versalete" */
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* -------------------------------------------------------------------------- */
+/* [9] WIDGET DE ÍNDICE DA PÁGINA (Table of Contents)                         */
+/* -------------------------------------------------------------------------- */
+
+/* LISTA PRINCIPAL DO ÍNDICE */
+#toc-list ul {
+    list-style: none;
+    padding-left: 0.5rem;
+    margin: 0;
+}
+
+/* ITENS DA LISTA */
+#toc-list li {
+    padding: 0.4rem 0;
+}
+
+/* LINKS DO ÍNDICE */
+#toc-list a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-left: 3px solid var(--color-border); /* Linha à esquerda */
+    padding-left: 0.75rem;
+    display: block;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+/* HOVER NOS LINKS */
+#toc-list a:hover {
+    color: var(--color-accent);
+    border-left-color: var(--color-accent);
+}
+
+/* -------------------------------------------------------------------------- */
+/* ÍCONES POR NÍVEL DE TÍTULO                                                */
+/* -------------------------------------------------------------------------- */
+
+/* Nível 1 (h1) */
+#toc-list > ul > li > a::before {
+    content: "📘"; /* ícone de livro */
+    margin-right: 0.5rem;
+}
+
+/* Nível 2 (h2) */
+#toc-list ul ul > li > a::before {
+    content: "📗"; /* ícone de capítulo */
+    margin-right: 0.5rem;
+}
+
+/* Nível 3 (h3) */
+#toc-list ul ul ul > li > a::before {
+    content: "📄"; /* ícone de subcapítulo */
+    margin-right: 0.5rem;
+}
+
+/* Nível 4+ (h4, h5, h6) */
+#toc-list ul ul ul ul > li > a::before {
+    content: "🔹"; /* marcador genérico */
+    margin-right: 0.5rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/* SUBLISTAS RECOLHÍVEIS                                                     */
+/* -------------------------------------------------------------------------- */
+
+/* Esconde subníveis recolhidos */
+.collapsed {
+    display: none;
+}
+
+/* (Opcional) Para animação suave — requer JS com max-height alternado */
+/*
+.collapsed {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+.expanded {
+    max-height: 1000px;
+    transition: max-height 0.3s ease;
+}
+*/
+
+
+
+/* -------------------------------------------------------------------------- */
+/* [8] RESPONSIVIDADE (MOBILE FIRST)                                          */
+/* -------------------------------------------------------------------------- */
+
+/* Esconde o botão do menu em telas grandes */
+.menu-toggle {
+    display: none;
+}
+
+/* Media Query: Aplica estes estilos em telas com largura máxima de 768px */
+@media (max-width: 768px) {
+    
+    /* --- AJUSTES GERAIS DE LAYOUT --- */
+    .container {
+        padding: 0 1rem; /* Diminui o espaçamento lateral */
+    }
+    
+    .page-with-sidebar {
+        grid-template-columns: 1fr; /* Transforma o layout em uma única coluna */
+        gap: 2rem;
+    }
+
+    /* --- CABEÇALHO E MENU HAMBÚRGUER --- */
+    .header-content {
+        position: relative;
+    }
+    
+    /* Esconde a descrição do site no celular para economizar espaço */
+    .site-description {
+        display: none;
+    }
+
+    /* Mostra o botão do menu hambúrguer */
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 1.5rem;
+        cursor: pointer;
+        z-index: 1001; /* Garante que o botão fique acima do menu */
+    }
+
+    /* Esconde o menu de navegação por padrão no celular */
+    .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%; /* Começa logo abaixo do cabeçalho */
+        left: 0;
+        width: 100%;
+        background-color: var(--color-accent);
+        border-top: 1px solid #1e2b38;
+        padding: 1rem 0;
+    }
+
+    /* Quando o menu está ativo (classe adicionada via JS), ele aparece */
+    .main-navigation.is-active {
+        display: block;
+    }
+
+    /* Transforma a lista do menu em uma coluna vertical */
+    .main-navigation ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    .main-navigation li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .main-navigation a {
+        padding: 1rem;
+        display: block; /* Faz o link ocupar toda a largura do item */
+        border-bottom: none;
+    }
+
+    .main-navigation a:hover {
+        background-color: #1e2b38;
+        border-bottom: none;
+    }
+
+    /* --- BOTÕES E CONTEÚDO --- */
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 320px; /* Limita a largura máxima dos botões */
+    }
+
+    /* Ajusta o tamanho dos títulos para telas menores */
+    .post-title {
+        font-size: 1.8rem;
+    }
+
+    .page-book .post-title {
+        font-size: 2rem;
+    }
+    
+    /* Ajusta espaçamento do post na pág. do livro */
+    .page-book .post {
+        padding: 1.5rem;
+    }
+}
+/* -------------------------------------------------------------------------- */
+/* [10] ESPAÇAMENTO E RITMO VERTICAL (Página do Livro)                       */
+/* -------------------------------------------------------------------------- */
+/* Este bloco controla o espaçamento vertical entre os títulos SÓ na página do livro, 
+   para criar uma hierarquia clara. */
+
+/* Remove margens padrão para termos controle total. */
+.page-book .post-content h1,
+.page-book .post-content h2,
+.page-book .post-content h3,
+.page-book .post-content h4 {
+    margin: 0;
+}
+
+/* Espaçamento para o Título Principal do Livro (H1). */
+.page-book .post-content h1 {
+    margin-bottom: 2.5rem; 
+}
+
+/* Espaçamento para Títulos de Capítulo (H2). */
+.page-book .post-content h2 {
+    margin-top: 3rem;    /* Mais espaço ANTES de um novo capítulo */
+    margin-bottom: 2rem;
+}
+
+/* Espaçamento para Sub-seções (H3). */
+.page-book .post-content h3 {
+    margin-top: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Espaçamento para cada Nome/Entrada (H4). */
+.page-book .post-content h4 {
+    margin-top: 2rem;       /* Cria separação do parágrafo anterior */
+    margin-bottom: 0.5rem;  /* Pouco espaço abaixo para conectar com seu parágrafo */
+}
+
+/* Estilo para o separador <hr> na página do livro. */
+.page-book .post-content .section-divider {
+    height: 1px;
+    width: 60%;
+    background-color: var(--color-border);
+    border: 0;
+    margin: 3rem auto; /* Bom espaçamento vertical e centralização */
+}
+/* -------------------------------------------------------------------------- */
+/* [11] ESTILOS PARA DOCUMENTO EMBUTIDO (IMAGEM + TRANSCRIÇÃO)                */
+/* -------------------------------------------------------------------------- */
+
+/* Contêiner para a imagem e sua legenda */
+.document-embed {
+    margin: 2.5rem 0 1.5rem 0; /* Espaçamento vertical */
+}
+
+.document-embed img {
+    width: 100%; /* Faz a imagem ocupar a largura disponível */
+    height: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+.document-embed figcaption {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    text-align: center;
+    margin-top: 0.75rem;
+    font-style: italic;
+}
+
+/* Estilo para a citação com a transcrição */
+.transcription {
+    margin: 0 0 2.5rem 0;
+    padding-left: 1.5rem;
+    border-left: 4px solid var(--color-border);
+    font-style: italic;
+    color: var(--color-text-muted);
+    font-family: var(--font-heading); /* Usa a fonte Garamond para um toque clássico */
+}
+
+.transcription p {
+    margin-bottom: 1rem;
+}
+
+.transcription cite {
+    font-style: normal;
+    font-size: 0.9rem;
+    display: block;
+    color: var(--color-text);
+}
+/* -------------------------------------------------------------------------- */
+/* [12] ESTILOS PARA FOTOS DE PESSOAS NA PÁGINA DO LIVRO                      */
+/* -------------------------------------------------------------------------- */
+
+/* Contêiner para centralizar a foto */
+.page-book .person-photo-container {
+    text-align: letf; /* Centraliza a imagem dentro do contêiner */
+    margin: 1.5rem 0; /* Espaçamento acima e abaixo da foto */
+}
+
+/* Estilo da foto em si (simulando 3x4) */
+.page-book .person-photo {
+    width: 100px;  /* Largura fixa da foto */
+    height: 125px; /* Altura fixa (proporção 3x4 aproximada) */
+    object-fit: cover; /* Garante que a imagem preencha a área sem distorcer */
+    border: 1px solid var(--color-border);
+    border-radius: 4px; /* Levemente arredondada */
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1); /* Sombra suave */
+}
+/* -------------------------------------------------------------------------- */
+/* [13] ESTILOS DA PÁGINA DE GALERIA                                          */
+/* -------------------------------------------------------------------------- */
+
+.page-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 1.5rem;
+}
+
+/* Grid que segura as miniaturas */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Contêiner de cada miniatura */
+.gallery-item {
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: var(--transition);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+    display: block;
+    transition: var(--transition);
+}
+
+/* Efeito de zoom suave ao passar o mouse */
+.gallery-item:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transform: translateY(-5px);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* -------------------------------------------------------------------------- */
+/* [14] ESTILOS DO MODAL DA GALERIA (LIGHTBOX)                                */
+/* -------------------------------------------------------------------------- */
+
+/* Fundo escuro que cobre a página */
+.modal {
+    display: none; /* Escondido por padrão */
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.9);
+    padding: 2rem;
+}
+
+/* A imagem grande dentro do modal */
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 80vh;
+}
+
+/* A legenda da imagem */
+.caption {
+    margin: 1rem auto 0;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    color: #ccc;
+    font-size: 1.1rem;
+    font-family: var(--font-heading);
+}
+
+/* Botão de fechar (X) */
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #bbb;
+}
+/* -------------------------------------------------------------------------- */
+/* [15] PÁGINA ÁRVORE GENEALÓGICA                                             */
+/* -------------------------------------------------------------------------- */
+
+.tree-container {
+    background-color: var(--color-surface);
+    padding: 2rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    font-size: 1.1rem;
+}
+
+/* A lista principal da árvore */
+.family-tree {
+    list-style: none;
+    padding: 0;
+}
+
+/* Cada nível de geração (filhos, netos, etc.) */
+.family-tree ul {
+    list-style: none;
+    padding-left: 2rem; /* O recuo que cria a hierarquia */
+    margin-top: 0.5rem;
+}
+
+/* Cada item (pessoa/família) na árvore */
+.family-tree li {
+    position: relative;
+    padding: 0.5rem 0 0.5rem 1.5rem; /* Espaçamento para a linha vertical */
+}
+
+/* Linha vertical que conecta os níveis */
+.family-tree li::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background-color: var(--color-border);
+}
+
+/* Linha horizontal que conecta a pessoa à linha vertical */
+.family-tree li::after {
+    content: '';
+    position: absolute;
+    top: 1.25rem; /* Alinha com o meio do texto */
+    left: 0;
+    width: 1rem; /* Comprimento da linha */
+    height: 1px;
+    background-color: var(--color-border);
+}
+
+/* Remove a linha vertical do último filho para um acabamento limpo */
+.family-tree li:last-child::before {
+    height: 1.25rem;
+}
+
+.person-name {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.person-details {
+    font-size: 0.9em;
+    color: var(--color-text-muted);
+    font-style: italic;
+}
+/* =======================================================
+   BOTÃO FLUTUANTE "LER O LIVRO" - ÍCONE PERSONALIZADO
+   ======================================================= */
+
+.float-btn-container.left {
+  position: fixed;
+  bottom: 15px;
+  left: 15px; 
+  z-index: 99999;
+}
+
+/* Botão circular */
+.float-btn {
+  width: 56px;             
+  height: 56px;
+  border-radius: 50%;
+  background-color: transparent; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+/* Ícone personalizado */
+.float-btn-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* garante que a imagem preencha o círculo */
+  border-radius: 50%;  /* mantém o formato circular */
+}
+
+/* Tooltip */
+.float-tooltip {
+  position: absolute;
+  left: 70px;                 
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #0c0402;
+  color: #fff;
+  font-size: 14px;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  padding: 8px 14px;
+  border-radius: 10px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.float-btn:hover .float-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(4px);
+}
+
+/* Hover no botão */
+.float-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Flutuação leve contínua */
+@keyframes floatUp {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.float-btn {
+  animation: floatUp 5s ease-in-out infinite;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .float-btn-container.left {
+    bottom: 10px;
+    left: 10px;
+  }
+  .float-btn {
+    width: 50px;
+    height: 50px;
+  }
+  .float-btn-icon {
+    padding: 0;
+  }
+  .float-tooltip {
+    font-size: 12px;
+    padding: 6px 10px;
+    left: 60px;
+  }
+}
+/* ...código existente... */
+@media (max-width: 900px) {
+     .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%; /* Começa logo abaixo do cabeçalho */
+        left: 0;
+        width: 100%;
+        background-color: var(--color-accent);
+        border-top: 1px solid #1e2b38;
+        padding: 1rem 0;
+    }
+
+    /* Quando o menu está ativo (classe adicionada via JS), ele aparece */
+    .main-navigation.menu-open {
+        display: block;
+    }
+    .main-navigation.menu-open {
+        display: block;
+    }
+    .menu-toggle {
+        display: block;
+    }
+}
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background: url("../images/bg_site.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    font-family: 'EB Garamond', serif;
+    overflow: hidden;
+}
+
+.hero-banner .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-banner .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.hero-banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: antiquewhite; /* branco antigo */
+}
+
+.hero-banner p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Índice de Pessoas */
+.indice-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.indice-label {
+    font-weight: 700;
+    color: var(--color-dark-text);
+}
+
+.indice-search {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid #c7c7c7;
+    border-radius: 6px;
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+}
+
+.indice-checkbox {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.indice-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+.indice-item {
+    padding: 1rem;
+    border: 1px solid #dfdfdf;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+    background: #fff;
+}
+
+.indice-nome {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.indice-id,
+.indice-meta,
+.indice-links,
+.indice-empty,
+.indice-status {
+    margin: 0.45rem 0 0;
+}
+
+.indice-id {
+    font-size: 0.88rem;
+    color: #666;
+}
+
+/* Continuidade editorial das páginas históricas e do livro com o portal. */
+:root{--color-background:#f4f5f6;--color-surface:#fff;--color-text:#20272d;--color-text-muted:#59666e;--color-accent:#466b7a;--color-border:#d1d8dc;--color-button:#263b46}
+.site-header{background:#263b46;border-bottom:3px solid #b48c68;padding:.85rem 0}
+.site-title{font-family:var(--family-type,system-ui,sans-serif);font-size:clamp(1.2rem,2vw,1.7rem);letter-spacing:-.03em}
+.main-navigation ul{gap:.75rem;flex-wrap:wrap}
+.main-navigation a{font-family:var(--family-type,system-ui,sans-serif);letter-spacing:0;text-transform:none}
+.main-navigation a:hover{color:#fff}
+@media(max-width:900px){.main-navigation{background:#263b46}.menu-toggle{color:white}}
+.page-book img{max-width:100%;height:auto}
+.menu-toggle:empty::before,.menu-toggle:not(:has(svg))::before{content:"☰";font-family:system-ui;font-size:1.2rem}
+.menu-toggle i{display:none}

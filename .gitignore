@@ -1,0 +1,19 @@
+# O GEDCOM mestre é privado. Publique somente o JSON derivado autorizado.
+# Ignora GEDCOMs em qualquer pasta, incluindo extensões em maiúsculas e cópias compactadas.
+*.[gG][eE][dD]
+*.[gG][eE][dD][cC][oO][mM]
+*.[gG][eE][dD].*
+*.[gG][eE][dD][cC][oO][mM].*
+
+# Arquivos locais, temporários e cópias privadas
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+*.zip
+*.tar.gz
+.env
+.env.*
+private/
+privado/
