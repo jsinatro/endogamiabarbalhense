@@ -733,6 +733,8 @@ function root(id, push) {
   if (!data?.pessoas[id]) return;
   clearRoutes();
   AppState.rootId = id;
+  const fanLink=$("tree-fan-link");
+  if(fanLink){fanLink.hidden=custom;fanLink.href=custom?"../#leque":"../#leque/"+encodeURIComponent(data.pessoas[id].restrita?"0":id);}
   selected = id;
   updateWhatsAppLink(id);
   $("ego").textContent = data.pessoas[id].name;

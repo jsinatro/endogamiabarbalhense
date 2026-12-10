@@ -25,7 +25,7 @@
     <meta property="og:locale" content="pt_BR" />
     <link rel="stylesheet" href="../css/familia.css?v=20261209-10" />
     <link rel="stylesheet" href="assets/design-system.css?v=20261209-10" />
-    <script type="module" src="assets/arvore.js?v=20261210-4"></script>
+    <script type="module" src="assets/arvore.js?v=20261210-5"></script>
   <style>
 body.engine{padding:0;background:var(--paper);font-family:var(--family-type)}
 .engine .site-header,.engine .zoom,.engine .toolbar{flex:none}
@@ -90,7 +90,7 @@ body.engine{padding-bottom:calc(57px + env(safe-area-inset-bottom))}
 .engine .generation-heading{font-weight:700;color:var(--brand-deep)}
 .engine .generation-status{font-size:.72rem;color:var(--muted);margin-left:auto}
 @media(max-width:800px){.engine .generation-controls{width:96%;margin:0 auto;gap:6px 9px;font-size:.73rem}.engine .generation-controls select{min-height:40px;min-width:44px}.engine .generation-heading,.engine .generation-status{display:none}}
-</style><link rel="stylesheet" href="./assets/inicio-limpo.css?v=20261209-15"><script>try{document.documentElement.dataset.portalTheme=localStorage.getItem("eb-portal-tema")==="dark"?"dark":"light"}catch{document.documentElement.dataset.portalTheme="light"}</script><link rel="stylesheet" href="./assets/portal-identidade.css?v=20261209-14"><script defer src="./assets/portal-tema.js?v=20261209-13"></script><link rel="stylesheet" href="assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="../css/acervo.css?v=4"></head>
+</style><link rel="stylesheet" href="./assets/inicio-limpo.css?v=20261209-15"><script>try{document.documentElement.dataset.portalTheme=localStorage.getItem("eb-portal-tema")==="dark"?"dark":"light"}catch{document.documentElement.dataset.portalTheme="light"}</script><link rel="stylesheet" href="./assets/portal-identidade.css?v=20261209-14"><script defer src="./assets/portal-tema.js?v=20261209-13"></script><link rel="stylesheet" href="assets/fotos-acervo.css?v=20261210-2"><link rel="stylesheet" href="../css/acervo.css?v=5"></head>
   <body class="engine">
     <header class="site-header">
   <div class="bar">
@@ -103,52 +103,19 @@ body.engine{padding-bottom:calc(57px + env(safe-area-inset-bottom))}
   <nav class="site-nav" aria-label="Navegação principal">
     <div class="site-nav-inner">
       <a class="nav-item" href="../#inicio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3.5 10 8.5-7 8.5 7M5.5 9v11h13V9M9.5 20v-6h5v6"/></svg><span>Início</span></a>
-      <a class="nav-item" href="../#pessoas"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M17 7h4M17 12h4M17 17h4"/></svg><span>Pessoas</span></a>
-      <a class="nav-item nav-desktop" href="../#familias" aria-label="Famílias e sobrenomes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Famílias</span></a>
-      <a class="nav-item" href="../#parentesco"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.3"/><circle cx="19" cy="5" r="2.3"/><circle cx="19" cy="19" r="2.3"/><path d="m7.1 10.9 9.8-4.8M7.1 13.1l9.8 4.8"/></svg><span>Parentesco</span></a>
-      <a class="nav-item" aria-current="page" href="./" id="tree-current"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.2"/><circle cx="6" cy="18.5" r="2.2"/><circle cx="18" cy="18.5" r="2.2"/><path d="M12 6.8v5.2M6 16v-2h12v2M6 14v2.2M18 14v2.2"/></svg><span>Árvore</span></a>
-      <a class="nav-item nav-desktop" href="../#leque" aria-label="Árvore em leque"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20a9 9 0 1 1 18 0zM7 20a5 5 0 1 1 10 0M12 20V3"/></svg><span>Árvore em leque</span></a>
-      <a class="nav-item nav-desktop" href="../#ramos" aria-label="Descendência de Reinaldo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Descendência</span></a>
-      <a class="nav-item nav-desktop" href="../#raizes" aria-label="Descubra suas raízes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Suas raízes</span></a>
-      <a class="nav-item nav-desktop" href="../#fotos"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9" r="1.6"/><path d="m4 17 5-4 3 2 3.5-4 4.5 5"/></svg><span>Galeria de fotos</span></a>
-      <a class="nav-item nav-desktop" href="../#documentos" aria-label="Documentos"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Documentos</span></a>
-      <a class="nav-item nav-desktop" href="../#historia" aria-label="Cronologia"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Cronologia</span></a>
+      <a class="nav-item" href="../#familias"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1"/></svg><span>Famílias</span></a>
+      <a class="nav-item" href="./" aria-current="page" id="tree-current"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.2"/><circle cx="6" cy="18.5" r="2.2"/><circle cx="18" cy="18.5" r="2.2"/><path d="M12 6.8v5.2M6 16v-2h12v2M6 14v2.2M18 14v2.2"/></svg><span>Árvore</span></a>
+      <a class="nav-item" href="../#fotos"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9" r="1.6"/><path d="m4 17 5-4 3 2 3.5-4 4.5 5"/></svg><span>Fotos</span></a>
+      <a class="nav-item nav-desktop" href="../#memorias"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 3 5 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-2-1-6-1-9 2Zm0 0v15"/></svg><span>Memórias</span></a>
       <a class="nav-item nav-desktop" href="../#calendario"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h.1M12 13h.1M16 13h.1M8 17h.1M12 17h.1"/></svg><span>Aniversários</span></a>
-      <a class="nav-item nav-desktop" href="../#numeros"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg><span>Estatísticas</span></a>
-      <a class="nav-item nav-desktop" href="../#memorias" aria-label="Causos e memórias"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Causos e memórias</span></a>
-      <a class="nav-item nav-desktop" href="../#biblioteca" aria-label="Biblioteca"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Biblioteca</span></a>
       <a class="nav-item nav-desktop" href="../#ferramentas"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg><span>Links e ferramentas</span></a>
-      <a class="nav-item nav-desktop" href="../#colabore" aria-label="Colabore"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Colabore</span></a>
-      <a class="nav-item nav-desktop" href="../#sobre" aria-label="Sobre o acervo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Sobre o acervo</span></a>
-      <a class="nav-item nav-desktop" href="../#contato"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Contato</span></a>
-      <details class="nav-more" id="nav-more">
-        <summary class="nav-item" aria-label="Mais opções de navegação"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg><span>Mais</span></summary>
-        <div class="nav-popover">
-          <p>Mais do arquivo</p>
-          <div class="nav-options"><a class="nav-option" href="../#leque"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20a9 9 0 1 1 18 0zM7 20a5 5 0 1 1 10 0M12 20V3"/></svg><span><strong>Árvore em leque</strong><small>Antepassados por geração</small></span></a><a class="nav-option" href="../#familias"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Famílias e sobrenomes</strong><small>Ramos e famílias relacionadas</small></span></a>
-<a class="nav-option" href="../#ramos"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Descendência de Reinaldo</strong><small>Explore os núcleos familiares</small></span></a>
-<a class="nav-option" href="../#raizes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Descubra suas raízes</strong><small>Comece por um ancestral</small></span></a>
-<a class="nav-option" href="../#historia"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Cronologia</strong><small>Eventos históricos</small></span></a>
-<a class="nav-option" href="../#memorias"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Causos e memórias</strong><small>Histórias familiares</small></span></a>
-<a class="nav-option" href="../#documentos"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Documentos</strong><small>Fontes e registros</small></span></a>
-<a class="nav-option" href="../#biblioteca"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Biblioteca</strong><small>Leituras históricas</small></span></a>
-<a class="nav-option" href="../#colabore"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Colabore</strong><small>Envie informações</small></span></a>
-<a class="nav-option" href="../#sobre"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Sobre o acervo</strong><small>Pesquisa e metodologia</small></span></a>
-            <a class="nav-option" href="../#calendario"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h.1M12 13h.1M16 13h.1M8 17h.1M12 17h.1"/></svg><span><strong>Aniversários</strong><small>Datas da família</small></span></a>
-
-
-            <a class="nav-option" href="../#numeros"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg><span><strong>Estatísticas</strong><small>O acervo em números</small></span></a>
-            <a class="nav-option" href="../#fotos"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9" r="1.6"/><path d="m4 17 5-4 3 2 3.5-4 4.5 5"/></svg><span><strong>Galeria de fotos</strong><small>Retratos de família</small></span></a>
-            <a class="nav-option" href="../#ferramentas"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg><span><strong>Links e ferramentas</strong><small>NTA e fontes de pesquisa</small></span></a>
-            <a class="nav-option" href="../#contato"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span><strong>Contato</strong><small>WhatsApp e redes sociais</small></span></a>
-          </div>
-        </div>
-      </details>
+      <a class="nav-item nav-desktop" href="../#colabore"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Contato</span></a>
+      <details class="nav-more" id="nav-more"><summary class="nav-item" aria-label="Mais opções de navegação"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg><span>Mais</span></summary><div class="nav-popover"><p>Mais seções</p><div class="nav-options"><a class="nav-option" href="../#memorias"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 3 5 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-2-1-6-1-9 2Zm0 0v15"/></svg><span><strong>Memórias</strong></span></a><a class="nav-option" href="../#calendario"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h.1M12 13h.1M16 13h.1M8 17h.1M12 17h.1"/></svg><span><strong>Aniversários</strong></span></a><a class="nav-option" href="../#ferramentas"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg><span><strong>Links e ferramentas</strong></span></a><a class="nav-option" href="../#colabore"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span><strong>Contato</strong></span></a></div></div></details>
     </div>
   </nav>
 </header>
     <main style="display: contents">
-      <div class="tree-info"><h1>Árvore genealógica</h1><span id="status" role="status">Abrindo acervo…</span></div>
+      <nav class="section-tabs tree-view-tabs" aria-label="Tipo de árvore genealógica"><a id="tree-classic-link" href="./" aria-current="page">Árvore clássica</a><a id="tree-fan-link" href="../#leque">Árvore em leque</a></nav><div class="tree-info"><h1>Árvore genealógica</h1><span id="status" role="status">Abrindo acervo…</span></div>
       <div class="generation-controls" role="group" aria-label="Gerações da árvore">
         <span class="generation-heading">Gerações</span>
         <label for="ancestor-depth">↑ Ascendência <select id="ancestor-depth" aria-label="Gerações ascendentes" disabled><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>

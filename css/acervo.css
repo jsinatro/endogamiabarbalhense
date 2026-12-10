@@ -14,41 +14,34 @@ html[data-portal-theme=dark] .acervo-card,html[data-portal-theme=dark] .acervo-f
 /* Contraste dos resultados de busca nas novas ferramentas. */
 html[data-portal-theme=dark] .acervo-form .lookup>[role=listbox]:not([hidden]){background:var(--card);color:var(--ink);border-color:var(--line)}
 
-/* Navegação integral no computador: nenhuma rota fica escondida em um menu. */
+/* Oito destinos principais, em uma linha no desktop. */
 @media(min-width:801px){
-  body .site-header .site-nav-inner{
-    --nav-width:calc((100% - 20px)/6);
-    display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;
-    width:min(1320px,96%);gap:4px;padding:5px 0 7px;overflow:visible;
-  }
+  body .site-header .site-nav-inner{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;width:min(1200px,96%);gap:3px;padding:5px 0 6px;overflow:visible}
   body .site-header .nav-more{display:none!important}
   body .site-header .nav-desktop{display:inline-flex!important}
-  body .site-header .site-nav-inner>.nav-item{
-    flex:0 0 var(--nav-width);min-width:0;min-height:36px;
-    padding:5px 4px;gap:5px;white-space:normal;line-height:1.16;
-    font-size:clamp(.72rem,.95vw,.84rem);border:1px solid transparent;border-radius:7px;
-    text-align:center;
-  }
-  body .site-header .site-nav-inner>.nav-item svg{width:16px;height:16px;flex:0 0 16px}
-  body .site-header .site-nav-inner>.nav-item span{min-width:0;overflow-wrap:normal}
+  body .site-header .site-nav-inner>.nav-item{flex:0 1 auto;min-width:0;min-height:40px;padding:6px clamp(4px,.8vw,12px);gap:6px;white-space:nowrap;line-height:1.15;font-size:clamp(.74rem,1.02vw,.88rem);border:1px solid transparent;border-radius:8px}
+  body .site-header .site-nav-inner>.nav-item svg{width:17px;height:17px;flex:0 0 17px}
   body .site-header .site-nav-inner>.nav-item[aria-current="page"]{border-color:var(--line);box-shadow:inset 0 -2px 0 var(--action)}
   body .site-header .site-nav-inner>.nav-item:focus-visible{outline:2px solid var(--action);outline-offset:1px}
 }
-@media(min-width:1000px){body .site-header .site-nav-inner{--nav-width:calc((100% - 28px)/8)}}
-@media(min-width:1200px){body .site-header .site-nav-inner{--nav-width:calc((100% - 36px)/10)}}
+@media(min-width:801px) and (max-width:1050px){body .site-header .site-nav-inner>.nav-item svg{display:none}}
+@media(min-width:801px) and (max-width:1200px){html.grande body .site-header .site-nav-inner>.nav-item{font-size:.85rem;padding-inline:4px;gap:3px}html.grande body .site-header .site-nav-inner>.nav-item svg{display:none}}
 @media(max-width:800px){
   body .site-header .nav-desktop{display:none!important}
   body .site-header .nav-more{display:block!important}
-  body .site-header .site-nav-inner{overflow:visible}
+  body .site-header .site-nav-inner{overflow:visible;grid-template-columns:repeat(5,minmax(0,1fr))!important}
   body .site-header .site-nav{overflow:visible;backdrop-filter:none}
-  body .site-header .nav-popover{
-    position:fixed;top:auto;right:max(.5rem,env(safe-area-inset-right));
-    bottom:calc(60px + env(safe-area-inset-bottom) + .5rem);
-    width:min(440px,calc(100vw - 1rem));max-height:min(72dvh,calc(100dvh - 90px));
-    overflow:auto;overscroll-behavior:contain;z-index:50;
-  }
+  body .site-header .nav-popover{position:fixed;top:auto;right:max(.5rem,env(safe-area-inset-right));bottom:calc(60px + env(safe-area-inset-bottom) + .5rem);width:min(440px,calc(100vw - 1rem));max-height:min(72dvh,calc(100dvh - 90px));overflow:auto;overscroll-behavior:contain;z-index:50}
   body .site-header .nav-popover .nav-option{justify-content:flex-start;text-align:left;white-space:normal}
 }
+.section-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:0 0 10px;margin:0 0 18px;border-bottom:1px solid var(--line)}
+.section-tabs a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 12px;border:1px solid transparent;border-radius:7px;color:var(--muted);font-size:.83rem;font-weight:650;text-decoration:none;line-height:1.2}
+.section-tabs a:hover,.section-tabs a[aria-current="page"]{color:var(--action);background:var(--pale);border-color:var(--line)}
+.section-tabs a:focus-visible{outline:2px solid var(--action);outline-offset:2px}
+.section-tabs a[hidden]{display:none!important}
+.engine .tree-view-tabs{flex:none;margin:4px 11px 0;padding:0 0 4px;gap:4px}
+.engine .tree-view-tabs a{min-height:30px;padding:4px 12px}
+@media(max-width:800px){.section-tabs{gap:3px;margin-bottom:12px}.section-tabs a{min-height:42px;padding:5px 9px;font-size:.78rem}.engine .tree-view-tabs{margin:2px auto 0;width:96%}.engine .tree-view-tabs a{min-height:38px}}
 /* O brasão existente é apresentado sem filtros, recortes ou alterações gráficas. */
 .family-landing .heraldic-card{
   margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;
