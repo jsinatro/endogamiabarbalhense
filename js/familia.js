@@ -1,5 +1,5 @@
 import { caminhosAscendentes } from './linhagem.js';
-import { createFan } from './leque.js?v=2';
+import { createFan } from './leque.js?v=3';
 import { carregar, autocomplete, normal } from '../familiasousa/assets/catalogo.js';
 import { renderProfileSections } from "../familiasousa/assets/perfil-familia.js?v=20261210-3";
 import { fotosAcervo, photoById, photoForPerson, photoURL } from "../familiasousa/assets/fotos-acervo.js";

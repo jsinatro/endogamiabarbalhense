@@ -1,6 +1,7 @@
 import { photoForPerson, photosForPerson, photoURL, renderPhotoLinks } from "./fotos-acervo.js";
 import { carregar, catalogo, autocomplete } from "./catalogo.js";
 import { CARD_W, CARD_H, gruposFamilia, layoutFamilia } from "./layout-familia.js?v=20261209-15";
+import {createFamilyExplorer} from "./explorador.js?v=1";
 const $ = (id) => document.getElementById(id);
 const AppState = {
   individuals: Object.create(null),
@@ -404,7 +405,7 @@ function setupGraphInteractions() {
     .getElementById("btn-reset-view")
     .addEventListener("click", () => goToRoot(1));
   document.getElementById("btn-fit-all").addEventListener("click", fitAll);
-  window.addEventListener("resize", () => requestDraw(true));
+  window.addEventListener("resize", () => {if(advanced&&AppState.graph)requestDraw(true);});
 
   gc.addEventListener(
     "wheel",
@@ -514,6 +515,10 @@ function setupGraphInteractions() {
 }
 
 // ============================================================================
+let advanced=false;
+const explorer=createFamilyExplorer($("fx-explorer"),{onNavigate:id=>{root(id,true);$("fx-explorer").scrollTop=0;},onGraph:()=>setAdvanced(true)});
+function setAdvanced(value){advanced=!!value;document.body.classList.toggle("family-simple",!advanced);$("fx-simple").setAttribute("aria-pressed",String(!advanced));$("fx-graph").setAttribute("aria-pressed",String(advanced));drawer(null);if(!advanced){document.body.classList.remove("tree-expanded");const b=$("btn-expand-tree");b.textContent="Tela cheia";b.setAttribute("aria-pressed","false");if(data&&AppState.rootId!=null)explorer.render(data,AppState.rootId,custom);}else if(data&&AppState.rootId!=null){requestAnimationFrame(()=>{if(advanced)redraw();});}}
+$("fx-simple").onclick=()=>setAdvanced(false);$("fx-graph").onclick=()=>setAdvanced(true);
 let data,
   custom = false,
   worker,
@@ -745,7 +750,7 @@ function root(id, push) {
     url.searchParams.set("ego", id);
     if (url.href !== location.href) history.pushState(null, "", url);
   }
-  redraw();
+  if(advanced)redraw();else {explorer.render(data,id,custom);$("status").textContent="Explore os familiares de "+data.pessoas[id].name;}
 }
 function updateWhatsAppLink(id) {
   const share = $("share-whatsapp");
@@ -889,6 +894,7 @@ $("sobre").onclick = () => $("modal").showModal();
 function install(db, isLocal) {
   data = db;
   custom = isLocal;
+  if(isLocal)setAdvanced(true);
   AppState.individuals = db.pessoas;
   $("busca").disabled = false;
   $("busca").value = "";
@@ -905,7 +911,7 @@ autocomplete(
   () => data,
   (id) => {
     root(id, true);
-    profile(id);
+    if(advanced)profile(id);
   },
 );
 autocomplete($("alvo"), $("opcoes"), () => data, compare);
@@ -936,7 +942,7 @@ function adjustFont(large){
   document.documentElement.classList.toggle("grande",large);
   fontButton?.setAttribute("aria-pressed",String(large));
   try{localStorage.setItem("eb-fonte",large?"1":"0")}catch{}
-  if (AppState.graph) requestDraw(true);
+  if (advanced&&AppState.graph) requestDraw(true);
 }
 if(fontButton){
   try{adjustFont(localStorage.getItem("eb-fonte")==="1")}catch{}
