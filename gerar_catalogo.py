@@ -73,6 +73,7 @@ def build(source, previous=None):
             people[p["id"]]=p; xrefs[xref]=p["id"]
     if "0" not in people: raise ValueError("Capitão Reinaldo não encontrado no recorte público.")
     families=0
+    assigned_origin=set()
     def add(p,k,v):
         if v not in p[k]: p[k].append(v)
     for xref,tag,lines in allrecs:
@@ -85,9 +86,13 @@ def build(source, previous=None):
         if dad and mom:
             families+=1; add(people[dad],"spouseIds",mom); add(people[mom],"spouseIds",dad)
         for child in children:
-            for parent,key in ((dad,"fatherId"),(mom,"motherId")):
+            # Escolher um único núcleo de origem, sem misturar pai e mãe de famílias diferentes.
+            if child not in assigned_origin and (dad or mom):
+                people[child]["fatherId"]=dad if dad!=child else None
+                people[child]["motherId"]=mom if mom!=child else None
+                assigned_origin.add(child)
+            for parent in (dad,mom):
                 if parent and parent!=child:
-                    if people[child][key] is None: people[child][key]=parent
                     add(people[parent],"childrenIds",child)
     aliases={}
     if previous:
