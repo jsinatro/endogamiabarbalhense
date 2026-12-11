@@ -9,7 +9,7 @@ import subprocess
 import unicodedata
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from gerar_catalogo import build
+from gerar_catalogo import build, PublicIdentityError
 
 BASE=Path(__file__).resolve().parent
 DATA=BASE/'data/catalogo-publico.json'
@@ -107,11 +107,26 @@ def gui():
         current=db;choices={f"{p['name']} — {p.get('birthYear') or '?'} [{id}]":id for id,p in sorted(db['individuals'].items(),key=lambda kv:kv[1]['name'].casefold())}
         for combo in (cbio,cphoto):combo['values']=list(choices)
         status.set(f"Catálogo: {len(choices)} pessoas públicas · {db.get('meta',{}).get('totalFamilies',0)} famílias")
+    def show_identity_report(exc):
+        dialog=tk.Toplevel(root);dialog.title('Revisar IDs FamilySearch');dialog.geometry('820x460');dialog.minsize(540,320);dialog.transient(root)
+        body=ttk.Frame(dialog,padding=14);body.pack(fill='both',expand=True)
+        ttk.Label(body,text=str(exc),wraplength=740,font=('TkDefaultFont',11,'bold')).pack(anchor='w')
+        ttk.Label(body,text='Consulte os nomes e referências abaixo no GEDCOM mestre. Nenhum registro foi publicado.',wraplength=740).pack(anchor='w',pady=(5,10))
+        list_frame=ttk.Frame(body);list_frame.pack(fill='both',expand=True)
+        scrollbar=ttk.Scrollbar(list_frame);scrollbar.pack(side='right',fill='y')
+        detail=tk.Text(list_frame,wrap='word',yscrollcommand=scrollbar.set);detail.pack(side='left',fill='both',expand=True);scrollbar.config(command=detail.yview)
+        report=exc.report();detail.insert('1.0',report);detail.config(state='disabled')
+        buttons=ttk.Frame(body);buttons.pack(fill='x',pady=(10,0))
+        def copy_report():
+            root.clipboard_clear();root.clipboard_append(report);copy_btn.config(text='Lista copiada')
+        copy_btn=ttk.Button(buttons,text='Copiar lista',command=copy_report);copy_btn.pack(side='left')
+        ttk.Button(buttons,text='Fechar',command=dialog.destroy).pack(side='right')
     def choose_ged():
         path=filedialog.askopenfilename(title='Selecionar GEDCOM mestre',filetypes=[('GEDCOM','*.ged *.gedcom'),('Todos','*')])
         if not path:return
         try:
             db=build(Path(path).read_text(encoding='utf-8-sig'),read_json(DATA,{}));ged.set(path);set_choices(db)
+        except PublicIdentityError as e:show_identity_report(e)
         except Exception as e:messagebox.showerror('GEDCOM não aceito',str(e))
     def pick_photo():
         path=filedialog.askopenfilename(title='Selecionar fotografia',filetypes=[('Imagens','*.jpg *.jpeg *.png *.webp *.avif'),('Todos','*')])
@@ -146,6 +161,7 @@ def gui():
             changes,db=prepare(ged.get() or None,bi,editor.get('1.0','end') if bi else None,photo.get() or None,pi,caption.get(),credit.get(),group.get(),existing.get() or None)
             prepared.update(changes);ged.set('');photo.set('');existing.set('');edit_bio.set(False);set_choices(db);cex['values']=['']+[x['file'] for x in read_json(INDEX,[])];status.set(f'Preparado: {len(prepared)} arquivo(s) público(s). Clique em Publicar quando estiver pronto.')
             publish_btn['state']='normal'
+        except PublicIdentityError as e:show_identity_report(e)
         except Exception as e:messagebox.showerror('Não foi possível preparar',str(e))
     def publish():
         nonlocal pending_push
