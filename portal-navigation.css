@@ -148,3 +148,28 @@ body.memorial-home.eb-route-active main#inicio{flex:1 0 auto;width:100%}
 body.memorial-home.eb-route-active main#inicio>section{min-height:0}
 body.memorial-home.eb-route-active footer.eb-site-footer{flex-shrink:0}
 @media(min-width:761px){body.memorial-home.eb-route-active .editorial-hero{padding-top:clamp(22px,3.5vh,40px)}body footer.eb-site-footer{padding-top:24px;padding-bottom:14px}}
+
+/* Acabamento de lançamento: contraste compartilhado e consistência de navegação.
+   Não altera o renderizador nem os dados do Atlas. */
+body.memorial-home footer.eb-site-footer,
+body.memorial-gallery footer.eb-site-footer,
+body.memorial-acervo footer.eb-site-footer,
+body.eb-error footer.eb-site-footer{background:#213A4A!important;color:#F7F4EB!important;border-top:3px solid #8C3932!important}
+body .eb-site-footer .eb-footer-inner>*{min-width:0}
+body .eb-site-footer .eb-footer-social a:focus-visible,
+body .eb-site-footer .eb-footer-actions a:focus-visible,
+body .eb-site-footer .eb-footer-actions button:focus-visible{outline:2px solid #F7F4EB;outline-offset:3px}
+body .eb-header .eb-nav a[aria-current="page"]{background:#DCE8EC;color:#71302B;border-bottom-color:#8C3932}
+body .eb-header .eb-nav a:focus-visible,body .eb-mobile-nav a:focus-visible{outline:2px solid #28536B;outline-offset:-3px}
+body.memorial-acervo .atlas-visitor-intro,body.memorial-acervo .atlas-visitor-bar{background:#F2F0E9;color:#233844}
+body.memorial-acervo .atlas-visitor-brand h1{color:#233844}
+body.memorial-acervo .atlas-visitor-brand p,body.memorial-acervo .atlas-visitor-meta{color:#535D61}
+body.memorial-acervo .atlas-kicker{color:#8C3932}
+body.memorial-acervo .atlas-visitor-badge{background:#E2EDF0;border-color:#A0B7BD;color:#28536B}
+@media(max-width:760px){
+ body.memorial-home .cover-controls button{width:44px;height:44px}
+ body.memorial-home .family-triptych figcaption{overflow-wrap:anywhere}
+ body.memorial-home .home-explore a{min-height:44px;display:inline-flex;align-items:center}
+ body .eb-site-footer .eb-footer-actions a,body .eb-site-footer .eb-footer-actions button{min-height:44px;display:inline-flex;align-items:center}
+ body.memorial-acervo .atlas-visitor-bar button,body.memorial-acervo .atlas-visitor-bar select,body.memorial-acervo .atlas-visitor-bar>a{min-height:44px;display:inline-flex;align-items:center}
+}
