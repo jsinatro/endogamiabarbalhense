@@ -173,3 +173,30 @@ body.memorial-acervo .atlas-visitor-badge{background:#E2EDF0;border-color:#A0B7B
  body .eb-site-footer .eb-footer-actions a,body .eb-site-footer .eb-footer-actions button{min-height:44px;display:inline-flex;align-items:center}
  body.memorial-acervo .atlas-visitor-bar button,body.memorial-acervo .atlas-visitor-bar select,body.memorial-acervo .atlas-visitor-bar>a{min-height:44px;display:inline-flex;align-items:center}
 }
+
+/* Rodapé discreto: nenhuma sobreposição ao conteúdo do portal ou do Atlas. */
+body footer.eb-site-footer.eb-footer-foldable{padding:0!important;border-top-width:1px!important}
+body footer.eb-site-footer.eb-footer-foldable .eb-footer-inner[hidden]{display:none!important}
+body .eb-site-footer .eb-footer-toggle{appearance:none;display:flex;justify-content:space-between;align-items:center;gap:12px;width:min(1200px,calc(100% - 40px));min-height:48px;margin:0 auto;padding:8px 0;border:0;border-radius:0;background:transparent;box-shadow:none;text-align:left;color:#F7F4EB;cursor:pointer}
+body .eb-site-footer .eb-footer-toggle-brand{font:500 14px/1.2 Georgia,serif;color:#DCE7E9}
+body .eb-site-footer .eb-footer-toggle-action{display:inline-flex;align-items:center;gap:10px;margin-left:auto;white-space:nowrap;font-size:13px}
+body .eb-site-footer .eb-footer-chevron{width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 3px 0}
+body .eb-site-footer.eb-footer-open .eb-footer-chevron{transform:rotate(-135deg);margin-top:4px}
+body .eb-site-footer .eb-footer-toggle:hover .eb-footer-toggle-action{text-decoration:underline;text-underline-offset:4px}
+body .eb-site-footer .eb-footer-toggle:focus-visible{outline:2px solid #F7F4EB;outline-offset:-3px}
+body .eb-site-footer.eb-footer-open .eb-footer-inner{padding:23px 0 18px;border-top:1px solid #536C78;gap:22px 48px}
+body .eb-site-footer.eb-footer-open .eb-footer-about h2{font-size:25px}
+body .eb-site-footer.eb-footer-open .eb-footer-contact h3{font-size:19px}
+body .eb-site-footer.eb-footer-open .eb-footer-note{margin-top:12px}
+body .eb-site-footer.eb-footer-open .eb-footer-social a{border-color:#78919D;border-radius:8px}
+body .eb-site-footer.eb-footer-open .eb-footer-bottom{padding-top:14px}
+@media(max-width:760px){
+ body .eb-site-footer .eb-footer-toggle{width:calc(100% - 30px);min-height:46px}
+ body .eb-site-footer .eb-footer-toggle-brand{font-size:13px}
+ body .eb-site-footer .eb-footer-toggle-action{font-size:12px;gap:8px}
+ body .eb-site-footer.eb-footer-open .eb-footer-inner{padding:18px 0;gap:18px}
+ body .eb-site-footer.eb-footer-open .eb-footer-about h2{font-size:23px}
+ body .eb-site-footer.eb-footer-open .eb-footer-social{gap:8px}
+ body .eb-site-footer.eb-footer-open .eb-footer-bottom{display:grid;grid-template-columns:1fr;gap:8px}
+}
+@media(max-width:340px){body .eb-site-footer .eb-footer-toggle-brand{font-size:12px}}
