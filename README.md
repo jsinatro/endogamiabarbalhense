@@ -23,7 +23,9 @@ sh ATUALIZAR.sh
 
 Se o repositório já estiver clonado, use a cópia existente (sincronizada com a branch main), abra a pasta do repositório oficial e execute `sh ATUALIZAR.sh`.
 
-Na janela **Atualizar o portal**:
+Na janela **Atualizar o portal**, para atualizar apenas o GEDCOM, use **Atualizar GEDCOM direto**: selecione o arquivo mestre, confira quantas pessoas foram adicionadas, alteradas ou removidas do recorte e confirme a publicação. A ferramenta sincroniza a cópia limpa com o GitHub por avanço rápido, valida os IDs e bloqueia novos vínculos órfãos de fotos e biografias. Nenhuma modificação local é descartada. Somente `data/catalogo-publico.json` é publicado; o GEDCOM original permanece privado. Se o envio falhar após a preparação, mantenha a janela aberta e use **Publicar no GitHub** para repetir a tentativa.
+
+Para atualizações de biografias, fotos ou operações combinadas:
 - Escolha um novo GEDCOM, se houver. A prévia indica quantas pessoas e famílias serão públicas.
 - Marque **Atualizar biografia**, procure a pessoa pelo nome ou ID e escreva o texto. Opcionalmente carregue o texto anterior.
 - Escolha uma foto e selecione a pessoa correspondente; legenda e crédito são opcionais. Para associar uma foto já publicada, escolha-a em **Ou vincular foto existente**.
