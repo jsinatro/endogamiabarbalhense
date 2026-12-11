@@ -2,6 +2,8 @@
 (()=>{
   const body=document.body, header=document.querySelector('.eb-header'), mobile=document.querySelector('.eb-mobile-nav');
   if(!header||!mobile)return;
+  // Um único service worker para todas as páginas, sem alternar a URL de registro.
+  if('serviceWorker' in navigator)navigator.serviceWorker.register(new URL('./sw.js',document.baseURI),{updateViaCache:'none'}).catch(()=>{});
   const more=mobile.querySelector('details'), chrome=[header,mobile];
   const show=()=>body.classList.remove('eb-nav-hidden');
   let last=Math.max(0,window.scrollY), travel=0, direction=0, scheduled=false;

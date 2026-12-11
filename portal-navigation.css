@@ -141,3 +141,10 @@ body .eb-site-footer .eb-footer-feedback{display:block;color:#C5D2D5;font-size:1
 body .eb-site-footer .eb-footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:9px 20px;border-top:1px solid #536C78;padding-top:12px;grid-column:1/-1;color:#C5D2D5;font-size:12px}
 body .eb-site-footer .eb-footer-bottom a{font-size:12px}
 @media(max-width:760px){body footer.eb-site-footer{padding:24px 0 18px}body .eb-site-footer .eb-footer-inner{width:calc(100% - 30px);grid-template-columns:1fr;gap:16px}body .eb-site-footer .eb-footer-contact{border-top:1px solid #536C78;padding-top:16px}body .eb-site-footer .eb-footer-social{gap:6px;margin:10px 0}body .eb-site-footer .eb-footer-social a{padding:7px 9px;font-size:12px}body .eb-site-footer .eb-footer-bottom{justify-content:flex-start;gap:7px 15px}body .eb-site-footer h2{font-size:24px}}
+
+/* O rodapé encerra a tela ativa, sem uma página vazia antes dele. */
+body.memorial-home.eb-route-active{display:flex;flex-direction:column;min-height:100svh}
+body.memorial-home.eb-route-active main#inicio{flex:1 0 auto;width:100%}
+body.memorial-home.eb-route-active main#inicio>section{min-height:0}
+body.memorial-home.eb-route-active footer.eb-site-footer{flex-shrink:0}
+@media(min-width:761px){body.memorial-home.eb-route-active .editorial-hero{padding-top:clamp(22px,3.5vh,40px)}body footer.eb-site-footer{padding-top:24px;padding-bottom:14px}}
