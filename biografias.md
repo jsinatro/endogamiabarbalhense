@@ -17,7 +17,7 @@ O primeiro bloco é uma biografia de exemplo baseada no GEDCOM oficial.
 
 **Capitão Reinaldo Alves de Sousa (1840–1910)**
 
-Reinaldo Alves de Sousa nasceu em 7 de maio de 1840, em Barbalha, Ceará, filho de José Alves de Sousa e Maria Moreira de Castro. Conhecido na pesquisa familiar como Capitão Reinaldo, é o ancestral central deste memorial, que reúne as linhagens identificadas em torno de sua descendência.
+Reinaldo Alves de Sousa nasceu em 7 de maio de 1840, em Barbalha, Ceará, filho de José Alves de Sousa e Maria Moreira de Castro. Conhecido na pesquisa familiar como Capitão Reinaldo, é o ancestral central deste projeto, que reúne as linhagens identificadas em torno de sua descendência.
 
 ### Família e descendência
 
@@ -29,7 +29,7 @@ A partir desses ramos, as árvores genealógicas permitem acompanhar os vínculo
 
 Reinaldo faleceu em Barbalha em 27 de novembro de 1910, aos 70 anos. Sua trajetória e os vínculos de seus descendentes constituem o eixo da pesquisa Endogamia Barbalhense.
 
-*Biografia editorial de exemplo, elaborada a partir do GEDCOM oficial fornecido para o memorial. As informações poderão ser ampliadas ou revisadas conforme a pesquisa documental.*
+*Biografia editorial de exemplo, elaborada a partir do GEDCOM oficial fornecido para o projeto. As informações poderão ser ampliadas ou revisadas conforme a pesquisa documental.*
 
 ## ID: G6ML-4LZ
 

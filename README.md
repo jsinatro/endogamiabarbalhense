@@ -1,8 +1,8 @@
-# Endogamia Barbalhense — memorial familiar
+# Endogamia Barbalhense — genealogia e ancestralidade
 
-[Abrir o memorial](https://jsinatro.github.io/endogamiabarbalhense/) · [Explorador](https://jsinatro.github.io/endogamiabarbalhense/arvore.html)
+[Abrir o portal](https://jsinatro.github.io/endogamiabarbalhense/) · [Explorador](https://jsinatro.github.io/endogamiabarbalhense/arvore.html)
 
-Portal oficial do memorial familiar. A pesquisa passa a ser alimentada exclusivamente por três componentes:
+Portal oficial do projeto de genealogia e ancestralidade. A pesquisa passa a ser alimentada exclusivamente por três componentes:
 
 1. **GEDCOM mestre**, mantido localmente. O gerador produz `data/catalogo-publico.json`, filtrando pessoas protegidas. O arquivo original nunca deve ser enviado ao GitHub público.
 2. **`biografias.md`** — blocos por ID estável. A ficha exibe o texto editorial quando preenchido; caso contrário, gera um resumo do catálogo.
@@ -23,7 +23,7 @@ sh ATUALIZAR.sh
 
 Se o repositório já estiver clonado, use a cópia existente (sincronizada com a branch main), abra a pasta do repositório oficial e execute `sh ATUALIZAR.sh`.
 
-Na janela **Atualizar o memorial**:
+Na janela **Atualizar o portal**:
 - Escolha um novo GEDCOM, se houver. A prévia indica quantas pessoas e famílias serão públicas.
 - Marque **Atualizar biografia**, procure a pessoa pelo nome ou ID e escreva o texto. Opcionalmente carregue o texto anterior.
 - Escolha uma foto e selecione a pessoa correspondente; legenda e crédito são opcionais. Para associar uma foto já publicada, escolha-a em **Ou vincular foto existente**.

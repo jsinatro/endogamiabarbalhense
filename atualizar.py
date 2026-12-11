@@ -98,7 +98,7 @@ def gui():
     from tkinter import ttk,filedialog,messagebox
     root=tk.Tk();root.title('Endogamia Barbalhense · Atualizar acervo');root.geometry('950x760');root.minsize(760,630)
     main=ttk.Frame(root,padding=18);main.pack(fill='both',expand=True);main.columnconfigure(1,weight=1);main.rowconfigure(6,weight=1)
-    ttk.Label(main,text='Atualizar o memorial',font=('TkDefaultFont',20,'bold')).grid(row=0,column=0,columnspan=3,sticky='w')
+    ttk.Label(main,text='Atualizar o portal',font=('TkDefaultFont',20,'bold')).grid(row=0,column=0,columnspan=3,sticky='w')
     ttk.Label(main,text='Escolha apenas o que mudou. O GEDCOM mestre permanece no seu computador.').grid(row=1,column=0,columnspan=3,sticky='w',pady=(0,12))
     ged=tk.StringVar();photo=tk.StringVar();bio_choice=tk.StringVar();photo_choice=tk.StringVar();caption=tk.StringVar();credit=tk.StringVar();existing=tk.StringVar();group=tk.BooleanVar();edit_bio=tk.BooleanVar();status=tk.StringVar(value='Carregando catálogo público…')
     current=read_json(DATA,{});choices={};prepared=set();pending_push=False
