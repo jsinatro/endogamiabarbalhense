@@ -6,59 +6,21 @@
   if('serviceWorker' in navigator)navigator.serviceWorker.register(new URL('./sw.js',document.baseURI),{updateViaCache:'none'}).catch(()=>{});
   const more=mobile.querySelector('details'), chrome=[header,mobile];
   const show=()=>body.classList.remove('eb-nav-hidden');
-  // Rodapé compacto, com expansão voluntária e recolhimento ao sair da área.
+  // Rodapé em fluxo natural: aparece ao rolar até o final, sem cliques.
   const footer=document.querySelector('footer.eb-site-footer');
-  const footerContent=footer?.querySelector('.eb-footer-inner');
-  let footerToggle=null;
-  function setFooter(open,{restoreFocus=false}={}){
-    if(!footerToggle)return;
-    if(!open&&restoreFocus&&footerContent.contains(document.activeElement))footerToggle.focus({preventScroll:true});
-    footer.classList.toggle('eb-footer-open',open);
-    footerToggle.setAttribute('aria-expanded',String(open));
-    footerToggle.querySelector('.eb-footer-toggle-label').textContent=open?'Recolher':'Sobre e contato';
-    footerContent.hidden=!open;
-  }
   function focusFooter(){
-    if(!footerToggle||!['#sobre','#contato'].includes(location.hash))return;
-    setFooter(true);
+    if(!['#sobre','#contato'].includes(location.hash))return;
     requestAnimationFrame(()=>document.querySelector(location.hash)?.scrollIntoView({block:'start',behavior:'instant'}));
   }
-  if(footerContent){
-    footerContent.id='eb-footer-content';
-    footerToggle=document.createElement('button');
-    footerToggle.type='button';
-    footerToggle.className='eb-footer-toggle';
-    footerToggle.setAttribute('aria-controls',footerContent.id);
-    footerToggle.innerHTML='<span class="eb-footer-toggle-brand">Endogamia Barbalhense</span><span class="eb-footer-toggle-action"><span class="eb-footer-toggle-label">Sobre e contato</span><span class="eb-footer-chevron" aria-hidden="true"></span></span>';
-    footer.prepend(footerToggle);
-    footer.classList.add('eb-footer-foldable');
-    setFooter(false);
-    footerToggle.addEventListener('click',()=>{
-      const open=footerToggle.getAttribute('aria-expanded')!=='true';
-      setFooter(open,{restoreFocus:true});
-      if(open)footer.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
-    });
-    footer.addEventListener('keydown',e=>{
-      if(e.key==='Escape'&&footer.classList.contains('eb-footer-open')){
-        e.preventDefault();setFooter(false,{restoreFocus:true});footerToggle.focus({preventScroll:true});
-      }
-    });
-    // Links internos de contato devem continuar funcionando, inclusive com o painel fechado.
-    document.addEventListener('click',e=>{
-      const a=e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target)return;
-      const u=new URL(a.href);
-      if(u.origin===location.origin&&u.pathname===location.pathname&&['#sobre','#contato'].includes(u.hash)){
-        setFooter(true);
-        if(u.hash===location.hash)focusFooter();
-      }
-    });
+  // Evita que o atalho flutuante cubra os próprios contatos do rodapé.
+  if(footer&&'IntersectionObserver' in window){
+    new IntersectionObserver(([entry])=>body.classList.toggle('eb-footer-visible',entry.isIntersecting),{threshold:0.1}).observe(footer);
   }
 
   let last=Math.max(0,window.scrollY), travel=0, direction=0, scheduled=false;
   function onScroll(){
     scheduled=false;
     const y=Math.max(0,window.scrollY), d=y-last;last=y;
-    if(d<0&&footer?.classList.contains('eb-footer-open')&&footer.getBoundingClientRect().top>=window.innerHeight-20&&!footerContent.contains(document.activeElement))setFooter(false);
     if(y<32 || more.open || chrome.some(el=>el.contains(document.activeElement)&&document.activeElement.matches(':focus-visible')) || document.querySelector('dialog[open]')){show();travel=0;return}
     if(!d)return;
     if(Math.sign(d)!==direction){direction=Math.sign(d);travel=0}
@@ -89,7 +51,7 @@
       else a.removeAttribute('aria-current');
     }
     more.classList.toggle('eb-current',!!more.querySelector('a[aria-current]'));
-    if(reset){setFooter(false,{restoreFocus:true});show();more.open=false;window.scrollTo({top:0,behavior:'instant'});last=0;travel=0}
+    if(reset){show();more.open=false;window.scrollTo({top:0,behavior:'instant'});last=0;travel=0}
     current=key;
   }
   if(home){
