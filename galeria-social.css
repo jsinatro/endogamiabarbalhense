@@ -1,0 +1,84 @@
+/* Galeria: identidade própria do Endogamia, escopo exclusivo desta página. */
+.memorial-gallery .gallery-main{width:min(1120px,calc(100% - 40px));margin:26px auto 64px}
+.memorial-gallery .gallery-intro{padding:21px 0 24px;align-items:center;gap:24px}
+.memorial-gallery .gallery-intro h1{font-size:clamp(32px,4.5vw,50px);letter-spacing:-.04em}
+.memorial-gallery .gallery-intro-actions{grid-template-columns:1fr;min-width:210px;width:auto}
+.memorial-gallery .gallery-stats{padding:10px 15px;border-radius:8px;display:flex;gap:8px;align-items:center;justify-content:center;min-width:0;font-size:13px;border:1px solid var(--border)}
+.memorial-gallery .gallery-stats strong{font-size:22px}
+.memorial-gallery .gallery-share-main{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--primary);border:1px solid var(--primary);border-radius:8px;padding:10px 13px;background:var(--card);font:700 13px/1.4 system-ui,sans-serif;cursor:pointer}
+.memorial-gallery .gallery-share-main:hover{background:var(--light)}
+.memorial-gallery .gallery-share-main svg,.memorial-gallery .gallery-grid-heading svg,.memorial-gallery .gallery-viewer svg,.memorial-gallery .gallery-share-dialog svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.memorial-gallery .gallery-toolbar{margin:20px 0 18px;gap:12px}
+.memorial-gallery .gallery-grid-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;border-block:1px solid var(--border);padding:13px 2px;color:var(--primary);margin-bottom:9px}
+.memorial-gallery .gallery-grid-heading span{display:flex;align-items:center;gap:8px;text-transform:uppercase;font-size:12px;font-weight:750;letter-spacing:.09em}
+.memorial-gallery .gallery-grid-heading small{color:var(--muted);font-size:12px;text-align:right}
+.memorial-gallery .gallery-photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.memorial-gallery .gallery-photo-card{min-width:0;overflow:hidden;background:var(--card);border:1px solid var(--border);border-radius:8px;transition:border-color .15s}
+.memorial-gallery .gallery-photo-card[hidden],.memorial-gallery .gallery-viewer [hidden],.memorial-gallery .gallery-share-dialog [hidden]{display:none!important}
+.memorial-gallery .gallery-photo-card:hover{border-color:var(--primary)}
+.memorial-gallery .gallery-photo-open{display:block;position:relative;padding:0;width:100%;aspect-ratio:1;border:0;background:var(--memory);cursor:pointer;overflow:hidden}
+.memorial-gallery .gallery-photo-open img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.memorial-gallery .gallery-photo-hover{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;background:#14261991;color:#fff;font-size:13px;font-weight:700;opacity:0;transition:opacity .16s}
+.memorial-gallery .gallery-photo-open:hover .gallery-photo-hover,.memorial-gallery .gallery-photo-open:focus-visible .gallery-photo-hover{opacity:1}
+.memorial-gallery .gallery-photo-info{padding:9px 11px 11px;display:grid;gap:3px;min-width:0}
+.memorial-gallery .gallery-photo-info strong{font-size:13px;color:var(--ink);line-height:1.3;overflow-wrap:anywhere}
+.memorial-gallery .gallery-photo-info small{font-size:11px;color:var(--muted);line-height:1.3;overflow-wrap:anywhere}
+.memorial-gallery.gallery-modal-open{overflow:hidden}
+.memorial-gallery .gallery-viewer,.memorial-gallery .gallery-share-dialog{border:0;padding:0;color:var(--ink);background:var(--card);border-radius:14px;box-shadow:0 20px 80px #0006;max-width:none}
+.memorial-gallery .gallery-viewer{width:min(1130px,calc(100% - 48px));max-height:min(91vh,900px);max-height:min(91dvh,900px);overflow:hidden}
+.memorial-gallery .gallery-viewer::backdrop,.memorial-gallery .gallery-share-dialog::backdrop{background:#14221de0}
+.memorial-gallery .viewer-shell{display:flex;flex-direction:column;max-height:inherit}
+.memorial-gallery .viewer-top{display:flex;min-height:52px;align-items:center;justify-content:space-between;padding:9px 15px;gap:12px;border-bottom:1px solid var(--border)}
+.memorial-gallery .viewer-top-label{display:flex;align-items:center;gap:9px;font-weight:750;font-size:13px;line-height:1.35;min-width:0}
+.memorial-gallery .viewer-top-actions{display:flex;gap:13px;align-items:center;flex:none}
+.memorial-gallery #viewer-counter{font:bold 12px/1.3 system-ui,sans-serif;color:var(--muted)}
+.memorial-gallery .gallery-icon-btn{display:grid;place-items:center;width:36px;height:36px;cursor:pointer;border:0;border-radius:50%;background:transparent;color:var(--ink)}
+.memorial-gallery .gallery-icon-btn:hover{background:var(--light)}
+.memorial-gallery .viewer-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(270px,1fr);min-height:0;flex:1;overflow:hidden}
+.memorial-gallery .viewer-stage{position:relative;background:#151a17;min-width:0;min-height:0;height:clamp(360px,70vh,700px);height:clamp(360px,70dvh,700px);overflow:hidden}
+.memorial-gallery .viewer-photo-scroll{height:100%;width:100%;display:flex;align-items:center;justify-content:center;overflow:auto;touch-action:pan-y pinch-zoom}
+.memorial-gallery .viewer-photo-scroll img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;flex:none}
+.memorial-gallery .viewer-stage.viewer-zoomed .viewer-photo-scroll{display:block;touch-action:auto}
+.memorial-gallery .viewer-stage.viewer-zoomed .viewer-photo-scroll img{max-width:none;max-height:none;width:125%;height:auto;min-width:100%}
+.memorial-gallery .viewer-arrow{position:absolute;width:42px;height:42px;top:50%;transform:translateY(-50%);border-radius:50%;background:#fffffff0;color:#24332b;box-shadow:0 2px 12px #0005;border:0;display:grid;place-items:center;cursor:pointer;z-index:2}
+.memorial-gallery .viewer-prev{left:11px}.memorial-gallery .viewer-next{right:11px}
+.memorial-gallery .viewer-arrow:disabled{opacity:.25;cursor:default}
+.memorial-gallery .viewer-arrow:not(:disabled):hover{background:#fff}
+.memorial-gallery .viewer-zoom{display:flex;align-items:center;gap:5px;position:absolute;bottom:10px;right:10px;padding:6px 10px;cursor:pointer;border:1px solid #ffffff48;background:#171c19e8;color:white;border-radius:7px;font-size:11px;font-weight:650}
+.memorial-gallery .viewer-zoom svg{width:17px;height:17px}
+.memorial-gallery .viewer-details{display:flex;flex-direction:column;min-width:0;overflow:auto;padding:23px 22px;background:var(--card)}
+.memorial-gallery .viewer-brand{display:flex;align-items:center;gap:10px;padding-bottom:15px;margin-bottom:20px;border-bottom:1px solid var(--border)}
+.memorial-gallery .viewer-brand img{width:36px;height:36px;object-fit:contain;flex:none}
+.memorial-gallery .viewer-brand strong,.memorial-gallery .viewer-brand small{display:block}
+.memorial-gallery .viewer-brand strong{font-size:13px}
+.memorial-gallery .viewer-brand small{font-size:11px;color:var(--muted)}
+.memorial-gallery #viewer-title{font-size:clamp(21px,2.5vw,30px);line-height:1.2;letter-spacing:-.035em;margin:0 0 12px;overflow-wrap:anywhere}
+.memorial-gallery .viewer-caption{white-space:pre-wrap;line-height:1.6;font-size:14px;margin:0 0 13px;color:var(--ink)}
+.memorial-gallery .viewer-credit{font-size:12px;color:var(--muted);margin:0 0 20px}
+.memorial-gallery .viewer-actions{border-block:1px solid var(--border);padding:10px 0;margin-bottom:20px}
+.memorial-gallery .viewer-action{display:flex;align-items:center;gap:10px;border:0;background:transparent;padding:8px 3px;font:700 14px/1.4 system-ui,sans-serif;color:var(--primary);cursor:pointer;width:100%;text-align:left}
+.memorial-gallery .viewer-action:hover{text-decoration:underline}
+.memorial-gallery .viewer-people h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.memorial-gallery .viewer-people p{font-size:13px;line-height:1.55;color:var(--muted)}
+.memorial-gallery .viewer-person{display:grid;gap:9px;border:1px solid var(--border);padding:12px;border-radius:8px;margin-bottom:9px;background:var(--paper)}
+.memorial-gallery .viewer-person strong{font-size:14px;line-height:1.3}
+.memorial-gallery .viewer-person-links{display:flex;flex-wrap:wrap;gap:8px}
+.memorial-gallery .viewer-person-links a{border:1px solid var(--primary);border-radius:6px;padding:6px 9px;font-size:12px;font-weight:700;text-decoration:none;color:var(--primary)}
+.memorial-gallery .viewer-person-links a:hover{background:var(--light)}
+.memorial-gallery .viewer-details-foot{margin-top:auto;padding-top:20px;display:grid;gap:7px;color:var(--muted)}
+.memorial-gallery .viewer-details-foot button{border:0;background:none;padding:0;text-align:left;color:var(--primary);font-weight:700;cursor:pointer}
+.memorial-gallery .gallery-share-dialog{width:min(420px,calc(100% - 28px));max-height:90dvh;overflow:auto}
+.memorial-gallery .gallery-share-dialog::backdrop{background:#101b17aa}
+.memorial-gallery .share-box{padding:21px;display:grid;gap:10px}
+.memorial-gallery .share-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.memorial-gallery .share-head h2{margin:0;font-size:23px;line-height:1.15}
+.memorial-gallery #share-description{margin:0 0 5px;color:var(--muted);font-size:14px}
+.memorial-gallery .share-option{display:flex;align-items:center;gap:11px;border:1px solid var(--border);border-radius:8px;background:var(--paper);color:var(--primary);font:700 14px/1.4 system-ui,sans-serif;text-decoration:none;cursor:pointer;padding:12px;text-align:left}
+.memorial-gallery .share-option:hover{background:var(--light)}
+.memorial-gallery .share-box label{font-size:12px;font-weight:650;color:var(--muted)}
+.memorial-gallery #share-url{width:100%;min-width:0;padding:10px 9px;border:1px solid var(--border);border-radius:7px;color:var(--ink);font-size:12px;background:var(--card)}
+.memorial-gallery #share-feedback{min-height:17px;margin:0;font-size:12px;font-weight:650;color:var(--primary)}
+.memorial-gallery .gallery-viewer button:focus-visible,.memorial-gallery .gallery-viewer a:focus-visible,.memorial-gallery .gallery-share-dialog button:focus-visible,.memorial-gallery .gallery-share-dialog a:focus-visible,.memorial-gallery .gallery-photo-open:focus-visible{outline:3px solid var(--primary);outline-offset:-3px}
+@media(max-width:900px){.memorial-gallery .gallery-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.memorial-gallery .gallery-viewer{width:calc(100% - 24px)}.memorial-gallery .viewer-layout{grid-template-columns:minmax(0,1.4fr) minmax(240px,1fr)}.memorial-gallery .viewer-details{padding:18px 15px}}
+@media(max-width:640px){.memorial-gallery .gallery-main{width:calc(100% - 24px);margin:19px auto 48px}.memorial-gallery .gallery-intro{flex-direction:column;align-items:stretch;gap:15px;padding:16px 0}.memorial-gallery .gallery-intro-actions{grid-template-columns:1fr 1fr;width:100%;min-width:0;gap:7px}.memorial-gallery .gallery-stats{grid-column:1/-1}.memorial-gallery .gallery-share-main,.memorial-gallery .gallery-contribute{font-size:12px;min-width:0;padding:9px 7px}.memorial-gallery .gallery-toolbar{gap:8px;display:grid;grid-template-columns:1fr}.memorial-gallery .gallery-toolbar label:first-child{min-width:0}.memorial-gallery .gallery-toolbar>span{padding:0}.memorial-gallery .gallery-grid-heading small{display:none}.memorial-gallery .gallery-photo-grid{gap:4px}.memorial-gallery .gallery-photo-card{border-radius:4px}.memorial-gallery .gallery-photo-info{padding:6px 5px}.memorial-gallery .gallery-photo-info strong{font-size:11px}.memorial-gallery .gallery-photo-info small{font-size:10px}.memorial-gallery .gallery-viewer{width:100%;height:100%;max-height:100dvh;margin:0;border-radius:0;overflow:auto}.memorial-gallery .viewer-shell{min-height:100%;max-height:none}.memorial-gallery .viewer-top{position:sticky;top:0;z-index:3;background:var(--card);min-height:48px;padding:6px 10px}.memorial-gallery .viewer-top-label{font-size:11px;gap:5px}.memorial-gallery .viewer-top-label svg{width:17px;height:17px}.memorial-gallery .viewer-top-actions{gap:7px}.memorial-gallery .viewer-layout{display:block;overflow:visible;flex:1}.memorial-gallery .viewer-stage{height:48dvh;min-height:235px;max-height:480px}.memorial-gallery .viewer-details{padding:17px 15px;overflow:visible}.memorial-gallery .viewer-brand{margin-bottom:14px;padding-bottom:12px}.memorial-gallery .viewer-arrow{width:35px;height:35px}.memorial-gallery .viewer-prev{left:7px}.memorial-gallery .viewer-next{right:7px}.memorial-gallery .viewer-details-foot{padding-bottom:12px}}
+@media(prefers-reduced-motion:reduce){.memorial-gallery .gallery-photo-hover,.memorial-gallery .gallery-photo-card{transition:none}}
