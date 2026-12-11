@@ -43,7 +43,7 @@ Revise e substitua o catálogo público. Biografias podem ser editadas diretamen
 ## Arquitetura
 
 - `index.html`, `portal-v9.js`: portal, pesquisa, ramos, parentesco e colaboração.
-- `arvore.html`: Atlas em modo visitante, com fichas, árvores, leque, zoom, pan e tela cheia. `acervo.html` redireciona os links anteriores. `atlas-logo.svg` e `atlas-visitante.css` são exclusivos desta seção.
+- `arvore.html`: Atlas em modo visitante, com fichas, árvores, leque, zoom, pan e tela cheia. Interface gráfica alinhada ao Atlas v23 (controles flutuantes e fundo neutro). `acervo.html` redireciona os links anteriores. `atlas-logo.svg` e `atlas-visitante.css` são exclusivos desta seção.
 - `tema-v9.css`: paleta verde mineral, branco neutro, grafite e névoa azul; sem tons terra/âmbar.
 - `galeria.js`: conexão entre fotografias, biografias e IDs públicos.
 - `gerar_catalogo.py`, `atualizar.py`, `ATUALIZAR.sh`: ferramentas locais de atualização.
