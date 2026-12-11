@@ -1,34 +1,52 @@
-# Endogamia Barbalhense
+# Endogamia Barbalhense — memorial familiar
 
-Acervo genealógico e memorial digital das famílias do Cariri cearense, com origem na pesquisa sobre o Capitão Reinaldo Alves de Sousa e suas conexões familiares.
+[Abrir o memorial](https://jsinatro.github.io/endogamiabarbalhense/) · [Explorador](https://jsinatro.github.io/endogamiabarbalhense/acervo.html)
 
-**[Acessar o portal oficial](https://jsinatro.github.io/endogamiabarbalhense/)**
+Portal oficial do memorial familiar. A pesquisa passa a ser alimentada exclusivamente por três componentes:
 
-## Organização
+1. **GEDCOM mestre**, mantido localmente. O gerador produz `data/catalogo-publico.json`, filtrando pessoas protegidas. O arquivo original nunca deve ser enviado ao GitHub público.
+2. **`biografias.md`** — blocos por ID estável. A ficha exibe o texto editorial quando preenchido; caso contrário, gera um resumo do catálogo.
+3. **`galeria/`** — fotografias e índice gerenciado pelo atualizador. O ID conecta a foto à ficha e à árvore. As imagens são otimizadas em WebP sem metadados EXIF; originais permanecem com o pesquisador.
 
-| Área | Conteúdo |
-| --- | --- |
-| `index.html`, `css/`, `js/` | Portal público: pesquisa, fichas, parentesco, calendário, galeria e recursos |
-| `familiasousa/` | Árvore interativa, catálogo público e ferramentas de exportação |
-| `galeria/acervo/` | Fotografias autorizadas, em WebP |
-| `livro/` | Capítulos da pesquisa genealógica |
-| `images/` | Identidade visual e demais imagens usadas pelas páginas |
-| `tests/` | Verificações automatizadas |
+## Atualização prática (Linux)
 
-## Manutenção
+A partir da migração, use exclusivamente a cópia do repositório oficial. Se já utilizava o NTA, mantenha-o como cópia histórica e clone o oficial em uma nova pasta.
 
-O GitHub Pages publica a raiz da branch `main`. Para testar localmente:
+Instalação uma única vez, em um terminal:
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-node tests/tree-layout.mjs
-python3 tests/audit_portal.py
+sudo apt install git python3-tk python3-pil
+git clone https://github.com/jsinatro/endogamiabarbalhense.git endogamia-oficial
+cd endogamia-oficial
+sh ATUALIZAR.sh
 ```
 
-Acesse http://127.0.0.1:8000/ no navegador. Consulte [PORTAL.md](PORTAL.md) para detalhes técnicos e metodologia e [MANUTENCAO.md](MANUTENCAO.md) para alimentação, extração e publicação dos dados.
+Se o repositório já estiver clonado, use a cópia existente (sincronizada com a branch main), abra a pasta do repositório oficial e execute `sh ATUALIZAR.sh`.
 
-## Privacidade e contribuição
+Na janela **Atualizar o memorial**:
+- Escolha um novo GEDCOM, se houver. A prévia indica quantas pessoas e famílias serão públicas.
+- Marque **Atualizar biografia**, procure a pessoa pelo nome ou ID e escreva o texto. Opcionalmente carregue o texto anterior.
+- Escolha uma foto e selecione a pessoa correspondente; legenda e crédito são opcionais. Para associar uma foto já publicada, escolha-a em **Ou vincular foto existente**.
+- Clique em **Preparar atualização**. Revise a indicação de arquivos públicos.
+- Clique em **Publicar no GitHub**. O Git precisa estar autenticado e sincronizado; o envio é feito sem força e somente com confirmação.
 
-O GEDCOM mestre e as cópias privadas devem permanecer fora deste repositório. A base pública é derivada e anonimiza os registros classificados como vivos. Publique fotografias somente quando autorizadas, com identificação documentada e vínculos revisados.
+É possível atualizar apenas um componente por vez. Nunca coloque GEDCOMs privados no repositório público. O atualizador não copia o GEDCOM bruto, não pede tokens e não armazena credenciais.
 
-Para enviar documentos, fotografias ou correções, utilize a seção **Contato** do portal.
+### Atualização manual (alternativa)
+
+```sh
+python3 gerar_catalogo.py '/caminho/Endogamia Barbalhense.ged' catalogo-novo.json --previous data/catalogo-publico.json
+```
+
+Revise e substitua o catálogo público. Biografias podem ser editadas diretamente em `biografias.md`, com cabeçalhos `## ID: 0` (Reinaldo) ou o identificador FamilySearch exibido na ficha. Para galerias, o atualizador mantém `galeria/indice.json`; cada foto pode ter mais de um ID. IDs ausentes ficam sem ligação até constarem no GEDCOM.
+
+## Arquitetura
+
+- `index.html`, `portal-v9.js`: portal, pesquisa, ramos, parentesco e colaboração.
+- `acervo.html`: fichas, árvores, leque, zoom, pan e tela cheia.
+- `tema-v9.css`: paleta verde mineral, branco neutro, grafite e névoa azul; sem tons terra/âmbar.
+- `galeria.js`: conexão entre fotografias, biografias e IDs públicos.
+- `gerar_catalogo.py`, `atualizar.py`, `ATUALIZAR.sh`: ferramentas locais de atualização.
+- `sw.js`: cache de escopo próprio.
+
+Não há dependência de arquivos do portal antigo. Os registros, fotografias e biografias publicados são consultados localmente pelo navegador. O catálogo mantém a proteção de pessoas vivas e não publica o GEDCOM mestre. A versão anterior está preservada na branch `backup-pre-migracao-2026-12-10`. O NTA não é mais o destino de atualização.

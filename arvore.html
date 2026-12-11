@@ -1,8 +1,1 @@
-<!doctype html>
-<html lang="pt-BR">
-  <meta charset="utf-8" /><title>Árvore interativa</title>
-  <script>
-    location.replace("./familiasousa/" + location.search + location.hash);
-  </script>
-  <a href="./familiasousa/">Abrir a árvore interativa</a>
-</html>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Árvore genealógica · Endogamia Barbalhense</title><script>const h=location.hash,m=h.match(/^#(pessoa|leque)[/=](.+)$/);const q=new URLSearchParams(location.search);q.set('v','15');if(m&&m[1]==='leque')q.set('view','fan');location.replace("./acervo.html"+'?'+q.toString()+(m?'#pessoa='+m[2]:(h==='#leque'?'#pessoa=0':h)));</script></head><body><main><h1>Árvore genealógica</h1><p>O memorial foi atualizado. <a href="./acervo.html">Abrir o novo endereço</a>.</p></main></body></html>
