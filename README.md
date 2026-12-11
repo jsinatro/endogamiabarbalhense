@@ -1,6 +1,6 @@
 # Endogamia Barbalhense — memorial familiar
 
-[Abrir o memorial](https://jsinatro.github.io/endogamiabarbalhense/) · [Explorador](https://jsinatro.github.io/endogamiabarbalhense/acervo.html)
+[Abrir o memorial](https://jsinatro.github.io/endogamiabarbalhense/) · [Explorador](https://jsinatro.github.io/endogamiabarbalhense/arvore.html)
 
 Portal oficial do memorial familiar. A pesquisa passa a ser alimentada exclusivamente por três componentes:
 
@@ -43,7 +43,7 @@ Revise e substitua o catálogo público. Biografias podem ser editadas diretamen
 ## Arquitetura
 
 - `index.html`, `portal-v9.js`: portal, pesquisa, ramos, parentesco e colaboração.
-- `acervo.html`: fichas, árvores, leque, zoom, pan e tela cheia.
+- `arvore.html`: Atlas em modo visitante, com fichas, árvores, leque, zoom, pan e tela cheia. `acervo.html` redireciona os links anteriores. `atlas-logo.svg` e `atlas-visitante.css` são exclusivos desta seção.
 - `tema-v9.css`: paleta verde mineral, branco neutro, grafite e névoa azul; sem tons terra/âmbar.
 - `galeria.js`: conexão entre fotografias, biografias e IDs públicos.
 - `gerar_catalogo.py`, `atualizar.py`, `ATUALIZAR.sh`: ferramentas locais de atualização.
