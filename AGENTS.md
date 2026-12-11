@@ -33,3 +33,7 @@ Mantenha o Atlas do portal exclusivamente em modo visitante, para leitura. Nunca
 3. Evite mudanças desnecessárias em arquivos compartilhados. Restrinja estilos e eventos do portal às páginas e aos componentes correspondentes. Uma troca de paleta do portal deve preservar os estilos internos, gráficos e controles do Atlas.
 4. Revise as diferenças, os links, a navegação, os temas visuais e a privacidade. Se houver possibilidade de impacto no Atlas, teste os três gráficos em computador e celular. Confira ascendência, descendência e leque, seleção de pessoa, abertura de fichas, zoom, centralização, deslocamento e legibilidade. Confira também a navegação por links diretos e a consulta somente para leitura.
 5. Mantenha a alteração reversível pelo histórico do GitHub. Informe os arquivos modificados, as verificações realizadas, eventuais testes pendentes e qualquer impacto sobre o Atlas. Não declare um teste concluído sem executá-lo.
+
+## Identidade e sincronização das páginas
+
+Mantenha o cabeçalho, a navegação e o rodapé em sincronia entre `index.html`, `galeria.html`, `arvore.html` (somente a moldura externa do Atlas) e `404.html`, utilizando `portal-navigation.css` e `portal-navigation.js`. O rodapé compartilhado reúne Sobre, contato e redes sociais; não recrie uma seção ou item de menu separado para Sobre. Preserve os endereços legados que apontam para `#sobre`.

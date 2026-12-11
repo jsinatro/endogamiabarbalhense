@@ -32,7 +32,7 @@
       body.dataset.portalView=key;
       for(const a of document.querySelectorAll('.family-tabs a'))a.toggleAttribute('aria-current',a.hash==='#'+key);
     }
-    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Meu ramo',parentesco:'Parentesco',colabore:'Colabore',sobre:'Sobre'}[key]||'Início')):gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':'';
+    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Meu ramo',parentesco:'Parentesco',colabore:'Colabore'}[key]||'Início')):gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':'';
     for(const a of document.querySelectorAll('.eb-nav a,.eb-mobile-nav a')){
       if(a.textContent.trim()===label)a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
@@ -44,6 +44,8 @@
   if(home){
     if('scrollRestoration' in history)history.scrollRestoration='manual';
     select(route(),true);
+    function focusFooter(){if(['#sobre','#contato'].includes(location.hash))requestAnimationFrame(()=>document.querySelector(location.hash)?.scrollIntoView({block:'start',behavior:'instant'}))}
+    focusFooter();
     document.addEventListener('click',e=>{
       const a=e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
       const u=new URL(a.href),base=new URL('./',location.href);
@@ -53,7 +55,7 @@
       if(key!==current||location.hash!==u.hash)history.pushState(null,'',u.pathname+u.search+u.hash);
       select(key,true);
     });
-    const sync=()=>{if(route()!==current)select(route(),true)};
+    const sync=()=>{if(route()!==current)select(route(),true);focusFooter()};
     window.addEventListener('popstate',sync);window.addEventListener('hashchange',sync);
     const rail=document.querySelector('.triptych-photos');
     document.querySelectorAll('[data-cover-step]').forEach(b=>b.addEventListener('click',()=>{
@@ -61,4 +63,6 @@
       rail.scrollBy({left:step*Number(b.dataset.coverStep),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
     }));
   }else select('',false);
+  const share=document.querySelector('.eb-site-footer #share-site'), feedback=document.querySelector('#site-share-feedback');
+  if(share)share.addEventListener('click',async()=>{const url=new URL('./',document.baseURI).href;try{if(navigator.share){await navigator.share({title:'Endogamia Barbalhense',text:'Conheça a história da nossa família.',url});return}await navigator.clipboard.writeText(url);feedback.textContent='Link copiado para compartilhar.'}catch(e){if(e.name!=='AbortError')feedback.textContent='Copie o endereço do portal para compartilhar.'}});
 })();
