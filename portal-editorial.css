@@ -122,3 +122,77 @@
 }
 @media(max-width:380px){.memorial-home .hero .search input{padding-inline:8px}.memorial-home .hero h1{font-size:45px}.memorial-home .editorial-cover{min-height:240px}.eb-mobile-nav>a,.eb-more>summary{font-size:11.5px}}
 @media(prefers-reduced-motion:reduce){.memorial-home .portrait-rail{scroll-behavior:auto}}
+
+/* Edição de autor: tinta azul, papel claro e vermelho de telha.
+   Aplicada somente ao portal e ao álbum, sem alterar o Atlas. */
+body.memorial-home,body.memorial-gallery{
+ --paper:#F2F0E9;--cream:var(--paper);--card:#FFFEF9;--panel:var(--card);
+ --ink:#233844;--muted:#525A5D;--line:#D1CFC5;--border:var(--line);
+ --surface:#EAE7DE;--soft:var(--surface);--primary:#28536B;--primary-deep:#1E394A;
+ --accent:var(--primary);--olive:var(--primary);--blue:var(--primary);--blue-deep:var(--primary-deep);--teal:var(--primary);
+ --light:#DCE8EC;--aqua:#ADC6CF;--barro:#8C3932;--gold:#8B5D32;
+ --memory:#EBE5D8;--memory-line:#D5CCBC;--memory-ink:#765237;
+ --dark:#213A4A;--dark-text:#F7F4EB;--dark-muted:#C5D2D5;
+ --warning-bg:#F4E8D4;--warning-ink:#6B4827;--warning-line:#A77745;
+ --shadow:0 3px 15px #2338440A;--shadow-hover:0 6px 18px #23384416;
+ background:var(--paper);color:var(--ink)
+}
+.memorial-home ::selection,.memorial-gallery ::selection{background:var(--light);color:var(--ink)}
+.memorial-home .eb-header,.memorial-gallery .eb-header{border-top:4px solid var(--primary-deep);box-shadow:none}
+.memorial-home .eb-brand b,.memorial-gallery .eb-brand b{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:24px;letter-spacing:-.025em}
+.memorial-home .eb-brand small,.memorial-gallery .eb-brand small{font:600 10px/1.4 Inter,system-ui,sans-serif;letter-spacing:.08em;color:var(--barro)}
+.memorial-home .eb-nav,.memorial-gallery .eb-nav{gap:10px;border-top-color:var(--border);padding-block:4px 0}
+.memorial-home .eb-nav a,.memorial-gallery .eb-nav a{min-height:42px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--ink);box-shadow:none;font-weight:600}
+.memorial-home .eb-nav a[aria-current],.memorial-gallery .eb-nav a[aria-current]{border-bottom-color:var(--barro);background:none;color:var(--barro)}
+.memorial-home .eb-nav a.eb-priority,.memorial-gallery .eb-nav a.eb-priority{color:var(--primary);background:none;border-bottom-color:transparent;box-shadow:none}
+.memorial-home .eb-nav a.eb-priority[aria-current],.memorial-gallery .eb-nav a.eb-priority[aria-current]{border-bottom-color:var(--barro);color:var(--barro)}
+.memorial-home .eb-nav a:hover,.memorial-gallery .eb-nav a:hover{background:var(--light);color:var(--primary-deep)}
+.memorial-home .editorial-hero{padding:44px 0 42px;background:var(--paper);border-bottom:1px solid var(--border)}
+.memorial-home .editorial-hero .hero-grid{grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:clamp(26px,4vw,65px)}
+.memorial-home .hero h1{font-size:clamp(48px,5.7vw,80px);margin:10px 0 18px;letter-spacing:-.045em}
+.memorial-home .hero h1 em{color:var(--barro)}
+.memorial-home .family-welcome{color:var(--ink);font-weight:400;font-size:clamp(21px,2.05vw,27px)}
+.memorial-home .hero .eyebrow{font-weight:650;letter-spacing:.025em;margin-bottom:10px}
+.memorial-home .hero .search input:not(:focus),.memorial-home .field:not(:focus),.memorial-gallery .gallery-toolbar input:not(:focus),.memorial-gallery .gallery-toolbar select:not(:focus){border-color:#929A9C}
+.memorial-home .btn,.memorial-gallery .gallery-contribute{border-radius:4px;box-shadow:none}
+.memorial-home .btn.secondary,.memorial-gallery .gallery-share-main{border-color:var(--primary)}
+.memorial-home .editorial-cover.family-triptych{position:relative;min-height:0;max-height:none;aspect-ratio:auto;width:100%;max-width:none;display:flex;flex-direction:column;margin:0;padding:14px 0 0;border-top:2px solid var(--primary);border-bottom:1px solid var(--border);background:transparent}
+.memorial-home .triptych-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 0 13px;color:var(--muted);font:600 12px/1.35 Inter,system-ui,sans-serif}
+.memorial-home .triptych-heading span:first-child{font:500 22px/1.2 Newsreader,Georgia,serif;color:var(--ink)}
+.memorial-home .triptych-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+.memorial-home .family-triptych figure{position:static;width:auto;height:auto;transform:none;left:auto;top:auto;right:auto;bottom:auto;border:0;border-radius:0;padding:0;background:none;box-shadow:none;min-width:0;overflow:visible}
+.memorial-home .family-triptych figure>a{display:flex;align-items:center;justify-content:center;background:#E1DED5;aspect-ratio:3/4;overflow:hidden;border:1px solid #CBC5B7}
+.memorial-home .family-triptych figure img{display:block;width:100%;height:100%;object-fit:contain;filter:none}
+.memorial-home .family-triptych figcaption{padding-top:9px;font:500 clamp(15px,1.4vw,19px)/1.2 Newsreader,Georgia,serif}
+.memorial-home .family-triptych figcaption a{color:var(--ink);text-decoration:none;overflow-wrap:break-word}
+.memorial-home .family-triptych figcaption a:hover{text-decoration:underline}
+.memorial-home .triptych-note{display:flex;align-items:end;justify-content:space-between;gap:12px;line-height:1.5;padding:13px 0;margin-top:13px;border-top:1px solid var(--border);font-size:12px;color:var(--muted)}
+.memorial-home .triptych-note strong{font-weight:600;color:var(--ink)}
+.memorial-home .triptych-note a{font-size:13px;font-weight:650;text-decoration:none;white-space:normal;text-align:right}
+.memorial-home .portrait-band{background:var(--card)!important}
+.memorial-home .saved-panel,.memorial-home .root-path a,.memorial-home .path a,.memorial-home .roots-badges span,.memorial-home .collab-note{background:var(--light);border-color:var(--aqua);color:var(--primary-deep)}
+.memorial-home .branch-card:nth-child(n){border-top-color:var(--border)}
+.memorial-home .branch-card:hover,.memorial-home .tile:hover{background:var(--light);border-color:var(--primary)}
+.memorial-home .city-band{background:var(--surface)!important}
+.memorial-home .city-feature img{background:var(--surface)}
+.memorial-home footer,.memorial-gallery .gallery-footer{background:var(--dark);color:var(--dark-text);border-top:3px solid var(--barro)}
+.memorial-home footer .footer-brand,.memorial-home footer a,.memorial-home footer .share-site,.memorial-home footer .share-feedback,.memorial-gallery .gallery-footer a{color:var(--dark-text)}
+.memorial-home footer .footer-brand{font-family:Newsreader,Georgia,serif;font-size:25px;font-weight:500}
+.memorial-home .eb-mobile-nav,.memorial-gallery .eb-mobile-nav{box-shadow:0 -4px 14px #23384412}
+.memorial-home .eb-mobile-nav>a[aria-current],.memorial-gallery .eb-mobile-nav>a[aria-current]{background:none;color:var(--barro);border-bottom:2px solid var(--barro);border-radius:0}
+.memorial-home .eb-more[open]>summary,.memorial-gallery .eb-more[open]>summary{background:var(--light);color:var(--primary-deep)}
+.memorial-gallery .gallery-grid-heading{border-color:var(--border)}
+.memorial-gallery .gallery-photo-open,.memorial-gallery .gallery-photo-open img{background:var(--surface)}
+.memorial-gallery .gallery-viewer::backdrop,.memorial-gallery .gallery-share-dialog::backdrop{background:#152D3CE6}
+@media(max-width:900px) and (min-width:761px){.memorial-home .editorial-hero .hero-grid{gap:25px}.memorial-home .triptych-photos{gap:6px}.memorial-home .family-triptych figcaption{font-size:16px}}
+@media(max-width:760px){
+ .memorial-home .eb-brand b,.memorial-gallery .eb-brand b{font-size:20px}
+ .memorial-home .editorial-hero{padding:25px 0 26px}
+ .memorial-home .editorial-hero .hero-grid{grid-template-columns:1fr;gap:25px}
+ .memorial-home .hero h1{font-size:clamp(45px,11.3vw,65px)}
+ .memorial-home .editorial-cover.family-triptych{max-width:520px;margin:auto}
+ .memorial-home .triptych-photos{gap:7px}
+ .memorial-home .family-triptych figcaption{font-size:16px}
+ .memorial-home .triptych-note{font-size:11px}
+}
+@media(max-width:360px){.memorial-home .triptych-heading span:first-child{font-size:19px}.memorial-home .family-triptych figcaption{font-size:14px}.memorial-home .triptych-note a{font-size:12px}}
