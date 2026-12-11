@@ -6,6 +6,16 @@ from pathlib import Path
 
 ROOT_FS = "KZJS-B46"
 
+class PublicIdentityError(ValueError):
+    """Pendências locais de identificação, sem exportar registros."""
+    def __init__(self, issues):
+        self.issues = tuple(issues)
+        super().__init__(f"{len(self.issues)} registro(s) elegível(is) sem ID FamilySearch válido. Corrija no GEDCOM mestre antes de publicar.")
+
+    def report(self):
+        return "\n".join(f"{xref} — {name} — {reason}" for xref, name, reason in self.issues)
+
+
 def records(text):
     result = []
     current = None
@@ -58,19 +68,24 @@ def person(xref, lines):
     if not (death or (by and by < datetime.date.today().year-110)):
         return None
     if not re.fullmatch(r"[A-Z0-9]+-[A-Z0-9]+",fs):
-        raise ValueError("Registro público sem ID estável FamilySearch; revise antes de publicar.")
+        raise PublicIdentityError([(xref or "(sem referência)", name, "ID ausente" if not fs else "ID inválido: " + fs)])
     ident="0" if fs==ROOT_FS else fs
     return dict(id=ident,gedcomId=xref.strip("@"),familySearchId=fs,name=name,alternateNames=aliases,sex=next(iter(tags["SEX"]), "U"),birthYear=by,deathYear=dy,birthDate=b.get("DATE",""),deathDate=d.get("DATE",""),deathRecorded=bool(death),isLiving=False,birthPlace=b.get("PLAC",""),deathPlace=d.get("PLAC",""),place=b.get("PLAC","") or d.get("PLAC",""),fatherId=None,motherId=None,spouseIds=[],childrenIds=[])
 
 def build(source, previous=None):
     allrecs=records(source)
-    people={}; xrefs={}
+    people={}; xrefs={}; issues=[]
     for xref, tag, lines in allrecs:
         if tag!="INDI": continue
-        p=person(xref,lines)
+        try:
+            p=person(xref,lines)
+        except PublicIdentityError as exc:
+            issues.extend(exc.issues)
+            continue
         if p:
             if p["id"] in people: raise ValueError("ID público duplicado")
             people[p["id"]]=p; xrefs[xref]=p["id"]
+    if issues: raise PublicIdentityError(issues)
     if "0" not in people: raise ValueError("Capitão Reinaldo não encontrado no recorte público.")
     families=0
     assigned_origin=set()
@@ -105,7 +120,10 @@ def main():
     ap.add_argument("gedcom",type=Path);ap.add_argument("output",type=Path);ap.add_argument("--previous",type=Path)
     args=ap.parse_args()
     previous=json.loads(args.previous.read_text(encoding="utf-8")) if args.previous else None
-    db=build(args.gedcom.read_text(encoding="utf-8-sig"),previous)
+    try:
+        db=build(args.gedcom.read_text(encoding="utf-8-sig"),previous)
+    except PublicIdentityError as exc:
+        ap.exit(1, f"{exc}\n{exc.report()}\n")
     args.output.write_text(json.dumps(db,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
     print(f"{db['meta']['totalIndividuals']} registros públicos, {db['meta']['totalFamilies']} famílias com ambos os cônjuges públicos.")
 if __name__=="__main__": main()
