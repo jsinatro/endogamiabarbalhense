@@ -23,6 +23,8 @@ sh ATUALIZAR.sh
 
 Se o repositório já estiver clonado, use a cópia existente (sincronizada com a branch main), abra a pasta do repositório oficial e execute `sh ATUALIZAR.sh`.
 
+O **Atlas Publicador** é o fluxo recomendado: gera IDs permanentes no GEDCOM quando não há ID FamilySearch, preserva endereços e vínculos públicos anteriores e permite publicar fotos e biografias pela ficha. Exporte e conserve o GEDCOM mestre atualizado, incluindo os campos `_ATLASID`.
+
 Na janela **Atualizar o portal**, para atualizar apenas o GEDCOM, use **Atualizar GEDCOM direto**: selecione o arquivo mestre, confira quantas pessoas foram adicionadas, alteradas ou removidas do recorte e confirme a publicação. A ferramenta sincroniza a cópia limpa com o GitHub por avanço rápido, valida os IDs e bloqueia novos vínculos órfãos de fotos e biografias. Nenhuma modificação local é descartada. Somente `data/catalogo-publico.json` é publicado; o GEDCOM original permanece privado. Se o envio falhar após a preparação, mantenha a janela aberta e use **Publicar no GitHub** para repetir a tentativa.
 
 Para atualizações de biografias, fotos ou operações combinadas:
@@ -40,7 +42,7 @@ Para atualizações de biografias, fotos ou operações combinadas:
 python3 gerar_catalogo.py '/caminho/Endogamia Barbalhense.ged' catalogo-novo.json --previous data/catalogo-publico.json
 ```
 
-Revise e substitua o catálogo público. Biografias podem ser editadas diretamente em `biografias.md`, com cabeçalhos `## ID: 0` (Reinaldo) ou o identificador FamilySearch exibido na ficha. Para galerias, o atualizador mantém `galeria/indice.json`; cada foto pode ter mais de um ID. IDs ausentes ficam sem ligação até constarem no GEDCOM.
+Revise e substitua o catálogo público. Biografias podem ser editadas diretamente em `biografias.md`, com cabeçalhos `## ID: 0` (Reinaldo) ou o identificador público permanente (Atlas ou FamilySearch legado) da pessoa. Para galerias, o atualizador mantém `galeria/indice.json`; cada foto pode ter mais de um ID. IDs ausentes ficam sem ligação até constarem no GEDCOM.
 
 ## Arquitetura
 

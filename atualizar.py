@@ -161,10 +161,10 @@ def gui():
         for combo in (cbio,cphoto):combo['values']=list(choices)
         status.set(f"Catálogo: {len(choices)} pessoas públicas · {db.get('meta',{}).get('totalFamilies',0)} famílias")
     def show_identity_report(exc):
-        dialog=tk.Toplevel(root);dialog.title('Revisar IDs FamilySearch');dialog.geometry('820x460');dialog.minsize(540,320);dialog.transient(root)
+        dialog=tk.Toplevel(root);dialog.title('Revisar identificadores permanentes');dialog.geometry('820x460');dialog.minsize(540,320);dialog.transient(root)
         body=ttk.Frame(dialog,padding=14);body.pack(fill='both',expand=True)
         ttk.Label(body,text=str(exc),wraplength=740,font=('TkDefaultFont',11,'bold')).pack(anchor='w')
-        ttk.Label(body,text='Consulte os nomes e referências abaixo no GEDCOM mestre. Nenhum registro foi publicado.',wraplength=740).pack(anchor='w',pady=(5,10))
+        ttk.Label(body,text='Abra o GEDCOM mestre no Atlas Publicador para atribuir IDs permanentes. Nenhum registro foi publicado.',wraplength=740).pack(anchor='w',pady=(5,10))
         list_frame=ttk.Frame(body);list_frame.pack(fill='both',expand=True)
         scrollbar=ttk.Scrollbar(list_frame);scrollbar.pack(side='right',fill='y')
         detail=tk.Text(list_frame,wrap='word',yscrollcommand=scrollbar.set);detail.pack(side='left',fill='both',expand=True);scrollbar.config(command=detail.yview)
