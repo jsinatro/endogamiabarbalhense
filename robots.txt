@@ -1,2 +1,19 @@
+# Portal público de genealogia. O catálogo histórico mantém sua própria proteção.
+# Regras de rastreamento não são um mecanismo de controle de acesso.
 User-agent: *
 Disallow: /
+Allow: /$
+Allow: /index.html
+Allow: /arvore.html
+Allow: /galeria.html
+Allow: /sitemap.xml
+Allow: /google*.html$
+Allow: /*.css
+Allow: /*.js
+Allow: /images/
+Allow: /galeria/
+Allow: /atlas-logo.svg
+Allow: /data/catalogo-publico.json
+Allow: /biografias.md
+
+Sitemap: https://endogamiabarbalhense.com.br/sitemap.xml
