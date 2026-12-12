@@ -5,12 +5,15 @@ from collections import defaultdict, deque
 from pathlib import Path
 
 ROOT_FS = "KZJS-B46"
+ATLAS_ID = re.compile(r"ATLAS-[0-9A-F]{32}")
+FS_ID = re.compile(r"[A-Z0-9]+-[A-Z0-9]+")
+IDENTITY_VERSION = 2
 
 class PublicIdentityError(ValueError):
     """Pendências locais de identificação, sem exportar registros."""
     def __init__(self, issues):
         self.issues = tuple(issues)
-        super().__init__(f"{len(self.issues)} registro(s) elegível(is) sem ID FamilySearch válido. Corrija no GEDCOM mestre antes de publicar.")
+        super().__init__(f"{len(self.issues)} registro(s) elegível(is) com identificação pendente. Abra o GEDCOM no Atlas, gere IDs permanentes e exporte a versão atualizada.")
 
     def report(self):
         return "\n".join(f"{xref} — {name} — {reason}" for xref, name, reason in self.issues)
@@ -48,6 +51,7 @@ def person(xref, lines):
         elif level == 2 and event and tag in ("DATE","PLAC"):
             events[event].setdefault(tag,val)
     fs = next(iter(tags["_FSFTID"]), "")
+    atlas = next(iter(tags["_ATLASID"]), "")
     name = re.sub(r"\s+", " ", next(iter(tags["NAME"]), "").replace("/", " ")).strip()
     aliases = []
     in_name = False
@@ -67,14 +71,32 @@ def person(xref, lines):
         return None
     if not (death or (by and by < datetime.date.today().year-110)):
         return None
-    if not re.fullmatch(r"[A-Z0-9]+-[A-Z0-9]+",fs):
-        raise PublicIdentityError([(xref or "(sem referência)", name, "ID ausente" if not fs else "ID inválido: " + fs)])
-    ident="0" if fs==ROOT_FS else fs
-    return dict(id=ident,gedcomId=xref.strip("@"),familySearchId=fs,name=name,alternateNames=aliases,sex=next(iter(tags["SEX"]), "U"),birthYear=by,deathYear=dy,birthDate=b.get("DATE",""),deathDate=d.get("DATE",""),deathRecorded=bool(death),isLiving=False,birthPlace=b.get("PLAC",""),deathPlace=d.get("PLAC",""),place=b.get("PLAC","") or d.get("PLAC",""),fatherId=None,motherId=None,spouseIds=[],childrenIds=[])
+    if atlas and (not ATLAS_ID.fullmatch(atlas) or len(set(tags["_ATLASID"])) != 1):
+        raise PublicIdentityError([(xref or "(sem referência)", name, "ID Atlas inválido ou conflitante")])
+    fs = fs if FS_ID.fullmatch(fs) and not fs.startswith("ATLAS-") else ""
+    if not atlas and not fs:
+        raise PublicIdentityError([(xref or "(sem referência)", name, "ID Atlas ausente (FamilySearch é opcional)")])
+    ident="0" if fs==ROOT_FS else atlas or fs
+    return dict(id=ident,gedcomId=xref.strip("@"),familySearchId=fs,**({"atlasId": atlas} if atlas else {}),name=name,alternateNames=aliases,sex=next(iter(tags["SEX"]), "U"),birthYear=by,deathYear=dy,birthDate=b.get("DATE",""),deathDate=d.get("DATE",""),deathRecorded=bool(death),isLiving=False,birthPlace=b.get("PLAC",""),deathPlace=d.get("PLAC",""),place=b.get("PLAC","") or d.get("PLAC",""),fatherId=None,motherId=None,spouseIds=[],childrenIds=[])
 
 def build(source, previous=None):
     allrecs=records(source)
     people={}; xrefs={}; issues=[]
+    previous = previous or {}
+    old_keys = {}
+    current_keys = {}
+    # A previously published canonical ID remains unchanged. Never match by name or GEDCOM xref.
+    for key, old in previous.get("individuals", {}).items():
+        for value in (key, old.get("atlasId"), old.get("familySearchId")):
+            if value:
+                if value in old_keys and old_keys[value] != key:
+                    raise ValueError("Identificadores conflitantes no catálogo anterior.")
+                old_keys[value] = key
+    for alias, key in previous.get("legacyIds", {}).items():
+        if key in previous.get("individuals", {}):
+            if alias in old_keys and old_keys[alias] != key:
+                raise ValueError("Identificadores conflitantes no catálogo anterior.")
+            old_keys[alias] = key
     for xref, tag, lines in allrecs:
         if tag!="INDI": continue
         try:
@@ -83,7 +105,24 @@ def build(source, previous=None):
             issues.extend(exc.issues)
             continue
         if p:
-            if p["id"] in people: raise ValueError("ID público duplicado")
+            keys = {v for v in (p["id"], p.get("atlasId"), p["familySearchId"]) if v}
+            known = {old_keys[v] for v in keys if v in old_keys}
+            if len(known) > 1:
+                raise ValueError(f'IDs Atlas e FamilySearch apontam para pessoas diferentes: {p["name"]}. Revise os vínculos.')
+            if known:
+                candidate = next(iter(known))
+                if (p["familySearchId"] == ROOT_FS) != (candidate == "0"):
+                    raise ValueError("O identificador reservado à pessoa central não pode ser transferido.")
+                # If a known Atlas ID was lost by an external export, require recovery from the master.
+                old_atlas = previous["individuals"][candidate].get("atlasId")
+                if old_atlas and p.get("atlasId") != old_atlas:
+                    raise ValueError(f'ID Atlas permanente ausente ou alterado: {p["name"]}. Use o GEDCOM mestre atualizado.')
+                p["id"] = candidate
+            keys.add(p["id"])
+            if p["id"] in people or any(k in current_keys for k in keys):
+                raise ValueError(f'ID público duplicado: {p["name"]}. Revise os identificadores.')
+            for k in keys:
+                current_keys[k] = p["id"]
             people[p["id"]]=p; xrefs[xref]=p["id"]
     if issues: raise PublicIdentityError(issues)
     if "0" not in people: raise ValueError("Capitão Reinaldo não encontrado no recorte público.")
@@ -110,10 +149,15 @@ def build(source, previous=None):
                 if parent and parent!=child:
                     add(people[parent],"childrenIds",child)
     aliases={}
-    if previous:
-        for old,new in previous.get("legacyIds",{}).items():
-            if new in people and old not in people: aliases[old]=new
-    return {"meta":{"familyName":"Descendentes do Capitão Reinaldo Alves de Sousa","generatedAt":datetime.date.today().isoformat(),"totalIndividuals":len(people),"totalFamilies":families,"rootId":"0","source":"Endogamia Barbalhense.ged","privacyPolicy":"Apenas pessoas com óbito informado ou nascimento anterior ao limite de 110 anos; dados e vínculos de registros não elegíveis excluídos. IDs estáveis FamilySearch; 0 reservado ao Capitão Reinaldo."},"legacyIds":aliases,"individuals":people}
+    for old,new in previous.get("legacyIds",{}).items():
+        if new in people and old not in people:
+            if old in current_keys and current_keys[old] != new:
+                raise ValueError("Um identificador legado foi atribuído a outra pessoa.")
+            aliases[old]=new
+    for alias, canonical in current_keys.items():
+        if alias != canonical and alias not in people:
+            aliases[alias] = canonical
+    return {"meta":{"familyName":"Descendentes do Capitão Reinaldo Alves de Sousa","generatedAt":datetime.date.today().isoformat(),"totalIndividuals":len(people),"totalFamilies":families,"rootId":"0","source":"Endogamia Barbalhense.ged","privacyPolicy":"Apenas pessoas com óbito informado ou nascimento anterior ao limite de 110 anos; dados e vínculos de registros não elegíveis excluídos. IDs públicos permanentes Atlas ou FamilySearch já existentes; FamilySearch opcional; 0 reservado ao Capitão Reinaldo."},"legacyIds":aliases,"individuals":people}
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
