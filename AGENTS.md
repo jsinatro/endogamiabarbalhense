@@ -37,3 +37,7 @@ Mantenha o Atlas do portal exclusivamente em modo visitante, para leitura. Nunca
 ## Identidade e sincronização das páginas
 
 Mantenha o cabeçalho, a navegação e o rodapé em sincronia entre `index.html`, `galeria.html`, `arvore.html` (somente a moldura externa do Atlas) e `404.html`, utilizando `portal-navigation.css` e `portal-navigation.js`. O rodapé compartilhado reúne Sobre, contato e redes sociais; não recrie uma seção ou item de menu separado para Sobre. Preserve os endereços legados que apontam para `#sobre`.
+
+## Estatísticas e privacidade
+
+A medição GA4 G-2D39DR9BCR é opcional, com consentimento prévio (modo básico), recusa equivalente e retirada no rodapé. As páginas públicas e o template SEO carregam exclusivamente o controlador local `analytics-consent.js`. A tag Google é isolada em `analytics-frame.html` com sandbox sem acesso à origem, aos registros, URLs, títulos e formulários do portal. Somente categorias genéricas de página e identificadores aleatórios de sessão são permitidos. Não introduza outras tags, leitura de dados genealógicos, parâmetros atribuíveis a pessoas, buscas, publicidade ou personalização. Mantenha os redirecionamentos sem medição para não duplicar visitas; conte a página final.
