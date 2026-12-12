@@ -4,7 +4,7 @@ let legacyIds={};const resolveId=id=>legacyIds[String(id)]||String(id);
 let db={},list=[],descRows=[],descPage=0,adj=new Map();
 const make=(tag,text,cls)=>{let el=document.createElement(tag);if(text!=null)el.textContent=text;if(cls)el.className=cls;return el};
 const href=id=>'./arvore.html?v=16#pessoa='+encodeURIComponent(id);
-const publicPerson=p=>p&&p.name&&p.name!=='Pessoa protegida'&&p.isLiving!==true&&(p.deathRecorded===true||Number(p.deathYear)>0||(Number(p.birthYear)>0&&Number(p.birthYear)<new Date().getFullYear()-110));
+const publicPerson=p=>p&&p.name&&p.name!=='Pessoa protegida'&&p.isLiving===false&&p.deathRecorded===true;
 function linkPerson(p,detail=''){let a=make('a',null,'record');a.href=href(p.id);let box=make('div');box.append(make('strong',p.name),make('small',detail||[(p.birthYear||'?')+' — '+(p.deathYear||'?'),p.birthPlace||p.place].filter(Boolean).join(' · ')));a.append(box,make('span','→'));return a}
 const altNames=p=>Array.isArray(p.alternateNames)?p.alternateNames:[];
 const nameText=p=>[p.name,...altNames(p)].join(" ");

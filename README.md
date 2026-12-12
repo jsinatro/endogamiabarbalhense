@@ -4,7 +4,7 @@
 
 Portal oficial do projeto de genealogia e ancestralidade. A pesquisa passa a ser alimentada exclusivamente por três componentes:
 
-1. **GEDCOM mestre**, mantido localmente. O gerador produz `data/catalogo-publico.json`, filtrando pessoas protegidas. O arquivo original nunca deve ser enviado ao GitHub público.
+1. **GEDCOM mestre**, mantido localmente (base privada: `Endogamia_Barbalhense_Base_Privada.ged`). O gerador produz `data/catalogo-publico.json`, filtrando pessoas protegidas. O arquivo original nunca deve ser enviado ao GitHub público.
 2. **`biografias.md`** — blocos por ID estável. A ficha exibe o texto editorial quando preenchido; caso contrário, gera um resumo do catálogo.
 3. **`galeria/`** — fotografias e índice gerenciado pelo atualizador. O ID conecta a foto à ficha e à árvore. As imagens são otimizadas em WebP sem metadados EXIF; originais permanecem com o pesquisador.
 
@@ -23,7 +23,7 @@ sh ATUALIZAR.sh
 
 Se o repositório já estiver clonado, use a cópia existente (sincronizada com a branch main), abra a pasta do repositório oficial e execute `sh ATUALIZAR.sh`.
 
-O **Atlas Publicador** é o fluxo recomendado: gera IDs permanentes no GEDCOM quando não há ID FamilySearch, preserva endereços e vínculos públicos anteriores e permite publicar fotos e biografias pela ficha. Exporte e conserve o GEDCOM mestre atualizado, incluindo os campos `_ATLASID`.
+O GEDCOM mestre utiliza a numeração do livro como identificador; os IDs FamilySearch são mantidos nas notas privadas. O gerador lê esses IDs para preservar as URLs anteriores e usa a numeração para novas fichas. Ao atualizar no Atlas, conserve o GEDCOM mestre e seus identificadores. Somente pessoas com falecimento ou sepultamento registrado, sem proteção explícita, integram o catálogo público; idade isolada não é suficiente.
 
 Na janela **Atualizar o portal**, para atualizar apenas o GEDCOM, use **Atualizar GEDCOM direto**: selecione o arquivo mestre, confira quantas pessoas foram adicionadas, alteradas ou removidas do recorte e confirme a publicação. A ferramenta sincroniza a cópia limpa com o GitHub por avanço rápido, valida os IDs e bloqueia novos vínculos órfãos de fotos e biografias. Nenhuma modificação local é descartada. O catálogo público, as páginas HTML derivadas e o sitemap são publicados; o GEDCOM original permanece privado. Se o envio falhar após a preparação, mantenha a janela aberta e use **Publicar no GitHub** para repetir a tentativa.
 
@@ -39,7 +39,7 @@ Para atualizações de biografias, fotos ou operações combinadas:
 ### Atualização manual (alternativa)
 
 ```sh
-python3 gerar_catalogo.py '/caminho/Endogamia Barbalhense.ged' catalogo-novo.json --previous data/catalogo-publico.json
+python3 gerar_catalogo.py '/caminho/Endogamia_Barbalhense_Base_Privada.ged' catalogo-novo.json --previous data/catalogo-publico.json
 ```
 
 Revise e substitua o catálogo público. Biografias podem ser editadas diretamente em `biografias.md`, com cabeçalhos `## ID: 0` (Reinaldo) ou o identificador público permanente (Atlas ou FamilySearch legado) da pessoa. Para galerias, o atualizador mantém `galeria/indice.json`; cada foto pode ter mais de um ID. IDs ausentes ficam sem ligação até constarem no GEDCOM.

@@ -49,7 +49,7 @@ ARTICLES={
 def esc(x):return html.escape(str(x or ''),quote=True)
 def norm(s):return ''.join(c for c in unicodedata.normalize('NFD',str(s).lower()) if unicodedata.category(c)!='Mn')
 def eligible(p,year):
-    return bool(p.get('name') and p.get('name')!='Pessoa protegida' and p.get('isLiving') is not True and (p.get('deathRecorded') is True or int(p.get('deathYear') or 0)>0 or 0<int(p.get('birthYear') or 0)<year-110))
+    return bool(p.get('name') and p.get('name')!='Pessoa protegida' and p.get('isLiving') is False and p.get('deathRecorded') is True)
 def years(p):
     b=p.get('birthYear');d=p.get('deathYear')
     return f'{b}–{d}' if b and d else f'nasc. {b}' if b else f'fal. {d}' if d else ''
@@ -110,7 +110,18 @@ def generate(db,bio_text,gallery,template):
         body+='</section>'
     body+='<h2>Biografias e fichas históricas</h2>'+grid([person_card(i) for i in selected])+'<p><a class="seo-button" href="/pessoas/">Explorar fichas históricas</a><a class="seo-button" href="/familias/">Explorar famílias</a></p>'+note()
     page('livro-2/',book_title,book_desc,body)
-    page('pessoas/','Biografias e fichas históricas','Conheça pessoas históricas documentadas no acervo genealógico de Barbalha.',intro('Biografias e fichas históricas','Fichas permanentes e consultáveis no Atlas.')+grid([person_card(i) for i in selected])+note())
+    # The full alphabetical directory lists every eligible person, also those
+    # without editorial biographies or a connection to the central tree.
+    ordered=sorted(people,key=lambda i:(norm(people[i]['name']),i))
+    groups={}
+    for i in ordered:
+        initial=norm(people[i]['name'])[:1].upper() or 'Outros'
+        groups.setdefault(initial,[]).append(i)
+    directory='<p><strong>'+str(len(ordered))+' pessoas com falecimento registrado.</strong> Procure pelo nome no Atlas ou percorra a lista alfabética.</p><p><a class="seo-button" href="/arvore.html">Pesquisar no Atlas</a></p>'
+    directory+='<p>'+ ' · '.join('<a href="#letra-'+esc(letter)+'">'+esc(letter)+'</a>' for letter in groups)+'</p>'
+    for letter,ids in groups.items():
+        directory+='<section id="letra-'+esc(letter)+'"><h2>'+esc(letter)+'</h2>'+grid([person_card(i) for i in ids])+'</section>'
+    page('pessoas/','Pessoas e fichas históricas','Lista alfabética de todas as pessoas falecidas no acervo genealógico de Barbalha.',intro('Pessoas e fichas históricas','Catálogo público completo, consultável no Atlas.')+directory+note())
     for i in selected:
         p=people[i];name=p['name'];date=years(p)
         title='Capitão Reinaldo Alves de Sousa' if i=='0' else name
@@ -146,7 +157,7 @@ def generate(db,bio_text,gallery,template):
         page(path,title,desc,intro(title,desc)+'<article>'+content+'</article><p>Leia também: <a href="/blog/">Artigos de genealogia</a> · <a href="/metodologia.html">Metodologia e fontes</a> · <a href="/livro-2/">Livro genealógico</a>.</p>')
         cards.append(card('/'+path,title,desc))
     page('blog/','Artigos de genealogia e história familiar','Guias de pesquisa genealógica, ancestralidade, documentação e história familiar.',intro('Artigos de genealogia','Informações para investigar suas origens com cuidado e método.')+grid(cards))
-    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública utiliza registros com óbito informado ou nascimento anterior ao limite de 110 anos, excluindo os marcados como protegidos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
+    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/livro-2/');redirect('arvore/','/arvore.html')
     redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/livro-2/#cap-vii')
     redirect('galeria/','/galeria.html')

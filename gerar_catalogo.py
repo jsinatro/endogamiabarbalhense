@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT_FS = "KZJS-B46"
 ATLAS_ID = re.compile(r"ATLAS-[0-9A-F]{32}")
 FS_ID = re.compile(r"[A-Z0-9]+-[A-Z0-9]+")
-IDENTITY_VERSION = 2
+IDENTITY_VERSION = 3
 
 class PublicIdentityError(ValueError):
     """Pendências locais de identificação, sem exportar registros."""
@@ -50,7 +50,13 @@ def person(xref, lines):
             event = tag if tag in ("BIRT","DEAT","BURI","CHR","BAPM") else None
         elif level == 2 and event and tag in ("DATE","PLAC"):
             events[event].setdefault(tag,val)
-    fs = next(iter(tags["_FSFTID"]), "")
+    # Older masters used _FSFTID; the new private master stores the same ID in NOTE.
+    fs_values = {v for v in tags["_FSFTID"] if FS_ID.fullmatch(v)}
+    for note in tags["NOTE"]:
+        match = re.fullmatch(r"FamilySearch ID:\s*([A-Z0-9]+-[A-Z0-9]+)", note, re.I)
+        if match: fs_values.add(match.group(1).upper())
+    if len(fs_values)>1: raise PublicIdentityError([(xref or "(sem referência)", "", "IDs FamilySearch conflitantes")])
+    fs = next(iter(fs_values), "")
     atlas = next(iter(tags["_ATLASID"]), "")
     name = re.sub(r"\s+", " ", next(iter(tags["NAME"]), "").replace("/", " ")).strip()
     aliases = []
@@ -64,20 +70,29 @@ def person(xref, lines):
                 aliases.append(alt)
     b, d = events["BIRT"], events["DEAT"]
     by, dy = year(b.get("DATE","")), year(d.get("DATE",""))
-    death = "Y" in [x.upper() for x in tags["DEAT"]] or bool(dy)
-    if tags["RESN"] or any(v.upper() not in ("N","NO","FALSE","0") for v in tags["_LIVING"]+tags["LIVING"]):
+    # DEAT Y, a documented death event (including approximate date/place), or a burial
+    # event with date/place are affirmative evidence. Age alone is never evidence.
+    death = ("Y" in [x.upper() for x in tags["DEAT"]] or
+             ("DEAT" in tags and any(d.get(k) for k in ("DATE","PLAC"))) or
+             ("Y" in [x.upper() for x in tags["BURI"]] or any(events["BURI"].get(k) for k in ("DATE","PLAC"))))
+    if "N" in [v.upper() for v in tags["DEAT"]] or tags["RESN"] or any(v.upper() not in ("N","NO","FALSE","0") for v in tags["_LIVING"]+tags["LIVING"]):
         return None
     if not name or name.casefold() in ("pessoa protegida","living","private","vivo","viva"):
         return None
-    if not (death or (by and by < datetime.date.today().year-110)):
+    if not death:
         return None
     if atlas and (not ATLAS_ID.fullmatch(atlas) or len(set(tags["_ATLASID"])) != 1):
         raise PublicIdentityError([(xref or "(sem referência)", name, "ID Atlas inválido ou conflitante")])
     fs = fs if FS_ID.fullmatch(fs) and not fs.startswith("ATLAS-") else ""
-    if not atlas and not fs:
-        raise PublicIdentityError([(xref or "(sem referência)", name, "ID Atlas ausente (FamilySearch é opcional)")])
-    ident="0" if fs==ROOT_FS else atlas or fs
-    return dict(id=ident,gedcomId=xref.strip("@"),familySearchId=fs,**({"atlasId": atlas} if atlas else {}),name=name,alternateNames=aliases,sex=next(iter(tags["SEX"]), "U"),birthYear=by,deathYear=dy,birthDate=b.get("DATE",""),deathDate=d.get("DATE",""),deathRecorded=bool(death),isLiving=False,birthPlace=b.get("PLAC",""),deathPlace=d.get("PLAC",""),place=b.get("PLAC","") or d.get("PLAC",""),fatherId=None,motherId=None,spouseIds=[],childrenIds=[])
+    # The new reference number is the primary identity of the master.
+    # Prior published links are resolved using the old catalog below; new records
+    # use the stable numbered ID rather than exposing a private note.
+    book_id = next((v for v in tags["REFN"] if re.fullmatch(r"(?:[0-9]+(?:\.[A-Z0-9]+)*|EXT\.[0-9]+)",v)), "")
+    numbered = "EB-"+book_id.replace(".","-") if book_id else ""
+    if not (numbered or atlas or fs):
+        raise PublicIdentityError([(xref or "(sem referência)", name, "Numeração do livro/ID permanente ausente")])
+    ident="0" if fs==ROOT_FS else numbered or atlas or fs
+    return dict(id=ident,gedcomId=xref.strip("@"),bookId=book_id, familySearchId=fs,**({"atlasId": atlas} if atlas else {}),name=name,alternateNames=aliases,sex=next(iter(tags["SEX"]), "U"),birthYear=by,deathYear=dy,birthDate=b.get("DATE",""),deathDate=d.get("DATE",""),deathRecorded=bool(death),isLiving=False,birthPlace=b.get("PLAC",""),deathPlace=d.get("PLAC",""),place=b.get("PLAC","") or d.get("PLAC",""),fatherId=None,motherId=None,spouseIds=[],childrenIds=[])
 
 def build(source, previous=None):
     allrecs=records(source)
@@ -118,7 +133,14 @@ def build(source, previous=None):
                 if old_atlas and p.get("atlasId") != old_atlas:
                     raise ValueError(f'ID Atlas permanente ausente ou alterado: {p["name"]}. Use o GEDCOM mestre atualizado.')
                 p["id"] = candidate
-            keys.add(p["id"])
+            # Retain previously public identifiers, never expose new FamilySearch
+            # note values or internal Atlas IDs in the public payload/aliases.
+            previous_person = previous.get("individuals",{}).get(p["id"],{})
+            if previous_person.get("familySearchId") != p["familySearchId"]:
+                p["familySearchId"] = ""
+            if not previous_person.get("atlasId"): p.pop("atlasId",None)
+            if p.get("bookId"): keys.add("EB-"+p["bookId"].replace(".","-"))
+            keys = {v for v in (p["id"], p.get("atlasId"), p.get("familySearchId"), "EB-"+p["bookId"].replace(".","-") if p.get("bookId") else "") if v}
             if p["id"] in people or any(k in current_keys for k in keys):
                 raise ValueError(f'ID público duplicado: {p["name"]}. Revise os identificadores.')
             for k in keys:
@@ -157,7 +179,7 @@ def build(source, previous=None):
     for alias, canonical in current_keys.items():
         if alias != canonical and alias not in people:
             aliases[alias] = canonical
-    return {"meta":{"familyName":"Descendentes do Capitão Reinaldo Alves de Sousa","generatedAt":datetime.date.today().isoformat(),"totalIndividuals":len(people),"totalFamilies":families,"rootId":"0","source":"Endogamia Barbalhense.ged","privacyPolicy":"Apenas pessoas com óbito informado ou nascimento anterior ao limite de 110 anos; dados e vínculos de registros não elegíveis excluídos. IDs públicos permanentes Atlas ou FamilySearch já existentes; FamilySearch opcional; 0 reservado ao Capitão Reinaldo."},"legacyIds":aliases,"individuals":people}
+    return {"meta":{"familyName":"Acervo genealógico do Endogamia Barbalhense","generatedAt":datetime.date.today().isoformat(),"totalIndividuals":len(people),"totalFamilies":families,"rootId":"0","source":"Endogamia_Barbalhense_Base_Privada.ged","privacyPolicy":"Apenas pessoas com falecimento ou sepultamento registrado e sem marca de pessoa viva/protegida. Pessoas vivas ou sem evidência de óbito são excluídas, inclusive vínculos, notas e fontes. IDs antigos preservados; novos IDs derivados da numeração do livro; 0 reservado ao Capitão Reinaldo."},"legacyIds":aliases,"individuals":people}
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
