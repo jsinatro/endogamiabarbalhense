@@ -10,6 +10,7 @@ import unicodedata
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from gerar_catalogo import build, PublicIdentityError
+from gerar_seo import changes as seo_changes, apply as seo_apply
 
 BASE=Path(__file__).resolve().parent
 DATA=BASE/'data/catalogo-publico.json'
@@ -143,7 +144,11 @@ def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,capti
             if group:item['portrait']=False
         changes[INDEX]=json.dumps(gallery,ensure_ascii=False,indent=2).encode()
     if not changes: raise ValueError('Escolha pelo menos um GEDCOM, uma biografia ou uma foto.')
+    # Gere as páginas públicas antes de gravar, usando as alterações em memória.
+    seo=seo_changes(db,changes.get(BIO,BIO.read_bytes()).decode("utf-8"),gallery,BASE)
     for path,content in changes.items():write_atomic(path,content)
+    seo_apply(seo)
+    changes.update(seo)
     return changes,db
 
 def gui():
@@ -265,13 +270,15 @@ def gui():
                      f"Novas pessoas: {summary['added']}\n"
                      f"Registros alterados: {summary['modified']}\n"
                      f"Removidas do recorte: {summary['removed']}\n\n"
-                     "Somente o catálogo público será enviado. GEDCOM mestre, fotos e biografias não serão modificados.\n\nPublicar agora?")
+                     "Serão enviados o catálogo público e as páginas SEO derivadas dele. GEDCOM mestre, fotos e biografias não serão modificados.\n\nPublicar agora?")
             if not messagebox.askyesno('Revisar e publicar GEDCOM',preview):
                 set_choices(previous);return
             if git('status','--porcelain','--untracked-files=all') or git('rev-parse','HEAD')!=base_head:
                 raise ValueError('A cópia local mudou durante a revisão. Nenhum catálogo foi gravado; tente novamente.')
+            seo=seo_changes(db,BIO.read_text(encoding="utf-8"),read_json(INDEX,[]),BASE)
             write_atomic(DATA,json.dumps(db,ensure_ascii=False,separators=(',',':')).encode())
-            prepared.add(DATA);set_choices(db);publish_btn['state']='normal'
+            seo_apply(seo)
+            prepared.update(seo);prepared.add(DATA);set_choices(db);publish_btn['state']='normal'
             publish(confirmed=True)
         except PublicIdentityError as e:
             status.set('GEDCOM não publicado: revise os identificadores.');show_identity_report(e)

@@ -25,7 +25,7 @@ Se o repositório já estiver clonado, use a cópia existente (sincronizada com 
 
 O **Atlas Publicador** é o fluxo recomendado: gera IDs permanentes no GEDCOM quando não há ID FamilySearch, preserva endereços e vínculos públicos anteriores e permite publicar fotos e biografias pela ficha. Exporte e conserve o GEDCOM mestre atualizado, incluindo os campos `_ATLASID`.
 
-Na janela **Atualizar o portal**, para atualizar apenas o GEDCOM, use **Atualizar GEDCOM direto**: selecione o arquivo mestre, confira quantas pessoas foram adicionadas, alteradas ou removidas do recorte e confirme a publicação. A ferramenta sincroniza a cópia limpa com o GitHub por avanço rápido, valida os IDs e bloqueia novos vínculos órfãos de fotos e biografias. Nenhuma modificação local é descartada. Somente `data/catalogo-publico.json` é publicado; o GEDCOM original permanece privado. Se o envio falhar após a preparação, mantenha a janela aberta e use **Publicar no GitHub** para repetir a tentativa.
+Na janela **Atualizar o portal**, para atualizar apenas o GEDCOM, use **Atualizar GEDCOM direto**: selecione o arquivo mestre, confira quantas pessoas foram adicionadas, alteradas ou removidas do recorte e confirme a publicação. A ferramenta sincroniza a cópia limpa com o GitHub por avanço rápido, valida os IDs e bloqueia novos vínculos órfãos de fotos e biografias. Nenhuma modificação local é descartada. O catálogo público, as páginas HTML derivadas e o sitemap são publicados; o GEDCOM original permanece privado. Se o envio falhar após a preparação, mantenha a janela aberta e use **Publicar no GitHub** para repetir a tentativa.
 
 Para atualizações de biografias, fotos ou operações combinadas:
 - Escolha um novo GEDCOM, se houver. A prévia indica quantas pessoas e famílias serão públicas.
@@ -54,3 +54,7 @@ Revise e substitua o catálogo público. Biografias podem ser editadas diretamen
 - `sw.js`: cache de escopo próprio.
 
 Não há dependência de arquivos do portal antigo. Os registros, fotografias e biografias publicados são consultados localmente pelo navegador. O catálogo mantém a proteção de pessoas vivas e não publica o GEDCOM mestre. A versão anterior está preservada na branch `backup-pre-migracao-2026-12-10`. O NTA não é mais o destino de atualização.
+
+## Acervo editorial e SEO
+
+As páginas estáticas do livro público, famílias, fichas históricas selecionadas e artigos são geradas por `gerar_seo.py`, apenas com o catálogo público, biografias já autorizadas e índice fotográfico. O atualizador local regenera esses arquivos e o sitemap na mesma atualização de GEDCOM, fotos ou biografia. Não é necessário executar uma etapa a mais. Para regenerar manualmente: `python3 gerar_seo.py`. Não altere os HTML gerados diretamente; edite o gerador, a biografia ou o catálogo pelo fluxo oficial. O manifesto controla apenas arquivos HTML criados pelo gerador para evitar fichas antigas quando um registro deixa de ser público. Os endereços históricos do livro e dos artigos mais vistos são preservados; os redirecionamentos HTML são uma compatibilidade para hospedagem estática (não são respostas HTTP 301). O livro público é um roteiro histórico resumido, não o manuscrito privado.

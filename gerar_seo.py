@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+"""Gera páginas HTML estáticas e sitemap somente a partir do catálogo público.
+Não lê o GEDCOM mestre, o livro privado, nem publica IDs não elegíveis.
+"""
+import datetime, html, json, re, unicodedata
+from pathlib import Path
+from urllib.parse import quote
+from xml.sax.saxutils import escape as xml_escape
+
+BASE=Path(__file__).resolve().parent
+ORIGIN='https://endogamiabarbalhense.com.br'
+MANIFEST='seo-manifest.json'
+FAMILIES={
+ 'alves-de-sousa':('Alves de Sousa',r'\balves\s+(?:de\s+)?sou[sz]a\b'),
+ 'viardo':('Viardo',r'\bviardo\b'),
+ 'saraiva':('Saraiva',r'\bsaraiva\b'),
+ 'vidal-de-lima':('Vidal de Lima',r'\bvidal\s+(?:de\s+)?lima\b'),
+ 'silva-caldas':('Silva Caldas',r'\bsilva\s+(?:de\s+)?caldas\b'),
+}
+CHAPTERS=[
+ ('I','Pais e irmãos','Uma introdução aos vínculos mais próximos, de onde parte a investigação familiar. Esta seção não enumera pessoas vivas.',[]),
+ ('II','Avós, tios e primos paternos','O ramo paterno se organiza a partir dos avós e das relações documentadas que os ligam às gerações anteriores.',['GDWY-K2Q','GDWY-DGN']),
+ ('III','Avós, tios e primos maternos','O ramo materno reúne as conexões com as famílias de Barbalha registradas na pesquisa.',['GDWY-KS2']),
+ ('IV','Bisavós e tios-avós paternos','A pesquisa dos bisavós paternos permite remontar às raízes familiares do século XIX.',['GDK3-L4Q']),
+ ('V','Bisavós e tios-avós maternos','Os registros deste ramo ajudam a compreender a ligação das famílias Saraiva e Sousa.',['GDWY-L7B','GDWY-F1L']),
+ ('VI','Trisavós e tios-bisavós paternos','Os registros mais antigos requerem comparação cuidadosa de nomes, datas, lugares e fontes. Consulte a árvore para aprofundar o ramo.',[]),
+ ('VII','Trisavós e tios-bisavós maternos','As linhagens deste ramo revelam relações familiares documentadas entre os Sousa e Saraiva.',['GDCS-7TJ','KLQW-QQ2']),
+]
+FEATURED=['0','G6ML-4LZ','GDLM-86C','G6MD-VQH','GDCS-D1D']+[i for _,_,_,ids in CHAPTERS for i in ids]
+ARTICLES={
+ 'homonimos-na-genealogia-desafios-e-dicas-para-identificacao-precisa/':(
+ 'Homônimos na genealogia: como identificar pessoas com o mesmo nome',
+ 'Aprenda a distinguir homônimos em registros históricos e evitar vínculos genealógicos incorretos.',
+ '''<p>Na pesquisa de família, encontrar duas pessoas com nomes iguais é comum. Homônimos são pessoas diferentes que compartilham um nome; isso não demonstra parentesco nem significa que sejam o mesmo indivíduo. Em registros antigos do Cariri, a repetição de sobrenomes e prenomes exige cuidado adicional.</p><h2>Como distinguir homônimos?</h2><ol><li>Compare filiação, cônjuges e outras relações, não apenas o nome.</li><li>Verifique datas, freguesias, localidades e a sequência cronológica dos acontecimentos.</li><li>Considere variações de grafia, como Sousa e Souza, sem presumir que sejam prova de identidade.</li><li>Compare o registro original com outras fontes independentes e anote eventuais contradições.</li><li>Se a evidência não bastar, mantenha os registros separados e sinalize a dúvida.</li></ol><h2>O que é um filho homônimo?</h2><p>A expressão pode indicar um filho cujo nome coincide com o do pai, da mãe ou de outro familiar. Por si só, a coincidência não confirma identidade, filiação ou parentesco. Verifique quem aparece como pai e mãe no assento.</p><h2>Como aplicar no Endogamia Barbalhense</h2><p>Na árvore, cada ficha possui um identificador estável. Compare as relações documentadas e consulte as fontes antes de considerar duas fichas equivalentes. Uma fusão precipitada pode alterar todos os ramos de descendência.</p>'''),
+ 'endogamia-significado-historia-e-implicacoes-geneticas/':(
+ 'O que é endogamia? Significado e história na genealogia',
+ 'Entenda o conceito de endogamia, suas diferenças em relação à consanguinidade e seu papel na história familiar.',
+ '''<p>Endogamia é a prática ou tendência de formar uniões dentro de um grupo social, cultural, religioso ou geográfico. Em estudos genealógicos, ela pode explicar por que determinadas famílias aparecem repetidamente em uma árvore.</p><h2>Endogamia e consanguinidade são a mesma coisa?</h2><p>Não. A endogamia diz respeito ao grupo em que as uniões ocorrem. A consanguinidade se refere a parentesco biológico. Uma união dentro de uma comunidade não prova, por si só, que os cônjuges sejam parentes próximos.</p><h2>Como o fenômeno aparece na árvore?</h2><p>Quando dois ramos compartilham ascendentes, uma pessoa pode aparecer em posições diferentes na árvore. A pesquisa documental permite investigar a conexão, mas não se deve deduzir parentesco apenas pelo sobrenome.</p><h2>História familiar de Barbalha e do Cariri</h2><p>O Endogamia Barbalhense investiga os vínculos entre linhagens documentadas em Barbalha e no Cariri. O objetivo é compreender as conexões familiares ao longo das gerações, distinguindo fatos registrados de hipóteses de pesquisa.</p><h2>O significado genético</h2><p>A existência de antepassados compartilhados em um catálogo não é suficiente para concluir riscos genéticos individuais. A árvore histórica não se destina a avaliações de saúde.</p>'''),
+ 'numeracao-de-sosa-stradonitz/':(
+ 'Numeração de Sosa-Stradonitz: como organizar os antepassados',
+ 'Aprenda a numeração genealógica utilizada nas árvores de ascendência.',
+ '''<p>O sistema Sosa-Stradonitz atribui números aos antepassados de uma pessoa de referência. A pessoa inicial recebe o número 1; seu pai recebe 2 e sua mãe, 3. Para uma pessoa de número n, o pai recebe 2n e a mãe, 2n + 1.</p><h2>Exemplo de três gerações</h2><ul><li>1: pessoa de referência.</li><li>2 e 3: pai e mãe.</li><li>4 e 5: avós paternos.</li><li>6 e 7: avós maternos.</li><li>8 a 15: bisavós.</li></ul><p>Se um antepassado ocupa mais de uma posição na árvore, pode aparecer com vários números. A numeração indica a posição no caminho de ascendência, não um identificador único da pessoa.</p><p>O Atlas permite explorar a ascendência em formato de leque, facilitando a leitura dos diferentes ramos.</p>'''),
+ 'genealogia-explorando-as-raizes-e-historias-familiares/':(
+ 'Genealogia: como começar a pesquisar suas raízes familiares',
+ 'Um guia para começar uma pesquisa genealógica com nomes, fontes e registros históricos.',
+ '''<p>Comece pelas informações familiares que você pode verificar: nomes, locais, datas aproximadas e relatos. Registre a origem de cada informação e distinga documentos de lembranças orais.</p><h2>Da família aos documentos</h2><ol><li>Organize os nomes conhecidos, respeitando a privacidade de pessoas vivas.</li><li>Procure registros de batismo, casamento e óbito, além de registros civis.</li><li>Compare os documentos antes de identificar parentescos ou homônimos.</li><li>Guarde as referências de livro, folha, instituição e data de consulta.</li></ol><h2>Pesquise a história de Barbalha</h2><p>Se você tem antepassados no Cariri, comece pela pesquisa do nome de um ascendente falecido, consulte a ficha e explore os vínculos conhecidos na árvore.</p>'''),
+}
+
+def esc(x):return html.escape(str(x or ''),quote=True)
+def norm(s):return ''.join(c for c in unicodedata.normalize('NFD',str(s).lower()) if unicodedata.category(c)!='Mn')
+def eligible(p,year):
+    return bool(p.get('name') and p.get('name')!='Pessoa protegida' and p.get('isLiving') is not True and (p.get('deathRecorded') is True or int(p.get('deathYear') or 0)>0 or 0<int(p.get('birthYear') or 0)<year-110))
+def years(p):
+    b=p.get('birthYear');d=p.get('deathYear')
+    return f'{b}–{d}' if b and d else f'nasc. {b}' if b else f'fal. {d}' if d else ''
+def card(url,title,desc):
+    return f'<a class="seo-card" href="{esc(url)}"><strong>{esc(title)}</strong><small>{esc(desc)}</small></a>'
+def url_person(i):return '/pessoas/'+quote(i,safe='-')+'/'
+def url_atlas(i):return '/arvore.html#pessoa='+quote(i,safe='-')
+def parse_bios(text):
+    headers=list(re.finditer(r'^##[ \t]+ID:[ \t]*(\S+)[ \t]*$',text,re.M|re.I))
+    return {m[1]:text[m.end():headers[n+1].start() if n+1<len(headers) else len(text)].strip() for n,m in enumerate(headers)}
+def markdown_safe(text):
+    # Escapa HTML arbitrário; mantém a apresentação e o texto editorial aprovado.
+    output=[]
+    for block in re.split(r'\n\s*\n',text.strip()):
+        s=block.strip()
+        if not s:continue
+        if s.startswith('<!--'):continue
+        if s.startswith('#'):
+            output.append('<h2>'+esc(s.lstrip('# ').strip())+'</h2>');continue
+        s=s.replace('**','').replace('*','').lstrip('> ')
+        output.append('<p>'+esc(s).replace('\n','<br>')+'</p>')
+    return ''.join(output)
+
+def generate(db,bio_text,gallery,template):
+    year=datetime.date.today().year
+    people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p,year)}
+    if '0' not in people:raise ValueError('Catálogo público sem registro elegível do Capitão Reinaldo.')
+    aliases=db.get('legacyIds',{})
+    bios={aliases.get(i,i):b for i,b in parse_bios(bio_text).items() if b and aliases.get(i,i) in people}
+    selected=sorted((set(FEATURED)|set(bios))&set(people),key=lambda i:(i!='0',norm(people[i]['name']),i))
+    selected_set=set(selected)
+    files={};canon=['','arvore.html','galeria.html']
+    def page(path,title,desc,body):
+        assert path.endswith('/') or path.endswith('.html')
+        url=ORIGIN+'/'+path
+        filename=path+'index.html' if path.endswith('/') else path
+        s=template.replace('@@TITLE@@',esc(title+' | Endogamia Barbalhense')).replace('@@DESC@@',esc(desc)).replace('@@CANON@@',esc(url)).replace('@@BODY@@',body)
+        if '@@' in s:raise ValueError('Marcador de template não resolvido.')
+        files[filename]=s.encode('utf-8');canon.append(path)
+    def redirect(path,target):
+        assert target.startswith('/')
+        files[path+'index.html']=f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Página transferida | Endogamia Barbalhense</title><link rel="canonical" href="{esc(ORIGIN+target)}"><meta http-equiv="refresh" content="0; url={esc(target)}"></head><body><p>Esta página mudou de endereço. <a href="{esc(target)}">Acessar conteúdo</a>.</p></body></html>'.encode()
+    def person_link(i):
+        if i not in people:return ''
+        p=people[i];name=esc(p['name']);date=esc(years(p))
+        return f'<a href="{url_person(i) if i in selected_set else url_atlas(i)}">{name}</a>'+(' · '+date if date else '')
+    def person_card(i):
+        p=people[i];return card(url_person(i) if i in selected_set else url_atlas(i),p['name'],years(p) or 'Ficha histórica')
+    def grid(items):return '<div class="seo-grid">'+''.join(items)+'</div>'
+    def note():return '<p class="seo-note">O recorte público omite pessoas protegidas e relações não publicadas. A ausência de um nome não comprova ausência de parentesco. Consulte os documentos originais.</p>'
+    def intro(title,desc):return '<p class="seo-kicker">Endogamia Barbalhense · Acervo editorial</p><h1>'+esc(title)+'</h1><p class="seo-lede">'+esc(desc)+'</p>'
+    book_title='Livro genealógico das famílias de Barbalha'
+    book_desc='Uma leitura histórica das gerações do livro familiar, com vínculos consultáveis no Atlas e respeito à privacidade.'
+    body=intro(book_title,book_desc)+'<p>Esta edição pública preserva a organização dos sete capítulos do livro de família. Não reproduz o manuscrito integral: os nomes e vínculos abaixo são obtidos do catálogo histórico autorizado.</p>'
+    for num,title,desc,ids in CHAPTERS:
+        body+='<section id="cap-'+num.lower()+'"><h2>Capítulo '+num+' — '+esc(title)+'</h2><p>'+esc(desc)+'</p>'
+        body+=grid([person_card(i) for i in ids if i in people]) if any(i in people for i in ids) else '<p><a href="/arvore.html">Consultar os ramos históricos no Atlas →</a></p>'
+        body+='</section>'
+    body+='<h2>Biografias e fichas históricas</h2>'+grid([person_card(i) for i in selected])+'<p><a class="seo-button" href="/pessoas/">Explorar fichas históricas</a><a class="seo-button" href="/familias/">Explorar famílias</a></p>'+note()
+    page('livro-2/',book_title,book_desc,body)
+    page('pessoas/','Biografias e fichas históricas','Conheça pessoas históricas documentadas no acervo genealógico de Barbalha.',intro('Biografias e fichas históricas','Fichas permanentes e consultáveis no Atlas.')+grid([person_card(i) for i in selected])+note())
+    for i in selected:
+        p=people[i];name=p['name'];date=years(p)
+        title='Capitão Reinaldo Alves de Sousa' if i=='0' else name
+        desc=f'{title}'+(f' ({date})' if date else '')+' — ficha histórica do acervo genealógico de Barbalha e do Cariri.'
+        body=intro(title,desc)
+        photo=next((g for g in gallery if i in g.get('ids',[]) and g.get('portrait') is True and re.fullmatch(r'[^/\\]+\.(?:webp|jpe?g|png|avif)',str(g.get('file','')),re.I)),None)
+        if photo:
+            body+=f'<figure><img class="seo-photo" src="/galeria/{quote(photo["file"])}" alt="{esc(title)}" loading="lazy"><figcaption>Acervo fotográfico · <a href="/galeria.html">Galeria</a></figcaption></figure>'
+        if i in bios:body+='<article>'+markdown_safe(bios[i])+'</article>'
+        body+='<h2>Registro histórico</h2><dl>'
+        for label,value in [('Nome',name),('Nascimento',p.get('birthDate') or p.get('birthYear')),('Local de nascimento',p.get('birthPlace')),('Falecimento',p.get('deathDate') or p.get('deathYear')),('Local de falecimento',p.get('deathPlace'))]:
+            if value:body+=f'<dt><strong>{esc(label)}</strong></dt><dd>{esc(value)}</dd>'
+        body+='</dl>'
+        for label,ids in [('Pais',[p.get('fatherId'),p.get('motherId')]),('Cônjuges',p.get('spouseIds',[])),('Filhos no catálogo histórico',p.get('childrenIds',[]))]:
+            links=[person_link(j) for j in ids if j in people]
+            if links:body+=f'<h2>{label}</h2><ul class="seo-list">'+''.join('<li>'+x+'</li>' for x in links)+'</ul>'
+        body+=f'<p><a class="seo-button" href="{url_atlas(i)}">Abrir ficha e árvore no Atlas</a></p>'+note()
+        page(url_person(i).lstrip('/'),title,desc,body)
+    fcards=[]
+    for slug,(name,pattern) in FAMILIES.items():
+        ids=sorted([i for i,p in people.items() if re.search(pattern,norm(p['name']))],key=lambda i:(norm(people[i]['name']),i))
+        url='familias/'+slug+'/'
+        desc=f'Explore registros históricos com o sobrenome {name} no acervo público do Endogamia Barbalhense.'
+        body=intro('Família '+name,desc)+f'<p>{len(ids)} registros públicos encontrados pela grafia do nome. Sobrenomes são pistas, não provas de parentesco.</p>'
+        body+='<ul class="seo-list">'+''.join('<li>'+person_link(i)+'</li>' for i in ids)+'</ul>' if ids else '<p>Ainda não há registros públicos identificados com essa grafia no catálogo. A pesquisa continua.</p>'
+        if slug=='viardo':
+            body+='<h2>Memória fotográfica da família Viardo</h2><p>A pesquisa e o álbum histórico do projeto preservam a memória da família Viardo. As fotografias de Raimundo Francisco Viardo e de outros integrantes estão disponíveis no acervo fotográfico; os vínculos com o catálogo ainda precisam de confirmação.</p><p><a href="/galeria.html">Consultar os retratos do acervo →</a></p>'
+        body+='<p><a href="/arvore.html">Investigue os vínculos no Atlas →</a></p>'+note()
+        page(url,'Família '+name,desc,body);fcards.append(card('/'+url,'Família '+name,f'{len(ids)} registros públicos com esse sobrenome'))
+    page('familias/','Famílias de Barbalha e do Cariri','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias de Barbalha e do Cariri','Explore os sobrenomes presentes na pesquisa familiar.')+grid(fcards)+note())
+    cards=[]
+    for path,(title,desc,content) in ARTICLES.items():
+        page(path,title,desc,intro(title,desc)+'<article>'+content+'</article><p>Leia também: <a href="/blog/">Artigos de genealogia</a> · <a href="/metodologia.html">Metodologia e fontes</a> · <a href="/livro-2/">Livro genealógico</a>.</p>')
+        cards.append(card('/'+path,title,desc))
+    page('blog/','Artigos de genealogia e história familiar','Guias de pesquisa genealógica, ancestralidade, documentação e história familiar.',intro('Artigos de genealogia','Informações para investigar suas origens com cuidado e método.')+grid(cards))
+    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública utiliza registros com óbito informado ou nascimento anterior ao limite de 110 anos, excluindo os marcados como protegidos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
+    redirect('livro/','/livro-2/');redirect('arvore/','/arvore.html')
+    redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/livro-2/#cap-vii')
+    redirect('galeria/','/galeria.html')
+    for slug in ('fotos-parte-01','fotos-parte-2','fotos-parte-3','fotos-parte-4','fotos-parte-5','tag/fotos-de-familia'):
+        redirect(slug+'/','/galeria.html')
+    for slug,i in [('josefa-alves-de-sousa','G6MD-VQH'),('reinaldo-severino-de-sousa','GDCS-D1D'),('severo-de-sousa-lima-mestre-sousa','GDLM-86C')]:
+        if i in selected_set:redirect(slug+'/',url_person(i))
+    redirect('tag/sosa-stradonitz/','/numeracao-de-sosa-stradonitz/')
+    redirect('tag/viardo/','/familias/viardo/')
+    # O sitemap contém apenas URLs canônicos, não redirecionamentos.
+    files['sitemap.xml']=('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+xml_escape(ORIGIN+'/'+p)+'</loc></url>\n' for p in dict.fromkeys(canon))+'</urlset>\n').encode()
+    files[MANIFEST]=(json.dumps(sorted(files),ensure_ascii=False,indent=2)+'\n').encode()
+    return files
+
+def changes(db,bio_text,gallery,base=BASE):
+    generated=generate(db,bio_text,gallery,(base/'seo-template.html').read_text(encoding='utf-8'))
+    prior=json.loads((base/MANIFEST).read_text(encoding='utf-8')) if (base/MANIFEST).is_file() else []
+    result={}
+    for rel,content in generated.items():
+        path=base/rel
+        if not path.is_file() or path.read_bytes()!=content:result[path]=content
+    # Só apaga HTML gerenciado pelo próprio gerador, identificado no manifesto anterior.
+    for rel in set(prior)-set(generated):
+        if re.fullmatch(r'(?:pessoas/[A-Za-z0-9-]+|(?:josefa-alves-de-sousa|reinaldo-severino-de-sousa|severo-de-sousa-lima-mestre-sousa))/index\.html',rel):
+            path=base/rel
+            if path.is_file():result[path]=None
+    return result
+
+def apply(changeset):
+    for path,content in changeset.items():
+        if content is None:
+            path.unlink(missing_ok=True)
+        else:
+            path.parent.mkdir(parents=True,exist_ok=True)
+            tmp=path.with_name(path.name+'.tmp');tmp.write_bytes(content);tmp.replace(path)
+
+if __name__=='__main__':
+    db=json.loads((BASE/'data/catalogo-publico.json').read_text(encoding='utf-8'))
+    gallery=json.loads((BASE/'galeria/indice.json').read_text(encoding='utf-8'))
+    delta=changes(db,(BASE/'biografias.md').read_text(encoding='utf-8'),gallery)
+    apply(delta)
+    print(f'{len(delta)} arquivos SEO atualizados.')

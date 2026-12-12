@@ -16,4 +16,25 @@ Allow: /atlas-logo.svg
 Allow: /data/catalogo-publico.json
 Allow: /biografias.md
 
+Allow: /livro-2/
+Allow: /descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/
+Allow: /livro/$
+Allow: /livro/index.html$
+Allow: /arvore/
+Allow: /blog/
+Allow: /familias/
+Allow: /pessoas/
+Allow: /metodologia.html
+Allow: /homonimos-na-genealogia-desafios-e-dicas-para-identificacao-precisa/
+Allow: /endogamia-significado-historia-e-implicacoes-geneticas/
+Allow: /numeracao-de-sosa-stradonitz/
+Allow: /genealogia-explorando-as-raizes-e-historias-familiares/
+Allow: /fotos-parte-
+Allow: /tag/fotos-de-familia/
+Allow: /tag/sosa-stradonitz/
+Allow: /tag/viardo/
+Allow: /josefa-alves-de-sousa/
+Allow: /reinaldo-severino-de-sousa/
+Allow: /severo-de-sousa-lima-mestre-sousa/
+
 Sitemap: https://endogamiabarbalhense.com.br/sitemap.xml
