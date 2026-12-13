@@ -38,7 +38,7 @@ self.addEventListener('fetch',event=>{
         return response;
       }
       // Nunca substitui uma ficha removida (404/410) por uma versão antiga.
-      if(saved&&(response.status>=500||response.status===429||asset&&response.status===404))return saved;
+      if(saved&&(response.status>=500||response.status===429||/\.(?:js|css)$/i.test(url.pathname)&&response.status===404))return saved;
       return response;
     }catch(error){
       return saved||Response.error();
