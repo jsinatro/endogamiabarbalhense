@@ -30,6 +30,9 @@ def records(text):
         if level == 0:
             current = (ident, tag, [])
             result.append(current)
+            # Shared GEDCOM notes carry their initial text on the record header.
+            if tag in ("NOTE", "SNOTE"):
+                current[2].append((0, tag, value))
         elif current:
             current[2].append((level, tag, value))
     return result
@@ -40,7 +43,27 @@ def year(date):
     ys = re.findall(r"(?<!\d)(\d{4})(?!\d)", date)
     return int(ys[0]) if len(ys)==1 and 1000 <= int(ys[0]) <= datetime.date.today().year else None
 
-def person(xref, lines):
+def note_value(lines, start):
+    """Read a note and its direct continuation lines, ignoring nested metadata."""
+    level, _, value = lines[start]
+    for child_level, child_tag, child_value in lines[start+1:]:
+        if child_level <= level:
+            break
+        if child_level == level+1 and child_tag in ("CONT", "CONC"):
+            value += ("\n" if child_tag == "CONT" else "") + child_value
+    return value
+
+def shared_notes(allrecs):
+    """Index shared notes locally; never add their text to the public catalog."""
+    notes = {}
+    for xref, tag, lines in allrecs:
+        if xref and tag in ("NOTE", "SNOTE") and lines:
+            if xref in notes:
+                raise ValueError("Referência de nota duplicada no GEDCOM.")
+            notes[xref] = note_value(lines, 0)
+    return notes
+
+def person(xref, lines, notes=None):
     tags = defaultdict(list)
     events = defaultdict(dict)
     event = None
@@ -52,7 +75,11 @@ def person(xref, lines):
             events[event].setdefault(tag,val)
     # Older masters used _FSFTID; the new private master stores the same ID in NOTE.
     fs_values = {v for v in tags["_FSFTID"] if FS_ID.fullmatch(v)}
-    for note in tags["NOTE"]:
+    notes = notes or {}
+    for i, (level, tag, val) in enumerate(lines):
+        if level != 1 or tag not in ("NOTE", "SNOTE"):
+            continue
+        note = notes.get(val, "") if re.fullmatch(r"@[^@]+@", val) else note_value(lines, i)
         match = re.fullmatch(r"FamilySearch ID:\s*([A-Z0-9]+-[A-Z0-9]+)", note, re.I)
         if match: fs_values.add(match.group(1).upper())
     if len(fs_values)>1: raise PublicIdentityError([(xref or "(sem referência)", "", "IDs FamilySearch conflitantes")])
@@ -96,6 +123,7 @@ def person(xref, lines):
 
 def build(source, previous=None):
     allrecs=records(source)
+    notes=shared_notes(allrecs)
     people={}; xrefs={}; issues=[]
     previous = previous or {}
     old_keys = {}
@@ -115,7 +143,7 @@ def build(source, previous=None):
     for xref, tag, lines in allrecs:
         if tag!="INDI": continue
         try:
-            p=person(xref,lines)
+            p=person(xref,lines,notes)
         except PublicIdentityError as exc:
             issues.extend(exc.issues)
             continue
