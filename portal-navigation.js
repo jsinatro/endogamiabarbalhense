@@ -5,6 +5,15 @@
   // Um único service worker para todas as páginas, sem alternar a URL de registro.
   if('serviceWorker' in navigator)navigator.serviceWorker.register(new URL('./sw.js',document.baseURI),{updateViaCache:'none'}).catch(()=>{});
   const more=mobile.querySelector('details'), chrome=[header,mobile];
+  // Blog em toda a navegação, inclusive páginas editoriais geradas anteriormente.
+  const blogHref=new URL('blog/',new URL('./',document.baseURI)).href;
+  const makeBlogLink=()=>{const a=document.createElement('a');a.href=blogHref;a.innerHTML="<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM4 17h15M8 8h7M8 12h7\"/></svg><span>Blog</span>";return a};
+  const isBlogLink=a=>a.href===blogHref;
+  const desktop=header.querySelector('.eb-nav'),sheet=more?.querySelector('.eb-more-sheet');
+  if(desktop&&!Array.from(desktop.querySelectorAll('a')).some(isBlogLink)){const a=makeBlogLink(),before=Array.from(desktop.querySelectorAll('a')).find(x=>x.hash==='#colabore');desktop.insertBefore(a,before||null)}
+  if(sheet&&!Array.from(sheet.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(sheet.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/'));const link=makeBlogLink();sheet.insertBefore(link,book||null);if(book)book.querySelector('span').textContent='Livro genealógico'}
+  const footerLinks=document.querySelector('.eb-footer-actions');
+  if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Livro genealógico →'}
   const show=()=>body.classList.remove('eb-nav-hidden');
   // Rodapé em fluxo natural: aparece ao rolar até o final, sem cliques.
   const footer=document.querySelector('footer.eb-site-footer');
@@ -45,7 +54,7 @@
       body.dataset.portalView=key;
       for(const a of document.querySelectorAll('.family-tabs a'))a.toggleAttribute('aria-current',a.hash==='#'+key);
     }
-    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Meu ramo',parentesco:'Parentesco',colabore:'Colabore'}[key]||'Início')):gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':'';
+    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Meu ramo',parentesco:'Parentesco',colabore:'Colabore'}[key]||'Início')):gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
     for(const a of document.querySelectorAll('.eb-nav a,.eb-mobile-nav a')){
       if(a.textContent.trim()===label)a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
@@ -83,3 +92,4 @@
   const share=document.querySelector('.eb-site-footer #share-site'), feedback=document.querySelector('#site-share-feedback');
   if(share)share.addEventListener('click',async()=>{const url=new URL('./',document.baseURI).href;try{if(navigator.share){await navigator.share({title:'Endogamia Barbalhense',text:'Conheça a história da nossa família.',url});return}await navigator.clipboard.writeText(url);feedback.textContent='Link copiado para compartilhar.'}catch(e){if(e.name!=='AbortError')feedback.textContent='Copie o endereço do portal para compartilhar.'}});
 })();
+

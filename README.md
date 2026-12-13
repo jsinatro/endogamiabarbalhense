@@ -58,3 +58,11 @@ Não há dependência de arquivos do portal antigo. Os registros, fotografias e 
 ## Acervo editorial e SEO
 
 As páginas estáticas do livro público, famílias, fichas históricas selecionadas e artigos são geradas por `gerar_seo.py`, apenas com o catálogo público, biografias já autorizadas e índice fotográfico. O atualizador local regenera esses arquivos e o sitemap na mesma atualização de GEDCOM, fotos ou biografia. Não é necessário executar uma etapa a mais. Para regenerar manualmente: `python3 gerar_seo.py`. Não altere os HTML gerados diretamente; edite o gerador, a biografia ou o catálogo pelo fluxo oficial. O manifesto controla apenas arquivos HTML criados pelo gerador para evitar fichas antigas quando um registro deixa de ser público. Os endereços históricos do livro e dos artigos mais vistos são preservados; os redirecionamentos HTML são uma compatibilidade para hospedagem estática (não são respostas HTTP 301). O livro público é um roteiro histórico resumido, não o manuscrito privado.
+
+
+## Blog — Entre gerações
+
+O endereço público é https://endogamiabarbalhense.com.br/blog/. Os quatro artigos anteriores permanecem nos mesmos endereços; os novos artigos são arquivos Markdown públicos em `blog/posts/`. Para adicionar um texto, copie um dos modelos já publicados, dando-lhe um nome em minúsculas com hífens e alterando título, descrição, categoria e data (AAAA-MM-DD). Categorias: Comece por aqui; Fotografias e histórias; Pesquisa genealógica; Conceitos de genealogia; História de Barbalha. O campo opcional de imagem deve referenciar uma foto autorizada da galeria e incluir alt, credit e caption.
+
+**Não salve rascunhos, dados de pessoas vivas ou documentos privados dentro do repositório público.** Revise o artigo antes de inseri-lo em `blog/posts/`. O comando `python3 gerar_seo.py` reconstrói o índice do blog, artigos, RSS e sitemap. A publicação segue o fluxo normal do GitHub Pages. Atualizações genealógicas também regeneram o blog sem sobrescrever seus arquivos Markdown.
+

@@ -6,6 +6,7 @@ import datetime, html, json, re, unicodedata
 from pathlib import Path
 from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
+from blog_editorial import render_blog
 
 BASE=Path(__file__).resolve().parent
 ORIGIN='https://endogamiabarbalhense.com.br'
@@ -73,7 +74,7 @@ def markdown_safe(text):
         output.append('<p>'+esc(s).replace('\n','<br>')+'</p>')
     return ''.join(output)
 
-def generate(db,bio_text,gallery,template):
+def generate(db,bio_text,gallery,template,base=BASE):
     year=datetime.date.today().year
     people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p,year)}
     if '0' not in people:raise ValueError('Catálogo público sem registro elegível do Capitão Reinaldo.')
@@ -82,11 +83,17 @@ def generate(db,bio_text,gallery,template):
     selected=sorted((set(FEATURED)|set(bios))&set(people),key=lambda i:(i!='0',norm(people[i]['name']),i))
     selected_set=set(selected)
     files={};canon=['','arvore.html','galeria.html']
-    def page(path,title,desc,body):
+    def page(path,title,desc,body,blog='',image=''):
         assert path.endswith('/') or path.endswith('.html')
         url=ORIGIN+'/'+path
         filename=path+'index.html' if path.endswith('/') else path
         s=template.replace('@@TITLE@@',esc(title+' | Endogamia Barbalhense')).replace('@@DESC@@',esc(desc)).replace('@@CANON@@',esc(url)).replace('@@BODY@@',body)
+        if blog:
+            s=s.replace('<body class="memorial-editorial">','<body class="memorial-editorial eb-blog">')
+            s=s.replace('</head>','<link rel="alternate" type="application/rss+xml" title="Entre gerações" href="/blog/rss.xml"><link rel="stylesheet" href="/blog/blog.css?v=1"></head>')
+            s=s.replace('</body>','<script src="/blog/blog.js?v=1"></script></body>')
+            if blog=='article':s=s.replace('property="og:type" content="website"','property="og:type" content="article"')
+            if image:s=s.replace('property="og:image" content="https://endogamiabarbalhense.com.br/images/brasao-sousa-transparente.webp"','property="og:image" content="'+esc(ORIGIN+image)+'"')
         if '@@' in s:raise ValueError('Marcador de template não resolvido.')
         files[filename]=s.encode('utf-8');canon.append(path)
     def redirect(path,target):
@@ -152,11 +159,7 @@ def generate(db,bio_text,gallery,template):
         body+='<p><a href="/arvore.html">Investigue os vínculos no Atlas →</a></p>'+note()
         page(url,'Família '+name,desc,body);fcards.append(card('/'+url,'Família '+name,f'{len(ids)} registros públicos com esse sobrenome'))
     page('familias/','Famílias de Barbalha e do Cariri','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias de Barbalha e do Cariri','Explore os sobrenomes presentes na pesquisa familiar.')+grid(fcards)+note())
-    cards=[]
-    for path,(title,desc,content) in ARTICLES.items():
-        page(path,title,desc,intro(title,desc)+'<article>'+content+'</article><p>Leia também: <a href="/blog/">Artigos de genealogia</a> · <a href="/metodologia.html">Metodologia e fontes</a> · <a href="/livro-2/">Livro genealógico</a>.</p>')
-        cards.append(card('/'+path,title,desc))
-    page('blog/','Artigos de genealogia e história familiar','Guias de pesquisa genealógica, ancestralidade, documentação e história familiar.',intro('Artigos de genealogia','Informações para investigar suas origens com cuidado e método.')+grid(cards))
+    render_blog(ARTICLES,base,page,files)
     page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/livro-2/');redirect('arvore/','/arvore.html')
     redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/livro-2/#cap-vii')
@@ -173,7 +176,7 @@ def generate(db,bio_text,gallery,template):
     return files
 
 def changes(db,bio_text,gallery,base=BASE):
-    generated=generate(db,bio_text,gallery,(base/'seo-template.html').read_text(encoding='utf-8'))
+    generated=generate(db,bio_text,gallery,(base/'seo-template.html').read_text(encoding='utf-8'),base)
     prior=json.loads((base/MANIFEST).read_text(encoding='utf-8')) if (base/MANIFEST).is_file() else []
     result={}
     for rel,content in generated.items():
@@ -200,3 +203,4 @@ if __name__=='__main__':
     delta=changes(db,(BASE/'biografias.md').read_text(encoding='utf-8'),gallery)
     apply(delta)
     print(f'{len(delta)} arquivos SEO atualizados.')
+

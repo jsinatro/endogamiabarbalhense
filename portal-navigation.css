@@ -296,3 +296,8 @@ body .eb-site-footer .eb-footer-social a{transition:background .2s,transform .2s
 }
 
 body.memorial-home .home-explore a:focus-visible,body.memorial-home .tile:focus-visible,body.memorial-home .branch-card a:focus-visible,body.memorial-home .collab-card a:focus-visible,body.memorial-home .portrait-rail-item:focus-visible{outline:3px solid var(--eb-ocean);outline-offset:3px}
+
+/* O blog é o oitavo destino no desktop; no celular fica em Mais. */
+@media(min-width:761px){body .eb-header .eb-nav:has(a[href$='/blog/']){grid-template-columns:repeat(8,minmax(0,1fr))}}
+body .eb-header .eb-nav a[href$='/blog/'],body .eb-mobile-nav a[href$='/blog/']{--eb-link-color:var(--eb-wine);--eb-link-tint:var(--eb-wine-tint)}
+
