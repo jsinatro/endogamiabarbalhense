@@ -301,3 +301,121 @@ body.memorial-home .home-explore a:focus-visible,body.memorial-home .tile:focus-
 @media(min-width:761px){body .eb-header .eb-nav:has(a[href$='/blog/']){grid-template-columns:repeat(8,minmax(0,1fr))}}
 body .eb-header .eb-nav a[href$='/blog/'],body .eb-mobile-nav a[href$='/blog/']{--eb-link-color:var(--eb-wine);--eb-link-tint:var(--eb-wine-tint)}
 
+
+
+/* IDENTIDADE EDITORIAL — edição de leitura, dezembro de 2026.
+   Camada comum a portal, páginas estáticas, blog, galeria e Atlas.
+   Fontes do sistema: nenhuma transferência de fonte necessária.
+   Não aplicar estilos de leitura à área de desenho genealógico. */
+body{
+ --eb-book:Georgia,"Noto Serif","Liberation Serif","Times New Roman",serif;
+ --eb-ui:system-ui,-apple-system,"Segoe UI",Roboto,"Liberation Sans",Arial,sans-serif;
+ --eb-reading-ink:#263831;
+ --eb-reading-paper:#fdfbf6;
+ --eb-editorial-title:#203e39;
+ --eb-editorial-muted:#53635b;
+ --eb-editorial-rule:#d9d9cc;
+}
+body .eb-header,body .eb-mobile-nav,body .eb-nav-reveal,body footer.eb-site-footer{font-family:var(--eb-ui)}
+body .eb-header .eb-brand b{font-family:var(--eb-book);font-size:25px;font-weight:400;letter-spacing:-.035em;line-height:1.15}
+body .eb-header .eb-brand small{font-family:var(--eb-ui);font-size:10px;font-weight:600;letter-spacing:.08em}
+body .eb-header .eb-nav a,body .eb-header .eb-nav a.eb-priority{font-family:var(--eb-ui);font-size:13px;font-weight:550}
+body .eb-mobile-nav>a,body .eb-mobile-nav .eb-more>summary{font-family:var(--eb-ui)}
+body .eb-mobile-nav .eb-more-sheet>strong,body .eb-site-footer h2,body .eb-site-footer h3{font-family:var(--eb-book);font-weight:400;letter-spacing:-.02em}
+body .eb-site-footer p{font-size:14px;line-height:1.65}
+body.memorial-home,body.memorial-gallery,body.memorial-editorial{font-family:var(--eb-ui);color:var(--eb-reading-ink)}
+body.memorial-home .editorial-hero{background:var(--eb-reading-paper);border-bottom:1px solid var(--eb-editorial-rule)}
+body.memorial-home .hero h1,body.memorial-home .hero h1 em,
+body.memorial-home .section-head h2,body.memorial-home .city-feature h2,
+body.memorial-home .story-feature h3,body.memorial-home .story-note h3,
+body.memorial-gallery .gallery-intro h1,body.memorial-gallery #viewer-title{
+ font-family:var(--eb-book);font-weight:400;letter-spacing:-.045em;line-height:1.08;color:var(--eb-editorial-title)
+}
+body.memorial-home .hero h1{font-size:clamp(46px,5.9vw,82px);margin:12px 0 15px}
+body.memorial-home .hero h1 em{font-style:italic;color:#8c3932}
+body.memorial-home .hero .family-welcome{font-family:var(--eb-book);font-weight:400;font-size:clamp(21px,2.2vw,29px);line-height:1.32;letter-spacing:-.025em}
+body.memorial-home .hero .lede{font-family:var(--eb-ui);font-size:16px;line-height:1.62;max-width:48ch}
+body.memorial-home .eyebrow,body.memorial-gallery .gallery-intro .eyebrow,body.memorial-home .collab-kicker{font-family:var(--eb-ui);font-size:11px;letter-spacing:.07em;font-weight:650}
+body.memorial-home .hero .search input,body.memorial-home .hero .search button{font-family:var(--eb-ui);font-size:16px}
+body.memorial-home .hero-text-link,body.memorial-home .editorial-link{font-family:var(--eb-ui);font-size:14px;line-height:1.5;font-weight:600;text-underline-offset:3px}
+body.memorial-home .hero-copy>p:has(>.hero-text-link){margin:6px 0}
+body.memorial-home .triptych-heading span:first-child,body.memorial-home .family-triptych figcaption,
+body.memorial-home .portrait-rail-item strong,body.memorial-home .branch-card h3,
+body.memorial-home .tile strong,body.memorial-home .saved-panel h3,body.memorial-home .collab-card h3,
+body.memorial-gallery .gallery-photo-info strong{font-family:var(--eb-book);font-weight:400;letter-spacing:-.015em;line-height:1.22}
+body.memorial-home .family-triptych figcaption{font-size:clamp(16px,1.45vw,21px)}
+body.memorial-home .editorial-date,body.memorial-home .stats b,body.memorial-gallery .gallery-stats strong,body.memorial-gallery #viewer-counter{font-family:var(--eb-ui);font-variant-numeric:tabular-nums;font-weight:600}
+body.memorial-home .story-feature p,body.memorial-home .story-note p,body.memorial-home .city-feature p{font-family:var(--eb-book);font-size:19px;line-height:1.7;max-width:65ch}
+body.memorial-home .section-head p,body.memorial-home .collab-card p{font-family:var(--eb-ui);line-height:1.6}
+body.memorial-home .home-explore a{font-family:var(--eb-ui);font-weight:550}
+body.memorial-gallery{background:var(--eb-reading-paper)}
+body.memorial-gallery .gallery-intro h1{font-size:clamp(40px,5.6vw,70px)}
+body.memorial-gallery .gallery-photo-info strong{font-size:21px}
+body.memorial-gallery .viewer-caption{font-family:var(--eb-book);font-size:18px;line-height:1.6}
+
+/* Livro, biografias e artigos: leitura de página impressa, sem texto justificado. */
+body.memorial-editorial{background:var(--eb-reading-paper)}
+body.memorial-editorial .seo-main{color:var(--eb-reading-ink)}
+body.memorial-editorial .seo-main h1,body.memorial-editorial .seo-main h2,body.memorial-editorial .seo-main h3{
+ font-family:var(--eb-book);font-weight:400;letter-spacing:-.03em;line-height:1.18;color:var(--eb-editorial-title);overflow-wrap:anywhere
+}
+body.memorial-editorial .seo-main h1{font-size:clamp(34px,5.3vw,62px)}
+body.memorial-editorial .seo-main h2{font-size:clamp(25px,3.1vw,36px)}
+body.memorial-editorial .seo-main h3{font-size:23px}
+body.memorial-editorial .seo-main>p:not(.seo-kicker),body.memorial-editorial .seo-main>section>p,
+body.memorial-editorial .seo-main>article:not(.blog-feature):not(.blog-card):not(.blog-article),
+body.memorial-editorial .seo-main>article:not(.blog-feature):not(.blog-card):not(.blog-article) p{
+ font-family:var(--eb-book);font-size:19px;line-height:1.78;max-width:68ch;text-align:left
+}
+body.memorial-editorial .seo-main .seo-lede{font-family:var(--eb-book);font-size:clamp(19px,2.2vw,24px);line-height:1.5;color:var(--eb-editorial-muted);max-width:60ch}
+body.memorial-editorial .seo-main .seo-note,body.memorial-editorial .seo-main .seo-kicker,
+body.memorial-editorial .seo-main .seo-crumb,body.memorial-editorial .seo-main .seo-list,
+body.memorial-editorial .seo-main .seo-button,body.memorial-editorial .seo-main dl{font-family:var(--eb-ui)}
+body.memorial-editorial .seo-main .seo-note{font-size:14px;line-height:1.65}
+body.memorial-editorial .seo-main .seo-card strong{font-family:var(--eb-book);font-size:22px;font-weight:400;line-height:1.2}
+body.memorial-editorial .seo-main .seo-card small{font-family:var(--eb-ui);font-size:13px;line-height:1.5}
+body.memorial-editorial .seo-main .seo-photo{border-radius:3px}
+body.memorial-editorial .seo-main figcaption{font-family:var(--eb-ui);font-size:13px;line-height:1.5}
+body.memorial-editorial.eb-blog .blog-masthead h1{font-family:var(--eb-book);font-weight:400;line-height:1.03;letter-spacing:-.055em;font-size:clamp(45px,7vw,82px)}
+body.memorial-editorial.eb-blog .blog-article h1{font-family:var(--eb-book);font-weight:400;line-height:1.12;letter-spacing:-.035em;font-size:clamp(34px,5.4vw,58px)}
+body.memorial-editorial.eb-blog .blog-feature h2,body.memorial-editorial.eb-blog .blog-card h2,
+body.memorial-editorial.eb-blog .blog-section-heading h2,body.memorial-editorial.eb-blog .blog-invitation h2,
+body.memorial-editorial.eb-blog .blog-related-title{font-family:var(--eb-book);font-weight:400;line-height:1.16}
+body.memorial-editorial.eb-blog .blog-lede,body.memorial-editorial.eb-blog .blog-feature-copy>p:not(.blog-kicker){font-family:var(--eb-book);font-size:20px;line-height:1.55}
+body.memorial-editorial.eb-blog .blog-prose{font-family:var(--eb-book);font-size:20px;line-height:1.8;max-width:68ch;color:var(--eb-reading-ink);text-align:left}
+body.memorial-editorial.eb-blog .blog-prose h2{font-family:var(--eb-book);font-weight:400;line-height:1.22}
+body.memorial-editorial.eb-blog .blog-kicker,body.memorial-editorial.eb-blog .blog-filter button,
+body.memorial-editorial.eb-blog .blog-share button,body.memorial-editorial.eb-blog .blog-share a{font-family:var(--eb-ui)}
+body.memorial-editorial.eb-blog .blog-card p{font-size:16px;line-height:1.65}
+
+/* Atlas: somente textos de consulta; geometria, cartões, leque e controles mantidos. */
+body.memorial-acervo .browse h2{font-family:var(--eb-ui);font-weight:650;letter-spacing:-.025em}
+body.memorial-acervo .browse #search{font-family:var(--eb-ui);font-size:16px}
+body.memorial-acervo .browse .person-result b{font-family:var(--eb-ui);font-size:14px;line-height:1.4}
+body.memorial-acervo .browse .person-result small{font-size:12px;line-height:1.45}
+body.memorial-acervo .profile .person-header h2{font-family:var(--eb-ui);font-weight:650;letter-spacing:-.035em;line-height:1.15}
+body.memorial-acervo .profile .yearline{font-size:14px;font-variant-numeric:tabular-nums}
+body.memorial-acervo .profile #bio-body{font-family:var(--eb-ui);font-size:17px;line-height:1.75;max-width:72ch}
+body.memorial-acervo .profile .subheading{font-size:12px;letter-spacing:.045em}
+body.memorial-acervo .profile .facts .fact small{font-size:12px;letter-spacing:.025em}
+body.memorial-acervo .profile .facts .fact strong{font-size:15px;line-height:1.45}
+body.memorial-acervo .profile .kinbox h4{font-size:12px;letter-spacing:.04em}
+body.memorial-acervo .profile .kinbox .link-person{font-size:14px;line-height:1.4}
+@media(max-width:760px){
+ body .eb-header .eb-brand b{font-size:clamp(17px,5.1vw,23px)}
+ body .eb-header .eb-brand small{font-size:10px}
+ body.memorial-home .hero h1{font-size:clamp(36px,10.5vw,52px);margin:7px 0 10px}
+ body.memorial-home .hero .family-welcome{font-size:21px;line-height:1.3}
+ body.memorial-home .hero .lede{font-size:15px;line-height:1.5}
+ body.memorial-home .hero-text-link{font-size:14px}
+ body.memorial-home .family-triptych figcaption{font-size:16px}
+ body.memorial-home .story-feature p,body.memorial-home .story-note p,body.memorial-home .city-feature p{font-size:18px;line-height:1.65}
+ body.memorial-gallery .gallery-photo-info strong{font-size:18px}
+ body.memorial-editorial .seo-main>p:not(.seo-kicker),body.memorial-editorial .seo-main>section>p,
+ body.memorial-editorial .seo-main>article:not(.blog-feature):not(.blog-card):not(.blog-article),
+ body.memorial-editorial .seo-main>article:not(.blog-feature):not(.blog-card):not(.blog-article) p,
+ body.memorial-editorial.eb-blog .blog-prose{font-size:18px;line-height:1.75}
+ body.memorial-editorial.eb-blog .blog-lede,body.memorial-editorial.eb-blog .blog-feature-copy>p:not(.blog-kicker){font-size:18px}
+ body.memorial-acervo .profile #bio-body{font-size:16px;line-height:1.7}
+}
+@media(max-width:360px){body .eb-header .eb-brand b{font-size:17px}body.memorial-home .hero h1{font-size:35px}}
