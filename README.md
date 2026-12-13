@@ -66,3 +66,5 @@ O endereço público é https://endogamiabarbalhense.com.br/blog/. Os quatro art
 
 **Não salve rascunhos, dados de pessoas vivas ou documentos privados dentro do repositório público.** Revise o artigo antes de inseri-lo em `blog/posts/`. O comando `python3 gerar_seo.py` reconstrói o índice do blog, artigos, RSS e sitemap. A publicação segue o fluxo normal do GitHub Pages. Atualizações genealógicas também regeneram o blog sem sobrescrever seus arquivos Markdown.
 
+
+Antes de atualizar o acervo depois de uma nova versão do portal, feche o Atualizador, faça `git pull --ff-only` na cópia oficial e abra-o novamente. Assim, o processo carrega o gerador editorial atualizado, inclusive o blog.
