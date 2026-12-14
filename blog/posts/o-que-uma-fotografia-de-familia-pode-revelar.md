@@ -4,9 +4,9 @@ description: Antes que os rostos e as lembranças se percam, uma fotografia pode
 category: Fotografias e histórias
 date: 2026-12-13
 image: /galeria/GDLM-86C--mestre-sousa-procissao.webp
-alt: Fotografia histórica de uma procissão com Mestre Sousa
+alt: Fotografia histórica de uma procissão com Mestre Sousa Alexandre de sá Barreto (Seu A); Severo de Sousa Lima (Mestre Sousa); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
 credit: Museu Padre Paulo
-caption: Registro de procissão do acervo. Mestre Sousa é a única pessoa identificada com vínculo confirmado no catálogo.
+caption: Fotografia histórica de uma procissão com Mestre Sousa Alexandre de sá Barreto (Seu A); Severo de Sousa Lima (Mestre Sousa); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
 ---
 Uma fotografia guardada numa gaveta pode trazer de volta uma conversa inteira. Quem estava ali? Em que ocasião foi feita? Será que alguém da família ainda se lembra daquele dia?
 
