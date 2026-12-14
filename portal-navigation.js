@@ -11,9 +11,16 @@
   const isBlogLink=a=>a.href===blogHref;
   const desktop=header.querySelector('.eb-nav'),sheet=more?.querySelector('.eb-more-sheet');
   if(desktop&&!Array.from(desktop.querySelectorAll('a')).some(isBlogLink)){const a=makeBlogLink(),before=Array.from(desktop.querySelectorAll('a')).find(x=>x.hash==='#colabore');desktop.insertBefore(a,before||null)}
-  if(sheet&&!Array.from(sheet.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(sheet.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/'));const link=makeBlogLink();sheet.insertBefore(link,book||null);if(book)book.querySelector('span').textContent='Livro genealógico'}
+  if(sheet&&!Array.from(sheet.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(sheet.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/'));const link=makeBlogLink();sheet.insertBefore(link,book||null);if(book)book.querySelector('span').textContent='Minha árvore genealógica'}
   const footerLinks=document.querySelector('.eb-footer-actions');
-  if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Livro genealógico →'}
+  if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Minha árvore genealógica →'}
+  // Atualiza os rótulos dos endereços antigos em todas as páginas já geradas.
+  for(const a of document.querySelectorAll('a[href]')){
+    if(!a.pathname.endsWith('/livro-2/'))continue;
+    const span=a.querySelector('span:last-child'),label=span||a;
+    const t=label.textContent.trim();
+    if(/^livro(?: genealógico)?(?: →)?$/i.test(t))label.textContent=t==='Livro'?'Ascendência':'Minha árvore genealógica'+(t.endsWith('→')?' →':'');
+  }
   const show=()=>body.classList.remove('eb-nav-hidden');
   // Rodapé em fluxo natural: aparece ao rolar até o final, sem cliques.
   const footer=document.querySelector('footer.eb-site-footer');
