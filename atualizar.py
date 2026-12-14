@@ -11,6 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from gerar_catalogo import build, PublicIdentityError
 from gerar_seo import changes as seo_changes, apply as seo_apply
+from editor_blog import open_editor
 
 BASE=Path(__file__).resolve().parent
 DATA=BASE/'data/catalogo-publico.json'
@@ -285,7 +286,27 @@ def gui():
         except Exception as e:
             status.set('GEDCOM não publicado. Revise o aviso.')
             messagebox.showerror('Atualização não concluída',git_error(e))
-    buttons=ttk.Frame(main);buttons.grid(row=12,column=0,columnspan=3,sticky='ew',pady=(14,4));ttk.Button(buttons,text='Atualizar GEDCOM direto',command=quick_gedcom).pack(side='left',padx=(0,12));ttk.Button(buttons,text='Preparar atualização',command=prepare_click).pack(side='left');publish_btn=ttk.Button(buttons,text='Publicar no GitHub',command=publish,state='disabled');publish_btn.pack(side='left',padx=10)
+    def open_blog():
+        if pending_push or prepared or ged.get() or photo.get() or existing.get() or edit_bio.get():
+            messagebox.showwarning('Atualização em andamento','Conclua a atualização atual antes de editar o blog.');return
+        try:
+            status.set('Sincronizando com o GitHub…');root.update_idletasks()
+            if sync_repository():
+                status.set('Nova versão sincronizada. Reinicie o Atualizador.')
+                messagebox.showinfo('Nova versão','Feche e abra o Atualizador novamente para carregar os geradores atualizados.');return
+            base_head=git('rev-parse','HEAD')
+            def accept(changes,url):
+                if git('status','--porcelain','--untracked-files=all') or git('rev-parse','HEAD')!=base_head:
+                    raise ValueError('A cópia local mudou durante a edição. Salve o rascunho, reinicie e tente novamente.')
+                for path,content in changes.items():
+                    if content is None:raise ValueError('A edição do blog não pode excluir fichas.')
+                    path.relative_to(BASE)
+                for path,content in changes.items():write_atomic(path,content)
+                prepared.update(changes);publish_btn['state']='normal'
+                status.set('Postagem preparada: '+url+' — clique em Publicar no GitHub.')
+            open_editor(root,BASE,accept)
+        except Exception as e:messagebox.showerror('Editor do blog',git_error(e))
+    buttons=ttk.Frame(main);buttons.grid(row=12,column=0,columnspan=3,sticky='ew',pady=(14,4));ttk.Button(buttons,text='Atualizar GEDCOM direto',command=quick_gedcom).pack(side='left',padx=(0,12));ttk.Button(buttons,text='Preparar atualização',command=prepare_click).pack(side='left');ttk.Button(buttons,text='Blog / Postagens',command=open_blog).pack(side='left',padx=8);publish_btn=ttk.Button(buttons,text='Publicar no GitHub',command=publish,state='disabled');publish_btn.pack(side='left',padx=10)
     ttk.Label(main,textvariable=status,wraplength=880).grid(row=13,column=0,columnspan=3,sticky='w',pady=5)
     set_choices(current);root.mainloop()
 
