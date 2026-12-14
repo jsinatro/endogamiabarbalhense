@@ -72,3 +72,7 @@ Antes de atualizar o acervo depois de uma nova versão do portal, feche o Atuali
 ## Minha árvore genealógica — ascendência direta
 
 O endereço histórico `/livro-2/` é mantido para preservar links. O gerador `gerar_seo.py` apresenta as posições Sosa 1–127 a partir dos identificadores `bookId` do catálogo público, com aliases explícitos para posições repetidas na numeração original. As posições 1–3 são sempre anônimas e não clicáveis; posições não elegíveis não mostram nomes. Divergências de filiação entre posições numeradas e os vínculos públicos são marcadas para revisão, sem fusão de IDs. O GEDCOM mestre e o manuscrito original continuam privados. A seção é regenerada pelo Atualizador junto das demais páginas.
+
+### Postagens pelo Atualizador
+
+Abra **Blog / Postagens** no Atualizador. Crie um artigo ou carregue um dos textos Markdown publicados; o endereço de um artigo editado permanece estável. Preencha título, resumo, categoria, data e texto. É possível reutilizar uma foto da galeria ou importar uma imagem nova (convertida para WebP sem metadados do original); informe a descrição e os créditos. Salve rascunhos fora do repositório, visualize localmente e clique em **Preparar postagem**. Depois confirme em **Publicar no GitHub** na janela principal. O gerador atualiza os artigos, índice do blog, RSS, sitemap e manifesto, sem modificar o GEDCOM. Os quatro artigos históricos embutidos no gerador são preservados; este editor permite editar os artigos Markdown. Revise a privacidade e os direitos das imagens e textos antes de publicar.
