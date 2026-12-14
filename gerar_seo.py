@@ -113,7 +113,7 @@ def render_sosa(people):
         if g<3:body+='<section class="sosa-generation"><h2>'+heading+'</h2>'+inner+'</section>'
         else:
             count=sum(a<=n<=b for n in slots)
-            body+=f'<details class="sosa-generation" id="sosa-{g}"'+(' open' if g==3 else '')+f'><summary>{heading} <small>{count} fichas públicas</small></summary>'+inner+'</details>'
+            body+=f'<details class="sosa-generation" id="sosa-{g}"'+(' open' if g==3 else '')+f'><summary>{heading} <small>{count} registros públicos</small></summary>'+inner+'</details>'
     return body+'</div>'+"<p class=\"seo-note\">Apenas fichas elegíveis do catálogo público são exibidas. Uma posição sem ficha pode corresponder a um registro protegido, ausente ou ainda não confirmado. Divergências de filiação entre a numeração do livro e o catálogo são sinalizadas, sem fusão automática.</p><p><a class=\"seo-button\" href=\"/#parentesco\">Investigar um parentesco</a> <a class=\"seo-button\" href=\"/arvore.html\">Pesquisar um antepassado</a></p>"
 
 def generate(db,bio_text,gallery,template,base=BASE):
