@@ -34,11 +34,15 @@ def markdown(text):
         elif all(line.startswith('- ') for line in block.splitlines()):out.append('<ul>'+''.join('<li>'+inline(line[2:])+'</li>' for line in block.splitlines())+'</ul>')
         else:out.append('<p>'+inline(' '.join(block.splitlines()))+'</p>')
     return ''.join(out)
-def load_posts(base,existing):
+def load_posts(base,existing,overrides=None):
     posts=[]
-    for path in sorted((Path(base)/'blog/posts').glob('*.md')):
+    directory=Path(base)/'blog/posts'
+    sources={p.name:p.read_text(encoding='utf-8-sig') for p in directory.glob('*.md')}
+    sources.update(overrides or {})
+    for filename,text in sorted(sources.items()):
+        path=Path(filename)
+        if path.name!=filename or path.suffix!='.md':raise ValueError('Arquivo de artigo inválido.')
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',path.stem):raise ValueError('Nome de artigo inválido: '+path.name)
-        text=path.read_text(encoding='utf-8-sig')
         if not text.startswith('---\n') or '\n---\n' not in text[4:]:raise ValueError('Cabeçalho ausente: '+path.name)
         meta,body=text[4:].split('\n---\n',1)
         fields={}
@@ -64,9 +68,9 @@ def figure(p,featured=False):
     return f'<figure class="{cls}"><img src="{esc(p["image"])}" alt="{esc(p["alt"])}" decoding="async"><figcaption>{esc(p["caption"])} <span>Crédito: {esc(p["credit"])}</span></figcaption></figure>'
 def card(p):
     return f'<article class="blog-card" data-blog-card data-category="{esc(p["category"])}"><div class="blog-card-meta">{meta(p)}</div><h2><a href="/{esc(p["path"])}">{esc(p["title"])}</a></h2><p>{esc(p["description"])}</p><a class="blog-read" href="/{esc(p["path"])}" aria-label="Ler: {esc(p["title"])}">Leia o artigo <span aria-hidden="true">→</span></a></article>'
-def render_blog(articles,base,page,files):
+def render_blog(articles,base,page,files,overrides=None):
     old=[dict(path=path,title=t,description=d,category=OLD_CATEGORIES.get(path,'Pesquisa genealógica'),date=None,content=c,image='') for path,(t,d,c) in articles.items()]
-    new=load_posts(base,articles)
+    new=load_posts(base,articles,overrides)
     # Date descending, with a photograph prioritized only among posts of equal date.
     posts=sorted(new,key=lambda p:(p['date'],bool(p.get('image')),p['path']),reverse=True)+old
     if not posts:return
