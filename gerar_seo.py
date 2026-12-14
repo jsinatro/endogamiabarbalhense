@@ -74,6 +74,48 @@ def markdown_safe(text):
         output.append('<p>'+esc(s).replace('\n','<br>')+'</p>')
     return ''.join(output)
 
+
+# Posições de ascendência do livro; repetições Sosa não são duplicatas de pessoa.
+SOSA_POSITIONS=[4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,36,37,38,39,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,96,97,98,99,100,101,102,103,104,105,106,107,112,113,114,115,124,125,126,127]
+SOSA_REPEAT={28:26, 29:27, 52:48, 53:57, 56:48, 58:54, 59:55, 96:36, 97:37, 104:36, 105:37, 112:36, 113:37, 124:48, 125:57}
+SOSA_GENERATIONS=["Ponto de partida","Pais","Avós","Bisavós","Trisavós","Tataravós","Pentavós"]
+def render_sosa(people):
+    by={}
+    for p in people.values():
+        book=str(p.get('bookId') or '')
+        if re.fullmatch(r'[0-9]+',book):
+            by.setdefault(int(book),[]).append(p)
+    slots={}
+    for n in SOSA_POSITIONS:
+        candidates=by.get(SOSA_REPEAT.get(n,n),[])
+        if len(candidates)==1:slots[n]=candidates[0]
+    conflicts=set()
+    for n,p in slots.items():
+        child=slots.get(n//2)
+        if child:
+            linked=child.get('motherId' if n%2 else 'fatherId')
+            if linked and linked!=p['id']:conflicts.add(n)
+    def node(n):
+        p=slots.get(n)
+        relation=f'<small class="sosa-relation">{"Mãe" if n%2 else "Pai"} de nº {n//2}</small>' if n>1 else ''
+        start=f'<div class="sosa-card{" sosa-private" if n<4 else ""}{" sosa-review" if n in conflicts else ""}"><span class="sosa-number">Nº {n}</span>'+relation
+        if n<4:return start+'<strong>'+['','Pessoa de referência','Pai','Mãe'][n]+'</strong><small>Identidade reservada</small></div>'
+        if not p:return start+'<strong>Sem ficha pública</strong></div>'
+        name=esc(p['name']);date=esc(years(p))
+        content='<strong>'+name+'</strong><small>Vínculo em revisão</small>' if n in conflicts else '<a href="'+url_atlas(p['id'])+'"><strong>'+name+'</strong></a>'+('<small>'+date+'</small>' if date else '')
+        if n in SOSA_REPEAT:content+=f'<small>Também nº {SOSA_REPEAT[n]}</small>'
+        return start+content+'</div>'
+    body="<p class=\"seo-kicker\">Endogamia Barbalhense · Ascendência direta</p><h1>Minha árvore genealógica</h1><p class=\"seo-lede\">Ascendentes diretos da pesquisa familiar, organizados por geração e pela numeração Sosa-Stradonitz.</p><p>Esta árvore mostra a linhagem que deu origem à pesquisa, não uma árvore de todos os parentes. Se reconhecer um antepassado, abra a ficha para conhecer a família e investigue a conexão com a sua própria linhagem.</p><div class=\"sosa-help\"><strong>Como ler a árvore</strong><p>O nº 1 é a pessoa de referência. O pai de uma pessoa de nº n tem o número 2n; a mãe, 2n + 1. Um mesmo ancestral pode ocupar várias posições. As três primeiras posições são reservadas.</p></div>"+'<div class="sosa-tree">'
+    for g,label in enumerate(SOSA_GENERATIONS):
+        a=2**g;b=a*2-1
+        heading=label+' · '+('nº '+str(a) if a==b else f'nº {a}–{b}')
+        inner=f'<div class="sosa-level sosa-g{g}">'+''.join(node(n) for n in range(a,b+1))+'</div>'
+        if g<3:body+='<section class="sosa-generation"><h2>'+heading+'</h2>'+inner+'</section>'
+        else:
+            count=sum(a<=n<=b for n in slots)
+            body+=f'<details class="sosa-generation" id="sosa-{g}"'+(' open' if g==3 else '')+f'><summary>{heading} <small>{count} fichas públicas</small></summary>'+inner+'</details>'
+    return body+'</div>'+"<p class=\"seo-note\">Apenas fichas elegíveis do catálogo público são exibidas. Uma posição sem ficha pode corresponder a um registro protegido, ausente ou ainda não confirmado. Divergências de filiação entre a numeração do livro e o catálogo são sinalizadas, sem fusão automática.</p><p><a class=\"seo-button\" href=\"/#parentesco\">Investigar um parentesco</a> <a class=\"seo-button\" href=\"/arvore.html\">Pesquisar um antepassado</a></p>"
+
 def generate(db,bio_text,gallery,template,base=BASE):
     year=datetime.date.today().year
     people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p,year)}
@@ -108,15 +150,7 @@ def generate(db,bio_text,gallery,template,base=BASE):
     def grid(items):return '<div class="seo-grid">'+''.join(items)+'</div>'
     def note():return '<p class="seo-note">O recorte público omite pessoas protegidas e relações não publicadas. A ausência de um nome não comprova ausência de parentesco. Consulte os documentos originais.</p>'
     def intro(title,desc):return '<p class="seo-kicker">Endogamia Barbalhense · Acervo editorial</p><h1>'+esc(title)+'</h1><p class="seo-lede">'+esc(desc)+'</p>'
-    book_title='Livro genealógico das famílias de Barbalha'
-    book_desc='Uma leitura histórica das gerações do livro familiar, com vínculos consultáveis no Atlas e respeito à privacidade.'
-    body=intro(book_title,book_desc)+'<p>Esta edição pública preserva a organização dos sete capítulos do livro de família. Não reproduz o manuscrito integral: os nomes e vínculos abaixo são obtidos do catálogo histórico autorizado.</p>'
-    for num,title,desc,ids in CHAPTERS:
-        body+='<section id="cap-'+num.lower()+'"><h2>Capítulo '+num+' — '+esc(title)+'</h2><p>'+esc(desc)+'</p>'
-        body+=grid([person_card(i) for i in ids if i in people]) if any(i in people for i in ids) else '<p><a href="/arvore.html">Consultar os ramos históricos no Atlas →</a></p>'
-        body+='</section>'
-    body+='<h2>Biografias e fichas históricas</h2>'+grid([person_card(i) for i in selected])+'<p><a class="seo-button" href="/pessoas/">Explorar fichas históricas</a><a class="seo-button" href="/familias/">Explorar famílias</a></p>'+note()
-    page('livro-2/',book_title,book_desc,body)
+    page('livro-2/',"Minha árvore genealógica","Ascendentes diretos da pesquisa familiar, organizados por geração e pela numeração Sosa-Stradonitz.",render_sosa(people))
     # The full alphabetical directory lists every eligible person, also those
     # without editorial biographies or a connection to the central tree.
     ordered=sorted(people,key=lambda i:(norm(people[i]['name']),i))
@@ -162,7 +196,7 @@ def generate(db,bio_text,gallery,template,base=BASE):
     render_blog(ARTICLES,base,page,files)
     page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/livro-2/');redirect('arvore/','/arvore.html')
-    redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/livro-2/#cap-vii')
+    redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/livro-2/#sosa-4')
     redirect('galeria/','/galeria.html')
     for slug in ('fotos-parte-01','fotos-parte-2','fotos-parte-3','fotos-parte-4','fotos-parte-5','tag/fotos-de-familia'):
         redirect(slug+'/','/galeria.html')
