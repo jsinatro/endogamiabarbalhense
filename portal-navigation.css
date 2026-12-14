@@ -419,3 +419,26 @@ body.memorial-acervo .profile .kinbox .link-person{font-size:14px;line-height:1.
  body.memorial-acervo .profile #bio-body{font-size:16px;line-height:1.7}
 }
 @media(max-width:360px){body .eb-header .eb-brand b{font-size:17px}body.memorial-home .hero h1{font-size:35px}}
+
+/* Ascendência direta: posições Sosa por geração, sem dados de pessoas vivas. */
+body.memorial-editorial .sosa-help{border-left:3px solid #286859;background:#eff2ea;padding:14px 18px;margin:20px 0 28px;max-width:72ch}
+body.memorial-editorial .sosa-help p{font-size:14px;line-height:1.6;margin:4px 0 0}
+body.memorial-editorial .sosa-tree{max-width:100%;margin:26px 0}
+body.memorial-editorial .sosa-generation{margin:0 0 18px;padding:0 0 14px;border-bottom:1px solid var(--eb-editorial-rule,#d9d9cc)}
+body.memorial-editorial .sosa-generation h2,body.memorial-editorial .sosa-generation summary{font-family:var(--eb-book,Georgia,serif);font-size:clamp(20px,2.5vw,28px);font-weight:400;line-height:1.25;color:#203e39;margin:0 0 14px}
+body.memorial-editorial .sosa-generation summary{cursor:pointer;padding:9px 0}
+body.memorial-editorial .sosa-generation summary small{display:inline-block;font:500 12px/1.4 var(--eb-ui,system-ui,sans-serif);color:#53635b;margin-left:10px}
+body.memorial-editorial .sosa-level{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+body.memorial-editorial .sosa-g0{grid-template-columns:minmax(0,240px);justify-content:center}
+body.memorial-editorial .sosa-g1{grid-template-columns:repeat(2,minmax(0,240px));justify-content:center}
+body.memorial-editorial .sosa-card{min-width:0;display:flex;flex-direction:column;gap:4px;padding:12px;background:#fffefa;border:1px solid #ced9ce;border-top:3px solid #286859;border-radius:5px;overflow-wrap:anywhere}
+body.memorial-editorial .sosa-card:nth-child(even){border-top-color:#8c3932}
+body.memorial-editorial .sosa-card strong{font-family:var(--eb-book,Georgia,serif);font-size:clamp(17px,1.8vw,21px);font-weight:400;line-height:1.25}
+body.memorial-editorial .sosa-card a{color:#205c47;text-underline-offset:3px;display:block}
+body.memorial-editorial .sosa-card a:focus-visible{outline:2px solid #205c47;outline-offset:3px}
+body.memorial-editorial .sosa-number{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;color:#286859}
+body.memorial-editorial .sosa-card small{font-size:12px;line-height:1.4;color:#53635b}
+body.memorial-editorial .sosa-private{background:#f0f0eb;border-top-color:#9b9e97!important}
+body.memorial-editorial .sosa-review{border-color:#ad8550;border-top-color:#ad8550!important}
+@media(min-width:761px){body.memorial-editorial .sosa-g0,body.memorial-editorial .sosa-g1{position:relative;padding-bottom:13px}body.memorial-editorial .sosa-g0::after,body.memorial-editorial .sosa-g1::after{content:"";position:absolute;left:50%;bottom:0;height:13px;border-left:1px solid #9baea2}}
+@media(max-width:760px){body.memorial-editorial .sosa-level{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}body.memorial-editorial .sosa-g0{grid-template-columns:minmax(0,240px)}body.memorial-editorial .sosa-card{padding:10px}body.memorial-editorial .sosa-generation summary small{display:block;margin:4px 0 0 18px}}
