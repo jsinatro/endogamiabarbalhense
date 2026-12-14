@@ -1,0 +1,6 @@
+/* Atalhos para os portais. Não alteram a lógica dos aplicativos. */
+header .nta-quick-links{display:flex;align-items:center;gap:6px;flex:none}
+header .nta-quick-links>a{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:6px 9px;min-height:32px;border:1px solid var(--line,var(--border,#d7dfe4));border-radius:6px;color:var(--accent,#235fa7);font:650 12px/1.25 system-ui,sans-serif;text-decoration:none}
+header .nta-quick-links>a:hover{border-color:var(--accent,#235fa7)}
+header .nta-quick-links>a:focus-visible{outline:2px solid var(--accent,#235fa7);outline-offset:2px}
+@media(max-width:600px){header.nta-linked-header{height:auto;min-height:64px;flex-wrap:wrap;gap:8px;padding-block:8px}header .nta-quick-links>a{padding:5px 7px;font-size:11px}header.nta-linked-header .brand{min-width:0}header.nta-linked-header .local{margin-left:0}}

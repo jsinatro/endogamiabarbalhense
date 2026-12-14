@@ -31,7 +31,7 @@ body{font-size:15px}.top{gap:14px;padding:11px 2.5vw;min-height:72px}.nav{gap:4p
 .nta-coffee-key{font:inherit;font-weight:700;user-select:all;overflow-wrap:anywhere}
 footer:has(.nta-coffee),footer .wrap:has(.nta-coffee){flex-wrap:wrap}
 @media print{.nta-coffee,.nta-coffee-link{display:none!important}}
-</style></head>
+</style><style>.nta-quick-offline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 12px;margin:0 0 14px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:12px;color:var(--muted)}.nta-quick-offline a{font-weight:650;color:var(--accent);border:1px solid var(--line);padding:5px 8px;border-radius:5px;text-decoration:none}.nta-quick-offline a:hover{border-color:var(--accent)}.nta-quick-offline a:focus-visible{outline:2px solid var(--accent)}@media print{.nta-quick-offline{display:none}}</style></head>
 <body>
 <header class="top">
  <div class="brand"><div class="symbol"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 31V17M18 20L8 10M18 20L28 10M8 10V5M8 10H3M28 10V5M28 10H33M12 31h12"/><circle cx="18" cy="16" r="3" fill="currentColor" stroke="none"/><circle cx="8" cy="5" r="2.5" fill="currentColor" stroke="none"/><circle cx="28" cy="5" r="2.5" fill="currentColor" stroke="none"/></svg></div><div><div class="brandname">Linhara</div><small>Genealogia pessoal</small></div></div>
@@ -41,7 +41,7 @@ footer:has(.nta-coffee),footer .wrap:has(.nta-coffee){flex-wrap:wrap}
 <input type="file" id="file" accept=".ged,.GED,.gedcom,.json" hidden>
 <main class="workspace">
  <div class="workspacebar"><div class="fileinfo"><span class="fileicon" aria-hidden="true">◈</span><div class="filetext"><strong id="filename"></strong><small id="filestate"></small></div></div><div class="actions"><button class="small" id="undo" title="Desfazer edição">↶ Desfazer</button><button class="small" id="redo" title="Refazer edição">↷ Refazer</button><button class="small" id="saveLocal">Salvar árvore</button><button class="small" id="backup">Backup completo</button><button class="primary small" id="export">Exportar GEDCOM</button></div></div>
- <div id="screen"></div>
+ <div class="nta-quick-offline" role="navigation" aria-label="Voltar aos portais"><a href="https://endogamiabarbalhense.com.br/nta/" target="_blank" rel="noopener noreferrer" aria-label="NTA — voltar ao catálogo de ferramentas (nova aba)" title="Voltar ao NTA sem fechar o aplicativo">← NTA</a><a href="https://endogamiabarbalhense.com.br/" target="_blank" rel="noopener noreferrer" aria-label="Endogamia Barbalhense — site principal (nova aba)" title="Abrir o Endogamia Barbalhense sem fechar o aplicativo">Endogamia</a><span>Links opcionais · requerem internet</span></div><div id="screen"></div>
 </main>
 <footer class="footer">Linhara 1.2 · Básico e Genealogista · Offline · Projeto independente NTA · Nenhum dado enviado a servidores · Família demonstrativa fictícia<details class="nta-coffee"><summary>☕ Apoio ao desenvolvimento</summary><div class="nta-coffee-content">O NTA é gratuito e independente. Contribuições espontâneas ajudam a manter o projeto e a desenvolver novos recursos.<br><strong>Pix (e-mail):</strong> <code class="nta-coffee-key">sinatro@msn.com</code></div></details></footer>
 <div id="toast" role="status" aria-live="polite"></div>
