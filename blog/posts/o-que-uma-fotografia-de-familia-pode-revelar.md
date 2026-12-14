@@ -10,7 +10,7 @@ caption: Registro de procissão do acervo. Mestre Sousa é a única pessoa ident
 ---
 Uma fotografia guardada numa gaveta pode trazer de volta uma conversa inteira. Quem estava ali? Em que ocasião foi feita? Será que alguém da família ainda se lembra daquele dia?
 
-No Endogamia Barbalhense, as fotografias ajudam a aproximar os documentos das pessoas. O registro da procissão que abre este artigo faz parte do acervo fotográfico do projeto. Sabemos que Mestre Sousa está identificado no catálogo, mas ainda precisamos de evidências para confirmar os demais rostos.
+No Endogamia Barbalhense, as fotografias ajudam a aproximar os documentos das pessoas. O registro da procissão que abre este artigo faz parte do acervo fotográfico do projeto. Sabemos que, além de Mestre Sousa, também estão Identificados na fotografia Alexandre de sá Barreto (Seu A); Severo de Sousa Lima (Mestre Sousa); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
 
 ## Comece com quem ainda se lembra
 
