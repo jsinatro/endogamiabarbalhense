@@ -121,6 +121,34 @@ def person(xref, lines, notes=None):
     ident="0" if fs==ROOT_FS else numbered or atlas or fs
     return dict(id=ident,gedcomId=xref.strip("@"),bookId=book_id, familySearchId=fs,**({"atlasId": atlas} if atlas else {}),name=name,alternateNames=aliases,sex=next(iter(tags["SEX"]), "U"),birthYear=by,deathYear=dy,birthDate=b.get("DATE",""),deathDate=d.get("DATE",""),deathRecorded=bool(death),isLiving=False,birthPlace=b.get("PLAC",""),deathPlace=d.get("PLAC",""),place=b.get("PLAC","") or d.get("PLAC",""),fatherId=None,motherId=None,spouseIds=[],childrenIds=[])
 
+def marriage_year(lines):
+    """Year of a marriage event, including a single approximate year.
+    Never infer an order from ranges, before/after dates or unrelated events.
+    This value is used locally for sorting and is not published.
+    """
+    active = False
+    for level, tag, value in lines:
+        if level == 1:
+            active = tag == "MARR"
+        elif active and level == 2 and tag == "DATE":
+            clean = re.sub(r"^(?:ABT|CAL|EST|CIRCA|ABOUT|CERCA DE|POR VOLTA DE)\s+", "", value, flags=re.I)
+            return year(clean)
+    return None
+
+
+def ordered_spouses(entries, fams):
+    """Prefer distinct documented marriage years; otherwise preserve FAMS order.
+    FAM record order is only the fallback for families not listed in FAMS.
+    """
+    ranks = {ref: i for i, ref in reversed(list(enumerate(fams)))}
+    years = [entry[2] for entry in entries]
+    if entries and all(y is not None for y in years) and len(set(years)) == len(years):
+        ordered = sorted(entries, key=lambda entry: entry[2])
+    else:
+        ordered = sorted(entries, key=lambda entry: ranks.get(entry[0], len(fams)))
+    return list(dict.fromkeys(spouse for _, spouse, _ in ordered))
+
+
 def build(source, previous=None):
     allrecs=records(source)
     notes=shared_notes(allrecs)
@@ -178,6 +206,10 @@ def build(source, previous=None):
     if "0" not in people: raise ValueError("Capitão Reinaldo não encontrado no recorte público.")
     families=0
     assigned_origin=set()
+    # Gramps stores a person's family order in level-1 FAMS pointers.
+    fams_by_person = {xrefs[xref]: [v for level,k,v in lines if level==1 and k=='FAMS']
+                      for xref,tag,lines in allrecs if tag=='INDI' and xref in xrefs}
+    spouse_entries = defaultdict(list)
     def add(p,k,v):
         if v not in p[k]: p[k].append(v)
     for xref,tag,lines in allrecs:
@@ -188,7 +220,10 @@ def build(source, previous=None):
         dad=xrefs.get(next(iter(t["HUSB"]),None)); mom=xrefs.get(next(iter(t["WIFE"]),None))
         children=[xrefs[c] for c in t["CHIL"] if c in xrefs]
         if dad and mom:
-            families+=1; add(people[dad],"spouseIds",mom); add(people[mom],"spouseIds",dad)
+            families+=1
+            married = marriage_year(lines)
+            spouse_entries[dad].append((xref,mom,married))
+            spouse_entries[mom].append((xref,dad,married))
         for child in children:
             # Escolher um único núcleo de origem, sem misturar pai e mãe de famílias diferentes.
             if child not in assigned_origin and (dad or mom):
@@ -198,6 +233,8 @@ def build(source, previous=None):
             for parent in (dad,mom):
                 if parent and parent!=child:
                     add(people[parent],"childrenIds",child)
+    for ident, entries in spouse_entries.items():
+        people[ident]['spouseIds'] = ordered_spouses(entries, fams_by_person.get(ident, []))
     aliases={}
     for old,new in previous.get("legacyIds",{}).items():
         if new in people and old not in people:
