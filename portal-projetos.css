@@ -1,0 +1,23 @@
+/* Portal Endogamia Barbalhense: convite editorial e apoio voluntário.
+   Estilos restritos aos componentes; sem efeitos no motor Atlas. */
+body.memorial-home .eb-family-site{padding-block:32px;scroll-margin-top:18px}
+.eb-family-site .eb-project-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,280px);gap:clamp(20px,4vw,46px);align-items:center;padding:clamp(24px,4vw,42px);border:1px solid var(--line,#dce2df);border-left:4px solid var(--primary-deep,#2d645c);border-radius:12px;background:var(--card,#fff);box-shadow:0 4px 20px #19302a0b}
+.eb-family-site .eb-project-label{font:600 13px/1.5 Inter,system-ui,sans-serif;color:var(--primary-deep,#2d645c);margin:0 0 9px}
+.eb-family-site #eb-family-site-title{font-family:Newsreader,Georgia,serif;font-size:clamp(28px,3.2vw,43px);line-height:1.1;letter-spacing:-.025em;margin:0 0 12px;color:var(--ink,#23332c)}
+.eb-family-site .eb-project-copy>p:last-child{color:var(--muted,#5c6a62);margin:0;max-width:680px}
+.eb-family-site .eb-project-action{display:flex;flex-direction:column;align-items:stretch;gap:12px;min-width:0}
+.eb-family-site .eb-project-motor{display:flex;gap:10px;align-items:center;font-size:12px;line-height:1.4;color:var(--muted,#5c6a62)}
+.eb-family-site .eb-project-motor img{flex:0 0 44px;object-fit:contain}
+.eb-family-site .eb-project-motor strong{display:block;font-size:14px;color:var(--ink,#23332c)}
+.eb-family-site .eb-project-cta{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 15px;border-radius:7px;background:#2d645c;color:#fff;text-decoration:none;font:600 14px/1.4 Inter,system-ui,sans-serif}
+.eb-family-site .eb-project-cta:hover{background:#214c45}
+.eb-family-site .eb-project-action small{font:400 12px/1.5 Inter,system-ui,sans-serif;color:var(--muted,#5c6a62)}
+.eb-site-footer .eb-support{margin:16px 0 0;padding-top:13px;border-top:1px solid #536c78;font-size:13px;color:inherit;text-align:left}
+.eb-site-footer .eb-support summary{cursor:pointer;font-weight:600;display:list-item;list-style:revert;color:inherit;width:max-content;max-width:100%}
+.eb-site-footer .eb-support summary:hover{text-decoration:underline;text-underline-offset:3px}
+.eb-site-footer .eb-support-body{padding-top:8px;color:inherit;max-width:480px}
+.eb-site-footer .eb-support-body p{font-size:13px;margin:0 0 6px;color:inherit}
+.eb-site-footer .eb-support-key{font:inherit;user-select:all;overflow-wrap:anywhere;font-weight:700}
+.eb-family-site .eb-project-cta:focus-visible,.eb-site-footer .eb-support summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:760px){body.memorial-home .eb-family-site{padding-block:20px}.eb-family-site .eb-project-card{grid-template-columns:1fr;gap:18px}.eb-family-site .eb-project-action{max-width:100%}}
+@media print{.eb-family-site,.eb-support{display:none!important}}
