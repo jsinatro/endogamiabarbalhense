@@ -116,7 +116,7 @@ def render_sosa(people):
             body+=f'<details class="sosa-generation" id="sosa-{g}"'+(' open' if g==3 else '')+f'><summary>{heading} <small>{count} registros públicos</small></summary>'+inner+'</details>'
     return body+'</div>'+"<p class=\"seo-note\">Apenas fichas elegíveis do catálogo público são exibidas. Uma posição sem ficha pode corresponder a um registro protegido, ausente ou ainda não confirmado. Divergências de filiação entre a numeração do livro e o catálogo são sinalizadas, sem fusão automática.</p><p><a class=\"seo-button\" href=\"/#parentesco\">Investigar um parentesco</a> <a class=\"seo-button\" href=\"/arvore.html\">Pesquisar um antepassado</a></p>"
 
-def generate(db,bio_text,gallery,template,base=BASE):
+def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     year=datetime.date.today().year
     people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p,year)}
     if '0' not in people:raise ValueError('Catálogo público sem registro elegível do Capitão Reinaldo.')
@@ -193,7 +193,7 @@ def generate(db,bio_text,gallery,template,base=BASE):
         body+='<p><a href="/arvore.html">Investigue os vínculos no Atlas →</a></p>'+note()
         page(url,'Família '+name,desc,body);fcards.append(card('/'+url,'Família '+name,f'{len(ids)} registros públicos com esse sobrenome'))
     page('familias/','Famílias de Barbalha e do Cariri','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias de Barbalha e do Cariri','Explore os sobrenomes presentes na pesquisa familiar.')+grid(fcards)+note())
-    render_blog(ARTICLES,base,page,files)
+    render_blog(ARTICLES,base,page,files,post_overrides)
     page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/livro-2/');redirect('arvore/','/arvore.html')
     redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/livro-2/#sosa-4')
@@ -209,8 +209,8 @@ def generate(db,bio_text,gallery,template,base=BASE):
     files[MANIFEST]=(json.dumps(sorted(files),ensure_ascii=False,indent=2)+'\n').encode()
     return files
 
-def changes(db,bio_text,gallery,base=BASE):
-    generated=generate(db,bio_text,gallery,(base/'seo-template.html').read_text(encoding='utf-8'),base)
+def changes(db,bio_text,gallery,base=BASE,post_overrides=None):
+    generated=generate(db,bio_text,gallery,(base/'seo-template.html').read_text(encoding='utf-8'),base,post_overrides)
     prior=json.loads((base/MANIFEST).read_text(encoding='utf-8')) if (base/MANIFEST).is_file() else []
     result={}
     for rel,content in generated.items():
