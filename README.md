@@ -68,3 +68,7 @@ O endereço público é https://endogamiabarbalhense.com.br/blog/. Os quatro art
 
 
 Antes de atualizar o acervo depois de uma nova versão do portal, feche o Atualizador, faça `git pull --ff-only` na cópia oficial e abra-o novamente. Assim, o processo carrega o gerador editorial atualizado, inclusive o blog.
+
+## Minha árvore genealógica — ascendência direta
+
+O endereço histórico `/livro-2/` é mantido para preservar links. O gerador `gerar_seo.py` apresenta as posições Sosa 1–127 a partir dos identificadores `bookId` do catálogo público, com aliases explícitos para posições repetidas na numeração original. As posições 1–3 são sempre anônimas e não clicáveis; posições não elegíveis não mostram nomes. Divergências de filiação entre posições numeradas e os vínculos públicos são marcadas para revisão, sem fusão de IDs. O GEDCOM mestre e o manuscrito original continuam privados. A seção é regenerada pelo Atualizador junto das demais páginas.
