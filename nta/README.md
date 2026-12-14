@@ -1,16 +1,14 @@
-# NTA — catálogo espelhado
+# NTA — distribuição no Endogamia Barbalhense
 
-Esta página abre o catálogo em https://www.endogamiabarbalhense.com.br/nta/. A fonte de verdade é o repositório `jsinatro/nta`. Os aplicativos continuam em suas origens existentes para preservar o armazenamento do navegador; não há dados genealógicos do portal nesta pasta. A versão estável portátil e seu ZIP são cópias do artefato oficial para um download direto na mesma origem. Ao atualizar o catálogo NTA, sincronize o HTML, os logotipos e estes downloads. O Atlas visitante não é alterado.
+A sede pública é https://endogamiabarbalhense.com.br/nta/ . O código-fonte de referência permanece em jsinatro/nta; distribuição sincronizada a partir da revisão d3f91b7a97762e0f7cb0e22fad0310987cbc9abd. Aplicações e recursos estáticos são servidos neste domínio, sem redirecionar para o GitHub. Todos os caminhos internos interaplicações foram ajustados. As URIs de schema GEDCOM permanecem estáveis como identificadores, não links de navegação.
 
-## Endereços amigáveis
+- /nta/linhara/ (e /nta/linhara/v1.2/)
+- /nta/atlas/ (edição privada separada da edição visitante /arvore.html)
+- /nta/crivo/
+- /nta/nexo/
+- /nta/constelacao/ (alias /nta/constelação/)
+- /nta/gedcom/
 
-- https://endogamiabarbalhense.com.br/nta/linhara/ → `https://jsinatro.github.io/nta/linhara/`
-- https://endogamiabarbalhense.com.br/nta/atlas/ → `https://jsinatro.github.io/nta/atlas-das-linhagens/?v=40`
-- https://endogamiabarbalhense.com.br/nta/crivo/ → `https://jsinatro.github.io/nta/crivo-genealogico/?v=6`
-- https://endogamiabarbalhense.com.br/nta/nexo/ → `https://jsinatro.github.io/nta/nexo-genealogico/?v=2`
-- https://endogamiabarbalhense.com.br/nta/constelacao/ → `https://jsinatro.github.io/nta/constelacao-genealogica/`
-- https://endogamiabarbalhense.com.br/nta/constelação/ → `https://jsinatro.github.io/nta/constelacao-genealogica/`
-- https://endogamiabarbalhense.com.br/nta/gedcom/ → `https://jsinatro.github.io/nta/fstogedcom/`
-- https://endogamiabarbalhense.com.br/nta/linhara/v1.2/ → `https://jsinatro.github.io/nta/linhara/v1.2/`
+A distribuição inclui somente os aplicativos públicos e os dados fictícios de demonstração; nunca copie GEDCOM mestre, dados de clientes ou a edição comercial. O service worker do portal exclui /nta/. Nenhuma tag de estatísticas foi adicionada às ferramentas. O armazenamento pertence à origem do navegador; /nta/migracao/ oferece orientação explícita para recuperar dados no domínio anterior. Não desative as versões anteriores até que usuários tenham feito backup. Preserve a origem canônica e não misture o catálogo público do portal com a demonstração do Atlas NTA.
 
-São redirecionamentos estáticos, sem medição, autenticação, encaminhamento de query strings ou tratamento de arquivos. A URL de execução muda para a origem existente do NTA, protegendo a continuidade do IndexedDB e a separação da edição privada do Atlas em relação ao portal público. O endereço com acento e o endereço ASCII da Constelação coexistem. O catálogo utiliza somente os endereços amigáveis; os downloads estáveis seguem servidos na mesma origem do catálogo. Não foi alterado nenhum motor genealógico ou arquivo de dados. Se os aplicativos forem migrados de origem no futuro, será necessário planejar a transferência explícita dos dados locais.
+Sincronize novas versões a partir do repositório NTA, usando o inventário nesta pasta e preservando mapeamentos de diretório, licenças e a navegação. Não altere os motores genealógicos ao espelhar.

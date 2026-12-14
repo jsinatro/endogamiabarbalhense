@@ -1,0 +1,38 @@
+/* The visual lab is private, with a restrained neutral background. */
+.visual-output{display:grid;gap:12px;min-width:0}
+.visual-frame{border:1px solid var(--border);border-radius:9px;background:var(--panel);overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.visual-toolbar{display:flex;align-items:center;gap:6px;padding:8px;border-bottom:1px solid var(--border);flex-wrap:wrap;background:var(--panel)}
+.visual-toolbar span{font-size:12px;color:var(--muted);min-width:42px;text-align:center}
+.visual-viewport{overflow:auto;min-height:300px;max-height:65vh;background:var(--cream);overscroll-behavior:contain}
+.visual-frame:fullscreen,.visual-frame.visual-expanded{background:var(--panel);width:100%;height:100%;max-width:none;border:0;border-radius:0}
+.visual-frame.visual-expanded{position:fixed;inset:0;z-index:9999}
+.visual-frame:fullscreen .visual-viewport,.visual-frame.visual-expanded .visual-viewport{flex:1;max-height:none}
+.visual-canvas{transform-origin:top left;min-width:max-content}
+.visual-person{position:relative;display:flex;flex-direction:column;justify-content:center;gap:3px;min-width:0;min-height:65px;width:200px;padding:7px 10px;border:1px solid var(--border);border-left:4px solid var(--neutral);background:var(--panel);color:var(--ink);border-radius:7px;text-align:left;font:600 12px/1.3 system-ui;overflow-wrap:anywhere}
+button.visual-person{cursor:pointer}button.visual-person:hover{border-color:var(--accent)}
+.visual-person[data-sex=M]{border-left-color:var(--male)}.visual-person[data-sex=F]{border-left-color:var(--female)}
+.visual-person small{font:400 10px/1.25 system-ui;color:var(--muted)}
+.visual-pedigree{position:relative}.visual-slot{position:absolute;transform:translateY(-50%);width:200px;height:72px;display:flex;align-items:center}.visual-slot .visual-person{max-height:72px;overflow:auto}
+.visual-edges{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:var(--line);stroke-width:1.2}
+.visual-costados{display:grid;gap:12px}.visual-costados section{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:7px}.visual-costados h3{grid-column:1/-1}.visual-costados .visual-person{width:100%}
+.visual-genogram,.visual-paths{display:grid;gap:16px;padding:16px}.visual-genogram section{display:grid;gap:10px}
+.visual-family,.visual-path{padding:14px;border:1px solid var(--border);border-radius:8px;background:var(--panel);display:grid;gap:10px}
+.visual-members,.visual-pathline{display:flex;align-items:center;justify-content:center;gap:12px;min-height:10px}
+.visual-family .visual-person:before{content:'';display:block;width:14px;height:14px;border:2px solid var(--neutral);transform:rotate(45deg);margin:0 auto 4px}
+.visual-family .visual-person[data-sex=M]:before{border-color:var(--male);transform:none}.visual-family .visual-person[data-sex=F]:before{border-color:var(--female);border-radius:50%;transform:none}
+.visual-family-link{position:relative;text-align:center;padding:9px;border-block:1px solid var(--line);color:var(--muted);font-size:12px;background:var(--surface)}
+.visual-family-link:before,.visual-family-link:after{content:'';position:absolute;left:50%;height:10px;border-left:1px solid var(--line)}.visual-family-link:before{top:-11px}.visual-family-link:after{bottom:-11px}
+.visual-pathline{justify-content:flex-start}.visual-pathline span{color:var(--muted)}
+.visual-event{border-left:3px solid var(--accent);padding:9px 12px;background:var(--surface);border-radius:5px;display:grid;gap:4px;overflow-wrap:anywhere}.visual-event strong{color:var(--accent);font-size:13px}.visual-event button{justify-self:start}
+.visual-map{position:relative;width:640px;height:400px;background:repeating-linear-gradient(0deg,transparent 0 39px,var(--border) 39px 40px),repeating-linear-gradient(90deg,transparent 0 63px,var(--border) 63px 64px),var(--cream);border:1px solid var(--border)}
+.visual-map:before{content:'N ↑';position:absolute;top:8px;left:10px;font-size:12px;color:var(--muted)}.visual-map:after{content:'Longitude →';position:absolute;bottom:8px;right:10px;font-size:11px;color:var(--muted)}
+.visual-pin{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:var(--accent);color:var(--on-accent);width:28px;height:28px;padding:0;font:700 12px system-ui;border:2px solid var(--panel);cursor:pointer}
+@media(max-width:600px){.visual-toolbar .tool-btn{padding:6px 8px}.visual-viewport{max-height:55vh}.visual-costados section{grid-template-columns:repeat(auto-fill,minmax(135px,1fr))}}
+/* A family bus extends across its members to identify every documented link. */
+.visual-family .visual-members{position:relative;gap:12px;padding-block:9px}
+.visual-family .visual-members:empty{display:none}
+.visual-family .visual-members .visual-person:after{content:'';position:absolute;left:50%;height:10px;border-left:1px solid var(--line)}
+.visual-family .visual-members:first-child .visual-person:after{bottom:-11px}
+.visual-family .visual-members:last-child .visual-person:after{top:-11px}
+.visual-family .visual-members:first-child:after,.visual-family .visual-members:last-child:after{content:'';position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.visual-family .visual-members:first-child:after{bottom:0}.visual-family .visual-members:last-child:after{top:0}

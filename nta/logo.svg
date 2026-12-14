@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NTA — rede ancestral">
+  <g fill="none" stroke="#4287e9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 15v9l20 15 20-15v-9M32 39v12"/>
+    <path d="M20 33l12 9 12-9" opacity=".35"/>
+    <circle cx="12" cy="10" r="5" fill="#4287e9" stroke="none"/>
+    <circle cx="52" cy="10" r="5" fill="#4287e9" stroke="none"/>
+    <circle cx="32" cy="54" r="6" fill="#4287e9" stroke="none"/>
+  </g>
+</svg>

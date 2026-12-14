@@ -458,3 +458,23 @@ body.memorial-editorial .sosa-g1::after{display:none}
  body.memorial-editorial .sosa-g2 .sosa-card::before{content:"";position:absolute;top:-15px;left:50%;height:12px;border-left:1px solid #9baea2}
 }
 @media(max-width:760px){body.memorial-editorial .sosa-g2 .sosa-card:nth-child(2){margin-bottom:8px}body.memorial-editorial .sosa-g2 .sosa-card:nth-child(1){margin-bottom:8px}}
+
+/* Participação: menu editorial comum, sem impacto nos gráficos do Atlas. */
+body .eb-header .eb-participate{position:relative;min-width:0}
+body .eb-participate>summary{cursor:pointer;list-style:none}
+body .eb-participate>summary::-webkit-details-marker{display:none}
+body .eb-header .eb-participate>summary{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:6px 3px;border-bottom:3px solid transparent;color:var(--nav-ink);font:550 13px/1.25 var(--eb-ui,Inter,system-ui,sans-serif);white-space:nowrap;box-sizing:border-box}
+body .eb-header .eb-participate>summary svg{color:var(--eb-wine,var(--nav-active))}
+body .eb-header .eb-participate[open]>summary,body .eb-header .eb-participate.eb-current>summary,body .eb-header .eb-participate>summary:hover{background:var(--eb-wine-tint,var(--nav-light));color:var(--eb-wine,var(--nav-active));border-bottom-color:var(--eb-wine,var(--nav-active))}
+body .eb-participate-chevron{font-size:15px;line-height:1}
+body .eb-participate[open] .eb-participate-chevron{transform:rotate(180deg)}
+body .eb-participate>summary:focus-visible{outline:2px solid var(--nav-primary);outline-offset:-3px}
+body .eb-header .eb-participate-menu{position:absolute;top:100%;right:0;min-width:240px;max-width:calc(100vw - 32px);padding:6px;background:var(--nav-paper);border:1px solid var(--nav-line);border-radius:0 0 8px 8px;box-shadow:0 10px 26px #172c2530;z-index:3}
+body .eb-header .eb-participate-menu>a{justify-content:flex-start;white-space:normal;min-height:42px;border:0;border-radius:4px;padding:10px 12px;text-align:left}
+body .eb-header .eb-participate-menu>a:hover,body .eb-header .eb-participate-menu>a[aria-current]{background:var(--nav-light);color:var(--nav-primary)}
+body .eb-mobile-nav .eb-more-sheet .eb-participate>summary{display:flex;align-items:center;gap:12px;min-height:46px;padding:12px 4px;border-top:1px solid var(--nav-line);color:var(--nav-primary);font-size:16px;font-weight:600}
+body .eb-mobile-nav .eb-participate>summary .eb-participate-chevron{margin-left:auto}
+body .eb-mobile-nav .eb-participate-menu>a{padding:11px 8px 11px 32px;font-size:14px;line-height:1.3}
+body .eb-mobile-nav .eb-participate.eb-current>summary{color:var(--nav-active)}
+#apoio-projeto{scroll-margin-top:110px}
+@media print{body .eb-participate{display:none!important}}

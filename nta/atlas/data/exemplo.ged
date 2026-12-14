@@ -1,0 +1,722 @@
+0 HEAD
+1 SOUR NTA-ATLAS-DEMO
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @D1@ INDI
+1 NAME Caio /Vale das Estrelas/
+1 SEX M
+1 BIRT
+2 DATE 1971
+2 PLAC Vila Imaginária, País Fictício
+1 FAMC @F1@
+0 @D2@ INDI
+1 NAME Dário /Vale das Estrelas/
+1 SEX M
+1 BIRT
+2 DATE 1944
+2 PLAC Vila Imaginária, País Fictício
+1 FAMC @F2@
+1 FAMS @F1@
+0 @D3@ INDI
+1 NAME Célia /Vale das Estrelas/
+1 SEX F
+1 BIRT
+2 DATE 1942
+2 PLAC Vila Imaginária, País Fictício
+1 FAMC @F3@
+1 FAMS @F1@
+0 @D4@ INDI
+1 NAME Flávio /Vale das Estrelas/
+1 SEX M
+1 BIRT
+2 DATE 1915
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1985
+1 FAMC @F4@
+1 FAMS @F2@
+0 @D5@ INDI
+1 NAME Elisa /Lago de Vidro/
+1 SEX F
+1 BIRT
+2 DATE 1916
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1986
+1 FAMC @F5@
+1 FAMS @F2@
+0 @D6@ INDI
+1 NAME Hélio /Lago de Vidro/
+1 SEX M
+1 BIRT
+2 DATE 1914
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1984
+1 FAMC @F6@
+1 FAMS @F3@
+0 @D7@ INDI
+1 NAME Gaia /Lago de Vidro/
+1 SEX F
+1 BIRT
+2 DATE 1915
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1985
+1 FAMC @F7@
+1 FAMS @F3@
+0 @D8@ INDI
+1 NAME Júlio /Lago de Vidro/
+1 SEX M
+1 BIRT
+2 DATE 1888
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1958
+1 FAMC @F8@
+1 FAMS @F4@
+0 @D9@ INDI
+1 NAME Iara /Monte da Lua/
+1 SEX F
+1 BIRT
+2 DATE 1886
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1956
+1 FAMC @F9@
+1 FAMS @F4@
+0 @D10@ INDI
+1 NAME Nilo /Monte da Lua/
+1 SEX M
+1 BIRT
+2 DATE 1887
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1957
+1 FAMC @F10@
+1 FAMS @F5@
+0 @D11@ INDI
+1 NAME Lívia /Monte da Lua/
+1 SEX F
+1 BIRT
+2 DATE 1888
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1958
+1 FAMC @F11@
+1 FAMS @F5@
+0 @D12@ INDI
+1 NAME Rui /Monte da Lua/
+1 SEX M
+1 BIRT
+2 DATE 1886
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1956
+1 FAMC @F12@
+1 FAMS @F6@
+0 @D13@ INDI
+1 NAME Nara /Bosque Celeste/
+1 SEX F
+1 BIRT
+2 DATE 1887
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1957
+1 FAMC @F13@
+1 FAMS @F6@
+0 @D14@ INDI
+1 NAME Tadeu /Bosque Celeste/
+1 SEX M
+1 BIRT
+2 DATE 1888
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1958
+1 FAMC @F14@
+1 FAMS @F7@
+0 @D15@ INDI
+1 NAME Rosa /Bosque Celeste/
+1 SEX F
+1 BIRT
+2 DATE 1886
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1956
+1 FAMC @F15@
+1 FAMS @F7@
+0 @D16@ INDI
+1 NAME Xavier /Bosque Celeste/
+1 SEX M
+1 BIRT
+2 DATE 1859
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1929
+1 FAMC @F16@
+1 FAMS @F8@
+0 @D17@ INDI
+1 NAME Aurora /Jardim Lunar/
+1 SEX F
+1 BIRT
+2 DATE 1860
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1930
+1 FAMC @F17@
+1 FAMS @F8@
+0 @D18@ INDI
+1 NAME Dário /Jardim Lunar/
+1 SEX M
+1 BIRT
+2 DATE 1858
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1928
+1 FAMC @F18@
+1 FAMS @F9@
+0 @D19@ INDI
+1 NAME Célia /Jardim Lunar/
+1 SEX F
+1 BIRT
+2 DATE 1859
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1929
+1 FAMC @F19@
+1 FAMS @F9@
+0 @D20@ INDI
+1 NAME Flávio /Jardim Lunar/
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1930
+1 FAMC @F20@
+1 FAMS @F10@
+0 @D21@ INDI
+1 NAME Elisa /Rio de Prata/
+1 SEX F
+1 BIRT
+2 DATE 1858
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1928
+1 FAMC @F21@
+1 FAMS @F10@
+0 @D22@ INDI
+1 NAME Hélio /Rio de Prata/
+1 SEX M
+1 BIRT
+2 DATE 1859
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1929
+1 FAMC @F22@
+1 FAMS @F11@
+0 @D23@ INDI
+1 NAME Gaia /Rio de Prata/
+1 SEX F
+1 BIRT
+2 DATE 1860
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1930
+1 FAMC @F23@
+1 FAMS @F11@
+0 @D24@ INDI
+1 NAME Júlio /Rio de Prata/
+1 SEX M
+1 BIRT
+2 DATE 1858
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1928
+1 FAMC @F24@
+1 FAMS @F12@
+0 @D25@ INDI
+1 NAME Iara /Vila das Nuvens/
+1 SEX F
+1 BIRT
+2 DATE 1859
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1929
+1 FAMC @F25@
+1 FAMS @F12@
+0 @D26@ INDI
+1 NAME Nilo /Vila das Nuvens/
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1930
+1 FAMC @F26@
+1 FAMS @F13@
+0 @D27@ INDI
+1 NAME Lívia /Vila das Nuvens/
+1 SEX F
+1 BIRT
+2 DATE 1858
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1928
+1 FAMC @F27@
+1 FAMS @F13@
+0 @D28@ INDI
+1 NAME Rui /Vila das Nuvens/
+1 SEX M
+1 BIRT
+2 DATE 1859
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1929
+1 FAMC @F28@
+1 FAMS @F14@
+0 @D29@ INDI
+1 NAME Nara /Ponte de Cristal/
+1 SEX F
+1 BIRT
+2 DATE 1860
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1930
+1 FAMC @F29@
+1 FAMS @F14@
+0 @D30@ INDI
+1 NAME Tadeu /Ponte de Cristal/
+1 SEX M
+1 BIRT
+2 DATE 1858
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1928
+1 FAMC @F30@
+1 FAMS @F15@
+0 @D31@ INDI
+1 NAME Rosa /Ponte de Cristal/
+1 SEX F
+1 BIRT
+2 DATE 1859
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1929
+1 FAMC @F31@
+1 FAMS @F15@
+0 @D32@ INDI
+1 NAME Xavier /Ponte de Cristal/
+1 SEX M
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F16@
+0 @D33@ INDI
+1 NAME Aurora /Vale das Estrelas/
+1 SEX F
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F16@
+0 @D34@ INDI
+1 NAME Dário /Vale das Estrelas/
+1 SEX M
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F17@
+0 @D35@ INDI
+1 NAME Célia /Vale das Estrelas/
+1 SEX F
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F17@
+0 @D36@ INDI
+1 NAME Flávio /Vale das Estrelas/
+1 SEX M
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F18@
+0 @D37@ INDI
+1 NAME Elisa /Lago de Vidro/
+1 SEX F
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F18@
+0 @D38@ INDI
+1 NAME Hélio /Lago de Vidro/
+1 SEX M
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F19@
+0 @D39@ INDI
+1 NAME Gaia /Lago de Vidro/
+1 SEX F
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F19@
+0 @D40@ INDI
+1 NAME Júlio /Lago de Vidro/
+1 SEX M
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F20@
+0 @D41@ INDI
+1 NAME Iara /Monte da Lua/
+1 SEX F
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F20@
+0 @D42@ INDI
+1 NAME Nilo /Monte da Lua/
+1 SEX M
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F21@
+0 @D43@ INDI
+1 NAME Lívia /Monte da Lua/
+1 SEX F
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F21@
+0 @D44@ INDI
+1 NAME Rui /Monte da Lua/
+1 SEX M
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F22@
+0 @D45@ INDI
+1 NAME Nara /Bosque Celeste/
+1 SEX F
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F22@
+0 @D46@ INDI
+1 NAME Tadeu /Bosque Celeste/
+1 SEX M
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F23@
+0 @D47@ INDI
+1 NAME Rosa /Bosque Celeste/
+1 SEX F
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F23@
+0 @D48@ INDI
+1 NAME Xavier /Bosque Celeste/
+1 SEX M
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F24@
+0 @D49@ INDI
+1 NAME Aurora /Jardim Lunar/
+1 SEX F
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F24@
+0 @D50@ INDI
+1 NAME Dário /Jardim Lunar/
+1 SEX M
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F25@
+0 @D51@ INDI
+1 NAME Célia /Jardim Lunar/
+1 SEX F
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F25@
+0 @D52@ INDI
+1 NAME Flávio /Jardim Lunar/
+1 SEX M
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F26@
+0 @D53@ INDI
+1 NAME Elisa /Rio de Prata/
+1 SEX F
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F26@
+0 @D54@ INDI
+1 NAME Hélio /Rio de Prata/
+1 SEX M
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F27@
+0 @D55@ INDI
+1 NAME Gaia /Rio de Prata/
+1 SEX F
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F27@
+0 @D56@ INDI
+1 NAME Júlio /Rio de Prata/
+1 SEX M
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F28@
+0 @D57@ INDI
+1 NAME Iara /Vila das Nuvens/
+1 SEX F
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F28@
+0 @D58@ INDI
+1 NAME Nilo /Vila das Nuvens/
+1 SEX M
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F29@
+0 @D59@ INDI
+1 NAME Lívia /Vila das Nuvens/
+1 SEX F
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F29@
+0 @D60@ INDI
+1 NAME Rui /Vila das Nuvens/
+1 SEX M
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F30@
+0 @D61@ INDI
+1 NAME Nara /Ponte de Cristal/
+1 SEX F
+1 BIRT
+2 DATE 1831
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1901
+1 FAMS @F30@
+0 @D62@ INDI
+1 NAME Tadeu /Ponte de Cristal/
+1 SEX M
+1 BIRT
+2 DATE 1832
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1902
+1 FAMS @F31@
+0 @D63@ INDI
+1 NAME Rosa /Ponte de Cristal/
+1 SEX F
+1 BIRT
+2 DATE 1830
+2 PLAC Vila Imaginária, País Fictício
+1 DEAT
+2 DATE 1900
+1 FAMS @F31@
+0 @F1@ FAM
+1 HUSB @D2@
+1 WIFE @D3@
+1 CHIL @D1@
+0 @F2@ FAM
+1 HUSB @D4@
+1 WIFE @D5@
+1 CHIL @D2@
+0 @F3@ FAM
+1 HUSB @D6@
+1 WIFE @D7@
+1 CHIL @D3@
+0 @F4@ FAM
+1 HUSB @D8@
+1 WIFE @D9@
+1 CHIL @D4@
+0 @F5@ FAM
+1 HUSB @D10@
+1 WIFE @D11@
+1 CHIL @D5@
+0 @F6@ FAM
+1 HUSB @D12@
+1 WIFE @D13@
+1 CHIL @D6@
+0 @F7@ FAM
+1 HUSB @D14@
+1 WIFE @D15@
+1 CHIL @D7@
+0 @F8@ FAM
+1 HUSB @D16@
+1 WIFE @D17@
+1 CHIL @D8@
+0 @F9@ FAM
+1 HUSB @D18@
+1 WIFE @D19@
+1 CHIL @D9@
+0 @F10@ FAM
+1 HUSB @D20@
+1 WIFE @D21@
+1 CHIL @D10@
+0 @F11@ FAM
+1 HUSB @D22@
+1 WIFE @D23@
+1 CHIL @D11@
+0 @F12@ FAM
+1 HUSB @D24@
+1 WIFE @D25@
+1 CHIL @D12@
+0 @F13@ FAM
+1 HUSB @D26@
+1 WIFE @D27@
+1 CHIL @D13@
+0 @F14@ FAM
+1 HUSB @D28@
+1 WIFE @D29@
+1 CHIL @D14@
+0 @F15@ FAM
+1 HUSB @D30@
+1 WIFE @D31@
+1 CHIL @D15@
+0 @F16@ FAM
+1 HUSB @D32@
+1 WIFE @D33@
+1 CHIL @D16@
+0 @F17@ FAM
+1 HUSB @D34@
+1 WIFE @D35@
+1 CHIL @D17@
+0 @F18@ FAM
+1 HUSB @D36@
+1 WIFE @D37@
+1 CHIL @D18@
+0 @F19@ FAM
+1 HUSB @D38@
+1 WIFE @D39@
+1 CHIL @D19@
+0 @F20@ FAM
+1 HUSB @D40@
+1 WIFE @D41@
+1 CHIL @D20@
+0 @F21@ FAM
+1 HUSB @D42@
+1 WIFE @D43@
+1 CHIL @D21@
+0 @F22@ FAM
+1 HUSB @D44@
+1 WIFE @D45@
+1 CHIL @D22@
+0 @F23@ FAM
+1 HUSB @D46@
+1 WIFE @D47@
+1 CHIL @D23@
+0 @F24@ FAM
+1 HUSB @D48@
+1 WIFE @D49@
+1 CHIL @D24@
+0 @F25@ FAM
+1 HUSB @D50@
+1 WIFE @D51@
+1 CHIL @D25@
+0 @F26@ FAM
+1 HUSB @D52@
+1 WIFE @D53@
+1 CHIL @D26@
+0 @F27@ FAM
+1 HUSB @D54@
+1 WIFE @D55@
+1 CHIL @D27@
+0 @F28@ FAM
+1 HUSB @D56@
+1 WIFE @D57@
+1 CHIL @D28@
+0 @F29@ FAM
+1 HUSB @D58@
+1 WIFE @D59@
+1 CHIL @D29@
+0 @F30@ FAM
+1 HUSB @D60@
+1 WIFE @D61@
+1 CHIL @D30@
+0 @F31@ FAM
+1 HUSB @D62@
+1 WIFE @D63@
+1 CHIL @D31@
+0 TRLR

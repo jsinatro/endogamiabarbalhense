@@ -1,0 +1,50 @@
+/* Atlas: contextual editing, responsive in both display layouts. */
+#profile .atlas-context-list,#profile .atlas-family-cards{display:grid;gap:8px;min-width:0}
+#profile .atlas-context-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 10px;border:1px solid var(--border);border-radius:7px;background:var(--panel);min-width:0}
+#profile .atlas-context-copy{display:grid;gap:4px;flex:1;min-width:0}
+#profile .atlas-context-copy small,.atlas-relative-copy small{font:500 12px/1.4 system-ui;color:var(--muted)}
+#profile .atlas-context-copy strong,.atlas-relative-copy strong{font:650 14px/1.35 system-ui;color:var(--ink);overflow-wrap:anywhere}
+#profile .atlas-context-copy strong.atlas-unknown{color:var(--muted);font-weight:400}
+#profile .atlas-row-actions{display:flex;gap:5px;align-items:center;justify-content:flex-end;flex:none;flex-wrap:wrap}
+#profile .atlas-context-action{font:600 12px/1.35 system-ui;padding:8px 10px;min-height:35px;white-space:normal;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:6px}
+#profile .atlas-context-action:hover,#profile .atlas-context-action:focus-visible{border-color:var(--accent);color:var(--accent);background:var(--accent-bg)}
+#profile .atlas-source-action{background:transparent;color:var(--muted);font-weight:500}
+#profile .atlas-context-footer{display:flex;flex-wrap:wrap;gap:7px;padding-top:5px}
+#profile .atlas-family-cards{gap:12px}
+#profile .atlas-family-intro{font-size:12px;color:var(--muted);margin:0 0 2px;line-height:1.5}
+#profile .atlas-family-card{border:1px solid var(--border);background:var(--panel);border-radius:9px;overflow:hidden;display:grid;gap:0}
+#profile .atlas-family-heading{padding:11px 12px;background:var(--surface);display:grid;gap:3px}
+#profile .atlas-family-heading strong{font-size:14px;color:var(--ink)}
+#profile .atlas-family-heading small{font-size:11px;color:var(--muted)}
+#profile .atlas-family-card .atlas-context-row{border:0;border-bottom:1px solid var(--border);border-radius:0}
+#profile .atlas-relative-row{display:flex;align-items:center;gap:10px;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--border);padding:11px 12px;text-align:left;width:100%;cursor:pointer;min-width:0}
+#profile .atlas-relative-row:hover,#profile .atlas-relative-row:focus-visible{background:var(--accent-bg);outline:2px solid var(--accent);outline-offset:-2px}
+#profile .atlas-relative-row .fs-person-icon{width:35px;height:35px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--surface);color:var(--muted);font-size:16px}
+#profile .atlas-relative-row .fs-person-icon.f{background:var(--female-bg);color:var(--female)}
+#profile .atlas-relative-row .fs-person-icon.m{background:var(--male-bg);color:var(--male)}
+#profile .atlas-relative-copy{display:grid;gap:2px;min-width:0;flex:1}
+#profile .atlas-relative-copy strong{color:var(--accent)}
+#profile .atlas-relative-arrow{font-size:23px;color:var(--muted)}
+#profile .atlas-family-card>.atlas-add-relative{justify-self:start;margin:9px 10px;white-space:normal;text-align:left}
+#profile .atlas-profile-details{margin-top:12px;border:1px solid var(--border);border-radius:7px;padding:10px}
+#profile .atlas-profile-details>summary{cursor:pointer;color:var(--ink);font-weight:650;font-size:13px}
+#profile .atlas-profile-details .studio-profile-extra{border:0;margin:0;padding:10px 0 0}
+.atlas-editor .atlas-person-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;border:1px solid var(--border);padding:13px;border-radius:9px;margin:8px 0;background:var(--panel)}
+.atlas-editor .atlas-person-fields h3,.atlas-editor .atlas-person-fields p{grid-column:1/-1;margin:0}
+.atlas-editor .atlas-person-fields h3{font:700 15px system-ui}
+.atlas-editor .atlas-person-fields .edit-field{min-width:0;margin:0}
+.atlas-editor .atlas-person-fields .edit-field:has([name=given]),.atlas-editor .atlas-person-fields .edit-field:has([name=familySearchId]),.atlas-editor .atlas-person-fields .edit-field:has([name=deathRecorded]){grid-column:1/-1}
+.atlas-editor .atlas-relative-preview{display:grid;gap:5px;padding:10px 12px;border:1px solid var(--border);border-radius:7px;background:var(--surface);overflow-wrap:anywhere}
+.atlas-editor .atlas-relative-preview small{color:var(--muted)}
+.atlas-editor .atlas-relative-preview[hidden],.atlas-editor .atlas-relative-new[hidden],.atlas-editor .edit-field[hidden]{display:none!important}
+@media(max-width:650px){
+ #profile .atlas-context-row{align-items:flex-start;gap:7px;padding:10px 8px}
+ #profile .atlas-row-actions{max-width:46%;gap:4px}
+ #profile .atlas-context-action{min-height:40px;padding:7px 9px;font-size:12px}
+ .atlas-editor .atlas-person-fields{grid-template-columns:minmax(0,1fr)}
+}
+
+#profile .atlas-family-card>.atlas-correct-group{justify-self:start;margin:0 10px 10px;color:var(--muted);background:transparent;border-style:dashed;white-space:normal;text-align:left}
+.atlas-editor .atlas-relative-preview p{margin:0;font-size:13px;line-height:1.5}
+.atlas-editor .edit-field:has([name=consent]){display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:flex-start;gap:10px;line-height:1.5}
+.atlas-editor .edit-field:has([name=consent]) input{width:18px;height:18px;flex:none;margin:2px 0 0}

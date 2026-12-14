@@ -1,3 +1,822 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=https://jsinatro.github.io/nta/atlas-das-linhagens/?v=40"><title>Atlas | NTA</title><meta name="description" content="Gerenciamento, visualização e pesquisa genealógica."><style>body{margin:0;background:#f7f8fa;color:#263343;font:16px/1.6 system-ui,sans-serif}main{max-width:540px;margin:12vh auto;padding:28px;background:#fff;border:1px solid #dce3ed;border-radius:14px}h1{margin:.25rem 0}a{color:#235fa7}a.primary{display:inline-block;padding:10px 18px;background:#235fa7;color:#fff;border-radius:8px;text-decoration:none;font-weight:700}small{color:#59687a}main>img{width:44px;height:44px}@media(max-width:600px){main{margin:5vh 14px;padding:20px}}</style></head>
-<body><main><img src="/nta/assets/logo.svg" alt="NTA" width="44" height="44"><h1>Atlas</h1><p>Gerenciamento, visualização e pesquisa genealógica.</p><p>Estamos abrindo o aplicativo. Se ele não abrir automaticamente, use o botão abaixo.</p><p><a class="primary" href="https://jsinatro.github.io/nta/atlas-das-linhagens/?v=40" rel="noreferrer">Abrir Atlas</a></p><p><a href="/nta/">Voltar ao NTA</a></p><small>Projeto gratuito e de código aberto. O endereço de execução foi preservado para manter seus dados locais.</small></main></body></html>
+<html lang="pt-BR" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="Atlas — exploração independente de um acervo genealógico"><title>Atlas | Arquivo Genealógico</title>
+<script>(()=>{"use strict";const key="nta-theme-v1",root=document.documentElement;let current="light";function read(){try{const value=localStorage.getItem(key);return value==="dark"?"dark":value==="light"?"light":current}catch{return current}}function apply(value){current=value==="dark"?"dark":"light";root.dataset.theme=current;return current}function choose(value){apply(value);try{localStorage.setItem(key,current)}catch{}return current}function bind(render){const refresh=()=>render(apply(read()));refresh();window.addEventListener("storage",e=>{if(e.key===key||e.key===null)refresh()});window.addEventListener("pageshow",refresh);return value=>render(choose(value))}apply(read());window.NTATheme={read,choose,bind};})();
+</script><style>
+:root{color-scheme:dark;--ink:#eceef2;--muted:#a1a8b5;--cream:#101216;--border:#343943;--gold:#d5a777;--panel:#191c22;--surface:#20242c;--accent:#e2af81;--line:#697485;--male:#8cb8ed;--female:#d7a1d2;--neutral:#b4bac3}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--cream);color:var(--ink);font:14px/1.65 system-ui,-apple-system,sans-serif}button,input,select{font:inherit}button{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button:disabled{opacity:.5;cursor:default}
+.top{background:#14171c;display:flex;align-items:center;gap:30px;padding:13px clamp(20px,4vw,64px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}.logo{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:12px}.seal{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);font:700 15px system-ui;letter-spacing:-.08em;border-radius:8px}.logo b{font-size:12px;letter-spacing:.14em;display:block}.logo small{font-size:11px;display:block;color:var(--muted)}nav{display:flex;gap:25px;margin-left:auto}nav a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:650}nav a:hover{color:var(--accent)}.status{font-size:11px;color:var(--muted);border-left:1px solid var(--border);padding-left:17px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 88% 20%,#2b2c37 0,transparent 55%),linear-gradient(115deg,#17191f,#1e2129);border-bottom:1px solid var(--border);padding:40px clamp(24px,6vw,92px) 30px}.hero::after{content:"";position:absolute;pointer-events:none;right:0;top:0;width:42%;height:100%;opacity:.18;background-image:linear-gradient(#72809733 1px,transparent 1px),linear-gradient(90deg,#72809733 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(90deg,transparent,#000)}.hero>*{position:relative;z-index:1}.tag{color:var(--accent);font-size:10px;font-weight:750;letter-spacing:.18em}.hero h1{font:650 clamp(36px,5vw,66px)/1.08 system-ui,sans-serif;letter-spacing:-.055em;margin:15px 0}.hero h1 em{color:var(--accent);font-style:normal;font-weight:450}.hero p{max-width:660px;color:var(--muted);font-size:15px}.action{display:inline-flex;align-items:center;gap:36px;background:var(--accent);color:#201a17;padding:10px 15px;text-decoration:none;margin-top:10px;font-size:13px;font-weight:750;border-radius:6px}.action:hover{background:#f0c8a5}.stats{display:flex;gap:clamp(24px,5vw,70px);border-top:1px solid var(--border);margin-top:28px;padding-top:20px;flex-wrap:wrap}.stats b{display:block;font:650 27px/1.3 system-ui;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.stats small{font-size:12px;color:var(--muted)}
+.app{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);min-height:630px;max-width:1800px;margin:auto}.browse{background:#15181e;border-right:1px solid var(--border);padding:28px 20px}.browse h2,.about h2{font:650 25px/1.2 system-ui;letter-spacing:-.045em;margin:13px 0}.browse p{font-size:13px;color:var(--muted)}label{font-size:10px;letter-spacing:.12em;font-weight:750;display:block;margin:20px 0 8px;color:var(--muted)}input{background:#101216;color:var(--ink);padding:12px;width:100%;border:1px solid var(--border);border-radius:6px;font-size:13px}input:focus{border-color:var(--accent)}.res-head{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);font-size:10px;font-weight:750;letter-spacing:.1em;margin-top:24px;padding-bottom:8px;color:var(--muted)}.results{max-height:68vh;overflow:auto;scrollbar-color:#535b69 #16191e}.person-result{width:100%;display:block;text-align:left;padding:12px 8px;background:transparent;border:0;border-bottom:1px solid #292e36;cursor:pointer;border-left:2px solid transparent}.person-result:hover,.person-result.selected{background:#252932;border-left-color:var(--accent)}.person-result b{display:block;font:600 13px/1.45 system-ui}.person-result small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.profile{min-width:0;padding:32px clamp(20px,3vw,48px);scroll-margin-top:75px}.empty{max-width:480px;margin:100px auto;text-align:center}.empty span{font:60px system-ui;color:var(--accent)}.empty h2{font:650 30px system-ui}.empty p{color:var(--muted)}.person-header{display:flex;align-items:center;gap:17px}.avatar{width:64px;height:64px;border-radius:12px;display:grid;place-items:center;background:#25334b;border:1px solid #527396;color:var(--male);font:650 26px system-ui;flex-shrink:0}.avatar.f{background:#3d2b40;color:var(--female);border-color:#875b83}.person-header small{font-size:10px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase}.person-header h2{font:650 clamp(26px,3.5vw,40px)/1.15 system-ui;letter-spacing:-.045em;margin:6px 0}.yearline{color:var(--muted);font-size:13px}.rule{border-top:1px solid var(--border);margin:23px 0}.subheading{font-size:10px;font-weight:750;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin:24px 0 12px}.bio{font:16px/1.8 system-ui;max-width:780px;color:#d4d8e0}.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fact{border:1px solid var(--border);background:var(--panel);padding:12px 14px;border-radius:7px}.fact small{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}.fact strong{font-size:13px;overflow-wrap:anywhere}.kin{display:grid;grid-template-columns:1fr 1fr;gap:16px}.kin h4{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 9px}.kinbox{border-top:1px solid var(--border);padding-top:12px}.link-person{display:block;text-align:left;width:100%;padding:9px 10px;margin-bottom:5px;background:var(--panel);border:1px solid var(--border);border-radius:5px;color:var(--ink);cursor:pointer;font-size:13px}.link-person:hover{border-color:var(--accent);background:var(--surface)}.none{color:var(--muted);font-size:13px}.warn{border-left:2px solid var(--accent);background:#201e1c;padding:12px;font-size:12px;margin-top:24px;color:#c4b7a9}.about{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;padding:55px 6%;border-top:1px solid var(--border)}.about p{color:var(--muted);font-size:14px}footer{background:#14171c;border-top:1px solid var(--border);color:var(--muted);padding:22px 6%;display:flex;justify-content:space-between;gap:25px;font-size:10px;letter-spacing:.1em}
+.tree-section{margin:30px 0 10px;min-width:0;scroll-margin-top:82px}.tree-title{font:650 25px/1.2 system-ui;letter-spacing:-.04em;margin:0 0 6px}.tree-intro{font-size:12px;color:var(--muted);margin:0 0 14px}.tree-tools,.tree-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 9px}.tree-tabs{display:flex;gap:3px;padding:3px;border:1px solid var(--border);background:#181b21;border-radius:7px}.tree-tab,.tool-btn{border:1px solid transparent;border-radius:5px;padding:7px 11px;font-size:12px;font-weight:650;background:transparent;color:var(--muted);cursor:pointer}.tool-btn{border-color:var(--border);background:var(--panel);color:var(--ink);min-height:33px}.tool-btn:hover,.tree-tab:hover{border-color:var(--accent);color:var(--accent)}.tree-tab[aria-pressed=true]{background:var(--accent);color:#211a17}.tree-tools label{margin:0 0 0 auto;font-size:11px;letter-spacing:0}.tree-tools select{font:inherit;font-size:12px;background:var(--panel);color:var(--ink);border:1px solid var(--border);padding:7px;border-radius:5px}.zoom-value{min-width:45px;text-align:center;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}.tree-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:var(--muted);margin:7px 0 10px}.tree-legend span{display:inline-flex;align-items:center;gap:5px}.tree-dot{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--neutral)}.tree-dot.m{background:var(--male)}.tree-dot.f{background:var(--female)}
+.tree-viewport{overflow:auto;height:clamp(340px,62vh,680px);border:1px solid #3b414b;background:#111419;background-image:radial-gradient(#68748544 1px,transparent 1px);background-size:22px 22px;border-radius:8px;padding:24px;cursor:grab;overscroll-behavior:contain;scrollbar-color:#535b69 #15181d}.tree-viewport.dragging{cursor:grabbing;user-select:none}.tree-canvas{display:flex;align-items:center;width:max-content;min-width:100%;padding:8px 15px 8px 0;transform-origin:0 0}.tree-node{display:flex;align-items:center;flex-shrink:0;width:max-content;position:relative}.tree-nodebox{position:relative;display:flex;align-items:center;flex:none}.tree-card{display:flex;flex-direction:column;justify-content:center;flex:none;width:178px;min-height:76px;padding:10px 13px;background:#242932;border:1px solid #555f70;border-left:4px solid var(--neutral);color:var(--ink);font:inherit;text-align:left;cursor:pointer;border-radius:7px;overflow-wrap:anywhere;box-shadow:0 3px 12px #0004}.tree-card.m{background:#1d2b3c;border-color:#496584;border-left-color:var(--male)}.tree-card.f{background:#36263a;border-color:#795879;border-left-color:var(--female)}.tree-card:hover{filter:brightness(1.15);outline:1px solid var(--accent)}.tree-card.root{outline:2px solid var(--accent);outline-offset:3px;cursor:default;opacity:1}.tree-card strong{font:650 13px/1.3 system-ui}.tree-card small{font-size:11px;color:#c3c8d2;margin-top:4px}.tree-toggle{position:absolute;right:-12px;z-index:2;width:25px;height:25px;display:grid;place-items:center;border:1px solid #727b89;border-radius:50%;background:#242a34;color:var(--ink);cursor:pointer;font:750 16px/1 system-ui;padding:0}.tree-toggle:hover{border-color:var(--accent);color:var(--accent)}.tree-children{display:flex;flex-direction:column;position:relative;padding-left:24px;align-self:stretch;justify-content:center}.tree-children::before{content:"";position:absolute;left:0;top:50%;width:24px;border-top:1px solid var(--line)}.tree-branch{position:relative;display:flex;align-items:center;padding:5px 0 5px 24px}.tree-branch::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1px solid var(--line)}.tree-branch:first-child::before{top:50%}.tree-branch:last-child::before{bottom:50%}.tree-branch:only-child::before{display:none}.tree-branch::after{content:"";position:absolute;left:0;top:50%;width:24px;border-top:1px solid var(--line)}.tree-foot{font-size:11px;color:var(--muted);margin-top:9px;line-height:1.6}.tree-message{font-size:13px;color:var(--muted);max-width:400px;padding:15px}
+.tree-section.expanded{position:fixed;inset:0;z-index:100;margin:0;padding:20px clamp(12px,3vw,35px);background:var(--cream);display:flex;flex-direction:column;overflow:auto}.tree-section.expanded .tree-viewport{flex:1;min-height:180px;height:auto}.tree-section.expanded .tree-intro{margin-bottom:8px}body.tree-full{overflow:hidden}.tree-section.expanded .tree-tools label{margin-left:0}
+@media(max-width:850px){nav,.status{display:none}.app,.about{grid-template-columns:1fr}.browse{padding:22px;border-bottom:1px solid var(--border)}.profile{padding:25px 20px}.results{max-height:230px}.about{gap:5px}.hero{padding:34px 22px 24px}.tree-viewport{height:55vh}.tree-tools label{margin-left:0}}@media(max-width:520px){.facts,.kin{grid-template-columns:1fr}.person-header h2{font-size:28px}.hero h1{font-size:38px}.stats{gap:19px}.stats b{font-size:23px}.tree-viewport{padding:14px;min-height:280px}.tree-tools,.tree-controls{gap:5px}.tool-btn,.tree-tab{padding:7px 8px}.tree-card{width:150px;min-height:70px;padding:8px}.tree-card strong{font-size:12px}footer{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.profile-tree-jump{margin-top:9px;color:var(--accent)}
+
+/* Leque cartográfico — SVG vetorial sem dependências externas */
+.fan-only{display:none}.fan-mode .fan-only{display:flex}.fan-mode .tree-legend{display:none}.fan-mode [data-action="unfold"]{display:none}
+.fan-settings{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;min-width:0}.fan-settings label{margin:0;font-size:10px;letter-spacing:.07em}.fan-settings select,.fan-settings input{width:auto;background:var(--panel);color:var(--ink);border:1px solid var(--border);padding:7px 9px;border-radius:5px;font-size:12px}.fan-settings input{flex:1;min-width:130px;max-width:300px}.fan-status{font-size:11px;color:var(--muted)}
+.tree-workspace{min-width:0;min-height:0}.fan-mode .tree-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,245px);gap:10px}.fan-mode .tree-canvas{min-width:0;padding:0;display:block;width:max-content}.fan-mode .tree-viewport{padding:10px;background:#111419;height:clamp(420px,68vh,750px)}
+.fan-panel{display:none;min-width:0;min-height:0;background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:15px;overflow:auto}.fan-mode .fan-panel{display:block}.fan-panel .tag{letter-spacing:.12em}.fan-panel h4{font-size:17px;line-height:1.28;letter-spacing:-.03em;margin:9px 0 5px;overflow-wrap:anywhere}.fan-panel p{font-size:12px;color:var(--muted);margin:6px 0 10px}.fan-panel .tool-btn{width:100%;text-align:left;margin:4px 0}.fan-panel .fan-path{font-size:11px;border-left:2px solid var(--accent);padding-left:9px;line-height:1.5;overflow-wrap:anywhere}.fan-panel .fan-metrics{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}.fan-metric{padding:8px;background:#13161b;border:1px solid #303640;border-radius:5px}.fan-metric strong{display:block;font-size:18px;line-height:1.25;color:var(--ink)}.fan-metric small{font-size:10px;color:var(--muted)}.fan-repeat{color:#e7bc81!important}.fan-coverage{font-size:11px;color:var(--muted);display:flex;flex-direction:column;gap:5px;margin-top:8px}.fan-cover-row{display:grid;grid-template-columns:23px 1fr 48px;gap:6px;align-items:center}.fan-cover-bar{height:5px;border-radius:3px;background:#353a44;overflow:hidden}.fan-cover-bar i{display:block;height:100%;background:var(--accent)}.fan-cover-row span:last-child{text-align:right;font-variant-numeric:tabular-nums}.fan-legend{font-size:10px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;margin-bottom:9px}.fan-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.fan-svg{display:block;overflow:visible;font-family:system-ui,sans-serif;user-select:none}.fan-svg [data-fan-slot]{cursor:pointer;outline:none}.fan-svg [data-fan-slot] .fan-cell{transition:fill-opacity .12s,stroke .12s;stroke:#101419;stroke-width:1.7;vector-effect:non-scaling-stroke}.fan-svg [data-fan-slot]:hover .fan-cell,.fan-svg [data-fan-slot]:focus-visible .fan-cell,.fan-svg .fan-active .fan-cell{stroke:#ffddb6;stroke-width:3;fill-opacity:1}.fan-svg .fan-trail .fan-cell{stroke:#e2af81;stroke-width:2.3}.fan-svg .fan-matching .fan-cell{stroke:#f4dc94;stroke-width:2.2}.fan-svg .fan-muted{opacity:.22}.fan-svg text{pointer-events:none}.fan-svg .fan-name{fill:#f5f5f6;font-weight:650}.fan-svg .fan-date{fill:#c2c9d4}.fan-svg .fan-sosa{fill:#d6bd96}.fan-svg .fan-empty{fill:#191d24;stroke:#303640;stroke-width:1;vector-effect:non-scaling-stroke}.fan-svg .fan-ring{fill:none;stroke:#4b5260;stroke-width:.8;vector-effect:non-scaling-stroke}.fan-svg .fan-repeat-dot{fill:#f0c78f;stroke:#101419;stroke-width:1}
+.tree-section.expanded .tree-workspace{flex:1;min-height:160px;display:flex;flex-direction:column}.tree-section.expanded .tree-viewport{height:auto;flex:1}.tree-section.expanded.fan-mode .tree-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(205px,265px)}.tree-section.expanded.fan-mode .tree-viewport{height:100%;min-height:0}.tree-section.expanded.fan-mode .fan-panel{height:100%}
+@media(max-width:760px){.fan-mode .tree-workspace,.tree-section.expanded.fan-mode .tree-workspace{display:flex;flex-direction:column}.fan-mode .tree-viewport{height:55vh;min-height:300px}.fan-mode .fan-panel{max-height:300px}.tree-section.expanded.fan-mode .tree-viewport{height:auto;min-height:280px;flex:1}.tree-section.expanded.fan-mode .fan-panel{height:auto;max-height:220px}.tree-section.expanded.fan-mode{overflow:auto}.fan-settings input{max-width:none}}
+@media(prefers-reduced-motion:reduce){.fan-svg [data-fan-slot] .fan-cell{transition:none}}
+.tree-section:not(.fan-mode) .fan-only{display:none}.profile-fan-jump{color:var(--accent);margin-top:9px}.fan-svg [data-fan-slot]:focus-visible .fan-cell{stroke:#fff0d7;stroke-width:4}
+.fan-mode .tree-canvas{margin-inline:auto}.fan-repeat-list{font-size:11px;margin-top:13px}.fan-repeat-item{border-top:1px solid var(--border);padding:8px 0}.fan-repeat-item b{display:block;color:var(--ink);font-size:12px}.fan-repeat-item button{display:inline-block!important;width:auto!important;padding:4px 7px;min-height:27px;margin:3px 4px 0 0!important;color:var(--accent)}.fan-settings [aria-pressed=true]{background:#59452f;color:#ffdfb3;border-color:var(--accent)}
+
+/* Câmara 2D: navegação cartográfica independente de barras de rolagem */
+.tree-viewport,.fan-mode .tree-viewport{position:relative;overflow:hidden;overflow:clip;touch-action:none;overscroll-behavior:contain;padding:0;isolation:isolate;cursor:grab;background-color:#111419;background-image:radial-gradient(#68748540 1px,transparent 1px);background-size:22px 22px}
+.tree-viewport .tree-canvas,.fan-mode .tree-viewport .tree-canvas{position:absolute;left:0;top:0;width:max-content;min-width:0;margin:0!important;transform-origin:0 0;will-change:transform}
+.tree-viewport.dragging,.tree-viewport.dragging *{cursor:grabbing!important;user-select:none;-webkit-user-select:none}
+.tree-viewport:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tree-viewport .tree-card,.tree-viewport .tree-card *,.tree-viewport svg{user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+.map-instructions{border:1px solid var(--border);border-radius:6px;font-size:11px;line-height:1.5;color:var(--muted);padding:6px 9px;margin:0 0 10px;background:#151a20;display:flex;align-items:center;gap:7px;flex-wrap:wrap}.map-instructions b{color:var(--accent)}.map-full-help{display:none}.tree-section.expanded .map-full-help{display:inline}.tree-section.expanded .map-inline-help{display:none}
+@media(max-width:620px){.map-instructions{font-size:10px;padding:5px 7px}.map-instructions .map-desktop{display:none}}
+.nta-home{color:var(--accent);text-decoration:none;border:1px solid var(--border);border-radius:6px;padding:6px 10px;font-size:12px;font-weight:700;white-space:nowrap}.nta-home:hover{border-color:var(--accent)}@media(max-width:850px){.nta-home{margin-left:auto}.top{gap:10px}}
+.atlas-data{max-width:1240px;margin:0 auto 30px;padding:24px;border:1px solid var(--border);background:var(--panel);border-radius:12px;display:grid;gap:12px}.atlas-data h2,.atlas-data p{margin:0}.atlas-data p,.atlas-data small{color:var(--muted)}.atlas-data-actions{display:flex;gap:10px;flex-wrap:wrap}.atlas-file-label{cursor:pointer;display:inline-flex;align-items:center}.atlas-link{display:grid;gap:7px}.atlas-link label{font-size:12px;color:var(--muted);font-weight:700}.atlas-link>div{display:flex;gap:10px;flex-wrap:wrap}.atlas-link input{flex:1;min-width:160px;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:6px;padding:11px}.atlas-data .atlas-source{color:var(--accent);font-weight:700}.atlas-feedback{min-height:1.3em}.atlas-feedback[data-error="true"]{color:#ffb4a8}.atlas-data .tool-btn:disabled{opacity:.5;cursor:not-allowed}@media(max-width:700px){.atlas-data{margin:0 12px 24px;padding:16px}}
+
+/* Paleta NTA compartilhada. */
+:root[data-theme=dark]{color-scheme:dark;--cream:#080808;--panel:#111722;--surface:#181f2b;--ink:#e3e9f1;--muted:#9caabd;--border:#2c3645;--accent:#8cb7e9;--gold:#8cb7e9;--line:#6c7e94;--male:#8cb8ed;--female:#d7a1d2;--neutral:#b4bac3;--header:#0e131c;--canvas:#0b1018;--accent-bg:#1d3048;--on-accent:#080808;--male-bg:#1b2d44;--female-bg:#33263b;--bio:#d4dce7;--warning-bg:#30251b;--warning-fg:#eec893}
+:root[data-theme=light]{color-scheme:light;--cream:#f5f7fa;--panel:#fff;--surface:#eef2f7;--ink:#1d2939;--muted:#526175;--border:#cbd5e1;--accent:#205c9e;--gold:#205c9e;--line:#9aaaba;--male:#205c9e;--female:#784b8a;--neutral:#657187;--header:#fff;--canvas:#f4f7fb;--accent-bg:#e4edf9;--on-accent:#fff;--male-bg:#e2edfa;--female-bg:#f1e6f4;--bio:#334155;--warning-bg:#fff5e4;--warning-fg:#775220}
+.top,footer{background:var(--header)}.browse{background:var(--panel)}input{background:var(--cream)}.person-result{border-bottom-color:var(--border)}.person-result:hover,.person-result.selected{background:var(--accent-bg)}.avatar,.tree-card.m{background:var(--male-bg);border-color:var(--male)}.avatar.f,.tree-card.f{background:var(--female-bg);border-color:var(--female)}.bio{color:var(--bio)}.warn{background:var(--warning-bg);color:var(--warning-fg)}.action,.tree-tab[aria-pressed=true]{color:var(--on-accent)}.action:hover{background:var(--accent);filter:brightness(.93)}.tree-tabs,.tree-toggle,.map-instructions,.fan-metric{background:var(--surface);border-color:var(--border)}.tree-card:not(.m):not(.f){background:var(--surface);border-color:var(--border)}.tree-card small{color:var(--muted)}.tree-viewport,.fan-mode .tree-viewport{background-color:var(--canvas);border-color:var(--border);scrollbar-color:var(--line) var(--canvas)}.results{scrollbar-color:var(--line) var(--panel)}.fan-cover-bar{background:var(--border)}.fan-settings [aria-pressed=true]{background:var(--accent-bg);color:var(--accent);border-color:var(--accent)}
+[data-theme=dark] .hero{background:radial-gradient(ellipse at 88% 20%,#1a2a42,transparent 55%),linear-gradient(115deg,#111721,#080808)}
+[data-theme=dark] .tag,[data-theme=dark] .logo b,[data-theme=dark] .seal,[data-theme=dark] footer{font-family:ui-monospace,Consolas,monospace}
+[data-theme=light] .hero{background:radial-gradient(ellipse at 88% 20%,#e1ebf9,transparent 55%),linear-gradient(115deg,#fff,#f3f6fa)}
+.theme-toggle{color:var(--ink);background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:6px 10px;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap}.theme-toggle:hover{color:var(--accent);border-color:var(--accent)}
+@media(max-width:520px){.top{padding:10px;gap:6px}.seal{width:33px;height:33px}.logo{gap:6px}.logo b{font-size:10px;letter-spacing:.05em}.logo small{font-size:9px}.nta-home,.theme-toggle{padding:6px;font-size:11px}}
+.fan-svg rect[fill="#111419"]{fill:var(--canvas)}.fan-svg .fan-empty{fill:var(--surface);stroke:var(--border)}.fan-svg .fan-ring{stroke:var(--border)}.fan-svg [data-fan-slot] .fan-cell{stroke:var(--canvas)}.fan-svg [data-fan-slot]:hover .fan-cell,.fan-svg [data-fan-slot]:focus-visible .fan-cell,.fan-svg .fan-active .fan-cell{stroke:var(--accent);stroke-width:3}.fan-svg .fan-trail .fan-cell{stroke:var(--accent);stroke-width:2.3}
+[data-theme=light] .fan-svg .fan-name{fill:#18263b}[data-theme=light] .fan-svg .fan-date{fill:#34445a}[data-theme=light] .fan-svg .fan-sosa{fill:#364f74}[data-theme=light] .fan-svg text[fill="#a3aab6"],[data-theme=light] .fan-svg text[fill="#a9aeb8"]{fill:#526175}[data-theme=light] .fan-svg text[fill="#a6c7ea"]{fill:#205c9e}[data-theme=light] .fan-svg text[fill="#e1b0db"]{fill:#784b8a}[data-theme=light] .fan-repeat{color:#855e09!important}
+[data-theme=light] .fan-svg [fill="#294d6d"]{fill:#c4d9ef}
+[data-theme=light] .fan-svg [fill="#315a7b"]{fill:#b5cee9}
+[data-theme=light] .fan-svg [fill="#396486"]{fill:#cbdff4}
+[data-theme=light] .fan-svg [fill="#325978"]{fill:#bfd6ed}
+[data-theme=light] .fan-svg [fill="#294c69"]{fill:#cce0ef}
+[data-theme=light] .fan-svg [fill="#29475f"]{fill:#b6cce4}
+[data-theme=light] .fan-svg [fill="#243e55"]{fill:#d5e6f6}
+[data-theme=light] .fan-svg [fill="#263b50"]{fill:#c8d8e9}
+[data-theme=light] .fan-svg [fill="#654166"]{fill:#e6cce7}
+[data-theme=light] .fan-svg [fill="#754d77"]{fill:#dcc0e2}
+[data-theme=light] .fan-svg [fill="#825781"]{fill:#ebd6ef}
+[data-theme=light] .fan-svg [fill="#734b77"]{fill:#e1c7e5}
+[data-theme=light] .fan-svg [fill="#66426d"]{fill:#e4d0e8}
+[data-theme=light] .fan-svg [fill="#5b3e62"]{fill:#d9c4df}
+[data-theme=light] .fan-svg [fill="#513653"]{fill:#eadbea}
+[data-theme=light] .fan-svg [fill="#49314c"]{fill:#decee3}
+[data-theme=light] .fan-svg [fill="#356185"]{fill:#bfd7ef}
+[data-theme=light] .fan-svg [fill="#4a7b81"]{fill:#b8dedc}
+[data-theme=light] .fan-svg [fill="#596689"]{fill:#c7d0e8}
+[data-theme=light] .fan-svg [fill="#70618c"]{fill:#d6c9e7}
+[data-theme=light] .fan-svg [fill="#906c84"]{fill:#e8d0e0}
+[data-theme=light] .fan-svg [fill="#95694f"]{fill:#eedac7}
+[data-theme=light] .fan-svg [fill="#946f55"]{fill:#e7d3c6}
+[data-theme=light] .fan-svg [fill="#79715b"]{fill:#e4dfcc}
+[data-theme=light] .fan-svg [fill="#2f5678"]{fill:#c3dbf3}
+[data-theme=light] .fan-svg [fill="#70466f"]{fill:#e8d1e9}
+[data-theme=light] .fan-svg [fill="#505563"]{fill:#d5dbe5}
+[data-theme=light] .fan-svg [fill="#33323a"]{fill:#e0e8f3}
+
+/* Tema escuro terminal — regras próprias, sem modificar a apresentação clara. */
+:root[data-theme=dark]{color-scheme:dark;--cream:#080808;--panel:#111111;--surface:#191919;--ink:#f0f0f0;--muted:#b0b0b0;--border:#393939;--accent:#68dbe8;--gold:#68dbe8;--line:#777777;--male:#77cfe9;--female:#d8abe3;--neutral:#c4c4c4;--header:#0b0b0b;--canvas:#090909;--accent-bg:#1c3032;--on-accent:#080808;--male-bg:#142429;--female-bg:#281d2b;--bio:#e1e1e1;--warning-bg:#2a2117;--warning-fg:#edc489;--terminal:"Cascadia Code","DejaVu Sans Mono","Liberation Mono",Consolas,monospace;}
+[data-theme=dark] body,[data-theme=dark] .hero h1,[data-theme=dark] .stats b,[data-theme=dark] .browse h2,[data-theme=dark] .about h2,[data-theme=dark] .person-result b,[data-theme=dark] .empty h2,[data-theme=dark] .avatar,[data-theme=dark] .person-header h2,[data-theme=dark] .tree-title,[data-theme=dark] .tree-card strong,[data-theme=dark] .theme-toggle,[data-theme=dark] .fan-svg{font-family:var(--terminal)}
+[data-theme=dark] .hero{background:#0b0b0b}
+[data-theme=dark] .hero:after{background-image:linear-gradient(#45454555 1px,transparent 1px),linear-gradient(90deg,#45454555 1px,transparent 1px);opacity:.75}
+[data-theme=dark] .hero h1{font-size:clamp(32px,4.6vw,58px);line-height:1.15}
+[data-theme=dark] .tag:before{content:"> ";color:var(--accent)}
+[data-theme=dark] .seal,[data-theme=dark] .action,[data-theme=dark] .theme-toggle,[data-theme=dark] .nta-home,[data-theme=dark] .atlas-data,[data-theme=dark] input,[data-theme=dark] .tree-tabs,[data-theme=dark] .tool-btn,[data-theme=dark] .tree-tab,[data-theme=dark] .tree-card,[data-theme=dark] .tree-viewport,[data-theme=dark] .fan-panel,[data-theme=dark] .avatar{border-radius:3px}
+[data-theme=dark] .tree-viewport,[data-theme=dark] .fan-mode .tree-viewport{background-image:radial-gradient(#60606055 1px,transparent 1px)}
+[data-theme=dark] .action{color:#080808}
+[data-theme=dark] .person-result:hover,[data-theme=dark] .person-result.selected{border-left-color:var(--accent)}
+[data-theme=dark] .tree-card.m{border-color:#477482;border-left-color:var(--male)}
+[data-theme=dark] .tree-card.f{border-color:#795b7f;border-left-color:var(--female)}
+[data-theme=dark] .fan-svg .fan-sosa{fill:#d0d0d0}
+[data-theme=dark] .fan-svg circle[fill="#33323a"]{fill:#232323}
+[data-theme=dark] .fan-svg circle[stroke="#b58c6b"]{stroke:#68dbe8}
+[data-theme=dark] .fan-svg text[fill="#a6c7ea"]{fill:var(--male)}
+[data-theme=dark] .fan-svg text[fill="#e1b0db"]{fill:var(--female)}
+[data-theme=dark] .fan-svg [fill="#294d6d"]{fill:#25444c}
+[data-theme=dark] .fan-svg [fill="#315a7b"]{fill:#2b5058}
+[data-theme=dark] .fan-svg [fill="#396486"]{fill:#305d66}
+[data-theme=dark] .fan-svg [fill="#325978"]{fill:#294b54}
+[data-theme=dark] .fan-svg [fill="#294c69"]{fill:#25454e}
+[data-theme=dark] .fan-svg [fill="#29475f"]{fill:#263e45}
+[data-theme=dark] .fan-svg [fill="#243e55"]{fill:#21353b}
+[data-theme=dark] .fan-svg [fill="#263b50"]{fill:#202e34}
+[data-theme=dark] .fan-svg [fill="#654166"]{fill:#513751}
+[data-theme=dark] .fan-svg [fill="#754d77"]{fill:#614363}
+[data-theme=dark] .fan-svg [fill="#825781"]{fill:#6b4a6c}
+[data-theme=dark] .fan-svg [fill="#734b77"]{fill:#5b405d}
+[data-theme=dark] .fan-svg [fill="#66426d"]{fill:#503853}
+[data-theme=dark] .fan-svg [fill="#5b3e62"]{fill:#49364b}
+[data-theme=dark] .fan-svg [fill="#513653"]{fill:#403044}
+[data-theme=dark] .fan-svg [fill="#49314c"]{fill:#392c3c}
+[data-theme=dark] .fan-svg [fill="#2f5678"]{fill:#2e5360}
+[data-theme=dark] .fan-svg [fill="#70466f"]{fill:#5b3b5b}
+[data-theme=dark] .fan-svg [fill="#505563"]{fill:#3a3a3a}
+</style><style>.nta-header{--nta-bg:#fffaf8;--nta-fg:#25364b;--nta-sub:#626b78;--nta-border:#dddde4;--nta-accent:#235fa7;position:sticky;top:0;z-index:100;display:block;width:100%;height:66px;background:var(--nta-bg);color:var(--nta-fg);border-bottom:1px solid var(--nta-border);padding:0;transform:translateY(0);transition:transform .22s ease;box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif}
+[data-theme=dark] .nta-header{--nta-bg:#101723;--nta-fg:#eaf0fb;--nta-sub:#a8b6cb;--nta-border:#2b394e;--nta-accent:#77aeff;font-family:"DejaVu Sans Mono",Consolas,monospace}
+.nta-header.nta-retracted{transform:translateY(-100%);pointer-events:none}
+.nta-header .nta-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(12px,4vw,64px);height:100%;max-width:none;margin:0 auto}
+.nta-header .nta-brand{display:flex;align-items:center;gap:10px;color:var(--nta-fg);text-decoration:none;min-width:0}
+.nta-header .nta-brand img{width:40px;height:40px;flex:none}
+.nta-header .nta-brand strong,.nta-header .nta-brand small{display:block;line-height:1.3}
+.nta-header .nta-brand strong{font-size:15px;font-weight:800;letter-spacing:.12em}
+.nta-header .nta-brand small{font-size:10px;color:var(--nta-sub);white-space:nowrap}
+.nta-header .nta-nav{display:flex;align-items:center;gap:8px;margin:0;font-size:12px}
+.nta-header .nta-nav a,.nta-header .nta-theme{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:7px 12px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--nta-fg);font:inherit;font-weight:650;text-decoration:none;white-space:nowrap;cursor:pointer;width:auto;height:auto}
+.nta-header .nta-theme{border-color:var(--nta-border)}
+.nta-header .nta-nav a:hover,.nta-header .nta-theme:hover{border-color:var(--nta-accent);color:var(--nta-accent)}
+.nta-header .nta-theme svg{width:16px;height:16px;flex:none}
+.nta-header .nta-nav a:focus-visible,.nta-header .nta-theme:focus-visible,.nta-header .nta-brand:focus-visible{outline:2px solid var(--nta-accent);outline-offset:2px}
+@media(max-width:500px){.nta-header{height:58px}.nta-header .nta-brand img{width:34px;height:34px}.nta-header .nta-brand small{display:none}.nta-header .nta-nav{gap:2px}.nta-header .nta-nav a,.nta-header .nta-theme{padding:6px 8px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.nta-header{transition:none}}
+
+[data-theme=dark] .nta-header .nta-theme{border-radius:3px;background:#172131} [data-theme=dark] .nta-header .nta-nav a:hover,[data-theme=dark] .nta-header .nta-theme:hover{background:#1b2e48}
+.atlas-local{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px clamp(12px,4vw,64px);background:var(--paper,var(--cream));border-bottom:1px solid var(--border)}.atlas-local nav{display:flex;gap:14px;flex-wrap:wrap;font-size:12px}.atlas-local .status{display:inline;font-size:11px}</style><link rel="icon" type="image/svg+xml" href="./atlas-logo.svg"><style>
+:root[data-theme=light]{--cream:#faf8f6;--panel:#fff;--surface:#f5efee;--ink:#222d3c;--muted:#5b6574;--border:#dedce2;--accent:#235fa7;--gold:#235fa7;--header:#fffaf8;--canvas:#f9f7f8;--accent-bg:#e6effb}
+:root[data-theme=dark]{--cream:#0b1019;--panel:#141c29;--surface:#1b2636;--ink:#e7edf8;--muted:#a8b6cb;--border:#2f3e53;--accent:#77aeff;--gold:#77aeff;--line:#647b9a;--male:#82b9ff;--female:#d8abe3;--neutral:#bdc7d8;--header:#101723;--canvas:#0b1421;--accent-bg:#20364f;--on-accent:#091220;--male-bg:#182d47;--female-bg:#30253d;--bio:#dce7f7}
+[data-theme=light] .hero{background:radial-gradient(ellipse at 86% 15%,#f7e7e9,transparent 62%),linear-gradient(135deg,#fffaf8,#f5f7fc)}
+[data-theme=light] .tag{color:#985963}
+[data-theme=dark] .hero{background:radial-gradient(ellipse at 80% 15%,#1b3351,transparent 65%),#0d1421}
+[data-theme=dark] .hero:after{background-image:linear-gradient(#304b6940 1px,transparent 1px),linear-gradient(90deg,#304b6940 1px,transparent 1px)}
+[data-theme=dark] .tree-viewport,[data-theme=dark] .fan-mode .tree-viewport{background-image:radial-gradient(#3d587a66 1px,transparent 1px)}
+[data-theme=dark] .action{color:var(--on-accent)}
+[data-theme=dark] .tree-card.m{border-color:#42648e;border-left-color:var(--male)}
+[data-theme=dark] .fan-svg circle[stroke="#b58c6b"]{stroke:var(--accent)}
+</style><style>
+.atlas-modes{display:flex;align-items:center;gap:4px;border:1px solid var(--border);border-radius:7px;padding:3px;background:var(--panel);white-space:nowrap}
+.atlas-modes button{font:600 12px system-ui,sans-serif;border:0;background:transparent;color:var(--muted);border-radius:4px;padding:7px 10px;cursor:pointer}
+.atlas-modes button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+.atlas-modes button:hover:not([aria-pressed=true]){color:var(--accent);background:var(--surface)}
+.fs-tabs,.fs-screen-note{display:none}
+:root[data-atlas-mode=fs]{--cream:#f4f7f5;--panel:#fff;--surface:#eef4f2;--ink:#22343a;--muted:#526569;--border:#d5e1dc;--accent:#286b67;--gold:#286b67;--header:#fff;--canvas:#f4f8f7;--accent-bg:#e1f0ec;--on-accent:#fff;--bio:#33474a;--male:#356797;--female:#925f83;--male-bg:#e4edf8;--female-bg:#f4e8f0}
+[data-atlas-mode=fs] .atlas-local{background:#fff;box-shadow:0 1px 3px #102d2510}
+[data-atlas-mode=fs] .hero{background:#fff;padding:18px clamp(16px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+[data-atlas-mode=fs] .hero:after,[data-atlas-mode=fs] .hero p,[data-atlas-mode=fs] .hero .tag,[data-atlas-mode=fs] .hero .action{display:none}
+[data-atlas-mode=fs] .hero h1{font:680 clamp(19px,3vw,30px)/1.2 system-ui;letter-spacing:-.04em;margin:0}
+[data-atlas-mode=fs] .hero h1 br{display:none}
+[data-atlas-mode=fs] .hero h1 em{display:none}
+[data-atlas-mode=fs] .hero .stats{margin:0;padding:0;border:0;gap:22px}
+[data-atlas-mode=fs] .hero .stats b{font-size:18px}
+[data-atlas-mode=fs] .hero .stats small{font-size:10px}
+[data-atlas-mode=fs] .atlas-data{padding:18px clamp(16px,4vw,64px);background:var(--panel)}
+[data-atlas-mode=fs] .atlas-data h2{font-size:20px;margin:3px 0 6px}
+[data-atlas-mode=fs] .atlas-data .tag,[data-atlas-mode=fs] .atlas-data>p:not(.atlas-source):not(.atlas-feedback),[data-atlas-mode=fs] .atlas-data>small{display:none}
+[data-atlas-mode=fs] .atlas-link{margin-top:8px}
+[data-atlas-mode=fs] .atlas-link label{margin:5px 0}
+[data-atlas-mode=fs] .atlas-source{margin:6px 0 0}
+[data-atlas-mode=fs] .app{max-width:none;grid-template-columns:minmax(235px,285px) minmax(0,1fr);background:var(--cream)}
+[data-atlas-mode=fs] .browse{padding:20px 16px;background:#fff}
+[data-atlas-mode=fs] .browse h2{font-size:20px}
+[data-atlas-mode=fs] .profile{padding:18px clamp(14px,3vw,44px) 30px}
+[data-atlas-mode=fs] .person-header{background:#fff;border:1px solid var(--border);border-radius:9px;padding:18px 22px;gap:15px;box-shadow:0 2px 6px #12352c08}
+[data-atlas-mode=fs] .person-header h2{font-size:clamp(24px,3vw,35px);margin:3px 0}
+[data-atlas-mode=fs] .person-header small{color:var(--muted)}
+[data-atlas-mode=fs] .person-header .avatar{width:66px;height:66px;font-size:25px}
+[data-atlas-mode=fs] .profile .rule{display:none}
+[data-atlas-mode=fs] .fs-tabs{display:flex;align-items:center;gap:4px;flex-wrap:wrap;background:#fff;padding:6px;margin:13px 0 16px;border:1px solid var(--border);border-radius:7px}
+[data-atlas-mode=fs] .fs-tabs button{font:650 13px system-ui;border:0;background:transparent;padding:10px 13px;cursor:pointer;color:var(--muted);border-radius:5px}
+[data-atlas-mode=fs] .fs-tabs button[aria-selected=true]{color:#fff;background:var(--accent)}
+[data-atlas-mode=fs] .fs-tabs button:hover:not([aria-selected=true]){color:var(--accent);background:var(--surface)}
+[data-atlas-mode=fs] .profile [data-fs-section][hidden]{display:none!important}
+[data-atlas-mode=fs] .profile .subheading{font-size:12px;letter-spacing:.04em;color:var(--accent);margin-top:0;padding-top:0}
+[data-atlas-mode=fs] .profile [data-fs-section]:not(#genealogical-tree){background:#fff;border:1px solid var(--border);border-radius:8px;padding:19px;margin-bottom:12px}
+[data-atlas-mode=fs] .profile .fact{background:#f7faf9;border-radius:6px}
+[data-atlas-mode=fs] .profile .kinbox{background:#f7faf9;border-radius:6px}
+[data-atlas-mode=fs] .profile .bio{font-size:15px;margin-bottom:0}
+[data-atlas-mode=fs] .profile .tree-section{margin-top:0}
+[data-atlas-mode=fs] .profile .warn{margin-top:10px}
+[data-atlas-mode=fs] .fs-screen-note{display:block;font-size:11px;color:var(--muted);margin:4px 0 10px}
+[data-atlas-mode=fs] .atlas-modes{margin-left:auto}
+[data-atlas-mode=fs] .profile .profile-tree-jump,[data-atlas-mode=fs] .profile .profile-fan-jump{border-radius:5px}
+@media(max-width:850px){[data-atlas-mode=fs] .app{grid-template-columns:1fr}[data-atlas-mode=fs] .hero .stats{gap:15px}[data-atlas-mode=fs] .person-header{padding:13px}}
+@media(max-width:500px){.atlas-modes{width:100%;justify-content:center}.atlas-modes button{flex:1}[data-atlas-mode=fs] .fs-tabs button{padding:8px;font-size:12px}}
+</style>
+<style>
+.fs-workbar,.fs-family-content,.fs-extra{display:none}
+[data-atlas-mode=fs] .hero,[data-atlas-mode=fs] .about,[data-atlas-mode=fs] .atlas-local nav{display:none}
+[data-atlas-mode=fs] .atlas-local{padding:8px clamp(12px,3vw,40px);align-items:center;justify-content:flex-end}
+[data-atlas-mode=fs] .atlas-modes{margin-left:0}
+[data-atlas-mode=fs] .fs-workbar{display:flex;flex:1;flex-wrap:wrap;align-items:center;gap:6px}
+[data-atlas-mode=fs] .fs-workbar button,[data-atlas-mode=fs] .fs-workbar select{background:transparent;color:var(--ink);border:1px solid transparent;padding:8px 12px;border-radius:5px;font:600 13px system-ui;cursor:pointer}
+[data-atlas-mode=fs] .fs-workbar button:hover,[data-atlas-mode=fs] .fs-workbar select:hover{background:var(--surface);border-color:var(--border)}
+[data-atlas-mode=fs] .fs-workbar select{max-width:185px;border-color:var(--border);background:var(--panel)}
+[data-atlas-mode=fs] .atlas-data:not(.fs-open){display:none}
+[data-atlas-mode=fs] .atlas-data{margin:12px auto;max-width:1000px}
+[data-atlas-mode=fs] .app{grid-template-columns:minmax(0,1fr);min-height:75vh;max-width:1500px}
+[data-atlas-mode=fs] .browse{display:none}
+[data-atlas-mode=fs] .app.fs-search-open{grid-template-columns:minmax(230px,290px) minmax(0,1fr)}
+[data-atlas-mode=fs] .app.fs-search-open .browse{display:block}
+[data-atlas-mode=fs] .profile{padding:22px clamp(12px,3vw,44px) 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}
+[data-atlas-mode=fs] .profile>[hidden]{display:none!important}
+[data-atlas-mode=fs] .person-header{margin:0;border-radius:10px;padding:22px;box-shadow:none}
+[data-atlas-mode=fs] .person-header .avatar{border-radius:50%;width:76px;height:76px}
+[data-atlas-mode=fs] .fs-tabs{margin:0;background:transparent;border:0;border-bottom:1px solid var(--border);border-radius:0;padding:0;gap:16px}
+[data-atlas-mode=fs] .fs-tabs button{border-radius:0;border-bottom:3px solid transparent;padding:11px 8px}
+[data-atlas-mode=fs] .fs-tabs button[aria-selected=true]{color:var(--accent);background:transparent;border-color:var(--accent)}
+[data-atlas-mode=fs] .profile [data-fs-section]:not(#genealogical-tree){margin:0;padding:20px;border-radius:9px;min-width:0}
+[data-atlas-mode=fs] .fs-screen-note{display:none}
+[data-atlas-mode=fs] .fs-extra{display:block}
+[data-atlas-mode=fs] [data-fs-section=family]>.kin{display:none}
+[data-atlas-mode=fs] .fs-family-content{display:grid;gap:16px}
+[data-atlas-mode=fs] .fs-family-group{border:1px solid var(--border);border-radius:7px;overflow:hidden;background:var(--panel)}
+[data-atlas-mode=fs] .fs-family-title{padding:8px 12px;background:var(--surface);font-size:12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)}
+[data-atlas-mode=fs] .fs-family-row{display:flex;width:100%;align-items:center;gap:11px;border:0;border-bottom:1px solid var(--border);padding:10px 12px;text-align:left;background:transparent;cursor:pointer;color:var(--ink)}
+[data-atlas-mode=fs] .fs-family-row:last-child{border-bottom:0}
+[data-atlas-mode=fs] .fs-family-row:hover{background:var(--accent-bg)}
+[data-atlas-mode=fs] .fs-family-row[aria-current=true]{background:var(--surface);cursor:default}
+[data-atlas-mode=fs] .fs-family-row strong{display:block;font-size:14px;font-weight:650;color:var(--accent)}
+[data-atlas-mode=fs] .fs-family-row small{display:block;color:var(--muted);font-size:11px}
+[data-atlas-mode=fs] .fs-person-icon{width:32px;height:32px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--surface);color:var(--muted)}
+[data-atlas-mode=fs] .fs-person-icon.m{background:var(--male-bg);color:var(--male)}
+[data-atlas-mode=fs] .fs-person-icon.f{background:var(--female-bg);color:var(--female)}
+[data-atlas-mode=fs] .fs-family-caption{padding:8px 12px;font-size:12px;color:var(--muted)}
+[data-atlas-mode=fs] .fs-extra .tool-btn{margin:6px 5px 0 0}
+[data-atlas-mode=fs] .profile[data-fs-tab=overview]{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+[data-atlas-mode=fs] .profile[data-fs-tab=overview]>.person-header,[data-atlas-mode=fs] .profile[data-fs-tab=overview]>.fs-tabs,[data-atlas-mode=fs] .profile[data-fs-tab=overview]>.warn{grid-column:1/-1}
+[data-atlas-mode=fs] .profile[data-fs-tab=overview]>[data-fs-section=facts]{grid-column:1;grid-row:3;align-self:start}
+[data-atlas-mode=fs] .profile[data-fs-tab=overview]>[data-fs-section=bio]{grid-column:1;grid-row:4;align-self:start}
+[data-atlas-mode=fs] .profile[data-fs-tab=overview]>[data-fs-section=family]{grid-column:2;grid-row:3/span 2;align-self:start}
+[data-atlas-mode=fs] .tree-section.expanded{z-index:200}
+@media(max-width:1000px){[data-atlas-mode=fs] .app.fs-search-open .profile[data-fs-tab=overview]{grid-template-columns:1fr}[data-atlas-mode=fs] .app.fs-search-open .profile[data-fs-tab=overview]>[data-fs-section]{grid-column:1;grid-row:auto}}
+@media(max-width:720px){[data-atlas-mode=fs] .profile[data-fs-tab=overview],[data-atlas-mode=fs] .app.fs-search-open{grid-template-columns:1fr}[data-atlas-mode=fs] .profile[data-fs-tab=overview]>[data-fs-section]{grid-column:1;grid-row:auto}[data-atlas-mode=fs] .fs-workbar{flex-basis:100%}[data-atlas-mode=fs] .fs-workbar button,[data-atlas-mode=fs] .fs-workbar select{font-size:12px;padding:6px 8px}[data-atlas-mode=fs] .person-header{padding:14px;align-items:flex-start}}
+</style><style>
+.fs-only[hidden]{display:none!important}
+[data-atlas-mode=fs] .fs-entry{border-bottom:1px solid var(--border);padding:14px 0;overflow-wrap:anywhere}
+[data-atlas-mode=fs] .fs-entry:last-child{border-bottom:0}
+[data-atlas-mode=fs] .fs-entry strong{font-size:15px;color:var(--ink)}
+[data-atlas-mode=fs] .fs-entry p{margin:4px 0;color:var(--muted);white-space:pre-wrap;font-size:14px}
+[data-atlas-mode=fs] .fs-explain,[data-atlas-mode=fs] .fs-empty{font-size:14px;color:var(--muted)}
+[data-atlas-mode=fs] [data-fs-section=timeline] .fs-entry{border-left:2px solid var(--border);padding:12px 16px;margin-left:8px;position:relative}
+[data-atlas-mode=fs] [data-fs-section=timeline] .fs-entry:before{content:"";position:absolute;left:-6px;top:20px;background:var(--accent);width:10px;height:10px;border-radius:50%}
+[data-atlas-mode=fs] .fs-tabs button{min-height:44px;font-size:14px}
+[data-atlas-mode=fs] .fs-family-row{min-height:62px}
+[data-atlas-mode=fs] .fs-workbar button:disabled{opacity:.45;cursor:default}
+[data-atlas-mode=fs] .atlas-file-label{margin:0;letter-spacing:0;text-transform:none}
+[data-atlas-mode=fs] .profile[data-fs-tab=overview]>.warn{grid-row:5}
+@media(max-width:720px){[data-atlas-mode=fs] .profile[data-fs-tab=overview]>.warn{grid-row:auto}[data-atlas-mode=fs] .fs-tabs{gap:6px}[data-atlas-mode=fs] .fs-tabs button{font-size:12px}}
+</style><style>
+.workspace-status{padding:6px clamp(12px,4vw,64px);font-size:12px;color:var(--muted);background:var(--panel);border-bottom:1px solid var(--border);overflow-wrap:anywhere}.workspace-status[data-error=true]{color:var(--warning-fg);background:var(--warning-bg)}
+.edit-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.edit-actions .tool-btn{min-height:38px}
+.atlas-editor{color:var(--ink);background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:0;width:min(640px,calc(100% - 24px));max-height:90dvh;overflow:auto;box-shadow:0 20px 70px #0005}.atlas-editor::backdrop{background:#17213285}.edit-body{padding:20px;display:grid;gap:12px}.edit-head{display:flex;align-items:center;gap:10px;justify-content:space-between}.edit-head h2{font-size:21px;margin:0}.edit-muted{font-size:13px;color:var(--muted);margin:0}.atlas-editor form{display:grid;gap:8px}.edit-field{display:grid;gap:5px;font-size:13px;color:var(--ink);letter-spacing:0;margin:0;font-weight:600}.edit-field[hidden],.atlas-editor [hidden]{display:none!important}.edit-field input,.edit-field select,.edit-field textarea{width:100%;font:inherit;font-weight:400;background:var(--cream);color:var(--ink);padding:10px;border:1px solid var(--border);border-radius:6px;min-height:40px}.edit-field input[type=checkbox]{width:20px;min-height:20px}.edit-primary{background:var(--accent);color:var(--on-accent);margin-top:8px;min-height:44px}.edit-error{color:var(--warning-fg);background:var(--warning-bg);font-size:13px;margin:0;padding:8px}.edit-error:empty{display:none}.edit-list{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-top:1px solid var(--border);padding:12px 0}.edit-list strong,.edit-list small{width:100%;overflow-wrap:anywhere}.edit-list small{color:var(--muted)}.atlas-editor form>div:not([hidden]){display:grid;gap:8px}
+</style><style>.atlas-media-thumb{display:block;max-width:100%;max-height:240px;object-fit:contain;border-radius:6px;background:var(--surface);flex-basis:100%}.profile [data-fs-section]>.tool-btn{margin-bottom:12px}.edit-list button{min-height:36px}</style><style>.atlas-identity{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;white-space:nowrap}.atlas-identity strong{font:750 21px system-ui;letter-spacing:-.045em}.atlas-identity img{width:30px;height:30px;flex:none}</style><style id="atlas-graph-v2">
+.tree-viewport .tree-canvas:has(.atlas-diagram){padding:0!important;display:block;width:max-content;min-width:0}
+.atlas-diagram{position:relative;isolation:isolate;font-family:system-ui,sans-serif}
+.atlas-connectors{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.atlas-column{fill:var(--panel);opacity:.34;stroke:var(--border);stroke-width:1}
+.atlas-generation{font:700 13px system-ui,sans-serif;fill:var(--muted);letter-spacing:.03em}
+.atlas-link{fill:none;stroke:var(--muted);stroke-width:1.8;opacity:.72}
+.atlas-link.paternal{stroke:var(--male)}.atlas-link.maternal{stroke:var(--female)}
+.atlas-link-point{fill:var(--muted)}
+.atlas-node{position:absolute;display:flex;align-items:center}
+.tree-card.atlas-person{width:100%!important;height:100%!important;min-height:0!important;max-width:none!important;margin:0!important;padding:9px 10px!important;display:flex;align-items:center;gap:10px;text-align:left;border-radius:9px;box-shadow:0 2px 5px #00000012;overflow:hidden}
+.atlas-person.root{outline:2px solid var(--accent);outline-offset:2px}
+.atlas-initials{display:grid;place-items:center;width:32px;height:32px;flex:none;border-radius:50%;font:700 11px system-ui;background:var(--surface);color:var(--ink);border:1px solid var(--border)}
+.atlas-person.m .atlas-initials{color:var(--male)}.atlas-person.f .atlas-initials{color:var(--female)}
+.atlas-person-copy{display:flex;flex-direction:column;min-width:0;flex:1;gap:2px}
+.atlas-person .atlas-role{font:650 9px/1.15 system-ui;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.tree-card.atlas-person strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font:650 13px/1.23 system-ui,sans-serif;white-space:normal}
+.tree-card.atlas-person small{display:block;font:500 11px/1.2 system-ui,sans-serif}
+.atlas-node .atlas-branch{position:absolute;right:-17px;top:calc(50% - 12px);width:25px;height:25px;min-width:25px;min-height:25px;margin:0;z-index:2;display:grid;place-items:center;padding:0;border-radius:50%;font:700 16px/1 system-ui}
+.atlas-limit{position:absolute;right:-26px;top:8px;color:var(--accent);font-weight:700}
+.fan-svg .fan-name{font-weight:680;letter-spacing:0}.fan-svg .fan-date{font-weight:450}.fan-svg .fan-cell{transition:none!important}
+.fan-svg .fan-empty{opacity:.78}
+@media(prefers-reduced-motion:reduce){.tree-canvas,.fan-svg *{transition:none!important}}
+</style><style id="atlas-unified-camera">
+#genealogical-tree{--atlas-map-bg:var(--canvas,var(--surface));--atlas-map-grid:#889baf35;--atlas-fan-p0:#dce9f8;--atlas-fan-p1:#cbdff3;--atlas-fan-p2:#d4e5f5;--atlas-fan-p3:#dfebf7;--atlas-fan-p4:#c6dcef;--atlas-fan-p5:#d0e3f1;--atlas-fan-p6:#dbe8f4;--atlas-fan-p7:#e3edf7;--atlas-fan-m0:#efdeed;--atlas-fan-m1:#e6d0e4;--atlas-fan-m2:#edd9eb;--atlas-fan-m3:#f1e3ef;--atlas-fan-m4:#e3cbe2;--atlas-fan-m5:#ead5e9;--atlas-fan-m6:#f0e0ee;--atlas-fan-m7:#f4e8f1;--atlas-fan-u:#e2e7ed;--atlas-fan-hub:#e0e9f3;--atlas-fan-repeat:#a66b22;--atlas-fan-g0:#dce9f8;--atlas-fan-g1:#d5e8df;--atlas-fan-g2:#e3def2;--atlas-fan-g3:#ead9eb;--atlas-fan-g4:#f2e1cf;--atlas-fan-g5:#e4e9d3;--atlas-fan-g6:#d7e7e9;--atlas-fan-g7:#e3e5ef}
+[data-theme=dark] #genealogical-tree{--atlas-map-grid:#50698750;--atlas-fan-p0:#294d6d;--atlas-fan-p1:#315a7b;--atlas-fan-p2:#396486;--atlas-fan-p3:#325978;--atlas-fan-p4:#294c69;--atlas-fan-p5:#29475f;--atlas-fan-p6:#243e55;--atlas-fan-p7:#263b50;--atlas-fan-m0:#654166;--atlas-fan-m1:#754d77;--atlas-fan-m2:#825781;--atlas-fan-m3:#734b77;--atlas-fan-m4:#66426d;--atlas-fan-m5:#5b3e62;--atlas-fan-m6:#513653;--atlas-fan-m7:#49314c;--atlas-fan-u:#505563;--atlas-fan-hub:#243b54;--atlas-fan-repeat:#f0c78f;--atlas-fan-g0:#356185;--atlas-fan-g1:#396b68;--atlas-fan-g2:#596689;--atlas-fan-g3:#70618c;--atlas-fan-g4:#77556d;--atlas-fan-g5:#775941;--atlas-fan-g6:#746047;--atlas-fan-g7:#66614c}
+#genealogical-tree .tree-workspace{position:relative;display:flex;flex-direction:column;min-width:0;min-height:0;gap:0}
+#genealogical-tree .tree-viewport{height:clamp(340px,62vh,680px);min-height:280px;width:100%;background-color:var(--atlas-map-bg);background-image:radial-gradient(var(--atlas-map-grid) 1px,transparent 1px);border-color:var(--border);border-radius:8px;overflow:hidden}
+#genealogical-tree.expanded .tree-workspace{display:flex;flex:1;min-height:180px}
+#genealogical-tree.expanded .tree-viewport{height:auto;min-height:180px;flex:1}
+#genealogical-tree .atlas-map-controls{position:absolute;right:10px;bottom:10px;display:grid;grid-template-columns:32px;gap:2px;padding:4px;background:var(--panel);border:1px solid var(--border);border-radius:8px;z-index:10;box-shadow:0 3px 12px #0002;cursor:default;touch-action:manipulation;user-select:none}
+#genealogical-tree .atlas-map-controls button{display:grid;place-items:center;width:32px;height:32px;min-width:0;min-height:0;padding:0;margin:0;border:0;border-radius:5px;background:transparent;color:var(--ink);font:650 19px/1 system-ui;cursor:pointer}
+#genealogical-tree .atlas-map-controls button:hover{background:var(--surface);color:var(--accent)}
+#genealogical-tree .atlas-map-controls button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+#genealogical-tree .atlas-map-controls .zoom-value{font:600 9px/1 system-ui;text-align:center;color:var(--muted);padding:4px 0}
+#genealogical-tree .atlas-map-controls svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#genealogical-tree .fan-svg{background:transparent}
+#genealogical-tree .fan-svg .atlas-fan-background{fill:var(--atlas-map-bg)}
+#genealogical-tree .fan-svg .fan-cell{stroke:var(--border);stroke-width:1.1}
+#genealogical-tree .fan-svg .fan-empty{fill:var(--surface);stroke:var(--border);opacity:.7}
+#genealogical-tree .fan-svg .fan-name{fill:var(--ink)}
+#genealogical-tree .fan-svg .fan-date,#genealogical-tree .fan-svg .fan-sosa,#genealogical-tree .fan-svg .atlas-fan-caption{fill:var(--muted)}
+#genealogical-tree .fan-svg .atlas-fan-paternal{fill:var(--male)}
+#genealogical-tree .fan-svg .atlas-fan-maternal{fill:var(--female)}
+#genealogical-tree .fan-svg .fan-repeat-dot{fill:var(--atlas-fan-repeat);stroke:var(--panel)}
+#genealogical-tree .fan-svg .atlas-fan-hub-outline{stroke:var(--accent)}
+#genealogical-tree .fan-svg [data-fan-slot]:hover .fan-cell,#genealogical-tree .fan-svg [data-fan-slot]:focus-visible .fan-cell,#genealogical-tree .fan-svg .fan-active .fan-cell{stroke:var(--accent);stroke-width:3}
+#genealogical-tree .fan-svg .fan-trail .fan-cell{stroke:var(--accent);stroke-width:2}
+#genealogical-tree .fan-svg .fan-matching .fan-cell{stroke:var(--atlas-fan-repeat);stroke-width:2.5}
+#genealogical-tree .fan-panel{display:none;position:absolute;left:10px;top:10px;bottom:auto;width:min(270px,calc(100% - 78px));max-height:calc(100% - 20px);height:auto;overflow:auto;z-index:11;background:var(--panel);color:var(--ink);border:1px solid var(--border);box-shadow:0 4px 20px #0002;overscroll-behavior:contain;touch-action:pan-y}
+#genealogical-tree.fan-mode.atlas-details-open .fan-panel{display:block}
+#genealogical-tree .fan-panel .tag,#genealogical-tree .fan-panel .fan-repeat-item button{color:var(--accent)}
+#genealogical-tree .fan-panel .tool-btn{background:var(--surface);color:var(--ink);border-color:var(--border)}
+#genealogical-tree .fan-panel .tool-btn:hover{background:var(--accent-bg,var(--surface));color:var(--accent)}
+#genealogical-tree .fan-panel p,#genealogical-tree .fan-panel .fan-coverage,#genealogical-tree .fan-panel .fan-metric small{color:var(--muted)}
+#genealogical-tree .fan-panel .fan-metric{background:var(--surface);border-color:var(--border)}
+#genealogical-tree .fan-panel .fan-metric strong,#genealogical-tree .fan-panel .fan-repeat-item b{color:var(--ink)}
+#genealogical-tree .fan-panel .fan-repeat{color:var(--atlas-fan-repeat)!important}
+#genealogical-tree .fan-cover-bar{background:var(--border)}#genealogical-tree .fan-cover-bar i{background:var(--accent)}
+#genealogical-tree .atlas-fan-close{margin-bottom:8px;width:auto!important}
+#genealogical-tree .map-instructions .map-desktop{display:inline}
+@media(max-width:720px){#genealogical-tree .tree-viewport{height:55vh;min-height:300px}#genealogical-tree.expanded .tree-viewport{height:auto;min-height:180px}#genealogical-tree .atlas-map-controls{grid-template-columns:40px}#genealogical-tree .atlas-map-controls button{width:40px;height:40px}#genealogical-tree .fan-panel{width:min(280px,calc(100% - 78px));max-height:70%}}
+</style><style>.dup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dup-person{border:1px solid var(--border);border-radius:8px;padding:12px;overflow-wrap:anywhere}.dup-person>strong,.dup-person>small{display:block}.dup-field{display:grid;gap:2px;border-top:1px solid var(--border);padding:6px 0}.dup-field small,.dup-person>small{color:var(--muted)}.dup-preview{padding:10px;border:1px solid var(--border);background:var(--surface);border-radius:6px;font-size:13px}.dup-preview[data-blocked=true]{color:var(--warning-fg);background:var(--warning-bg)}.dup-consent{display:flex;gap:8px;align-items:flex-start;font-size:13px}.dup-consent input{width:16px;height:16px;flex:none}.dup-list{display:grid;gap:7px;max-height:55vh;overflow:auto}.dup-list>.tool-btn{text-align:left;white-space:normal}.atlas-editor:has(.dup-grid){width:min(780px,calc(100% - 24px))}@media(max-width:480px){.dup-person{padding:7px}.dup-field{font-size:12px}}</style><style>.atlas-editor:has(.audit-results){width:min(940px,calc(100% - 24px))}.audit-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.audit-metric{display:grid;gap:3px;padding:10px;border:1px solid var(--border);background:var(--surface);border-radius:7px}.audit-metric strong{font-size:23px}.audit-metric small{color:var(--muted);font-size:11px}.audit-metric[data-level="Alta"]{border-left:3px solid #be5966}.audit-metric[data-level="Atenção"]{border-left:3px solid #ba8b40}.audit-metric[data-level="Informativa"]{border-left:3px solid var(--accent)}.audit-tools{display:flex;flex-wrap:wrap;gap:6px}.audit-tools input,.audit-tools select{min-width:0;max-width:100%;flex:1 1 160px;background:var(--panel);color:var(--ink);border:1px solid var(--border);border-radius:5px;padding:9px;font:inherit}.audit-results{display:grid;gap:8px;max-height:45vh;overflow:auto}.audit-alert{border:1px solid var(--border);border-left:3px solid var(--accent);padding:10px 12px;border-radius:6px;overflow-wrap:anywhere}.audit-alert[data-level="Alta"]{border-left-color:#be5966}.audit-alert[data-level="Atenção"]{border-left-color:#ba8b40}.audit-alert-title{display:flex;justify-content:space-between;gap:12px}.audit-alert small{color:var(--muted);font-size:11px}.audit-alert p{margin:5px 0 8px;font-size:13px}.audit-links{display:flex;gap:5px;flex-wrap:wrap}.audit-links button{white-space:normal;text-align:left;font-size:12px}.audit-pagination{display:flex;justify-content:center;align-items:center;gap:10px}.audit-pagination button:disabled{opacity:.4;cursor:default}#atlas-person-audit[data-high=true]{border-color:#be5966;color:var(--warning-fg);background:var(--warning-bg)}</style><style>.atlas-editor:has(.source-list),.atlas-editor:has(.source-group){width:min(860px,calc(100% - 24px))}.source-list{display:grid;gap:4px;max-height:55vh;overflow:auto}.source-group{border:1px solid var(--border);border-radius:8px;padding:12px;display:grid;gap:8px}.source-group>button{justify-self:start}.source-transcript{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0;line-height:1.6;font-size:14px}.source-list .edit-list strong,.source-group .edit-list strong{overflow-wrap:anywhere}.atlas-editor input[type=search]{padding:10px;border:1px solid var(--border);background:var(--surface);color:var(--ink);border-radius:6px}.atlas-editor .source-group .edit-list{margin:0}</style><style>#atlas-cloud-status{margin:6px 0;font-size:12px;color:var(--muted)}#atlas-cloud-status[data-error=true],.cloud-notice[data-error=true]{color:var(--warning-fg);background:var(--warning-bg)}#atlas-cloud-status[hidden],#workspace-cloud[hidden],#fs-cloud[hidden]{display:none!important}.cloud-list{max-height:50vh;overflow:auto}.cloud-notice{font-size:13px;padding:9px;border:1px solid var(--border);border-radius:6px;overflow-wrap:anywhere}</style><link rel="stylesheet" href="./interface.css?v=5"><link rel="stylesheet" href="./person.css?v=2"><link rel="stylesheet" href="./studio.css?v=1"><link rel="stylesheet" href="./visual.css?v=1"><link rel="stylesheet" href="./endogamy.css?v=1"><style>
+/* Apoio opcional NTA — sem rede, sem bloqueio de funções. */
+.nta-coffee{display:block;flex:0 1 auto;margin:8px 0;font:inherit;font-size:12px;line-height:1.55;letter-spacing:normal;text-align:left;text-transform:none;color:inherit;max-width:100%;min-width:0}
+.nta-coffee summary{cursor:pointer;width:max-content;max-width:100%;font-weight:600;opacity:.86;list-style:revert}
+.nta-coffee summary:hover,.nta-coffee summary:focus-visible{opacity:1;text-decoration:underline}
+.nta-coffee-content{margin-top:7px;max-width:380px;overflow-wrap:anywhere}
+.nta-coffee-key{font:inherit;font-weight:700;user-select:all;overflow-wrap:anywhere}
+footer:has(.nta-coffee),footer .wrap:has(.nta-coffee){flex-wrap:wrap}
+@media print{.nta-coffee,.nta-coffee-link{display:none!important}}
+</style></head>
+<body><header id="nta-header" class="nta-header" aria-label="Atlas"><div class="nta-inner"><a class="nta-brand app-identity" href="./" aria-label="Atlas — início"><img src="./atlas-logo.svg" width="40" height="40" alt=""><span><strong>Atlas</strong><small>Árvore familiar e pesquisa</small></span></a><nav class="nta-nav" aria-label="Navegação geral"><a class="nta-return" href="../" aria-label="NTA — voltar ao catálogo de ferramentas">NTA</a><button id="theme-toggle" class="nta-theme" type="button" aria-pressed="false" aria-label="Ativar modo escuro">☾ Modo escuro</button></nav></div></header><div class="atlas-local"><nav class="fs-workbar atlas-primary-nav" aria-label="Navegação principal"><button type="button" id="atlas-studio-open">Central</button><button type="button" id="fs-home">Árvore</button><button type="button" id="fs-person">Pessoa</button><button type="button" id="fs-search">Buscar</button><button type="button" id="fs-library">Acervos</button><button type="button" id="atlas-gallery" hidden>Galeria</button><button type="button" id="atlas-publish" hidden>Publicar site</button></nav><div class="atlas-secondary-nav"><details class="atlas-menu "><summary>Pesquisa</summary><div class="atlas-menu-panel"><button type="button" id="fs-add">Cadastrar pessoa</button><button type="button" id="fs-sources">Biblioteca de fontes</button><button type="button" id="fs-duplicates">Possíveis duplicatas</button><button type="button" id="fs-audit">Auditoria genealógica</button></div></details><details class="atlas-menu "><summary>Arquivo</summary><div class="atlas-menu-panel"><button type="button" id="fs-ged">Importar e exportar GEDCOM</button><button type="button" id="fs-history">Histórico de versões</button><button type="button" id="fs-backup">Backup e recuperação</button><button type="button" id="fs-cloud" hidden>Sincronização na nuvem</button></div></details><details class="atlas-menu "><summary>Navegação</summary><div class="atlas-menu-panel"><button type="button" id="fs-back" disabled>← Pessoa anterior</button><select id="fs-recent" aria-label="Pessoas recentes"><option value="">Recentes</option></select><button type="button" id="fs-memories">Memórias da pessoa</button></div></details><details class="atlas-menu atlas-mode-menu"><summary>Interface</summary><div class="atlas-menu-panel"><span class="atlas-menu-label">Modo de trabalho</span><div class="atlas-modes" role="group" aria-label="Modo de trabalho"><button id="atlas-mode-simple" type="button" aria-pressed="true">Familiar</button><button id="atlas-mode-advanced" type="button" aria-pressed="false">Genealogista</button></div><span class="atlas-menu-label">Apresentação da ficha</span><div class="atlas-modes" role="group" aria-label="Organização da ficha"><button id="atlas-fs" type="button" aria-pressed="false" title="Informações organizadas por abas">Abas</button><button id="atlas-standard" type="button" aria-pressed="true" title="Todos os painéis em sequência">Contínua</button></div><a href="#metodo">Sobre o Atlas</a></div></details></div></div><div class="atlas-context"><div class="atlas-context-main"><span class="atlas-context-caption">ACERVO ATUAL</span><span id="workspace-status" role="status" class="workspace-status">Preparando armazenamento local…</span><span class="status" id="status">Preparando acervo…</span></div><div class="atlas-context-count"><span><b id="total">—</b> pessoas</span><span><b id="families">—</b> famílias</span></div><p id="atlas-cloud-status" role="status" aria-live="polite" hidden>Sincronização desativada</p><p class="atlas-feedback" id="ged-feedback" role="status" aria-live="polite"></p></div><main><section class="hero atlas-legacy-hero" id="inicio" hidden></section>
+<section id="colecao" class="atlas-data" aria-label="Gerenciar GEDCOM"><div class="atlas-section-head"><div><h2>Gerenciar acervo</h2><p>Importe sua árvore ou exporte uma cópia atualizada. Os dados ficam neste navegador, salvo quando a sincronização opcional for ativada na edição autenticada.</p></div><button class="tool-btn" type="button" id="atlas-close-collection" aria-label="Fechar gerenciador de acervo">Fechar</button></div><div class="atlas-data-actions"><label class="tool-btn atlas-file-label" for="ged-file">↥ Importar arquivo GEDCOM</label><input type="file" id="ged-file" accept=".ged,.gedcom,.txt" hidden><button class="tool-btn" id="ged-export" type="button" disabled>↓ Exportar GEDCOM</button><button class="tool-btn" id="ged-demo" type="button">Exemplo fictício</button><div class="atlas-duplicate-actions" hidden><button class="tool-btn" id="workspace-library" type="button">Minhas árvores</button><button class="tool-btn" id="workspace-add" type="button">Nova pessoa</button><button class="tool-btn" id="workspace-history" type="button">Histórico</button><button class="tool-btn" id="workspace-backup" type="button">Backup completo</button><button class="tool-btn" id="workspace-duplicates" type="button">Possíveis duplicatas</button><button class="tool-btn" id="workspace-audit" type="button">Auditoria</button><button class="tool-btn" id="workspace-sources" type="button">Biblioteca de fontes</button><button class="tool-btn" id="workspace-cloud" type="button" hidden>Minhas árvores na nuvem</button></div></div><details class="atlas-import-link"><summary>Importar a partir de um endereço web</summary><form id="ged-link-form" class="atlas-link"><label for="ged-link">Importar por link direto</label><div><input id="ged-link" type="url" placeholder="https://exemplo.org/familia.ged" required><button class="tool-btn" type="submit">Importar link</button></div></form></details><p class="atlas-source" id="ged-source">Carregando exemplo fictício…</p><small>O link deve apontar para um GEDCOM acessível e permitir leitura pelo navegador (CORS). Cada importação é salva neste navegador, em uma coleção separada. Exporte cópias GEDCOM como backup.</small></section><section id="atlas-studio" hidden aria-label="Central genealógica"><div class="studio-top"><div class="studio-brand">Atlas · Central genealógica<small>Ambiente particular — NTA</small></div><button type="button" class="tool-btn" id="atlas-studio-close">Voltar à ficha</button></div><div class="studio-shell"><nav class="studio-nav" aria-label="Módulos do Atlas"></nav><div class="studio-content"></div></div></section><section class="app" id="pesquisa"><aside class="browse"><div class="atlas-section-head"><h2>Pessoas</h2><button class="tool-btn" type="button" id="atlas-close-search" aria-label="Fechar busca">×</button></div><p>Pesquise por nome, ID ou local.</p><label for="search">NOME, ID OU LOCAL</label><input id="search" type="search" placeholder="Ex.: Caio, D1 ou sobrenome" autocomplete="off"><div class="res-head"><span>RESULTADOS</span><span id="count">—</span></div><div class="results" id="results"><p>Carregando pessoas…</p></div></aside><article class="profile" id="profile"><div class="empty"><span>✳</span><h2>As pessoas dão forma à memória.</h2><p>Escolha um registro para explorar sua trajetória e relações genealógicas.</p></div></article></section>
+<section class="about" id="metodo"><details><summary>Sobre o Atlas · informações e privacidade</summary><div><p>O Atlas apresenta dados extraídos de uma coleção GEDCOM. As biografias são resumos determinísticos dos campos disponíveis e não substituem documentos ou transcrições.</p><p>A demonstração usa exclusivamente personagens fictícios. O GEDCOM importado é analisado no seu navegador, inclusive registros de pessoas vivas. Os arquivos permanecem locais, exceto quando a sincronização opcional da edição autenticada é ativada. Datas e relações ainda devem ser conferidas nas fontes.</p><p>A edição independente pode ser consultada sem internet após a primeira abertura, desde que o navegador mantenha seu cache. A edição comercial autenticada depende de conexão para abrir.</p></div></details></section></main><footer><span>ATLAS · FERRAMENTA INDEPENDENTE</span><span>Pesquisa genealógica · leitura sem internet após instalação</span><details class="nta-coffee"><summary>☕ Apoio ao desenvolvimento</summary><div class="nta-coffee-content">O NTA é gratuito e independente. Contribuições espontâneas ajudam a manter o projeto e a desenvolver novos recursos.<br><strong>Pix (e-mail):</strong> <code class="nta-coffee-key">sinatro@msn.com</code></div></details></footer>
+<script src="../crivo/engine.js?v=6"></script><script src="../nta-nexo-transfer.js?v=1"></script><script src="./gedcom.js?v=7"></script><script src="./editor-model.js?v=8"></script><script src="./person-model.js?v=1"></script><script src="./workspace.js?v=9"></script><script src="./advanced.js?v=5"></script><script src="./duplicates-model.js?v=1"></script><script src="./duplicates-ui.js?v=1"></script><script src="./audit-model.js?v=1"></script><script src="./audit-ui.js?v=1"></script><script src="./sources-model.js?v=1"></script><script src="./sources-ui.js?v=4"></script><script src="./cloud.js?v=1"></script><script src="./interface.js?v=2"></script><script src="./publisher.js?v=7"></script><script src="./studio-model.js?v=5"></script><script src="./records-model.js?v=2"></script><script src="./records-ui.js?v=2"></script><script src="./crivo-model.js?v=2"></script><script src="./crivo-ui.js?v=3"></script><script src="./preserve.js?v=1"></script><script src="./visual-model.js?v=1"></script><script src="./visual-ui.js?v=2"></script><script src="./endogamy-model.js?v=2"></script><script src="./endogamy-ui.js?v=1"></script><script src="./nexo-ui.js?v=1"></script><script src="./studio-ui.js?v=9"></script><script src="./person-ui.js?v=3"></script><script>
+const $=s=>document.querySelector(s),P=$('#profile'),R=$('#results'),S=$('#search');let people={},visiblePeople=[],selected='';
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const privatePerson=p=>!p;
+const isPublic=p=>p&&!privatePerson(p);
+function showResults(){const q=norm(S.value.trim());const found=(q?visiblePeople.filter(p=>norm([p.name,...(p.names||[]),p.id,p.place,p.birthPlace,p.deathPlace].join(' ')).includes(q)):visiblePeople).slice(0,80);$('#count').textContent=q?found.length+(found.length===80?'+':''):'80 primeiras';R.replaceChildren();if(!found.length){R.innerHTML='<p>Nenhum resultado encontrado.</p>';return}for(const p of found){const b=document.createElement('button');b.className='person-result'+(selected===p.id?' selected':'');b.innerHTML='<b>'+esc(p.name)+'</b><small>'+esc((p.birthYear||'?')+' — '+(p.deathYear||'?'))+' · '+esc(p.birthPlace||p.place||'Local não informado')+'</small>';b.onclick=()=>showPerson(p.id);R.appendChild(b)}}
+function chips(ids){const known=[...new Set((ids||[]).map(String))].filter(id=>people[id]);return known.length?known.slice(0,50).map(id=>'<button class="link-person" data-id="'+esc(id)+'" '+(isPublic(people[id])?'':'disabled')+'>'+esc(isPublic(people[id])?people[id].name:'Pessoa protegida')+'</button>').join(''):'<span class="none">Não informado</span>'}
+const fact=(title,value)=>'<div class="fact"><small>'+esc(title)+'</small><strong>'+esc(value||'Não informado')+'</strong></div>';
+
+const fanDeepLink=new URLSearchParams(location.search).get('view')==='fan';
+let treeMode=fanDeepLink?'fan':'ancestors',treeDepth=3,fanDepth=6,fanColor='branch',fanSelected=1,fanData=null,fanQuery='',fanOnlyRepeats=false,treeZoom=1,mapX=0,mapY=0,treeFull=fanDeepLink,treeCollapsed=new Set(),treeHistory=[],treeBack=false;
+function treePublic(p){return isPublic(p);}
+
+const treeLimit=512;
+function treeRelatives(p,mode){
+ const raw=mode==='ancestors'?[p.fatherId,p.motherId]:(Array.isArray(p.childrenIds)?p.childrenIds:[]);
+ const ids=[...new Set(raw.filter(x=>x!==null&&x!==undefined&&x!=='').map(String))].filter(id=>treePublic(people[id]));
+ if(mode==='descendants')ids.sort((a,b)=>(Number(people[a].birthYear)||Infinity)-(Number(people[b].birthYear)||Infinity)||String(people[a].name).localeCompare(String(people[b].name),'pt-BR')||a.localeCompare(b));
+ return ids;
+}
+function buildTree(id,mode,depth){
+ const key=String(id),state={count:0,truncated:false,cycles:0,unique:0,omitted:0,alternate:0};
+ if(!treePublic(people[key]))return {root:null,...state};
+ const make=(id,level,branchKey,path,relation)=>({person:people[id],level,branchKey,path,relation,hasBranches:false,children:[]});
+ const root=make(key,0,encodeURIComponent(key),[key],'Pessoa central'),queue=[root],counts=new Map([[key,1]]);
+ state.count=1;
+ for(let i=0;i<queue.length;i++){
+  const node=queue[i],p=node.person;
+  const relatives=node.level<depth?treeRelatives(p,mode):[];
+  node.hasBranches=relatives.length>0;
+  if(mode==='ancestors'&&p.parentFamilies?.length>1)state.alternate++;
+  if(treeCollapsed.has(node.branchKey))continue;
+  for(const rid of relatives){
+   if(node.path.includes(rid)){state.cycles++;continue}
+   if(state.count>=treeLimit){state.truncated=true;state.omitted++;node.limited=true;continue}
+   const relation=mode==='ancestors'?(String(p.fatherId)===rid?'Pai':'Mãe'):'Filho(a)';
+   const child=make(rid,node.level+1,node.branchKey+'/'+encodeURIComponent(rid),[...node.path,rid],relation);
+   node.children.push(child);queue.push(child);state.count++;counts.set(rid,(counts.get(rid)||0)+1);
+  }
+ }
+ for(const n of queue)n.repeated=counts.get(String(n.person.id))>1;
+ state.unique=counts.size;return {root,...state};
+}
+function atlasLayout(root,mode){
+ const nodes=[],edges=[],W=228,H=88,DX=312,DY=116,margin=24,top=66;
+ let cursor=0,maxLevel=0;
+ function visit(n){maxLevel=Math.max(maxLevel,n.level);n.x=margin+n.level*DX;
+  if(!n.children.length){n.y=top+cursor*DY;cursor++}
+  else{for(const c of n.children)visit(c);n.y=(n.children[0].y+n.children.at(-1).y)/2;}
+  nodes.push(n);for(const c of n.children)edges.push([n,c]);
+ }
+ visit(root);
+ return {nodes,edges,W,H,DX,margin,top,maxLevel,width:margin*2+maxLevel*DX+W+34,height:top+Math.max(0,cursor-1)*DY+H+margin};
+}
+function treeDiagram(root,mode){
+ const l=atlasLayout(root,mode),{W,H,DX,margin,width,height}=l;
+ const label=i=>i===0?'Pessoa central':mode==='ancestors'?(['','Pais','Avós','Bisavós','Trisavós'][i]||'Geração '+i):(['','Filhos','Netos','Bisnetos','Trinetos'][i]||'Geração '+i);
+ let out='<div class="atlas-diagram" style="width:'+width+'px;height:'+height+'px"><svg class="atlas-connectors" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'" aria-hidden="true">';
+ for(let i=0;i<=l.maxLevel;i++){const x=margin+i*DX;out+='<rect class="atlas-column" x="'+(x-10)+'" y="8" width="'+(W+20)+'" height="'+(height-16)+'" rx="12"/><text class="atlas-generation" x="'+(x+W/2)+'" y="35" text-anchor="middle">'+esc(label(i))+'</text>'}
+ for(const [a,b] of l.edges){const x=a.x+W,y=a.y+H/2,ex=b.x,ey=b.y+H/2,m=(x+ex)/2;out+='<path class="atlas-link '+(mode==='ancestors'?(b.relation==='Pai'?'paternal':'maternal'):'')+'" d="M'+x+' '+y+' C'+m+' '+y+' '+m+' '+ey+' '+ex+' '+ey+'"/><circle class="atlas-link-point" cx="'+ex+'" cy="'+ey+'" r="2.5"/>'}
+ out+='</svg>';
+ for(const n of l.nodes){const p=n.person,sex=p.sex==='M'?'m':p.sex==='F'?'f':'u',closed=treeCollapsed.has(n.branchKey),dates=(p.birthYear||'?')+' — '+(p.deathYear||'?'),initials=String(p.name).trim().split(/\s+/).slice(0,2).map(x=>Array.from(x)[0]||'').join('').toUpperCase(),attrs=n.level===0?' aria-current="true"':' data-tree-id="'+esc(p.id)+'"';
+  out+='<div class="atlas-node" style="left:'+n.x+'px;top:'+n.y+'px;width:'+W+'px;height:'+H+'px"><button type="button" class="tree-card atlas-person '+sex+(n.level===0?' root':'')+'"'+attrs+' title="'+esc(p.name+' · '+dates+' · '+p.id)+'"><span class="atlas-initials">'+esc(initials)+'</span><span class="atlas-person-copy"><span class="atlas-role">'+esc(n.relation)+(n.repeated?' · REPETIDO':'')+'</span><strong>'+esc(p.name)+'</strong><small>'+esc(dates)+'</small></span></button>';
+  if(n.children.length||(closed&&n.hasBranches))out+='<button type="button" class="tree-toggle atlas-branch" data-branch="'+esc(n.branchKey)+'" aria-expanded="'+(!closed)+'" aria-label="'+esc((closed?'Expandir':'Recolher')+' ramo de '+p.name)+'">'+(closed?'+':'−')+'</button>';
+  if(n.limited)out+='<span class="atlas-limit" title="Há parentes além do limite de exibição">…</span>';
+  out+='</div>';
+ }
+ return out+'</div>';
+}
+
+function buildFan(id,depth,source=people){
+  const slots=new Map(),counts=new Map(),byPerson=new Map(),coverage=Array(depth+1).fill(0);
+  let cycles=0;
+  function walk(key,sosa,level,path){
+    if(key===null||key===undefined||key==='')return;
+    key=String(key);const person=source[key];if(!treePublic(person))return;
+    if(path.has(key)){cycles++;return;}
+    const cell={person,sosa,level};slots.set(sosa,cell);counts.set(key,(counts.get(key)||0)+1);if(!byPerson.has(key))byPerson.set(key,[]);byPerson.get(key).push(cell);coverage[level]++;
+    if(level===depth)return;
+    const next=new Set(path);next.add(key);
+    // Sosa-Stradonitz: nunca compactar o lado paterno/materno quando falta um dos pais.
+    walk(person.fatherId,sosa*2,level+1,next);walk(person.motherId,sosa*2+1,level+1,next);
+  }
+  walk(id,1,0,new Set());
+  return {slots,counts,byPerson,coverage,cycles,depth,total:slots.size-(slots.has(1)?1:0),possible:Math.pow(2,depth+1)-2,unique:counts.size-(slots.has(1)?1:0)};
+}
+const fanPalette={branch:Array.from({length:8},(_,i)=>'var(--atlas-fan-p'+i+')'),maternal:Array.from({length:8},(_,i)=>'var(--atlas-fan-m'+i+')'),generation:Array.from({length:8},(_,i)=>'var(--atlas-fan-g'+i+')')};
+function fanFill(cell,sosa){
+ if(!cell)return 'var(--surface)';if(sosa===1)return 'var(--atlas-fan-hub)';
+ const level=cell.level;
+ if(fanColor==='sex')return cell.person.sex==='M'?fanPalette.branch[1]:cell.person.sex==='F'?fanPalette.maternal[1]:'var(--atlas-fan-u)';
+ if(fanColor==='generation')return fanPalette.generation[level-1];
+ return (sosa<Math.pow(2,level)*1.5?fanPalette.branch:fanPalette.maternal)[level-1];
+}
+function fanShort(name,len){const a=Array.from(String(name||''));return a.length<=len?a.join(''):a.slice(0,Math.max(1,len-1)).join('')+'…';}
+function fanSvg(data){
+  const hub=128,step=132,R=hub+data.depth*step,cx=R+46,cy=R+46,w=2*cx,h=cy+R*Math.SQRT1_2+78;
+  const point=(r,a)=>{const q=a*Math.PI/180;return [cx+r*Math.sin(q),cy-r*Math.cos(q)];};
+  const pt=(r,a)=>point(r,a).map(n=>n.toFixed(2)).join(' ');
+  const d=(ri,ro,a,b)=>'M '+pt(ro,a)+' A '+ro+' '+ro+' 0 0 1 '+pt(ro,b)+' L '+pt(ri,b)+' A '+ri+' '+ri+' 0 0 0 '+pt(ri,a)+' Z';
+  const label=(x,y,t,cls,size,dy=0)=>'<text x="'+x+'" y="'+(y+dy)+'" text-anchor="middle" dominant-baseline="middle" class="'+cls+'" font-size="'+size+'">'+esc(t)+'</text>';
+  const attr=cell=>' data-fan-slot="'+cell.sosa+'" tabindex="0" role="button" aria-label="'+esc('Sosa '+cell.sosa+', '+cell.person.name+', '+(cell.person.birthYear||'?')+' — '+(cell.person.deathYear||'?'))+'"';
+  let html='<svg class="fan-svg" xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+Math.ceil(h)+'" viewBox="0 0 '+w+' '+Math.ceil(h)+'" role="group" aria-label="Leque de ascendência com '+data.depth+' gerações"><title>Atlas · leque de ascendência</title><rect class="atlas-fan-background" width="100%" height="100%" rx="8" fill="var(--atlas-map-bg)"/>';
+  // Subtle circular guide, empty slots retained even when parents are unknown.
+  for(let g=1;g<=data.depth;g++){
+    const num=2**g,ri=hub+(g-1)*step,ro=ri+step,span=270/num;
+    for(let i=0;i<num;i++){
+      const sosa=num+i,cell=data.slots.get(sosa),a=-135+i*span,b=a+span,mid=(a+b)/2,area=d(ri,ro,a,b);
+      if(!cell){html+='<path class="fan-empty" d="'+area+'" aria-hidden="true"/>';continue;}
+      const p=cell.person,xy=point((ro+ri)/2,mid),arc=((ro+ri)/2)*span*Math.PI/180;
+      const radial=arc<120;let rotate=radial?mid-90:mid;
+      while(rotate>90)rotate-=180;while(rotate<-90)rotate+=180;
+      const font=radial?(arc<20?9:arc<32?11:14):18,maxChars=Math.max(3,radial?Math.floor((step-18)/(font*.58)):Math.min(40,Math.floor(Math.min(arc-18,260)/(font*.58))));
+      const dates=(p.birthYear||'?')+' — '+(p.deathYear||'?'),repeat=data.counts.get(String(p.id))>1;
+      const title='Sosa '+sosa+' · '+p.name+' · '+dates+(repeat?' · ancestral repetido':'');
+      html+='<g'+attr(cell)+'><title>'+esc(title)+'</title><path class="fan-cell" d="'+area+'" fill="'+fanFill(cell,sosa)+'"/>';
+      html+='<g transform="translate('+xy.map(n=>n.toFixed(2)).join(' ')+') rotate('+rotate.toFixed(2)+')">';
+      if(radial&&arc<34){html+=label(0,0,fanShort(p.name,maxChars),'fan-name',font);}
+      else{html+=label(0,0,fanShort(p.name,maxChars),'fan-name',font,-9)+label(0,0,dates,'fan-date',radial?10:13,10);}
+      if(!radial&&arc>86)html+=label(0,0,'#'+sosa,'fan-sosa',10,24);
+      html+='</g>';
+      if(repeat){const q=point(ro-7,mid);html+='<circle class="fan-repeat-dot" cx="'+q[0]+'" cy="'+q[1]+'" r="'+Math.min(4,arc/6)+'"/>';}
+      html+='</g>';
+    }
+    const gpos=point(ro-8,-135);html+='<text x="'+(gpos[0]-3)+'" y="'+(gpos[1]+14)+'" font-size="10" class="atlas-fan-caption" text-anchor="end">G'+g+'</text>';
+  }
+  const root=data.slots.get(1);
+  if(root){
+    const p=root.person;const nameWords=String(p.name).split(/\s+/);const lines=[];let line='';
+    for(const word of nameWords){if(line&&(line+' '+word).length>20){lines.push(line);line=word;}else line+=(line?' ':'')+word;}if(line)lines.push(line);
+    html+='<g'+attr(root)+'><title>'+esc(p.name)+'</title><circle class="fan-cell" cx="'+cx+'" cy="'+cy+'" r="'+(hub-5)+'" fill="var(--atlas-fan-hub)"/><circle class="atlas-fan-hub-outline" cx="'+cx+'" cy="'+cy+'" r="'+(hub-13)+'" stroke="#b58c6b" fill="none" opacity=".7"/>'+label(cx,cy,'PESSOA CENTRAL','fan-sosa',10,-51);
+    const visible=lines.slice(0,3);visible.forEach((line,i)=>{html+=label(cx,cy,fanShort(line,23),'fan-name',18,-23+i*20);});
+    html+=label(cx,cy,(p.birthYear||'?')+' — '+(p.deathYear||'?'),'fan-date',14,44)+ '</g>';
+  }
+  const left=point(R*.58,-135),right=point(R*.58,135);
+  html+='<text x="'+cx+'" y="'+(cy+hub+18)+'" text-anchor="middle" font-size="11" class="atlas-fan-caption" letter-spacing="2">ATLAS · SOSA-STRADONITZ</text>';
+  html+='<text x="'+left[0]+'" y="'+(left[1]+24)+'" text-anchor="middle" class="atlas-fan-paternal" font-size="12" font-weight="700" letter-spacing="1.6">RAMO PATERNO</text><text x="'+right[0]+'" y="'+(right[1]+24)+'" text-anchor="middle" class="atlas-fan-maternal" font-size="12" font-weight="700" letter-spacing="1.6">RAMO MATERNO</text>';
+  return html+'</svg>';
+}
+function fanTrail(sosa){
+  const ids=[];while(sosa>=1){ids.unshift(sosa);sosa=Math.floor(sosa/2);}return ids;
+}
+function fanRelation(sosa){if(sosa===1)return 'Pessoa central';const path=fanTrail(sosa).slice(1).map(n=>n%2?'mãe':'pai');return path.join(' → ');}
+function fanLegend(section){
+  const legend=section.querySelector('.fan-legend');
+  const colors=fanColor==='sex'?[[fanPalette.branch[1],'Masculino'],[fanPalette.maternal[1],'Feminino'],['var(--atlas-fan-u)','Não informado']]:fanColor==='generation'?fanPalette.generation.slice(0,fanDepth).map((c,i)=>[c,'G'+(i+1)]):[[fanPalette.branch[0],'Ramo paterno'],[fanPalette.maternal[0],'Ramo materno']];
+  legend.innerHTML=colors.concat([['var(--surface)','Sem registro'],['var(--atlas-fan-repeat)','Ancestral repetido']]).map(([c,n])=>'<span><i style="background:'+c+'"></i>'+esc(n)+'</span>').join('');
+}
+function atlasFanDetails(section,open){
+ section.classList.toggle('atlas-details-open',open);
+ const button=section.querySelector('[data-action="details"]');if(button)button.setAttribute('aria-pressed',String(open));
+}
+function updateFanPanel(section){
+  const data=fanData,panel=section.querySelector('.fan-panel');if(!data)return;
+  const cell=data.slots.get(fanSelected)||data.slots.get(1);
+  if(!cell){panel.textContent='Sem registros elegíveis';return;}
+  const p=cell.person,occ=data.counts.get(String(p.id))||1,missing=data.possible-data.total,percent=data.possible?100*data.total/data.possible:0;
+  const repeated=data.total-data.unique;
+  const groups=[...data.counts].filter(([id,n])=>n>1).sort((a,b)=>b[1]-a[1]);
+  const repeatList=groups.length?'<div class="rule"></div><div class="tag">ANCESTRAIS REPETIDOS</div><div class="fan-repeat-list">'+groups.map(([id,n])=>{const cells=data.byPerson.get(id)||[];return '<div class="fan-repeat-item"><b>'+esc(cells[0].person.name)+' · '+n+'×</b>'+cells.map(c=>'<button class="tool-btn" data-fan-jump="'+c.sosa+'" aria-label="'+esc('Localizar '+c.person.name+', Sosa '+c.sosa)+'">#'+c.sosa+'</button>').join('')+'</div>';}).join('')+'</div>':'';
+  panel.innerHTML='<button type="button" class="tool-btn atlas-fan-close" aria-label="Fechar detalhes">Fechar detalhes ×</button><div class="tag">NAVEGADOR · Nº '+cell.sosa+'</div><h4>'+esc(p.name)+'</h4><p>'+esc((p.birthYear||'?')+' — '+(p.deathYear||'?'))+(p.birthPlace||p.place?' · '+esc(p.birthPlace||p.place):'')+'</p><p class="fan-path"><strong>'+esc(cell.level?'Geração '+cell.level:'Pessoa central')+'</strong><br>'+esc(cell.level?fanRelation(cell.sosa):'Origem do leque')+'</p>'+(occ>1?'<p class="fan-repeat">◆ Este ancestral aparece '+occ+' vezes no leque.</p>':'')+'<button class="tool-btn" data-fan-action="focus" '+(cell.sosa===1?'disabled':'')+'>◎ Tornar pessoa central</button><button class="tool-btn" data-fan-action="profile">↗ Abrir ficha genealógica</button><div class="rule"></div><div class="tag">COBERTURA DO LEQUE</div><div class="fan-metrics"><div class="fan-metric"><strong>'+data.total+'</strong><small>Posições preenchidas</small></div><div class="fan-metric"><strong>'+data.unique+'</strong><small>Ancestrais únicos</small></div><div class="fan-metric"><strong>'+repeated+'</strong><small>Repetições</small></div><div class="fan-metric"><strong>'+percent.toFixed(1).replace('.',',')+'%</strong><small>Cobertura</small></div></div><div class="fan-coverage">'+data.coverage.slice(1).map((n,i)=>{const possible=2**(i+1);return '<div class="fan-cover-row"><span>G'+(i+1)+'</span><span class="fan-cover-bar"><i style="width:'+(n/possible*100)+'%"></i></span><span>'+n+'/'+possible+'</span></div>';}).join('')+'</div><p>'+missing+' posições sem registro disponível. Repetição é uma ocorrência adicional da mesma pessoa, não uma prova isolada de parentesco entre cônjuges.</p>'+repeatList;
+  panel.querySelector('.atlas-fan-close').onclick=()=>{atlasFanDetails(section,false);section.querySelector('[data-action="details"]').focus({preventScroll:true})};
+  panel.querySelectorAll('[data-fan-jump]').forEach(b=>b.onclick=()=>{fanSelected=Number(b.dataset.fanJump);highlightFan(section);const v=section.querySelector('.tree-viewport'),g=section.querySelector('[data-fan-slot="'+fanSelected+'"]');if(g){focusTreeElement(section,g);g.focus({preventScroll:true});}updateFanPanel(section);});
+  panel.querySelector('[data-fan-action="focus"]').onclick=()=>{showPerson(p.id);if(!treeFull)P.querySelector('#genealogical-tree')?.scrollIntoView({block:'start'});};
+  panel.querySelector('[data-fan-action="profile"]').onclick=()=>{if(treeFull)setTreeFull(section,false);showPerson(p.id);};
+}
+function highlightFan(section){
+  if(!fanData)return;
+  const active=fanData.slots.get(fanSelected),trail=new Set(fanTrail(fanSelected));const query=norm(fanQuery.trim());let matches=0;
+  section.querySelectorAll('[data-fan-slot]').forEach(g=>{
+    const n=Number(g.dataset.fanSlot),cell=fanData.slots.get(n),hit=!!query&&norm([cell.person.name,cell.person.birthPlace,cell.person.birthYear,cell.sosa].join(' ')).includes(query);
+    const same=active&&String(cell.person.id)===String(active.person.id),repeated=fanData.counts.get(String(cell.person.id))>1;
+    if(hit)matches++;
+    g.classList.toggle('fan-active',n===fanSelected);g.classList.toggle('fan-trail',trail.has(n)&&n!==fanSelected);g.classList.toggle('fan-matching',!!(hit||(same&&n!==fanSelected)||(fanOnlyRepeats&&repeated)));g.classList.toggle('fan-muted',((!!query&&!hit)||(fanOnlyRepeats&&!repeated))&&n!==fanSelected&&!trail.has(n));g.setAttribute('aria-pressed',String(n===fanSelected));
+  });
+  section.querySelector('.fan-status').textContent=query?matches+' posições encontradas':fanOnlyRepeats?'Destacando ancestrais repetidos':'';
+  section.querySelector('[data-action="repeats"]').setAttribute('aria-pressed',String(fanOnlyRepeats));
+}
+function renderFan(section,reset){
+  fanData=buildFan(selected,fanDepth);
+  if(!fanData.slots.has(fanSelected))fanSelected=1;
+  const canvas=section.querySelector('.tree-canvas');
+  canvas.innerHTML=fanData.slots.size?fanSvg(fanData):'<p class="tree-message">Leque indisponível para este registro.</p>';
+  applyCamera(section);
+  section.querySelector('[data-action="back"]').disabled=!treeHistory.length;
+  section.querySelector('.tree-intro').textContent='Selecione um setor para ver o ancestral, seu número Sosa e a linhagem. Navegue com arraste, zoom e gestos de pinça.';
+  section.querySelector('#fan-color').value=fanColor;section.querySelector('#fan-search').value=fanQuery;
+  section.querySelector('.tree-foot').textContent=fanData.total+' posições ancestrais preenchidas de '+fanData.possible+' possíveis · '+fanData.unique+' pessoas distintas'+(fanData.cycles?' · '+fanData.cycles+' ciclos omitidos':'')+'. Os setores vazios representam posições sem registro disponível nesta coleção.';
+  fanLegend(section);updateFanPanel(section);highlightFan(section);
+  function select(n,focus=false){fanSelected=n;highlightFan(section);updateFanPanel(section);atlasFanDetails(section,true);if(focus)canvas.querySelector('[data-fan-slot="'+n+'"]')?.focus();}
+  canvas.querySelectorAll('[data-fan-slot]').forEach(g=>{
+    const n=Number(g.dataset.fanSlot);
+    g.onclick=()=>select(n);
+    
+    g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(n);}else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();const keys=[...fanData.slots.keys()].sort((a,b)=>a-b);let next=e.key==='ArrowUp'?Math.floor(n/2):e.key==='ArrowDown'?n*2:keys[keys.indexOf(n)+(e.key==='ArrowLeft'?-1:1)];if(fanData.slots.has(next))select(next,true);}};
+  });
+  if(reset)fitTree(section);
+}
+function exportFan(section){
+  const svg=section.querySelector('.fan-svg');if(!svg)return;
+  const copy=svg.cloneNode(true);copy.querySelectorAll('[tabindex]').forEach(g=>{g.removeAttribute('tabindex');g.removeAttribute('role');g.removeAttribute('aria-pressed');g.classList.remove('fan-muted','fan-active','fan-trail','fan-matching');});
+  const style=document.createElementNS('http://www.w3.org/2000/svg','style');
+  style.textContent='text{font-family:system-ui,sans-serif}.fan-cell{stroke:#101419;stroke-width:1.7}.fan-empty{fill:#191d24;stroke:#303640;stroke-width:1}.fan-name{fill:#f5f5f6;font-weight:650}.fan-date{fill:#c2c9d4}.fan-sosa{fill:#d6bd96}.fan-repeat-dot{fill:#f0c78f;stroke:#101419;stroke-width:1}';
+  const originalNodes=svg.querySelectorAll('rect,path,circle,text'),clonedNodes=copy.querySelectorAll('rect,path,circle,text');originalNodes.forEach((el,i)=>{const cs=getComputedStyle(el),target=clonedNodes[i];if(target){for(const prop of ['fill','stroke','stroke-width','font-family','font-weight','opacity'])target.style.setProperty(prop,cs.getPropertyValue(prop));}});copy.insertBefore(style,copy.firstChild);
+  const blob=new Blob([new XMLSerializer().serializeToString(copy)],{type:'image/svg+xml;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download='atlas-leque-'+String(selected).replace(/[^a-z0-9_-]/gi,'_')+'-'+fanDepth+'-geracoes.svg';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
+}
+
+function treeNodeHtml(n){
+  const p=n.person,sex=p.sex==='M'?'m':p.sex==='F'?'f':'u',closed=treeCollapsed.has(n.branchKey);
+  const attrs=n.level===0?' aria-current="true" disabled':' data-tree-id="'+esc(p.id)+'"';
+  const dates=(p.birthYear||'?')+' — '+(p.deathYear||'?');
+  const toggle=(n.children.length||(closed&&n.hasBranches))?'<button class="tree-toggle" type="button" data-branch="'+esc(n.branchKey)+'" aria-expanded="'+(!closed)+'" aria-label="'+esc((closed?'Expandir':'Recolher')+' ramo de '+p.name)+'" title="'+(closed?'Expandir ramo':'Recolher ramo')+'">'+(closed?'+':'−')+'</button>':'';
+  return '<div class="tree-node"><div class="tree-nodebox"><button type="button" class="tree-card '+sex+(n.level===0?' root':'')+'"'+attrs+'><strong>'+esc(p.name)+'</strong><small>'+esc(dates)+'</small></button>'+toggle+'</div>'+(n.children.length?'<div class="tree-children">'+n.children.map(c=>'<div class="tree-branch">'+treeNodeHtml(c)+'</div>').join('')+'</div>':'')+'</div>';
+}
+function treeMarkup(){
+  return '<section class="tree-section" id="genealogical-tree" aria-label="Árvores genealógicas"><h3 class="tree-title">Atlas de parentesco</h3><p class="tree-intro">Navegue como em um mapa. Arraste a árvore, amplie e recolha ramos com + ou −. Clique no nome para abrir a ficha.</p><div class="fan-settings fan-only"><label for="fan-color">CORES</label><select id="fan-color"><option value="branch">Ramos paterno / materno</option><option value="sex">Sexo</option><option value="generation">Gerações</option></select><input id="fan-search" type="search" placeholder="Localizar ancestral no leque" aria-label="Localizar ancestral no leque"><span class="fan-status" aria-live="polite"></span><button class="tool-btn" data-action="repeats" aria-pressed="false">◆ Repetidos</button><button class="tool-btn" data-action="details" aria-pressed="false">Detalhes do leque</button><button class="tool-btn" data-action="export">Exportar SVG</button></div><div class="fan-legend fan-only"></div><div class="tree-legend"><span><i class="tree-dot m"></i> Masculino</span><span><i class="tree-dot f"></i> Feminino</span><span><i class="tree-dot u"></i> Não informado</span></div><div class="map-instructions"><b>Mapa genealógico</b><span class="map-desktop">Arraste para navegar · Roda do mouse para zoom · duplo clique no fundo para aproximar</span><span>Toque: arraste e faça pinça</span></div><div class="tree-workspace"><div class="tree-viewport" tabindex="0" aria-label="Mapa genealógico interativo; arraste ou use as setas, aproxime com mais e afaste com menos"><div class="tree-canvas"></div><div class="atlas-map-controls" role="group" aria-label="Controles do mapa"><button type="button" data-action="plus" title="Aumentar zoom" aria-label="Aumentar zoom">+</button><span class="zoom-value" aria-live="polite">100%</span><button type="button" data-action="minus" title="Diminuir zoom" aria-label="Diminuir zoom">−</button><button type="button" data-action="center" title="Centralizar pessoa inicial" aria-label="Centralizar pessoa inicial"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg></button><button type="button" data-action="fit" title="Ajustar gráfico à janela" aria-label="Ajustar gráfico à janela"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></button></div></div><div class="tree-tools"><div class="tree-tabs" role="group" aria-label="Tipo de árvore"><button type="button" class="tree-tab" data-mode="ancestors">Ascendência</button><button type="button" class="tree-tab" data-mode="descendants">Descendência</button><button type="button" class="tree-tab" data-mode="fan">Leque</button></div><div class="tree-depth-control"><label for="tree-depth">Gerações</label><select id="tree-depth" aria-label="Gerações a partir da pessoa">'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'"'+(n===treeDepth?' selected':'')+'>'+n+'</option>').join('')+'</select></div></div><div class="tree-controls" role="group" aria-label="Navegação da árvore"><button class="tool-btn" data-action="edit-person" title="Editar o registro da pessoa central">Editar pessoa central</button><button class="tool-btn" data-action="back" title="Voltar à pessoa anterior">← Voltar</button><button class="tool-btn" data-action="expand">⛶ Tela cheia</button><button class="tool-btn" data-action="unfold" title="Restaurar ramos recolhidos">Abrir ramos</button></div><aside class="fan-panel" aria-label="Detalhes do leque"></aside></div><div class="tree-foot" aria-live="polite"></div></section>';
+}
+
+function cameraZoomAt(x,y,z,next,px,py){const ratio=next/z;return {x:px-(px-x)*ratio,y:py-(py-y)*ratio,z:next};}
+function applyCamera(section){
+  const v=section.querySelector('.tree-viewport'),c=section.querySelector('.tree-canvas');
+  if(!v||!c)return;
+  c.style.transform='translate3d('+mapX+'px,'+mapY+'px,0) scale('+treeZoom+')';
+  const dots=Math.max(12,Math.min(45,24*treeZoom));v.style.backgroundSize=dots+'px '+dots+'px';v.style.backgroundPosition=(mapX%dots)+'px '+(mapY%dots)+'px';
+  section.querySelector('.zoom-value').textContent=Math.round(treeZoom*100)+'%';
+}
+function moveCameraBy(section,dx,dy){mapX+=dx;mapY+=dy;applyCamera(section);}
+function focusTreeElement(section,el){
+  if(!el)return;
+  const v=section.querySelector('.tree-viewport'),vr=v.getBoundingClientRect(),r=el.getBoundingClientRect();
+  moveCameraBy(section,vr.left+v.clientLeft+v.clientWidth/2-(r.left+r.width/2),vr.top+v.clientTop+v.clientHeight/2-(r.top+r.height/2));
+}
+function centerTree(section){
+  const root=section.querySelector(treeMode==='fan'?'[data-fan-slot="1"]':'.tree-card.root');
+  if(root)focusTreeElement(section,root);else fitTree(section);
+  section.querySelector('.tree-viewport').dispatchEvent(new Event('camera-reset-size'));
+}
+function setTreeZoom(section,next,point){
+  const v=section.querySelector('.tree-viewport'),x=point?.x??v.clientWidth/2,y=point?.y??v.clientHeight/2;
+  next=Math.min(6,Math.max(.025,next));
+  const result=cameraZoomAt(mapX,mapY,treeZoom,next,x,y);mapX=result.x;mapY=result.y;treeZoom=result.z;applyCamera(section);
+}
+function updateTreeToolbarSpace(section){
+  const tools=section.querySelector('.tree-tools'),controls=section.querySelector('.tree-controls');
+  const top=tools.offsetHeight,bottom=controls.offsetHeight;
+  section.style.setProperty('--atlas-toolbar-height',top+'px');
+  section.style.setProperty('--atlas-bottom-height',bottom+'px');
+  return {top:top+22,bottom:bottom+22};
+}
+function fitTree(section){
+  const v=section.querySelector('.tree-viewport'),c=section.querySelector('.tree-canvas');
+  if(!c||!c.offsetWidth||!c.offsetHeight)return;
+  const space=updateTreeToolbarSpace(section),availableHeight=Math.max(30,v.clientHeight-space.top-space.bottom);
+  treeZoom=Math.min(1,Math.max(.025,Math.min(Math.max(30,v.clientWidth-76)/c.offsetWidth,availableHeight/c.offsetHeight)));
+  mapX=(v.clientWidth-40-c.offsetWidth*treeZoom)/2;mapY=space.top+(availableHeight-c.offsetHeight*treeZoom)/2;applyCamera(section);v.dispatchEvent(new Event('camera-reset-size'));
+}
+function setTreeFull(section,value){
+  const v=section.querySelector('.tree-viewport'),w=v.clientWidth,h=v.clientHeight;
+  treeFull=value;section.classList.toggle('expanded',value);document.body.classList.toggle('tree-full',value);
+  const btn=section.querySelector('[data-action="expand"]');btn.textContent=value?'✕ Sair da tela cheia':'⛶ Tela cheia';btn.setAttribute('aria-pressed',String(value));
+  updateTreeToolbarSpace(section);moveCameraBy(section,(v.clientWidth-w)/2,(v.clientHeight-h)/2);v.dispatchEvent(new Event('camera-reset-size'));
+  if(value)btn.focus({preventScroll:true});
+}
+function renderTree(reset=true,anchor=null){
+  const section=P.querySelector('#genealogical-tree');if(!section||section.hidden&&!treeFull)return;
+  section.classList.toggle('fan-mode',treeMode==='fan');
+  if(treeMode!=='fan')atlasFanDetails(section,false);
+  section.querySelector('[data-action="unfold"]').hidden=treeMode==='fan';
+  const depthSelect=section.querySelector('#tree-depth');depthSelect.innerHTML=Array.from({length:treeMode==='fan'?8:6},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'</option>').join('');depthSelect.value=treeMode==='fan'?fanDepth:treeDepth;
+  section.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===treeMode)));updateTreeToolbarSpace(section);
+  if(treeMode==='fan'){renderFan(section,reset);return;}
+  section.querySelector('.tree-intro').textContent='Arraste para explorar, use + ou − em cada ramo e clique no nome para abrir a ficha. No celular, deslize a árvore.';
+  const result=buildTree(selected,treeMode,treeDepth),canvas=section.querySelector('.tree-canvas'),v=section.querySelector('.tree-viewport');
+  canvas.innerHTML=result.root?treeDiagram(result.root,treeMode):'<p class="tree-message">Árvore indisponível: não há informação temporal suficiente para exibir seus vínculos com segurança.</p>';
+  const parts=[result.root?(result.count-1)+' ocorrências · '+(result.unique-1)+' parentes distintos · '+(treeMode==='ancestors'?'pais, avós e antepassados':'filhos, netos e descendentes'):'Nenhuma árvore exibida'];
+  if(result.root&&result.count===1&&!treeCollapsed.size)parts.push('Não há parentes elegíveis nesta direção.');
+  if(result.truncated)parts.push('Limite de '+treeLimit+' cartões; '+result.omitted+' expansões adicionais omitidas. Recolha ramos para explorar.');
+  if(result.cycles)parts.push(result.cycles+' vínculos circulares omitidos.');if(result.alternate)parts.push('Há famílias de origem alternativas: esta visualização segue o par principal registrado.');
+  if(treeCollapsed.size)parts.push('Ramos recolhidos: '+treeCollapsed.size+'.');
+  parts.push('Repetições legítimas em ramos distintos são preservadas.');
+  section.querySelector('.tree-foot').textContent=parts.join(' ');
+  section.querySelector('[data-action="back"]').disabled=!treeHistory.length;
+  section.querySelector('[data-action="unfold"]').disabled=!treeCollapsed.size;
+  canvas.querySelectorAll('[data-tree-id]').forEach(b=>b.onclick=()=>{showPerson(b.dataset.treeId);if(!treeFull)P.querySelector('#genealogical-tree')?.scrollIntoView({block:'start',behavior:'smooth'});});
+  canvas.querySelectorAll('[data-branch]').forEach(b=>b.onclick=()=>{
+    const key=b.dataset.branch,rect=b.getBoundingClientRect();
+    if(treeCollapsed.has(key))treeCollapsed.delete(key);else treeCollapsed.add(key);
+    renderTree(false,{key,x:rect.left,y:rect.top});
+  });
+  applyCamera(section);
+  if(reset){fitTree(section);}
+  else if(anchor){const b=[...canvas.querySelectorAll('[data-branch]')].find(b=>b.dataset.branch===anchor.key);if(b){const r=b.getBoundingClientRect();moveCameraBy(section,anchor.x-r.left,anchor.y-r.top);b.focus({preventScroll:true});}}
+}
+function mountTree(){
+  const section=P.querySelector('#genealogical-tree');if(!section)return;
+  const v=section.querySelector('.tree-viewport');
+  section.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(treeMode===b.dataset.mode)return;treeMode=b.dataset.mode;treeCollapsed.clear();treeZoom=1;fanSelected=1;fanQuery='';fanOnlyRepeats=false;renderTree();});
+  section.querySelector('#tree-depth').onchange=e=>{if(treeMode==='fan'){fanDepth=Number(e.target.value);fanSelected=1;}else treeDepth=Number(e.target.value);treeCollapsed.clear();renderTree();};
+  section.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{
+    const action=b.dataset.action;
+    if(action==='edit-person'&&selected){if(treeFull)setTreeFull(section,false);AtlasWorkspace.personEditor(selected);return}
+    if(action==='back'){const id=treeHistory.pop();if(id!==undefined){treeBack=true;showPerson(id);treeBack=false;if(!treeFull)P.querySelector('#genealogical-tree')?.scrollIntoView({block:'start'});}}
+    if(action==='minus')setTreeZoom(section,treeZoom/1.25);
+    if(action==='plus')setTreeZoom(section,treeZoom*1.25);
+    if(action==='fit')fitTree(section);
+    if(action==='center')centerTree(section);
+    if(action==='expand')setTreeFull(section,!treeFull);
+    if(action==='export')exportFan(section);
+    if(action==='details')atlasFanDetails(section,!section.classList.contains('atlas-details-open'));
+    if(action==='repeats'){fanOnlyRepeats=!fanOnlyRepeats;highlightFan(section);}
+    if(action==='unfold'){treeCollapsed.clear();renderTree(false);}
+  });
+  section.querySelector('#fan-color').value=fanColor;section.querySelector('#fan-color').onchange=e=>{fanColor=e.target.value;renderFan(section,false);};
+  section.querySelector('#fan-search').value=fanQuery;let fanSearchFrame=0;section.querySelector('#fan-search').oninput=e=>{fanQuery=e.target.value;cancelAnimationFrame(fanSearchFrame);fanSearchFrame=requestAnimationFrame(()=>{if(section.isConnected)highlightFan(section)});};
+  if(treeFull)setTreeFull(section,true);
+
+  // Mouse, touch e trackpad usam a mesma câmera; o zoom mantém o ponto sob o cursor.
+  const pointers=new Map();let gestureMoved=false,suppressClick=false,velocity={x:0,y:0},lastTime=0,momentum=0;
+  const local=e=>{const r=v.getBoundingClientRect();return {x:e.clientX-r.left-v.clientLeft,y:e.clientY-r.top-v.clientTop};};
+  function stopMomentum(){if(momentum)cancelAnimationFrame(momentum);momentum=0;}
+  function glide(){
+    stopMomentum();let vx=velocity.x,vy=velocity.y,last=performance.now();
+    if(Math.hypot(vx,vy)<.2)return;
+    function tick(now){if(!section.isConnected||pointers.size){momentum=0;return;}const elapsed=Math.min(32,now-last);last=now;vx*=Math.pow(.88,elapsed/16);vy*=Math.pow(.88,elapsed/16);if(Math.hypot(vx,vy)<.025){momentum=0;return;}moveCameraBy(section,vx*elapsed,vy*elapsed);momentum=requestAnimationFrame(tick);}
+    momentum=requestAnimationFrame(tick);
+  }
+  v.addEventListener('wheel',e=>{
+    e.preventDefault();stopMomentum();
+    const unit=e.deltaMode===1?16:e.deltaMode===2?v.clientHeight:1,dy=e.deltaY*unit;
+    if(!dy&&e.deltaX){moveCameraBy(section,-e.deltaX*unit,0);return;}
+    setTreeZoom(section,treeZoom*Math.exp(-dy*.0025),local(e));
+  },{passive:false});
+  v.addEventListener('pointerdown',e=>{
+    if(e.target.closest('.atlas-map-controls'))return;
+    if(e.pointerType==='mouse'&&e.button!==0)return;
+    stopMomentum();const p=local(e);
+    if(!pointers.size){gestureMoved=false;suppressClick=false;velocity={x:0,y:0};lastTime=performance.now();}
+    pointers.set(e.pointerId,{...p,startX:p.x,startY:p.y,type:e.pointerType});
+    if(pointers.size>1){gestureMoved=true;suppressClick=true;v.classList.add('dragging');for(const id of pointers.keys())try{v.setPointerCapture(id);}catch{}}
+    else if(!e.target.closest('.tree-card,.tree-toggle,[data-fan-slot]'))v.focus({preventScroll:true});
+  });
+  v.addEventListener('pointermove',e=>{
+    const prev=pointers.get(e.pointerId);if(!prev)return;const p=local(e),now=performance.now();
+    const other=[...pointers].find(([id])=>id!==e.pointerId)?.[1];
+    if(other){
+      const oldDist=Math.hypot(prev.x-other.x,prev.y-other.y),newDist=Math.hypot(p.x-other.x,p.y-other.y);
+      const oldCenter={x:(prev.x+other.x)/2,y:(prev.y+other.y)/2},newCenter={x:(p.x+other.x)/2,y:(p.y+other.y)/2};
+      if(oldDist>2&&newDist>2){setTreeZoom(section,treeZoom*newDist/oldDist,oldCenter);moveCameraBy(section,newCenter.x-oldCenter.x,newCenter.y-oldCenter.y);}
+      gestureMoved=true;suppressClick=true;velocity={x:0,y:0};e.preventDefault();
+    }else{
+      if(!gestureMoved&&Math.hypot(p.x-prev.startX,p.y-prev.startY)>=5){gestureMoved=true;suppressClick=true;v.classList.add('dragging');try{v.setPointerCapture(e.pointerId);}catch{}}
+      if(gestureMoved){const dx=p.x-prev.x,dy=p.y-prev.y,elapsed=Math.max(8,now-lastTime);moveCameraBy(section,dx,dy);velocity={x:Math.max(-2,Math.min(2,dx/elapsed))*.7+velocity.x*.3,y:Math.max(-2,Math.min(2,dy/elapsed))*.7+velocity.y*.3};lastTime=now;e.preventDefault();}
+    }
+    pointers.set(e.pointerId,{...prev,...p});
+  });
+  function endPointer(e){
+    const p=pointers.get(e.pointerId);if(!p)return;
+    pointers.delete(e.pointerId);if(v.hasPointerCapture(e.pointerId))try{v.releasePointerCapture(e.pointerId);}catch{}
+    if(!pointers.size){v.classList.remove('dragging');if(gestureMoved&&e.type==='pointerup'&&p.type==='touch'&&performance.now()-lastTime<90)glide();if(gestureMoved){suppressClick=true;setTimeout(()=>{if(!pointers.size)suppressClick=false;},300);}gestureMoved=false;}
+    else{velocity={x:0,y:0};lastTime=performance.now();}
+  }
+  v.addEventListener('pointerup',endPointer);v.addEventListener('pointercancel',endPointer);v.addEventListener('lostpointercapture',endPointer);
+  v.addEventListener('pointerleave',e=>{if(pointers.has(e.pointerId)&&!gestureMoved)endPointer(e);});
+  v.addEventListener('click',e=>{if(suppressClick&&e.detail!==0&&!e.target.closest('.atlas-map-controls')){e.preventDefault();e.stopImmediatePropagation();}},true);
+  v.addEventListener('dblclick',e=>{if(suppressClick||e.target.closest('.tree-card,.tree-toggle,.atlas-map-controls,[data-fan-slot]'))return;e.preventDefault();stopMomentum();setTreeZoom(section,treeZoom*(e.shiftKey?1/1.5:1.5),local(e));});
+  v.addEventListener('keydown',e=>{
+    if(e.target!==v)return;const key=e.key;stopMomentum();
+    if(key==='+'||key==='='){e.preventDefault();setTreeZoom(section,treeZoom*1.25);}
+    else if(key==='-'){e.preventDefault();setTreeZoom(section,treeZoom/1.25);}
+    else if(key==='Home'){e.preventDefault();fitTree(section);}
+    else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(key)){e.preventDefault();const d=e.shiftKey?180:65;moveCameraBy(section,key==='ArrowLeft'?d:key==='ArrowRight'?-d:0,key==='ArrowUp'?d:key==='ArrowDown'?-d:0);}
+  });
+  v.addEventListener('focusin',e=>{const el=e.target;if(el===v||!el.matches(':focus-visible'))return;const r=el.getBoundingClientRect(),vr=v.getBoundingClientRect();if(r.right<vr.left||r.left>vr.right||r.bottom<vr.top||r.top>vr.bottom)focusTreeElement(section,el);});
+  // Preserve framing when a mobile device rotates or the window changes size.
+  let size={w:v.clientWidth,h:v.clientHeight};v.addEventListener('camera-reset-size',()=>{size={w:v.clientWidth,h:v.clientHeight};});
+  if(window.ResizeObserver){const obs=new ResizeObserver(()=>{if(!section.isConnected){obs.disconnect();return;}const w=v.clientWidth,h=v.clientHeight;if(w&&h){updateTreeToolbarSpace(section);if(size.w&&size.h&&(w!==size.w||h!==size.h))moveCameraBy(section,(w-size.w)/2,(h-size.h)/2);size={w,h};}});obs.observe(v);}
+  renderTree();
+
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&treeFull){const s=P.querySelector('#genealogical-tree');if(s)setTreeFull(s,false);}});
+
+let fsTab='overview',fsRoot='',fsRecent=[];
+function fsActive(){return document.documentElement.dataset.atlasMode==='fs'}
+function applyFsTab(tab,updateTree=true){
+ fsTab=tab;P.dataset.fsTab=tab;const shelf=P.querySelector('.fs-tabs');if(!shelf)return;
+ const active=fsActive();shelf.hidden=!active;document.querySelectorAll('.atlas-primary-nav button').forEach(b=>b.removeAttribute('aria-current'));document.getElementById(tab==='tree'?'fs-home':'fs-person')?.setAttribute('aria-current','page');shelf.querySelectorAll('[data-fs-tab]').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.fsTab===tab));b.tabIndex=active&&b.dataset.fsTab!==tab?-1:0;});
+ P.querySelectorAll('[data-fs-section]').forEach(el=>{const kind=el.dataset.fsSection,visible=!active||tab==='overview'&&['facts','family','bio'].includes(kind)||tab===kind;if(el.id==='genealogical-tree'&&treeFull){el.hidden=false}else el.hidden=!visible;});
+ if(active&&tab==='tree'&&updateTree){renderTree(true)}
+}
+function atlasSetMode(mode,remember=true){
+ const root=document.documentElement;const preceding=fsActive();mode=mode==='fs'?'fs':'standard';
+ root.dataset.atlasMode=mode;
+ $('#atlas-standard').setAttribute('aria-pressed',String(mode==='standard'));$('#atlas-fs').setAttribute('aria-pressed',String(mode==='fs'));
+ if(remember)try{localStorage.setItem('nta-atlas-view-v1',mode)}catch{}
+ applyFsTab(mode==='fs'?fsTab:'overview',false);
+ if(selected&&(mode==='fs'&&fsTab==='tree'||preceding&&mode==='standard'))requestAnimationFrame(()=>renderTree(true));
+}
+function fsScrollPerson(){P.scrollIntoView({block:'start',behavior:'smooth'})}
+function fsUpdateRecent(id){fsRecent=[String(id),...fsRecent.filter(x=>x!==String(id))].slice(0,30);const sel=$('#fs-recent');sel.replaceChildren(new Option('Recentes',''));for(const k of fsRecent)if(people[k])sel.add(new Option(people[k].name,k));}
+$('#fs-home').onclick=()=>{if(fsRoot&&people[fsRoot])showPerson(fsRoot);if(!selected)return;treeMode='ancestors';applyFsTab('tree');if(fsActive())fsScrollPerson();else P.querySelector('#genealogical-tree')?.scrollIntoView({block:'start',behavior:'smooth'})};
+$('#fs-person').onclick=()=>{applyFsTab('overview');fsScrollPerson()};
+$('#fs-memories').onclick=()=>{if(selected){applyFsTab('memories');if(fsActive())fsScrollPerson();else P.querySelector('[data-fs-section=memories]')?.scrollIntoView({block:'start',behavior:'smooth'})}};
+$('#fs-back').onclick=()=>{const id=treeHistory.pop();if(id!==undefined){treeBack=true;showPerson(id);treeBack=false;}};
+$('#fs-search').onclick=()=>{const app=$('#pesquisa');app.classList.toggle('fs-search-open');if(app.classList.contains('fs-search-open')){S.focus({preventScroll:true});app.scrollIntoView({block:'start',behavior:'smooth'})}};
+$('#fs-ged').onclick=()=>{const box=$('#colecao');box.classList.toggle('fs-open');if(box.classList.contains('fs-open'))box.scrollIntoView({block:'start',behavior:'smooth'})};$('#atlas-close-collection').onclick=()=>$('#colecao').classList.remove('fs-open');$('#atlas-close-search').onclick=()=>$('#pesquisa').classList.remove('fs-search-open');
+$('#fs-recent').onchange=e=>{const id=e.target.value;if(id){applyFsTab('overview',false);showPerson(id)}e.target.value=''};
+function atlasRestoreMode(){let mode='fs';try{mode=localStorage.getItem('nta-atlas-view-v1')||'fs'}catch{}atlasSetMode(mode,false)}
+$('#atlas-standard').onclick=()=>atlasSetMode('standard');
+$('#atlas-fs').onclick=()=>{atlasSetMode('fs');if(selected)P.scrollIntoView({block:'start',behavior:'smooth'});};
+window.addEventListener('storage',e=>{if(e.key==='nta-atlas-view-v1'||e.key==='nta-theme-v1')atlasRestoreMode()});
+window.addEventListener('pageshow',atlasRestoreMode);
+atlasRestoreMode();
+function fsDecorate(p){
+ const row=(id,role)=>{const q=people[id];if(!q)return '';const current=String(id)===String(p.id),sex=q.sex==='M'?'m':q.sex==='F'?'f':'u';return '<button type="button" class="fs-family-row" data-id="'+esc(id)+'" '+(current?'aria-current="true"':'')+'><span class="fs-person-icon '+sex+'">'+esc(q.name.charAt(0))+'</span><span><small>'+esc(role)+'</small><strong>'+esc(q.name)+'</strong><small>'+esc((q.birthYear||'?')+' — '+(q.deathYear||'?'))+' · '+esc(q.id)+'</small></span></button>'};
+ const group=(title,inner)=>'<div class="fs-family-group"><div class="fs-family-title">'+esc(title)+'</div>'+inner+'</div>';
+ const family=P.querySelector('[data-fs-section=family]');let blocks='';
+ const unions=p.unions||[],parents=p.parentFamilies||[];
+ unions.forEach((f,i)=>{blocks+=group('Cônjuge e filhos'+(unions.length>1?' · Família '+(i+1):''),row(p.id,'Pessoa selecionada')+f.parents.filter(x=>x!==p.id).map(x=>row(x,'Cônjuge / parceiro')).join('')+(f.parents.length<2?'<div class="fs-family-caption">Outro progenitor não registrado</div>':'')+(f.marriageDate||f.marriagePlace?'<div class="fs-family-caption">Casamento: '+esc([f.marriageDate,f.marriagePlace].filter(Boolean).join(' · '))+'</div>':'')+(f.children.length?f.children.map(x=>row(x,'Filho(a)')).join(''):'<div class="fs-family-caption">Sem filhos registrados nesta família</div>'))});
+ if(!unions.length)blocks+=group('Cônjuges e filhos','<div class="fs-family-caption">Nenhuma família conjugal registrada.</div>');
+ parents.forEach((f,i)=>{blocks+=group('Pais e irmãos'+(parents.length>1?' · Família '+(i+1):''),f.parents.map(x=>row(x,'Pai / mãe registrado(a)')).join('')+f.children.map(x=>row(x,x===p.id?'Pessoa selecionada':'Irmão(ã)')).join(''))});
+ if(!parents.length)blocks+=group('Pais e irmãos','<div class="fs-family-caption">Nenhuma família de origem registrada.</div>');
+ family.insertAdjacentHTML('beforeend','<div class="fs-family-content">'+blocks+'</div>');
+ const names=(p.names||[]).filter(n=>n!==p.name),facts=P.querySelector('[data-fs-section=facts]');
+ facts.insertAdjacentHTML('beforeend','<div class="fs-extra"><div class="facts">'+fact('Nome',p.name)+fact('Sexo registrado',p.sex==='M'?'Masculino':p.sex==='F'?'Feminino':'Não informado')+names.map(n=>fact('Nome alternativo',n)).join('')+'</div></div>');
+ const header=P.querySelector('.person-header>div:last-child');header.insertAdjacentHTML('beforeend','<div class="fs-extra"><button type="button" class="tool-btn fs-copy">Copiar ID</button><button type="button" class="tool-btn fs-root">Definir como pessoa inicial</button></div>');
+ header.querySelector('.fs-copy').onclick=async e=>{try{await navigator.clipboard.writeText(p.id);e.target.textContent='ID copiado'}catch{e.target.textContent='ID: '+p.id}};
+ header.querySelector('.fs-root').onclick=e=>{fsRoot=p.id;e.target.textContent='Pessoa inicial definida'};
+}
+function showPerson(id){
+ const p=people[id];if(!isPublic(p))return;id=String(id);
+ if(selected!==id){if(selected&&!treeBack){treeHistory.push(selected);if(treeHistory.length>100)treeHistory.shift()}treeCollapsed.clear();fanSelected=1;fanQuery='';fanOnlyRepeats=false;}
+ selected=id;const where=p.birthPlace||p.place||'';
+ const bio=p.name+(p.birthYear?' nasceu em '+p.birthYear:' possui nascimento sem data registrada')+(where?' em '+where:'')+'. '+(p.deathYear?'O falecimento está registrado em '+p.deathYear+'.':'O acervo não informa uma data de falecimento.')+' Esta descrição foi gerada automaticamente a partir do registro genealógico.';
+ P.innerHTML='<div class="person-header"><div class="avatar '+(p.sex==='F'?'f':'')+'">'+esc(p.name.charAt(0))+'</div><div><small>PESSOA · '+esc(id)+'</small><h2>'+esc(p.name)+'</h2><div class="yearline">'+esc((p.birthYear||'?')+' — '+(p.deathYear||'?'))+'</div><button class="tool-btn profile-tree-jump" type="button">Explorar árvore ↗</button> <button class="tool-btn profile-fan-jump" type="button">◔ Abrir leque</button></div></div><div class="fs-screen-note">Ficha genealógica</div><nav class="fs-tabs" role="tablist" aria-label="Ficha da pessoa"><button type="button" data-fs-tab="overview" role="tab">Resumo</button><button type="button" data-fs-tab="facts" role="tab">Dados pessoais</button><button type="button" data-fs-tab="family" role="tab">Família</button><button type="button" data-fs-tab="bio" role="tab">Biografia</button><button type="button" data-fs-tab="sources" role="tab">Fontes</button><button type="button" data-fs-tab="memories" role="tab">Memórias</button><button type="button" data-fs-tab="timeline" role="tab">Linha do tempo</button><button type="button" data-fs-tab="tree" role="tab">Árvore</button></nav><div class="rule"></div><section data-fs-section="bio"><div class="subheading">Biografia a partir do GEDCOM</div><p class="bio">'+esc(bio)+'</p></section><section data-fs-section="facts"><div class="subheading">Dados vitais</div><div class="facts">'+fact('Nascimento',p.birthDate||p.birthYear)+fact('Falecimento',p.deathDate||p.deathYear||(p.deathRecorded?'Óbito registrado, data não informada':''))+fact('Local de nascimento',where)+fact('Local de falecimento',p.deathPlace)+'</div></section><section data-fs-section="family"><div class="subheading">Vínculos familiares</div><div class="kin"><div class="kinbox"><h4>Pais</h4>'+chips([p.fatherId,p.motherId].filter(Boolean))+'</div><div class="kinbox"><h4>Cônjuges</h4>'+chips(p.spouseIds)+'</div><div class="kinbox"><h4>Filhos</h4>'+chips(p.childrenIds)+'</div><div class="kinbox"><h4>Identificador na coleção</h4><span class="none">'+esc(id)+'</span></div></div></section>'+treeMarkup()+'<div class="warn">As relações refletem o acervo, não uma prova documental individual. Confira as fontes antes de concluir um parentesco.</div>';
+
+ fsDecorate(p);fsUpdateRecent(id);AtlasWorkspace.decorate(id);
+ const entry=(title,body)=>'<article class="fs-entry"><strong>'+esc(title)+'</strong>'+body+'</article>';
+ const field=(value)=>value?'<p>'+esc(value)+'</p>':'';
+ const emptyText=(msg)=>'<p class="fs-empty">'+esc(msg)+'</p>';
+ const srcs=(p.sources||[]).map(s=>entry(s.title||'Fonte sem título',field(s.context)+field(s.page?'Referência: '+s.page:'')+field(s.text))).join('');
+ const memories=(p.notes||[]).map(n=>entry('Nota · '+n.context,field(n.text))).join('')+(p.mediaItems||[]).map(m=>entry(m.title||'Documento ou mídia',field(m.context)+m.files.map(f=>field(f)).join('')+field(m.ref?'ID: '+m.ref:''))).join('');
+ const timeline=[...(p.events||[])].sort((a,b)=>(a.year??Infinity)-(b.year??Infinity)).map(e=>entry(e.label,field(e.date||'Data não registrada')+field(e.place)+field(e.value))).join('');
+ const extra=(key,title,intro,body)=>'<section class="fs-only" data-fs-section="'+key+'" hidden><h3 class="subheading">'+title+'</h3><p class="fs-explain">'+intro+'</p>'+body+'</section>';
+ P.querySelector('[data-fs-section=family]').insertAdjacentHTML('afterend',extra('sources','Fontes do registro','Referências presentes no arquivo importado.',srcs||emptyText('Nenhuma fonte registrada para esta pessoa.'))+extra('memories','Memórias e documentos','Notas e referências de mídia do GEDCOM. Os arquivos de mídia não são carregados automaticamente.',memories||emptyText('Nenhuma nota ou referência de mídia registrada.'))+extra('timeline','Linha do tempo','Eventos registrados, organizados pelo ano quando disponível.',timeline||emptyText('Nenhum evento registrado.')));
+ AtlasAdvanced.decorate(id);AtlasDuplicateUI.decorate(id);AtlasAuditUI.decorate(id);AtlasSourceUI.decorate(id);AtlasPublisher.decorate(id);AtlasStudio.decorate(id);AtlasLayout.profile();AtlasPersonUI.decorate(id);
+ $('#fs-back').disabled=!treeHistory.length;
+
+ const section=P.querySelector('#genealogical-tree');section.dataset.fsSection='tree';
+ P.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>showPerson(b.dataset.id));
+ P.querySelectorAll('[data-fs-tab]').forEach(b=>{b.onclick=()=>applyFsTab(b.dataset.fsTab);b.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();let all=[...P.querySelectorAll('[data-fs-tab]')],i=all.indexOf(b);i=e.key==='Home'?0:e.key==='End'?all.length-1:(i+(e.key==='ArrowRight'?1:-1)+all.length)%all.length;applyFsTab(all[i].dataset.fsTab);all[i].focus()})});
+ mountTree();applyFsTab(treeFull?'tree':fsTab,false);
+ P.querySelector('.profile-tree-jump')?.addEventListener('click',()=>{if(fsActive())applyFsTab('tree');P.querySelector('#genealogical-tree')?.scrollIntoView({block:'start',behavior:'smooth'})});
+ P.querySelector('.profile-fan-jump')?.addEventListener('click',()=>{if(fsActive())applyFsTab('tree',false);treeMode='fan';fanSelected=1;fanQuery='';fanOnlyRepeats=false;treeZoom=1;const s=P.querySelector('#genealogical-tree');if(s){setTreeFull(s,true);renderTree()}});
+ showResults();history.replaceState(null,'','#pessoa='+encodeURIComponent(id));if(!treeFull)P.scrollIntoView({block:'start',behavior:'smooth'});
+}
+let activeBytes=null,activeFilename='exemplo-ficticio.ged',loadTicket=0;
+const feedback=(message,error=false)=>{const node=$('#ged-feedback');node.textContent=message;node.dataset.error=String(error);};
+function loadDataset(raw,bytes,filename,source,initialId){
+ if(treeFull){const section=P.querySelector('#genealogical-tree');if(section)setTreeFull(section,false);}
+ people=raw.individuals;visiblePeople=Object.values(people).sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'));selected='';fsRoot='';fsRecent=[];treeHistory=[];treeCollapsed.clear();fanSelected=1;fanQuery='';fanOnlyRepeats=false;treeZoom=1;
+ activeBytes=bytes;activeFilename=filename;S.value='';$('#total').textContent=raw.meta.totalIndividuals.toLocaleString('pt-BR');$('#families').textContent=raw.meta.totalFamilies.toLocaleString('pt-BR');$('#status').textContent='Coleção disponível';$('#ged-source').textContent=source+' · '+raw.meta.totalIndividuals.toLocaleString('pt-BR')+' pessoas';$('#ged-export').disabled=false;
+ showResults();const id=initialId&&people[initialId]?initialId:Object.keys(people)[0];if(id){fsRoot=id;showPerson(id);}
+}
+async function openGedcom(read,filename,source,initialId){
+ const ticket=++loadTicket;feedback('Lendo GEDCOM…');
+ try{const bytes=await read();const raw=parseAtlasGedcom(decodeAtlasGedcom(bytes));if(ticket!==loadTicket)return;let item=null,warning='';if(source!=='Demonstração fictícia'){try{item=await AtlasWorkspace.importTree(bytes,filename)}catch(e){warning=' Não foi possível salvar localmente: '+e.message+'. Exporte o GEDCOM.'}}if(ticket!==loadTicket)return;AtlasWorkspace.bind(item,source==='Demonstração fictícia');loadDataset(raw,bytes,filename,source,initialId);if(warning)AtlasWorkspace.status('Coleção não salva. Exporte uma cópia antes de sair.',true);feedback('GEDCOM carregado.'+warning,!!warning);}
+ catch(error){if(ticket!==loadTicket)return;feedback('Não foi possível abrir o GEDCOM: '+error.message,true);if(!activeBytes){$('#status').textContent='Coleção indisponível';R.textContent='Importe um GEDCOM para começar.';}}
+}
+async function fetchGed(url){const response=await fetch(url,{cache:'no-store',credentials:'omit'});if(!response.ok)throw Error('Resposta HTTP '+response.status+'. Confira o link direto.');return response.arrayBuffer();}
+function openDemo(initialId){return openGedcom(()=>fetchGed('./data/exemplo.ged'),'exemplo-ficticio.ged','Demonstração fictícia',initialId||'D1');}
+$('#ged-file').addEventListener('change',event=>{const file=event.target.files[0];if(file)openGedcom(()=>file.arrayBuffer(),file.name,'Arquivo local: '+file.name);event.target.value='';});
+$('#ged-link-form').addEventListener('submit',event=>{
+ event.preventDefault();let url;try{url=new URL($('#ged-link').value.trim());if(!['https:','http:'].includes(url.protocol))throw Error('Use um link HTTP ou HTTPS.');if(url.hostname==='github.com'&&url.pathname.includes('/blob/')){url.hostname='raw.githubusercontent.com';url.pathname=url.pathname.replace('/blob/','/');}}
+ catch(error){feedback('Link inválido: '+error.message,true);return;}
+ const filename=decodeURIComponent(url.pathname.split('/').pop()||'colecao.ged');openGedcom(()=>fetchGed(url.href),filename.match(/\.ged(com)?$/i)?filename:filename+'.ged','GEDCOM por link');
+});
+$('#ged-demo').onclick=()=>openDemo();
+$('#ged-export').onclick=()=>{if(!activeBytes)return;const url=URL.createObjectURL(new Blob([activeBytes],{type:'application/octet-stream'}));const link=document.createElement('a');link.href=url;link.download=activeFilename;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);feedback('Cópia do GEDCOM preparada para download.');};
+S.addEventListener('input',showResults);
+let initialId='';try{if(location.hash.startsWith('#pessoa='))initialId=decodeURIComponent(location.hash.slice(8));}catch{}AtlasWorkspace.init();AtlasAdvanced.init();AtlasDuplicateUI.init();AtlasAuditUI.init();AtlasSourceUI.init();AtlasCloud.init();AtlasLayout.init();AtlasPublisher.init();AtlasStudio.init();AtlasWorkspace.start(initialId);
+
+if('serviceWorker' in navigator && location.origin!=='http://127.0.0.1:8769')window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=40-domain1').catch(()=>{}));
+</script><script>(()=>{const root=document.documentElement,b=document.getElementById('theme-toggle'),meta=document.querySelector('meta[name="theme-color"]');function setTheme(t){root.dataset.theme=t;const light=t==='light';if(typeof atlasRestoreMode==='function')atlasRestoreMode();b.textContent=light?'☾ Modo escuro':'☀ Modo claro';b.setAttribute('aria-label',light?'Ativar modo escuro':'Ativar modo claro');b.setAttribute('aria-pressed',String(!light));meta.content=light?'#fffaf8':'#0b1019'}const choose=NTATheme.bind(setTheme);b.addEventListener('click',()=>choose(root.dataset.theme==='dark'?'light':'dark'))})();</script><script>(()=>{const h=document.getElementById("nta-header");if(!h)return;let last=window.scrollY,hidden=false;const root=document.documentElement;function show(v){hidden=!v;h.classList.toggle("nta-retracted",hidden);root.style.setProperty("--nta-offset",v?h.offsetHeight+"px":"0px")}show(true);window.addEventListener("scroll",()=>{const y=Math.max(0,window.scrollY);if(y<12||y<last-5)show(true);else if(y>last+5&&y>h.offsetHeight)show(false);if(Math.abs(y-last)>5||y<12)last=y},{passive:true});window.addEventListener("resize",()=>show(!hidden));h.addEventListener("focusin",()=>show(true));window.addEventListener("pageshow",()=>{last=window.scrollY;show(true)});})();
+</script></body></html>

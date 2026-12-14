@@ -1,0 +1,11 @@
+.endo-options{border:1px solid var(--border);background:var(--surface);border-radius:8px;padding:12px;display:grid;gap:6px}
+.endo-options label{display:flex;align-items:flex-start;gap:9px;font-size:13px;font-weight:600}
+.endo-options input[type=checkbox]{flex:none;width:17px;height:17px;min-height:0;margin:3px 0}
+.endo-output{display:grid;gap:12px;min-width:0}
+.endo-grid{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}
+.endo-metric{display:grid;gap:6px;border:1px solid var(--border);border-radius:8px;padding:13px;background:var(--panel);min-width:0;overflow-wrap:anywhere}
+.endo-metric>small{color:var(--muted)}.endo-metric>strong{font-size:clamp(18px,2.3vw,26px);color:var(--accent);letter-spacing:-.025em}
+.endo-network{position:relative;min-width:max-content;transform-origin:top left}
+.endo-node{position:absolute;width:200px;height:64px}.endo-node .visual-person{min-height:64px;max-height:64px;overflow:auto}
+.endo-family{width:200px;min-height:64px;display:grid;align-content:center;gap:4px;border:1px dashed var(--line);border-radius:6px;background:var(--surface);text-align:center;font-size:12px;color:var(--ink)}.endo-family small{color:var(--muted)}
+@media(max-width:600px){.endo-grid{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}}

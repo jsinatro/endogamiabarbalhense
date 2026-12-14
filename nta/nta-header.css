@@ -1,0 +1,22 @@
+.nta-header{--nta-bg:#fffaf8;--nta-fg:#25364b;--nta-sub:#626b78;--nta-border:#dddde4;--nta-accent:#235fa7;position:sticky;top:0;z-index:100;display:block;width:100%;height:66px;background:var(--nta-bg);color:var(--nta-fg);border-bottom:1px solid var(--nta-border);padding:0;transform:translateY(0);transition:transform .22s ease;box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif}
+[data-theme=dark] .nta-header{--nta-bg:#101723;--nta-fg:#eaf0fb;--nta-sub:#a8b6cb;--nta-border:#2b394e;--nta-accent:#77aeff;font-family:"DejaVu Sans Mono",Consolas,monospace}
+.nta-header.nta-retracted{transform:translateY(-100%);pointer-events:none}
+.nta-header .nta-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(12px,4vw,64px);height:100%;max-width:none;margin:0 auto}
+.nta-header .nta-brand{display:flex;align-items:center;gap:10px;color:var(--nta-fg);text-decoration:none;min-width:0}
+.nta-header .nta-brand img{width:40px;height:40px;flex:none}
+.nta-header .nta-brand strong,.nta-header .nta-brand small{display:block;line-height:1.3}
+.nta-header .nta-brand strong{font-size:15px;font-weight:800;letter-spacing:.12em}
+.nta-header .nta-brand small{font-size:10px;color:var(--nta-sub);white-space:nowrap}
+.nta-header .nta-nav{display:flex;align-items:center;gap:8px;margin:0;font-size:12px}
+.nta-header .nta-nav a,.nta-header .nta-theme{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:7px 12px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--nta-fg);font:inherit;font-weight:650;text-decoration:none;white-space:nowrap;cursor:pointer;width:auto;height:auto}
+.nta-header .nta-theme{border-color:var(--nta-border)}
+.nta-header .nta-nav a:hover,.nta-header .nta-theme:hover{border-color:var(--nta-accent);color:var(--nta-accent)}
+.nta-header .nta-theme svg{width:16px;height:16px;flex:none}
+.nta-header .nta-nav a:focus-visible,.nta-header .nta-theme:focus-visible,.nta-header .nta-brand:focus-visible{outline:2px solid var(--nta-accent);outline-offset:2px}
+@media(max-width:500px){.nta-header{height:58px}.nta-header .nta-brand img{width:34px;height:34px}.nta-header .nta-brand small{display:none}.nta-header .nta-nav{gap:2px}.nta-header .nta-nav a,.nta-header .nta-theme{padding:6px 8px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.nta-header{transition:none}}
+
+[data-theme=dark] .nta-header .nta-theme{border-radius:3px;background:#172131} [data-theme=dark] .nta-header .nta-nav a:hover,[data-theme=dark] .nta-header .nta-theme:hover{background:#1b2e48}
+
+/* Identidade independente dos produtos. */
+.nta-header .app-identity strong{letter-spacing:0;font-size:17px}.nta-header .nta-return{border-color:var(--nta-border)}.nta-header .app-identity img{object-fit:contain}@media(max-width:500px){.nta-header .app-identity strong{font-size:12px}.nta-header .app-identity small{display:none}.nta-header .app-identity img{width:28px;height:28px}}

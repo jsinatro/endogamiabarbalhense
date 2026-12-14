@@ -1,0 +1,8 @@
+/* Apoio opcional NTA — sem rede, sem bloqueio de funções. */
+.nta-coffee{display:block;flex:0 1 auto;margin:8px 0;font:inherit;font-size:12px;line-height:1.55;letter-spacing:normal;text-align:left;text-transform:none;color:inherit;max-width:100%;min-width:0}
+.nta-coffee summary{cursor:pointer;width:max-content;max-width:100%;font-weight:600;opacity:.86;list-style:revert}
+.nta-coffee summary:hover,.nta-coffee summary:focus-visible{opacity:1;text-decoration:underline}
+.nta-coffee-content{margin-top:7px;max-width:380px;overflow-wrap:anywhere}
+.nta-coffee-key{font:inherit;font-weight:700;user-select:all;overflow-wrap:anywhere}
+footer:has(.nta-coffee),footer .wrap:has(.nta-coffee){flex-wrap:wrap}
+@media print{.nta-coffee,.nta-coffee-link{display:none!important}}

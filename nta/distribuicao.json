@@ -1,0 +1,405 @@
+{
+  "source": "jsinatro/nta",
+  "revision": "d3f91b7a97762e0f7cb0e22fad0310987cbc9abd",
+  "mount": "/nta/",
+  "map": {
+    "atlas-das-linhagens": "atlas",
+    "crivo-genealogico": "crivo",
+    "nexo-genealogico": "nexo",
+    "constelacao-genealogica": "constelacao",
+    "fstogedcom": "gedcom",
+    "linhara": "linhara"
+  },
+  "files": [
+    {
+      "source": "atlas-das-linhagens/index.html",
+      "target": "nta/atlas/index.html",
+      "changed": true
+    },
+    {
+      "source": "atlas-das-linhagens/sw.js",
+      "target": "nta/atlas/sw.js",
+      "changed": true
+    },
+    {
+      "source": "atlas-das-linhagens/workspace.js",
+      "target": "nta/atlas/workspace.js",
+      "changed": false
+    },
+    {
+      "source": "crivo-genealogico/index.html",
+      "target": "nta/crivo/index.html",
+      "changed": true
+    },
+    {
+      "source": "nexo-genealogico/index.html",
+      "target": "nta/nexo/index.html",
+      "changed": true
+    },
+    {
+      "source": "constelacao-genealogica/index.html",
+      "target": "nta/constelacao/index.html",
+      "changed": false
+    },
+    {
+      "source": "fstogedcom/index.html",
+      "target": "nta/gedcom/index.html",
+      "changed": true
+    },
+    {
+      "source": "linhara/index.html",
+      "target": "nta/linhara/index.html",
+      "changed": true
+    },
+    {
+      "source": "linhara/v1.2/index.html",
+      "target": "nta/linhara/v1.2/index.html",
+      "changed": true
+    },
+    {
+      "source": "nta-nexo-transfer.js",
+      "target": "nta/nta-nexo-transfer.js",
+      "changed": false
+    },
+    {
+      "source": "LICENSE",
+      "target": "nta/LICENSE",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/advanced.js",
+      "target": "nta/atlas/advanced.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/atlas-logo.svg",
+      "target": "nta/atlas/atlas-logo.svg",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/audit-model.js",
+      "target": "nta/atlas/audit-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/audit-ui.js",
+      "target": "nta/atlas/audit-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/cloud.js",
+      "target": "nta/atlas/cloud.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/crivo-model.js",
+      "target": "nta/atlas/crivo-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/crivo-ui.js",
+      "target": "nta/atlas/crivo-ui.js",
+      "changed": true
+    },
+    {
+      "source": "atlas-das-linhagens/data/catalogo-publico.json",
+      "target": "nta/atlas/data/catalogo-publico.json",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/data/exemplo.ged",
+      "target": "nta/atlas/data/exemplo.ged",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/duplicates-model.js",
+      "target": "nta/atlas/duplicates-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/duplicates-ui.js",
+      "target": "nta/atlas/duplicates-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/editor-model.js",
+      "target": "nta/atlas/editor-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/endogamy-model.js",
+      "target": "nta/atlas/endogamy-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/endogamy-ui.js",
+      "target": "nta/atlas/endogamy-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/endogamy.css",
+      "target": "nta/atlas/endogamy.css",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/gedcom.js",
+      "target": "nta/atlas/gedcom.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/interface.css",
+      "target": "nta/atlas/interface.css",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/interface.js",
+      "target": "nta/atlas/interface.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/nexo-ui.js",
+      "target": "nta/atlas/nexo-ui.js",
+      "changed": true
+    },
+    {
+      "source": "atlas-das-linhagens/person-model.js",
+      "target": "nta/atlas/person-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/person-ui.js",
+      "target": "nta/atlas/person-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/person.css",
+      "target": "nta/atlas/person.css",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/preserve.js",
+      "target": "nta/atlas/preserve.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/publisher.js",
+      "target": "nta/atlas/publisher.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/records-model.js",
+      "target": "nta/atlas/records-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/records-ui.js",
+      "target": "nta/atlas/records-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/sources-model.js",
+      "target": "nta/atlas/sources-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/sources-ui.js",
+      "target": "nta/atlas/sources-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/studio-model.js",
+      "target": "nta/atlas/studio-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/studio-ui.js",
+      "target": "nta/atlas/studio-ui.js",
+      "changed": true
+    },
+    {
+      "source": "atlas-das-linhagens/studio.css",
+      "target": "nta/atlas/studio.css",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/visual-model.js",
+      "target": "nta/atlas/visual-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/visual-ui.js",
+      "target": "nta/atlas/visual-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/visual.css",
+      "target": "nta/atlas/visual.css",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/app.js",
+      "target": "nta/constelacao/app.js",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/constelacao-logo.svg",
+      "target": "nta/constelacao/constelacao-logo.svg",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/data/exemplo.ged",
+      "target": "nta/constelacao/data/exemplo.ged",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/facilitador.css",
+      "target": "nta/constelacao/facilitador.css",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/facilitador.js",
+      "target": "nta/constelacao/facilitador.js",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/header.css",
+      "target": "nta/constelacao/header.css",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/header.js",
+      "target": "nta/constelacao/header.js",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/model.js",
+      "target": "nta/constelacao/model.js",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/session-model.js",
+      "target": "nta/constelacao/session-model.js",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/style.css",
+      "target": "nta/constelacao/style.css",
+      "changed": false
+    },
+    {
+      "source": "constelacao-genealogica/theme.js",
+      "target": "nta/constelacao/theme.js",
+      "changed": false
+    },
+    {
+      "source": "crivo-genealogico/app.js",
+      "target": "nta/crivo/app.js",
+      "changed": false
+    },
+    {
+      "source": "crivo-genealogico/crivo-logo.svg",
+      "target": "nta/crivo/crivo-logo.svg",
+      "changed": false
+    },
+    {
+      "source": "crivo-genealogico/engine.js",
+      "target": "nta/crivo/engine.js",
+      "changed": false
+    },
+    {
+      "source": "crivo-genealogico/style.css",
+      "target": "nta/crivo/style.css",
+      "changed": false
+    },
+    {
+      "source": "fstogedcom/LICENSE.assistente",
+      "target": "nta/gedcom/LICENSE.assistente",
+      "changed": false
+    },
+    {
+      "source": "fstogedcom/app.js",
+      "target": "nta/gedcom/app.js",
+      "changed": false
+    },
+    {
+      "source": "fstogedcom/style.css",
+      "target": "nta/gedcom/style.css",
+      "changed": false
+    },
+    {
+      "source": "linhara/Linhara_1.1_Offline.html",
+      "target": "nta/linhara/Linhara_1.1_Offline.html",
+      "changed": false
+    },
+    {
+      "source": "linhara/linhara-logo.svg",
+      "target": "nta/linhara/linhara-logo.svg",
+      "changed": false
+    },
+    {
+      "source": "linhara/v1.2/Linhara_1.2_Offline.html",
+      "target": "nta/linhara/v1.2/Linhara_1.2_Offline.html",
+      "changed": false
+    },
+    {
+      "source": "logo.svg",
+      "target": "nta/logo.svg",
+      "changed": false
+    },
+    {
+      "source": "nexo-genealogico/app.js",
+      "target": "nta/nexo/app.js",
+      "changed": true
+    },
+    {
+      "source": "nexo-genealogico/engine.js",
+      "target": "nta/nexo/engine.js",
+      "changed": true
+    },
+    {
+      "source": "nexo-genealogico/nexo-logo.svg",
+      "target": "nta/nexo/nexo-logo.svg",
+      "changed": false
+    },
+    {
+      "source": "nexo-genealogico/style.css",
+      "target": "nta/nexo/style.css",
+      "changed": false
+    },
+    {
+      "source": "nta-header.css",
+      "target": "nta/nta-header.css",
+      "changed": false
+    },
+    {
+      "source": "nta-header.js",
+      "target": "nta/nta-header.js",
+      "changed": false
+    },
+    {
+      "source": "nta-support.css",
+      "target": "nta/nta-support.css",
+      "changed": false
+    },
+    {
+      "source": "nta-theme.js",
+      "target": "nta/nta-theme.js",
+      "changed": false
+    },
+    {
+      "source": "fstogedcom/FStoGEDCOM_NTA_Assistente_1.0.zip",
+      "target": "nta/gedcom/FStoGEDCOM_NTA_Assistente_1.0.zip",
+      "changed": false
+    },
+    {
+      "source": "linhara/Linhara_1.1_Windows_Linux.zip",
+      "target": "nta/linhara/Linhara_1.1_Windows_Linux.zip",
+      "changed": false
+    },
+    {
+      "source": "linhara/v1.2/Linhara_1.2_Windows_Linux.zip",
+      "target": "nta/linhara/v1.2/Linhara_1.2_Windows_Linux.zip",
+      "changed": false
+    }
+  ]
+}

@@ -10,10 +10,25 @@
   const makeBlogLink=()=>{const a=document.createElement('a');a.href=blogHref;a.innerHTML="<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM4 17h15M8 8h7M8 12h7\"/></svg><span>Blog</span>";return a};
   const isBlogLink=a=>a.href===blogHref;
   const desktop=header.querySelector('.eb-nav'),sheet=more?.querySelector('.eb-more-sheet');
-  if(desktop&&!Array.from(desktop.querySelectorAll('a')).some(isBlogLink)){const a=makeBlogLink(),before=Array.from(desktop.querySelectorAll('a')).find(x=>x.hash==='#colabore');desktop.insertBefore(a,before||null)}
+  if(desktop&&!Array.from(desktop.querySelectorAll('a')).some(isBlogLink)){const a=makeBlogLink(),before=Array.from(desktop.querySelectorAll('a')).find(x=>x.hash==='#colabore');desktop.insertBefore(a,before?.closest('.eb-participate')||before||null)}
   if(sheet&&!Array.from(sheet.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(sheet.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/'));const link=makeBlogLink();sheet.insertBefore(link,book||null);if(book)book.querySelector('span').textContent='Minha árvore genealógica'}
   const footerLinks=document.querySelector('.eb-footer-actions');
   if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Minha árvore genealógica →'}
+
+  // Um único menu de participação, inclusive em páginas editoriais antigas.
+  const participationHTML="<details class=\"eb-participate\"><summary><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z\"/></svg><span>Participe</span><span class=\"eb-participate-chevron\" aria-hidden=\"true\">⌄</span></summary><div class=\"eb-participate-menu\"><a href=\"/#colabore\">Colabore com a pesquisa</a><a href=\"/#site-da-familia\">Seu site de família</a><a href=\"/nta/\">Ferramentas NTA</a><a href=\"/#apoio-projeto\">Apoie o projeto</a></div></details>";
+  for(const container of [desktop,sheet]){
+    if(!container||container.querySelector('.eb-participate'))continue;
+    const old=[...container.querySelectorAll('a')].find(a=>a.hash==='#colabore');
+    if(old)old.outerHTML=participationHTML;else container.insertAdjacentHTML('beforeend',participationHTML);
+  }
+  const participation=[...document.querySelectorAll('.eb-participate')];
+  for(const panel of participation){
+    panel.addEventListener('toggle',()=>{if(panel.open){show();for(const other of participation)if(other!==panel)other.open=false}});
+    panel.addEventListener('click',e=>{if(e.target.closest('a'))panel.open=false});
+  }
+  document.addEventListener('click',e=>{for(const panel of participation)if(panel.open&&!panel.contains(e.target))panel.open=false});
+  document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const panel=participation.find(p=>p.open);if(panel){e.stopImmediatePropagation();panel.open=false;panel.querySelector('summary').focus()}});
   // Atualiza os rótulos dos endereços antigos em todas as páginas já geradas.
   for(const a of document.querySelectorAll('a[href]')){
     if(!a.pathname.endsWith('/livro-2/'))continue;
@@ -25,8 +40,10 @@
   // Rodapé em fluxo natural: aparece ao rolar até o final, sem cliques.
   const footer=document.querySelector('footer.eb-site-footer');
   function focusFooter(){
-    if(!['#sobre','#contato'].includes(location.hash))return;
-    requestAnimationFrame(()=>document.querySelector(location.hash)?.scrollIntoView({block:'start',behavior:'instant'}));
+    if(!['#sobre','#contato','#apoio-projeto'].includes(location.hash))return;
+    const item=document.querySelector(location.hash);
+    if(item instanceof HTMLDetailsElement)item.open=true;
+    requestAnimationFrame(()=>item?.scrollIntoView({block:'start',behavior:'instant'}));
   }
   // Evita que o atalho flutuante cubra os próprios contatos do rodapé.
   if(footer&&'IntersectionObserver' in window){
@@ -37,7 +54,7 @@
   function onScroll(){
     scheduled=false;
     const y=Math.max(0,window.scrollY), d=y-last;last=y;
-    if(y<32 || more.open || chrome.some(el=>el.contains(document.activeElement)&&document.activeElement.matches(':focus-visible')) || document.querySelector('dialog[open]')){show();travel=0;return}
+    if(y<32 || more.open || participation.some(p=>p.open) || chrome.some(el=>el.contains(document.activeElement)&&document.activeElement.matches(':focus-visible')) || document.querySelector('dialog[open]')){show();travel=0;return}
     if(!d)return;
     if(Math.sign(d)!==direction){direction=Math.sign(d);travel=0}
     travel+=Math.abs(d);
@@ -46,7 +63,7 @@
   window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(onScroll)}},{passive:true});
   chrome.forEach(el=>el.addEventListener('focusin',show));
   const reveal=document.createElement('button');reveal.className='eb-nav-reveal';reveal.type='button';reveal.textContent='Menu';reveal.setAttribute('aria-label','Mostrar navegação');reveal.onclick=()=>{show();(matchMedia('(max-width:760px)').matches?mobile:header).querySelector('a')?.focus({preventScroll:true})};body.append(reveal);
-  more.addEventListener('toggle',()=>{if(more.open)show()});
+  more.addEventListener('toggle',()=>{if(more.open)show();else for(const panel of participation)if(more.contains(panel))panel.open=false});
   document.addEventListener('click',e=>{if(more.open&&(!mobile.contains(e.target)||e.target.closest('a')))more.open=false});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&more.open){more.open=false;more.querySelector('summary').focus()}});
   const home=body.classList.contains('memorial-home'), gallery=body.classList.contains('memorial-gallery');
@@ -61,12 +78,13 @@
       body.dataset.portalView=key;
       for(const a of document.querySelectorAll('.family-tabs a'))a.toggleAttribute('aria-current',a.hash==='#'+key);
     }
-    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Meu ramo',parentesco:'Parentesco',colabore:'Colabore'}[key]||'Início')):gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
+    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Meu ramo',parentesco:'Parentesco',colabore:'Colabore com a pesquisa','site-da-familia':'Seu site de família'}[key]||'Início')):gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
     for(const a of document.querySelectorAll('.eb-nav a,.eb-mobile-nav a')){
-      if(a.textContent.trim()===label)a.setAttribute('aria-current','page');
+      if(a.textContent.trim()===label||a.hash==='#apoio-projeto'&&location.hash==='#apoio-projeto')a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
     }
     more.classList.toggle('eb-current',!!more.querySelector('a[aria-current]'));
+    for(const panel of participation)panel.classList.toggle('eb-current',!!panel.querySelector('a[aria-current]'));
     if(reset){show();more.open=false;window.scrollTo({top:0,behavior:'instant'});last=0;travel=0}
     current=key;
   }
