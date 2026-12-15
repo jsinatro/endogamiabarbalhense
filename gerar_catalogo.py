@@ -102,11 +102,15 @@ def person(xref, lines, notes=None):
     death = ("Y" in [x.upper() for x in tags["DEAT"]] or
              ("DEAT" in tags and any(d.get(k) for k in ("DATE","PLAC"))) or
              ("Y" in [x.upper() for x in tags["BURI"]] or any(events["BURI"].get(k) for k in ("DATE","PLAC"))))
-    if "N" in [v.upper() for v in tags["DEAT"]] or tags["RESN"] or any(v.upper() not in ("N","NO","FALSE","0") for v in tags["_LIVING"]+tags["LIVING"]):
+    if tags["_NEXO_PRIVACY"] or any(re.match(r"DEAT\s+N(?:\s|$)|RESN(?:\s|$)", v, re.I) for v in tags["_NEXO_ALT"]) or "N" in [v.upper() for v in tags["DEAT"]] or tags["RESN"] or any(v.upper() not in ("N","NO","FALSE","0") for v in tags["_LIVING"]+tags["LIVING"]):
         return None
     if not name or name.casefold() in ("pessoa protegida","living","private","vivo","viva"):
         return None
     if not death:
+        return None
+    if any(int(y)>datetime.date.today().year for y in re.findall(r"(?<!\d)\d{4}(?!\d)", d.get("DATE", ""))):
+        return None
+    if by and dy and dy<by:
         return None
     if atlas and (not ATLAS_ID.fullmatch(atlas) or len(set(tags["_ATLASID"])) != 1):
         raise PublicIdentityError([(xref or "(sem referência)", name, "ID Atlas inválido ou conflitante")])
@@ -258,3 +262,4 @@ def main():
     args.output.write_text(json.dumps(db,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
     print(f"{db['meta']['totalIndividuals']} registros públicos, {db['meta']['totalFamilies']} famílias com ambos os cônjuges públicos.")
 if __name__=="__main__": main()
+
