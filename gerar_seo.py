@@ -168,9 +168,15 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         title='Capitão Reinaldo Alves de Sousa' if i=='0' else name
         desc=f'{title}'+(f' ({date})' if date else '')+' — ficha histórica do acervo genealógico de Barbalha e do Cariri.'
         body=intro(title,desc)
-        photo=next((g for g in gallery if i in g.get('ids',[]) and g.get('portrait') is True and re.fullmatch(r'[^/\\]+\.(?:webp|jpe?g|png|avif)',str(g.get('file','')),re.I)),None)
-        if photo:
-            body+=f'<figure><img class="seo-photo" src="/galeria/{quote(photo["file"])}" alt="{esc(title)}" loading="lazy"><figcaption>Acervo fotográfico · <a href="/galeria.html">Galeria</a></figcaption></figure>'
+        # Keep the full archive photograph; a person-specific crop is only used on the profile.
+        def resolves(value):return aliases.get(str(value),str(value))
+        relevant=[g for g in gallery if i in [resolves(v) for v in g.get('ids',[])]]
+        portrait_file=next((v['file'] for g in relevant for key,v in g.get('portraits',{}).items()
+                            if resolves(key)==i and isinstance(v,dict) and re.fullmatch(r'retrato-[A-Z0-9-]+\.webp',str(v.get('file','')))),None)
+        if not portrait_file:
+            portrait_file=next((g['file'] for g in relevant if g.get('portrait') is True and re.fullmatch(r'[^/\\]+\.(?:webp|jpe?g|png|avif)',str(g.get('file','')),re.I)),None)
+        if portrait_file:
+            body+=f'<figure><img class="seo-photo" src="/galeria/{quote(portrait_file)}" alt="{esc(title)}" loading="lazy"><figcaption>Acervo fotográfico · <a href="/galeria.html">Galeria</a></figcaption></figure>'
         if i in bios:body+='<article>'+markdown_safe(bios[i])+'</article>'
         body+='<h2>Registro histórico</h2><dl>'
         for label,value in [('Nome',name),('Nascimento',p.get('birthDate') or p.get('birthYear')),('Local de nascimento',p.get('birthPlace')),('Falecimento',p.get('deathDate') or p.get('deathYear')),('Local de falecimento',p.get('deathPlace'))]:

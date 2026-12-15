@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const context=vm.createContext({});
+vm.runInContext(fs.readFileSync(path.join(__dirname,'../galeria.js'),'utf8'),context);
+context.photos=[{file:'foto-inteira.webp',title:'Foto compartilhada',ids:['ANTIGO','B'],portrait:false,portraits:{A:{file:'retrato-A.webp'},B:{file:'retrato-B.webp'}}},{file:'antiga.webp',title:'Retrato anterior',ids:['A','C'],portrait:true}];
+const run=expr=>vm.runInContext(expr,context);
+assert.equal(run("galleryPortrait(photos,'A',x=>x==='ANTIGO'?'A':x).file"),'retrato-A.webp');
+assert.equal(run("galleryPortrait(photos,'B').file"),'retrato-B.webp');
+assert.equal(run("galleryPortrait(photos,'C').file"),'antiga.webp');
+assert.equal(run("galleryImage(photos[0])"),'./galeria/foto-inteira.webp');
+assert.equal(run("photos[0].file"),'foto-inteira.webp');
+assert.equal(run("galleryPortrait(photos,'PRIVATE')"),undefined);
+context.photos[0].portraits.A.file='../private.webp';
+assert.equal(run("galleryPortrait(photos,'A',x=>x==='ANTIGO'?'A':x).file"),'antiga.webp');
+console.log('Galeria pública: originais intactos, retratos independentes, aliases, retrocompatibilidade e caminho seguro.');
