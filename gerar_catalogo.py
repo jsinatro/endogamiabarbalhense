@@ -72,7 +72,9 @@ def person(xref, lines, notes=None):
             tags[tag].append(val)
             event = tag if tag in ("BIRT","DEAT","BURI","CHR","BAPM") else None
         elif level == 2 and event and tag in ("DATE","PLAC"):
-            events[event].setdefault(tag,val)
+            # Match the private Atlas: a blank placeholder must not hide a later value.
+            if val and not events[event].get(tag):
+                events[event][tag] = val
     # Older masters used _FSFTID; the new private master stores the same ID in NOTE.
     fs_values = {v for v in tags["_FSFTID"] if FS_ID.fullmatch(v)}
     notes = notes or {}
