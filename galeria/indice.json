@@ -119,7 +119,18 @@
     "title": "Josefa Alves de Sousa",
     "caption": "",
     "credit": "Barbalha Esquecida",
-    "portrait": true
+    "portrait": true,
+    "portraits": {
+      "G6MD-VQH": {
+        "file": "retrato-G6MD-VQH.webp",
+        "crop": {
+          "x": 0.14069514658746352,
+          "y": 0.05365811557255151,
+          "w": 0.7407407407407407,
+          "h": 0.5566178032717229
+        }
+      }
+    }
   },
   {
     "file": "sem-id--madre-beatriz.webp",
@@ -165,7 +176,18 @@
     "title": "Monsenhor Francisco Silvano de Sousa",
     "caption": "",
     "credit": "",
-    "portrait": true
+    "portrait": true,
+    "portraits": {
+      "G6ML-4LZ": {
+        "file": "retrato-G6ML-4LZ.webp",
+        "crop": {
+          "x": 0.15117891816920942,
+          "y": 0.042559523809523825,
+          "w": 0.7142857142857143,
+          "h": 0.5357142857142857
+        }
+      }
+    }
   },
   {
     "file": "sem-id--raimundo-francisco-viardo.webp",
@@ -223,7 +245,18 @@
     "title": "Teresinha de Jesus Couto",
     "caption": "Teresinha de Jesus Couto",
     "credit": "Acervo Pessoal",
-    "portrait": true
+    "portrait": true,
+    "portraits": {
+      "EB-48-F3-F4": {
+        "file": "retrato-EB-48-F3-F4.webp",
+        "crop": {
+          "x": 0.2801786018444169,
+          "y": 0.112171052631579,
+          "w": 0.3508771929824561,
+          "h": 0.2631578947368421
+        }
+      }
+    }
   },
   {
     "file": "EB-EXT-21335--adelaide-alves-de-sousa.webp",
