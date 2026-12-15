@@ -1,5 +1,5 @@
 'use strict';
-importScripts('batch.js?v=1');
+importScripts('batch.js?v=2');
 onmessage=async ({data})=>{
  try{
   const docs=[];
@@ -10,7 +10,7 @@ onmessage=async ({data})=>{
   for(const m of r.matches)for(let i=0;i<m.records.length;i++)for(let j=i+1;j<m.records.length;j++){
    const a=m.records[i].file,b=m.records[j].file,k=JSON.stringify([a,b]);if(!pairs.has(k))pairs.set(k,{a,b,count:0,examples:[]});const p=pairs.get(k);p.count++;if(p.examples.length<3)p.examples.push({name:m.records[i].name.replace(/\//g,' ').trim(),fs:m.fs});
   }
-  const summary={master:r.master,inputs:r.inputs,output:r.output,counts:r.counts,pairs:[...pairs.values()],divergences:r.divergences.length,multiple:r.warnings.length,unmergedIdentities:r.unmergedIdentities.length,unmergedFamilies:r.unmergedFamilies.length,errors:r.errors.slice(0,30),errorCount:r.errors.length};
+  const summary={master:r.master,inputs:r.inputs,output:r.output,counts:r.counts,pairs:[...pairs.values()],divergences:r.divergences.length,multiple:r.warnings.length,unmergedIdentities:r.unmergedIdentities.length,unmergedFamilies:r.unmergedFamilies.length,errors:r.errors.slice(0,30),errorCount:r.errors.length,quality:r.quality.counts,qualityPolicy:r.quality.policy};
   // Blobs are cloned by reference; do not copy the full report as UI objects.
   const ged=new Blob([result.text],{type:'application/octet-stream'}),report=new Blob([JSON.stringify(r)],{type:'application/json'});
   postMessage({type:'done',summary,ged,report});

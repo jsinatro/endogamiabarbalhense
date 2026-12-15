@@ -32,7 +32,8 @@ function parse(text,name='GEDCOM'){
   if(type==='FAM'){r.roles=tags(body);r.marriage=field(event(body,'MARR'),2,'DATE');}
   records.push(r);if(!groups.has(id))groups.set(id,[]);groups.get(id).push(r);
  }
- if(!head||!tail||!/^2 VERS 5\.5(?:\.1)? *$/m.test(head))throw Error(name+': o modo simples aceita GEDCOM 5.5/5.5.1; não converte versões.');
+ const version=field(event(head,'GEDC'),2,'VERS');
+ if(!head||!tail||!/^5\.5(?:\.1)?$/.test(version))throw Error(name+': o modo simples aceita GEDCOM 5.5/5.5.1; não converte versões.');
  if(!/^1 CHAR UTF-8 *$/mi.test(head))throw Error(name+': exporte em UTF-8.');
  // FamilySearch ID in a Gramps shared NOTE is recognized only when the
  // *entire* note is precisely the identity declaration, never a citation mention.
@@ -53,7 +54,7 @@ function parse(text,name='GEDCOM'){
  }
  for(const [id,rs] of groups)if(rs.length>1&&!rs.every(r=>r.type==='SOUR'))throw Error(name+': XREF não documental repetido '+id+'. Revise no Crivo.');
  for(const r of records)for(const m of r.body.matchAll(linkRE))if(!['CONT','CONC'].includes(m[2])&&m[3]!=='@VOID@'&&!groups.has(m[3]))throw Error(name+': referência ausente '+m[3]+' em '+r.id);
- return {name,head,records,groups,version:/^2 VERS ([^\n]+)/m.exec(head)?.[1].trim()};
+ return {name,head,records,groups,version};
 }
 function blocks(s,level=1){
  const re=new RegExp('^'+level+' ([A-Za-z0-9_]+)(?: (.*))?$','gm'),m=[...s.matchAll(re)];
@@ -120,6 +121,56 @@ function validate(records,head){
  if(graphCycles(records).length)errors.push('Ciclo de ascendência remanescente');
  return errors;
 }
+// Audit documentary mentions and individual-level links, not merely file-level overlaps.
+// This never asserts a family link or modifies the original/master.
+function assessQuality(records,report){
+ const people=new Map(records.filter(r=>r.type==='INDI').map(r=>[r.out,r]));
+ const master=new Set(report.maps.filter(r=>r.type==='INDI'&&r.file===report.master).map(r=>r.consolidated));
+ const notes=new Map(records.filter(r=>r.type==='NOTE'||r.type==='SNOTE').map(r=>[r.out,norm(r.value+' '+r.body.replace(/^\d+ (?:CONC|CONT) ?/gm,''))]));
+ const evidence=r=>norm(r.body+' '+values(r.body,'NOTE').map(n=>notes.get(n)||'').join(' '));
+ const group=new Set(),mentions=new Set(),origin=new Set(),g=new Map([...people.keys()].map(i=>[i,new Set()]));
+ const ambiguous=new Set(report.ambiguousSources.map(s=>s.placeholder));
+ const sources=new Set(records.filter(r=>r.type==="SOUR"&&!ambiguous.has(r.out)&&!values(r.body,"_NEXO_CANDIDATE").length).map(r=>r.out));
+ const directSources=r=>[...r.body.matchAll(/^\d+ SOUR (@[^@]+@)$/gm)].some(m=>sources.has(m[1]));
+ const document=new Set(),blocked=new Set();
+ for(const [i,r] of people){
+  const x=evidence(r);
+  if(/AGRUPAMENTO NOMINAL DE PESQUISA|AINDA NAO FORAM CONFIRMADOS/.test(x)||first(r.body,'_NEXO_STATUS')==='AGRUPAMENTO_NOMINAL')group.add(i);
+  if(/PESSOA IDENTIFICADA POR MENCAO DOCUMENTAL/.test(x)||first(r.body,'_NEXO_STATUS')==='MENCAO_DOCUMENTAL')mentions.add(i);
+  if(values(r.body,'FAMC').length>1)origin.add(i);
+  if(directSources(r))document.add(i);
+ }
+ const connect=(a,b)=>{if(a!==b&&g.has(a)&&g.has(b)){g.get(a).add(b);g.get(b).add(a);}};
+ for(const r of records.filter(r=>r.type==='FAM')){
+  const t=tags(r.body),all=[...t.husb,...t.wife,...t.child];
+  if(all.some(i=>group.has(i))||/FAMILIA DE AGRUPAMENTO DE PESQUISA/.test(evidence(r))){for(const i of all)blocked.add(i);continue;}
+  const parents=[...t.husb,...t.wife];
+  if(parents.length===2)connect(...parents);
+  for(const c of t.child){if(origin.has(c)){blocked.add(c);continue;}for(const p of parents)connect(p,c);}
+  if(directSources(r))for(const i of all)document.add(i);
+ }
+ // The nearest original individual is not automatically a verified genealogical
+ // anchor: isolated master mentions and artificial groups cannot admit a new branch.
+ const seed=[...master].filter(i=>g.has(i)&&g.get(i).size&&!group.has(i)&&!mentions.has(i)&&!origin.has(i));
+ const dist=new Map(seed.map(i=>[i,0])),q=[...seed];
+ for(let k=0;k<q.length;k++)for(const j of g.get(q[k]))if(!dist.has(j)){dist.set(j,dist.get(q[k])+1);q.push(j);}
+ const counts={},items=[];
+ for(const [i,r] of people){
+  let status;
+  if(group.has(i))status='agrupamento nominal';
+  else if(mentions.has(i)&&!g.get(i).size)status='menção documental';
+  else if(origin.has(i)||blocked.has(i))status='revisar filiação';
+  else if(master.has(i))status=g.get(i).size?'mestre com vínculo':'mestre sem vínculo';
+  else if(!dist.has(i))status='ramo sem ponte';
+  else if(dist.get(i)>3)status='ramo distante';
+  else if(!document.has(i))status='sem fonte não ambígua';
+  else status='candidato à revisão';
+  counts[status]=(counts[status]||0)+1;
+  items.push({id:i,name:first(r.body,'NAME'),master:master.has(i),status,distance:dist.get(i)??null,hasSource:document.has(i)});
+ }
+ return {policy:'Sem promoção automática: proximidade de até três passos familiares e fonte não ambígua são apenas critérios de triagem. Identidade e filiação exigem revisão humana.',counts,items,masterAnchors:seed.length};
+}
+
 function consolidate(docs,onProgress=()=>{}){
  if(docs.length<2)throw Error('Selecione um GEDCOM mestre e pelo menos um complemento.');
  if(docs.some(d=>d.version!==docs[0].version))throw Error('Use arquivos com a mesma versão GEDCOM; o modo simples não converte versões.');
@@ -204,9 +255,10 @@ function consolidate(docs,onProgress=()=>{}){
  report.counts={peopleMerged:report.matches.reduce((n,x)=>n+x.records.length-1,0),familiesMerged:report.familyMatches.reduce((n,x)=>n+x.records.length-1,0),ambiguousSources:report.ambiguousSources.length,cycleLinksSuspended:report.cycleQuarantine.length};
  // Preserve master header, document complementary headers in private report.
  report.headers=docs.map(d=>({file:d.name,header:d.head}));
+ report.quality=assessQuality(output,report);
  const text=[head,...output.map(r=>'0 '+r.out+' '+r.type+(r.value?' '+r.value:'')+(r.body?'\n'+r.body:'')),'0 TRLR',''].join('\n');
  return {text,report};
 }
-return {parse,consolidate,validate,graphCycles};
+return {parse,consolidate,validate,graphCycles,assessQuality};
 })();
 if(typeof module!=='undefined')module.exports=NexoBatch;
