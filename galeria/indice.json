@@ -1,5 +1,47 @@
 [
   {
+    "file": "EB-EXT-21335--adelaide-alves-de-sousa-2.webp",
+    "ids": [
+      "EB-EXT-21335"
+    ],
+    "title": "Adelaide Alves de Sousa",
+    "caption": "Adelaide ALves de Sousa",
+    "credit": "Acervo Pessoal / Vicente Daniel",
+    "portrait": true,
+    "portraits": {
+      "EB-EXT-21335": {
+        "file": "retrato-EB-EXT-21335.webp",
+        "crop": {
+          "x": 0.1851627688679805,
+          "y": 0.13090986394557827,
+          "w": 0.40816326530612246,
+          "h": 0.2298469387755102
+        }
+      }
+    }
+  },
+  {
+    "file": "EB-EXT-21332--lucia-daniel-dos-santos.webp",
+    "ids": [
+      "EB-EXT-21332"
+    ],
+    "title": "Lúcia Daniel dos Santos",
+    "caption": "Lucia Daniel dos Santos",
+    "credit": "Acervo Pessoal de Vicente Daniel",
+    "portrait": true,
+    "portraits": {
+      "EB-EXT-21332": {
+        "file": "retrato-EB-EXT-21332.webp",
+        "crop": {
+          "x": 0.12058752909886117,
+          "y": 0.06116780714173359,
+          "w": 0.7692307692307692,
+          "h": 0.6161187142782235
+        }
+      }
+    }
+  },
+  {
     "file": "GDCS-81Y--venancio-saraiva-de-sousa.webp",
     "ids": [
       "GDCS-81Y"
@@ -182,5 +224,15 @@
     "caption": "Teresinha de Jesus Couto",
     "credit": "Acervo Pessoal",
     "portrait": true
+  },
+  {
+    "file": "EB-EXT-21335--adelaide-alves-de-sousa.webp",
+    "ids": [
+      "EB-EXT-21335"
+    ],
+    "title": "Adelaide Alves de Sousa",
+    "caption": "Adelaide Alves de Sousa",
+    "credit": "Acervo Pessoal de Vicente Daniel",
+    "portrait": false
   }
 ]
