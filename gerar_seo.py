@@ -16,6 +16,9 @@ FAMILIES={
  'viardo':('Viardo',r'\bviardo\b'),
  'saraiva':('Saraiva',r'\bsaraiva\b'),
  'vidal-de-lima':('Vidal de Lima',r'\bvidal\s+(?:de\s+)?lima\b'),
+ 'machado':('Machado',r'\bmachado\b'),
+ 'wakatsuki':('Wakatsuki',r'\bwakatsuki\b'),
+ 'queiroz':('Queiroz e Queirós',r'\bqueir(?:oz|os)\b'),
  'silva-caldas':('Silva Caldas',r'\bsilva\s+(?:de\s+)?caldas\b'),
 }
 CHAPTERS=[
@@ -162,7 +165,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     directory+='<p>'+ ' · '.join('<a href="#letra-'+esc(letter)+'">'+esc(letter)+'</a>' for letter in groups)+'</p>'
     for letter,ids in groups.items():
         directory+='<section id="letra-'+esc(letter)+'"><h2>'+esc(letter)+'</h2>'+grid([person_card(i) for i in ids])+'</section>'
-    page('pessoas/','Pessoas e fichas históricas','Lista alfabética de todas as pessoas falecidas no acervo genealógico de Barbalha.',intro('Pessoas e fichas históricas','Catálogo público completo, consultável no Atlas.')+directory+note())
+    page('pessoas/','Pessoas e fichas históricas','Lista alfabética de todas as pessoas falecidas no acervo genealógico do Endogamia Barbalhense.',intro('Pessoas e fichas históricas','Catálogo público completo, consultável no Atlas.')+directory+note())
     for i in selected:
         p=people[i];name=p['name'];date=years(p)
         title='Capitão Reinaldo Alves de Sousa' if i=='0' else name
@@ -189,7 +192,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         page(url_person(i).lstrip('/'),title,desc,body)
     fcards=[]
     for slug,(name,pattern) in FAMILIES.items():
-        ids=sorted([i for i,p in people.items() if re.search(pattern,norm(p['name']))],key=lambda i:(norm(people[i]['name']),i))
+        ids=sorted([i for i,p in people.items() if re.search(pattern,norm(' '.join([p['name'],*p.get('alternateNames',[])])))],key=lambda i:(norm(people[i]['name']),i))
         url='familias/'+slug+'/'
         desc=f'Explore registros históricos com o sobrenome {name} no acervo público do Endogamia Barbalhense.'
         body=intro('Família '+name,desc)+f'<p>{len(ids)} registros públicos encontrados pela grafia do nome. Sobrenomes são pistas, não provas de parentesco.</p>'
@@ -198,7 +201,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
             body+='<h2>Memória fotográfica da família Viardo</h2><p>A pesquisa e o álbum histórico do projeto preservam a memória da família Viardo. As fotografias de Raimundo Francisco Viardo e de outros integrantes estão disponíveis no acervo fotográfico; os vínculos com o catálogo ainda precisam de confirmação.</p><p><a href="/galeria.html">Consultar os retratos do acervo →</a></p>'
         body+='<p><a href="/arvore.html">Investigue os vínculos no Atlas →</a></p>'+note()
         page(url,'Família '+name,desc,body);fcards.append(card('/'+url,'Família '+name,f'{len(ids)} registros públicos com esse sobrenome'))
-    page('familias/','Famílias de Barbalha e do Cariri','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias de Barbalha e do Cariri','Explore os sobrenomes presentes na pesquisa familiar.')+grid(fcards)+note())
+    page('familias/','Famílias e linhagens','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias e linhagens','Explore os sobrenomes presentes na pesquisa familiar.')+grid(fcards)+note())
     render_blog(ARTICLES,base,page,files,post_overrides)
     page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/livro-2/');redirect('arvore/','/arvore.html')
