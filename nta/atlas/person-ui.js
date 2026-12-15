@@ -6,7 +6,7 @@ const AtlasPersonUI=(()=>{
  function button(label,action,cls='atlas-context-action'){const b=el('button',label,'tool-btn '+cls);b.type='button';b.onclick=action;return b}
  const text=(label,value)=>{const b=el('div',undefined,'atlas-context-copy');b.append(el('small',label),el('strong',value||'Não informado',value?'':'atlas-unknown'));return b};
  function line(label,value,action,actionLabel='Editar',extras=[]){
-  const r=el('div',undefined,'atlas-context-row');r.append(text(label,value));const actions=el('div',undefined,'atlas-row-actions');const b=button(actionLabel,action);b.setAttribute('aria-label',actionLabel+' '+label);actions.append(b,...extras);r.append(actions);return r;
+  const r=el('div',undefined,'atlas-context-row');const copy=text(label,value);copy.className+=' atlas-editable-value';copy.onclick=action;r.append(copy);const actions=el('div',undefined,'atlas-row-actions');const b=button(actionLabel,action);b.setAttribute('aria-label',actionLabel+' '+label);actions.append(b,...extras);r.append(actions);return r;
  }
  function eventLine(id,label,event,tag){
   const value=event?[I.dateDisplay(event.date),event.place,event.value&&event.value!=='Y'&&event.value!=='N'?event.value:''].filter(Boolean).join(' · ')||(event.tag==='DEAT'&&event.value==='Y'?'Falecimento registrado, sem data':'Registrado, sem detalhes'):'';

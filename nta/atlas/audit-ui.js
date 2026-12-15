@@ -48,5 +48,5 @@ function auditDialog(personId=null){
 }
 function decorate(id){const box=P.querySelector('.edit-actions');if(!box)return;const b=btn('Auditoria da pessoa',()=>auditDialog(id));b.id='atlas-person-audit';box.append(b);refreshBadge();if(cachedBytes!==activeBytes)schedule()}
 function init(){document.getElementById('workspace-audit').onclick=()=>auditDialog();document.getElementById('fs-audit').onclick=()=>auditDialog()}
-return {init,decorate,getAudit};
+return {init,decorate,getAudit,open:auditDialog};
 })();

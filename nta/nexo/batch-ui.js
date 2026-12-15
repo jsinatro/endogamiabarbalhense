@@ -26,7 +26,7 @@ function show(s){
 $('analyse').onclick=()=>{
  reset();if(!$('master').files.length||!$('branches').files.length)return;
  const files=[$('master').files[0],...$('branches').files],names=new Set(files.map(x=>x.name));if(names.size!==files.length){status('Renomeie cópias com nomes iguais para identificar corretamente cada origem.',true);return;}
- $('analyse').disabled=true;$('cancel').hidden=false;status('Preparando análise local…');worker=new Worker('batch-worker.js?v=2');
+ $('analyse').disabled=true;$('cancel').hidden=false;status('Preparando análise local…');worker=new Worker('batch-worker.js?v=3');
  worker.onerror=e=>{reset();status('Falha no processamento local. '+(e.message||'Tente arquivos menores.'),true);};
  worker.onmessage=({data})=>{if(data.type==='progress')status(data.message);if(data.type==='error'){reset();status(data.message,true);}if(data.type==='done'){worker.terminate();worker=null;result=data;$('cancel').hidden=true;$('analyse').disabled=false;show(data.summary);status('Análise concluída. Revise as conexões e pendências.');}};
  worker.postMessage({files});

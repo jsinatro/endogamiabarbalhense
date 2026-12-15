@@ -1,5 +1,5 @@
 'use strict';
-importScripts('batch.js?v=2');
+importScripts('batch.js?v=3');
 onmessage=async ({data})=>{
  try{
   const docs=[];

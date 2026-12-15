@@ -1,6 +1,6 @@
 # NTA — distribuição no Endogamia Barbalhense
 
-A sede pública é https://endogamiabarbalhense.com.br/nta/ . O código-fonte de referência permanece em jsinatro/nta; distribuição sincronizada a partir da revisão e093ee66acc6123f039fa67231be15cbde8f7922. Aplicações e recursos estáticos são servidos neste domínio, sem redirecionar para o GitHub. Todos os caminhos internos interaplicações foram ajustados. As URIs de schema GEDCOM permanecem estáveis como identificadores, não links de navegação.
+A sede pública é https://endogamiabarbalhense.com.br/nta/ . O código-fonte de referência permanece em jsinatro/nta; distribuição sincronizada a partir da revisão a2bb18c57bb29218cc77fc27ccd4e69b24f96ebc. Aplicações e recursos estáticos são servidos neste domínio, sem redirecionar para o GitHub. Todos os caminhos internos interaplicações foram ajustados. As URIs de schema GEDCOM permanecem estáveis como identificadores, não links de navegação.
 
 - /nta/linhara/ (e /nta/linhara/v1.2/)
 - /nta/atlas/ (edição privada separada da edição visitante /arvore.html)

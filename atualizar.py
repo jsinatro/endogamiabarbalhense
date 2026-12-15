@@ -9,7 +9,7 @@ import subprocess
 import unicodedata
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from gerar_catalogo import build, PublicIdentityError
+from gerar_catalogo import build, PublicIdentityError, records, shared_notes, note_value, ROOT_FS, FS_ID, ATLAS_ID
 from gerar_seo import changes as seo_changes, apply as seo_apply
 from editor_blog import open_editor
 
@@ -91,11 +91,62 @@ def catalog_preview(previous,db,bio_text,gallery):
             'families_old':previous.get('meta',{}).get('totalFamilies',0),'families_new':db.get('meta',{}).get('totalFamilies',0),
             'orphaned':orphaned}
 
-def guard_catalog_references(previous,db):
+def missing_master_ids(previous, db, source):
+    """Previously public identities absent from the private master, including its private records.
+
+    Compare permanent IDs, never names or GEDCOM xrefs. A record still present
+    but deliberately protected may leave the public projection; a missing
+    identity must be reconciled with the current master before publication.
+    """
+    old=previous.get('individuals',{})
+    removed=set(old)-set(db.get('individuals',{}))
+    if not removed:
+        return []
+    aliases=previous.get('legacyIds',{})
+    parsed=records(source)
+    notes=shared_notes(parsed)
+    present=set()
+    for xref,tag,lines in parsed:
+        if tag!='INDI':
+            continue
+        for i,(level,k,v) in enumerate(lines):
+            if level!=1:
+                continue
+            if k=='REFN' and re.fullmatch(r'(?:[0-9]+(?:\.[A-Z0-9]+)*|EXT\.[0-9]+)',v):
+                present.add('EB-'+v.replace('.','-'))
+            elif k=='_ATLASID' and ATLAS_ID.fullmatch(v):
+                present.add(v)
+            elif k=='_FSFTID' and FS_ID.fullmatch(v):
+                present.add('0' if v==ROOT_FS else v)
+                present.add(v)
+            elif k in ('NOTE','SNOTE'):
+                note=notes.get(v,'') if re.fullmatch(r'@[^@]+@',v) else note_value(lines,i)
+                match=re.fullmatch(r'FamilySearch ID:\s*([A-Z0-9]+-[A-Z0-9]+)',note,re.I)
+                if match:
+                    fs=match.group(1).upper()
+                    present.add('0' if fs==ROOT_FS else fs)
+                    present.add(fs)
+    represented={aliases.get(v,v) for v in present}
+    missing=[]
+    for ident in sorted(removed):
+        p=old[ident]
+        book=p.get('bookId')
+        keys={ident,p.get('atlasId'),p.get('familySearchId'),'EB-'+str(book).replace('.','-') if book else None}
+        if not(keys & present or ident in represented):
+            missing.append(ident)
+    return missing
+
+def guard_catalog_references(previous,db,source=None):
     summary=catalog_preview(previous,db,BIO.read_text(encoding='utf-8'),read_json(INDEX,[]))
     if summary['orphaned']:
         rows='\n'.join(f'{ident} — {kind}' for ident,kind in summary['orphaned'])
         raise ValueError('A atualização retiraria pessoas que possuem fotos ou biografias publicadas. Revise os vínculos e a privacidade antes de publicar. Nenhum arquivo foi alterado.\n\n'+rows)
+    if summary['removed']:
+        if source is None:
+            raise ValueError('A atualização retiraria registros. Revise o GEDCOM mestre atualizado no Atlas.')
+        missing=missing_master_ids(previous,db,source)
+        if missing:
+            raise ValueError(f'Publicação bloqueada: {len(missing)} registro(s) do catálogo público não estão identificados neste GEDCOM mestre. Carregue a versão atualizada e revise as diferenças. Nenhum registro foi alterado.')
     return summary
 
 def git_error(exc):
@@ -110,12 +161,15 @@ def write_atomic(path,content):
 def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,caption='',credit='',group=False,existing=None):
     """Validate all inputs before making public-file changes."""
     previous=read_json(DATA,{})
-    db=build(Path(gedcom).read_text(encoding='utf-8-sig'),previous) if gedcom else previous
+    source=Path(gedcom).read_text(encoding='utf-8-sig') if gedcom else None
+    db=build(source,previous) if gedcom else previous
     people=db.get('individuals',{})
     if not people or '0' not in people: raise ValueError('Catálogo inválido ou sem Capitão Reinaldo.')
     changes={}
     if gedcom:
-        guard_catalog_references(previous,db)
+        summary=guard_catalog_references(previous,db,source)
+        if summary['removed']:
+            raise ValueError('Retirada de registros exige a atualização exclusiva e a confirmação da árvore pública.')
         changes[DATA]=json.dumps(db,ensure_ascii=False,separators=(',',':')).encode()
     if bio_id is not None:
         if bio_id not in people: raise ValueError('Escolha uma pessoa presente no catálogo público para a biografia.')
@@ -261,8 +315,9 @@ def gui():
             set_choices(previous)
             cex['values']=['']+[x['file'] for x in read_json(INDEX,[])]
             status.set('Validando GEDCOM localmente…');root.update_idletasks()
-            db=build(Path(path).read_text(encoding='utf-8-sig'),previous)
-            summary=guard_catalog_references(previous,db)
+            source=Path(path).read_text(encoding='utf-8-sig')
+            db=build(source,previous)
+            summary=guard_catalog_references(previous,db,source)
             if previous.get('individuals')==db.get('individuals') and previous.get('legacyIds',{})==db.get('legacyIds',{}) and summary['families_old']==summary['families_new']:
                 status.set('GEDCOM já sincronizado. Nenhuma mudança no catálogo público.')
                 messagebox.showinfo('Nada a publicar','O catálogo público já corresponde ao GEDCOM selecionado.');return
@@ -272,6 +327,8 @@ def gui():
                      f"Registros alterados: {summary['modified']}\n"
                      f"Removidas do recorte: {summary['removed']}\n\n"
                      "Serão enviados o catálogo público e as páginas SEO derivadas dele. GEDCOM mestre, fotos e biografias não serão modificados.\n\nPublicar agora?")
+            if summary['removed'] and not messagebox.askyesno('Confirmar retirada do catálogo',f"Confirma a retirada intencional de {summary['removed']} ficha(s) pública(s), ainda identificadas no GEDCOM mestre?"):
+                set_choices(previous);return
             if not messagebox.askyesno('Revisar e publicar GEDCOM',preview):
                 set_choices(previous);return
             if git('status','--porcelain','--untracked-files=all') or git('rev-parse','HEAD')!=base_head:

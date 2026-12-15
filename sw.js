@@ -1,6 +1,6 @@
 /* Cache offline da edição pública. Páginas e recursos de navegação sempre
    consultam a versão publicada primeiro, evitando misturar revisões. */
-const CACHE='endogamia-barbalhense-oficial-v43';
+const CACHE='endogamia-barbalhense-oficial-v44';
 const urls=['./','./index.html','./acervo.html','./404.html','./analytics-consent.css?v=1','./analytics-consent.js?v=1','./analytics-frame.html?v=1','./analytics-frame.js?v=1','./arvore.html','./arvore.html?v=18','./atlas-logo.svg','./atlas-visitante.css?v=2','./portal-v9.js?v=21','./portal-editorial.css?v=2','./portal-navigation.css?v=8','./portal-navigation.js?v=6','./data/catalogo-publico.json','./biografias.md','./tema-v9.css?v=15','./galeria.js?v=15','./galeria.js?v=16','./galeria/indice.json','./galeria.html','./blog/','./blog/blog.css?v=1','./blog/blog.js?v=1','./galeria-pagina.js?v=18','./galeria-social.css?v=1','./images/brasao-sousa-transparente.webp','./images/whatsapp.png','./galeria/GDLM-86C--mestre-sousa-procissao.webp','./galeria/G6MD-VQH--josefa-alves.webp','./galeria/GDWY-DGN--maria-ana-de-jesus.webp','./galeria/sem-id--frei-murilo.webp','./galeria/sem-id--raimundo-francisco-viardo.webp','./galeria/KLGC-Z4Q--antonio-reinaldo.webp','./galeria/capa/frei-murilo-capa.webp','./galeria/capa/raimundo-francisco-viardo-capa.webp','./galeria/capa/antonio-reinaldo-capa.webp'];
 // O núcleo é obrigatório; fotos e páginas adicionais não bloqueiam a atualização.
 const core=new Set(['./','./index.html','./tema-v9.css?v=15','./portal-editorial.css?v=2','./portal-navigation.css?v=8','./portal-navigation.js?v=6','./portal-v9.js?v=21','./images/brasao-sousa-transparente.webp','./analytics-consent.css?v=1','./analytics-consent.js?v=1']);
@@ -40,8 +40,15 @@ self.addEventListener('fetch',event=>{
         if(cache){try{await cache.put(req,response.clone())}catch(_){}}
         return response;
       }
-      // Nunca substitui uma ficha removida (404/410) por uma versão antiga.
-      if(saved&&(response.status>=500||response.status===429||/\.(?:js|css)$/i.test(url.pathname)&&response.status===404))return saved;
+      // Uma resposta definitiva deve também invalidar a cópia offline anterior.
+      // Preservamos apenas a exceção de compatibilidade para CSS/JS em 404.
+      const legacyAsset=/\.(?:js|css)$/i.test(url.pathname)&&response.status===404;
+      if(cache&&(response.status===410||(response.status===404&&!legacyAsset))){
+        try{
+          for(const key of await cache.keys(req,{ignoreSearch:true}))await cache.delete(key);
+        }catch(_){}
+      }
+      if(saved&&(response.status>=500||response.status===429||legacyAsset))return saved;
       return response;
     }catch(error){
       return saved||Response.error();

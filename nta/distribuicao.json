@@ -1,6 +1,6 @@
 {
   "source": "jsinatro/nta",
-  "revision": "322044b03bb8b49c5db2ac8f43009c6008deab44",
+  "revision": "a2bb18c57bb29218cc77fc27ccd4e69b24f96ebc",
   "mount": "/nta/",
   "map": {
     "atlas-das-linhagens": "atlas",
@@ -409,32 +409,87 @@
     {
       "source": "nexo-genealogico/batch.js",
       "target": "nta/nexo/batch.js",
-      "changed": true
+      "changed": false
     },
     {
       "source": "nexo-genealogico/batch-worker.js",
       "target": "nta/nexo/batch-worker.js",
-      "changed": true
+      "changed": false
     },
     {
       "source": "nexo-genealogico/batch-ui.js",
       "target": "nta/nexo/batch-ui.js",
-      "changed": true
+      "changed": false
     },
     {
       "source": "nexo-genealogico/batch.css",
       "target": "nta/nexo/batch.css",
-      "changed": true
+      "changed": false
     },
     {
       "source": "nexo-genealogico/simples.html",
       "target": "nta/nexo/simples.html",
-      "changed": true
+      "changed": false
     },
     {
       "source": "nexo-genealogico/tests/batch.test.js",
       "target": "nta/nexo/tests/batch.test.js",
       "changed": true
+    },
+    {
+      "source": "atlas-das-linhagens/admin-model.js",
+      "target": "nta/atlas/admin-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/admin.css",
+      "target": "nta/atlas/admin.css",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/admin.js",
+      "target": "nta/atlas/admin.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/portrait-crop.js",
+      "target": "nta/atlas/portrait-crop.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/reports-brand.js",
+      "target": "nta/atlas/reports-brand.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/reports-fonts-license.txt",
+      "target": "nta/atlas/reports-fonts-license.txt",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/reports-model.js",
+      "target": "nta/atlas/reports-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/reports-pdf.js",
+      "target": "nta/atlas/reports-pdf.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/reports-ui.js",
+      "target": "nta/atlas/reports-ui.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/review-model.js",
+      "target": "nta/atlas/review-model.js",
+      "changed": false
+    },
+    {
+      "source": "atlas-das-linhagens/review-ui.js",
+      "target": "nta/atlas/review-ui.js",
+      "changed": false
     }
   ]
 }

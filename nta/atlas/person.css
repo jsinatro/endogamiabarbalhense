@@ -48,3 +48,48 @@
 .atlas-editor .atlas-relative-preview p{margin:0;font-size:13px;line-height:1.5}
 .atlas-editor .edit-field:has([name=consent]){display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:flex-start;gap:10px;line-height:1.5}
 .atlas-editor .edit-field:has([name=consent]) input{width:18px;height:18px;flex:none;margin:2px 0 0}
+
+/* Private Publicador: portrait and personal album, sharing the portal's existing photo index. */
+#profile .person-header .atlas-profile-photo{position:relative;flex:none;width:96px;height:96px;padding:0;cursor:pointer;overflow:visible;border-radius:50%;display:grid;place-items:center;font-size:30px;isolation:isolate}
+#profile .atlas-profile-photo:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+#profile .atlas-profile-photo:disabled{cursor:default;opacity:.8}
+#profile .atlas-profile-photo:disabled .atlas-camera-icon{display:none}
+#profile .atlas-avatar-picture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;z-index:1}
+#profile .atlas-camera-icon{position:absolute;right:-3px;bottom:-3px;z-index:2;display:grid;place-items:center;border:3px solid var(--panel);border-radius:50%;width:31px;height:31px;background:var(--accent);color:var(--on-accent);font:700 16px system-ui}
+#profile .atlas-avatar-staged{outline:2px dashed var(--accent);outline-offset:3px}
+#profile .atlas-editable-value{cursor:pointer}
+#profile .atlas-editable-value:hover strong{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+#profile .atlas-person-photos[hidden],.atlas-upload-preview[hidden]{display:none!important}
+#profile .atlas-media-heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+#profile .atlas-media-heading h3{margin:0}
+#profile .atlas-media-actions{display:flex;flex-wrap:wrap;gap:7px}
+#profile .atlas-person-photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:16px}
+#profile .atlas-person-photo-card{overflow:hidden;display:flex;flex-direction:column;min-width:0;border:1px solid var(--border);border-radius:10px;background:var(--panel)}
+#profile .atlas-photo-view{border:0;border-radius:0;background:var(--surface);padding:0;cursor:zoom-in;width:100%;aspect-ratio:4/3;overflow:hidden}
+#profile .atlas-photo-view img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+#profile .atlas-photo-view:hover img{transform:scale(1.035)}
+#profile .atlas-photo-view:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+#profile .atlas-photo-card-body{padding:12px;display:flex;flex-direction:column;gap:8px;overflow-wrap:anywhere;flex:1}
+#profile .atlas-photo-card-body small{color:var(--muted);font-size:12px}
+#profile .atlas-photo-card-body .tool-btn{margin-top:auto;white-space:normal;font-size:12px}
+#profile .atlas-media-label{width:fit-content;color:var(--accent);background:var(--accent-bg);padding:4px 8px;border-radius:5px;font:650 11px system-ui}
+#profile .atlas-media-status{margin:12px 0 16px}
+.atlas-editor .atlas-upload-preview,.atlas-editor .atlas-photo-large{display:block;max-width:100%;max-height:56vh;object-fit:contain;border-radius:7px;background:var(--surface);margin:10px auto}
+.atlas-editor .atlas-upload-preview{max-height:220px}
+@media(max-width:650px){#profile .person-header .atlas-profile-photo{width:68px;height:68px;font-size:24px}#profile .atlas-camera-icon{width:26px;height:26px;font-size:13px}#profile .atlas-person-photo-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,155px),1fr));gap:9px}}
+#profile .atlas-camera-icon::before{content:"";width:14px;height:10px;box-sizing:border-box;border:1.5px solid currentColor;border-radius:2px;box-shadow:0 -2px 0 -1px currentColor}
+#profile .atlas-camera-icon::after{content:"";width:5px;height:5px;box-sizing:border-box;border:1.5px solid currentColor;border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+
+/* Crop only the profile view; the archive retains the complete photo. */
+#profile .atlas-avatar-picture{display:block;overflow:hidden;isolation:isolate;position:absolute;inset:0;width:100%;height:100%;border-radius:50%}
+#profile .atlas-avatar-picture>img{display:block;width:100%;height:100%;object-fit:cover}
+.atlas-crop-host[hidden]{display:none!important}
+.atlas-crop-host{padding:12px 0}
+.atlas-crop-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(125px,180px);gap:16px;align-items:start}
+.atlas-crop-source{display:block;width:auto;max-width:100%;max-height:480px;margin:0 auto;cursor:crosshair;touch-action:none;background:var(--surface);border:1px solid var(--border);border-radius:6px}
+.atlas-crop-source:focus-visible{outline:3px solid var(--accent)}
+.atlas-crop-side{display:grid;gap:10px;justify-items:center}
+.atlas-crop-circle,.atlas-crop-review{width:min(100%,180px);aspect-ratio:1;border-radius:50%;background:var(--surface);border:1px solid var(--border);overflow:hidden}
+.atlas-crop-review{position:relative;width:140px;margin:10px 0}.atlas-crop-review img{display:block}
+.atlas-crop-side label{width:100%}.atlas-crop-side input[type=range]{width:100%;padding:0}
+@media(max-width:560px){.atlas-crop-workspace{grid-template-columns:1fr}.atlas-crop-side{grid-template-columns:1fr 1fr;align-items:center}.atlas-crop-side strong{grid-column:1/-1}.atlas-crop-side .tool-btn{grid-column:2}}

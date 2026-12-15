@@ -83,6 +83,13 @@ function relationship(id,options={}){
  const mode=field(form,'Quem será vinculado?','mode','existing','select',[['existing','Pessoa já cadastrada'],['new','Cadastrar nova pessoa']]);
  const search=field(form,'Buscar por nome, ID, ano ou local','query');search.placeholder='Ex.: Maria 1875 Barbalha';
  const target=field(form,'Selecionar pessoa','target','','select'),preview=el('div',undefined,'atlas-relative-preview');preview.setAttribute('aria-live','polite');form.append(preview);
+ const searchModes=el('div',undefined,'atlas-relative-search-modes');searchModes.setAttribute('role','group');searchModes.setAttribute('aria-label','Como localizar a pessoa');
+ let searchMode='name',fsIndex=null;const modeButtons=[];
+ for(const [key,label] of [['name','Nome / dados'],['id','ID exato'],['recent','Recentes']]){
+  const b=el('button',label,'tool-btn');b.type='button';modeButtons.push([key,b]);searchModes.append(b);
+  b.onclick=()=>{searchMode=key;search.value='';target.value='';refreshSearch();if(key!=='recent')search.focus()};
+ }
+ search.parentElement.before(searchModes);
  const newFields=el('div',undefined,'atlas-relative-new');personFields(newFields,{});form.append(newFields);
  let families=[];
  function refreshFamily(preferred=''){
@@ -106,8 +113,23 @@ function relationship(id,options={}){
   if(role.value==='partner'&&!f&&family.value==='')partner.value=slot.value==='HUSB'?'WIFE':'HUSB';
  }
  function showPreview(){preview.replaceChildren();const p=people[target.value];preview.hidden=!p||mode.value==='new';if(p){preview.append(el('strong',p.name),el('small',AtlasPersonInput.personText(p,people).slice(p.name.length+3)));const spouse=(p.spouseIds||[]).map(x=>people[x]?.name).filter(Boolean);if(spouse.length)preview.append(el('small','Cônjuges: '+spouse.join(' · ')));}}
- function refreshSearch(){const old=target.value,q=search.value.trim(),list=visiblePeople.filter(p=>p.id!==id&&AtlasPersonInput.matches(p,q,people));target.replaceChildren(new Option(list.length?'Selecione uma pessoa ('+list.length+' encontrada(s))':'Nenhuma pessoa encontrada',''));for(const p of list.slice(0,100))target.add(new Option(AtlasPersonInput.personText(p,people),p.id));if(list.some(p=>p.id===old))target.value=old;showPreview()}
- function refreshMode(){const isNew=mode.value==='new';newFields.hidden=!isNew;for(const input of newFields.querySelectorAll('input,select'))input.disabled=!isNew;search.parentElement.hidden=isNew;target.parentElement.hidden=isNew;target.required=!isNew;target.disabled=isNew;search.disabled=isNew;showPreview()}
+ function refreshSearch(){
+  const old=target.value,q=search.value.trim(),exact=q.replace(/^@|@$/g,'').toUpperCase();let list=[];
+  for(const [key,b] of modeButtons)b.setAttribute('aria-pressed',String(searchMode===key));
+  search.placeholder=searchMode==='id'?'Ex.: GDWY-NB4 ou I0012':'Ex.: Maria 1875 Barbalha';search.parentElement.hidden=mode.value==='new'||searchMode==='recent';
+  if(searchMode==='recent')list=(typeof fsRecent!=='undefined'?fsRecent:[]).map(k=>people[k]).filter(p=>p&&p.id!==id);
+  else if(searchMode==='id'&&exact){
+   if(!fsIndex){fsIndex=new Map();try{for(const r of NexoBatch.parse(NTANexoTransfer.decode(bytes),'Pesquisa').records)if(r.type==='INDI'&&r.fs.length===1)fsIndex.set(r.id.replace(/^@|@$/g,''),r.fs[0])}catch{}}
+   list=visiblePeople.filter(p=>p.id!==id&&(p.id.toUpperCase()===exact||fsIndex.get(p.id)?.toUpperCase()===exact));
+  }else if(searchMode==='name'&&q)list=visiblePeople.filter(p=>p.id!==id&&AtlasPersonInput.matches(p,q,people));
+  const hint=searchMode==='recent'?'Nenhuma pessoa recente':q?'Nenhuma pessoa encontrada':'Digite para procurar';
+  target.replaceChildren(new Option(list.length?'Selecione uma pessoa ('+list.length+' encontrada(s))':hint,''));
+  for(const p of list.slice(0,100))target.add(new Option(AtlasPersonInput.personText(p,people),p.id));
+  if(list.slice(0,100).some(p=>p.id===old))target.value=old;
+  else if(searchMode==='id'&&list.length===1)target.value=list[0].id;
+  showPreview()
+ }
+ function refreshMode(){const isNew=mode.value==='new';newFields.hidden=!isNew;for(const input of newFields.querySelectorAll('input,select'))input.disabled=!isNew;searchModes.hidden=isNew;search.parentElement.hidden=isNew||searchMode==='recent';target.parentElement.hidden=isNew;target.required=!isNew;target.disabled=isNew;search.disabled=isNew;showPreview()}
  role.onchange=()=>refreshFamily();family.onchange=refreshRoles;slot.onchange=refreshRoles;search.oninput=refreshSearch;target.onchange=showPreview;mode.onchange=refreshMode;refreshFamily(options.familyId);refreshSearch();refreshMode();
  submit(form,box,error,d,()=>{
   if(bytes!==activeBytes)throw Error('A coleção mudou. Abra a ficha novamente.');

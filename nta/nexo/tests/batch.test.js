@@ -112,3 +112,47 @@ test('divergência de data de nascimento é mantida como alternativa',()=>{
 2 DATE 1801`);
  const r=N.consolidate([a,b]);assert.match(r.text,/1 BIRT\n2 DATE 1800/);assert.match(r.text,/1 _NEXO_ALT BIRT\n2 DATE 1801/);
 });
+test('diagnóstico não trata menções, agrupamentos ou nomes iguais como ponte familiar',()=>{
+ const a=g('Mestre',`0 @A@ INDI
+1 NAME Anc ancestral
+1 _FSFTID AAAA-001
+1 FAMS @F@
+0 @B@ INDI
+1 NAME Descendente
+1 FAMC @F@
+0 @C@ INDI
+1 NAME Testemunha
+1 NOTE @N@
+0 @N@ NOTE Pessoa identificada por menção documental; identidade e parentesco ainda sujeitos a revisão.
+0 @F@ FAM
+1 HUSB @A@
+1 CHIL @B@`);
+ const b=g('Ramo',`0 @A@ INDI
+1 NAME Anc ancestral
+1 _FSFTID AAAA-001
+1 FAMS @F@
+0 @B@ INDI
+1 NAME Descendente novo
+1 FAMC @F@
+1 SOUR @S@
+0 @C@ INDI
+1 NAME Testemunha
+0 @D@ INDI
+1 NAME Saraivas do Crato
+1 NOTE Crivo — agrupamento nominal de pesquisa no GEDCOM complementar
+0 @F@ FAM
+1 HUSB @A@
+1 CHIL @B@
+0 @S@ SOUR
+1 TITL Documento de teste`);
+ const q=N.consolidate([a,b]).report.quality;
+ assert.equal(q.counts['menção documental'],1);
+ assert.equal(q.counts['agrupamento nominal'],1);
+ assert.equal(q.counts['ramo sem ponte'],1);
+ assert.equal(q.counts['candidato à revisão'],1);
+ assert.equal(q.counts['mestre com vínculo'],2);
+});
+test('lê a versão GEDC, e não a versão do software Gramps',()=>{
+ const a=N.parse('0 HEAD\n1 SOUR Gramps\n2 VERS 6.0.8\n1 GEDC\n2 VERS 5.5.1\n1 CHAR UTF-8\n0 @I@ INDI\n1 NAME A\n0 TRLR\n','Gramps');
+ assert.equal(a.version,'5.5.1');assert.doesNotThrow(()=>N.consolidate([a,g('B','0 @I@ INDI\n1 NAME B')]));
+});

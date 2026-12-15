@@ -3,6 +3,16 @@
 const NexoBatch=(()=>{
 const norm=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toUpperCase().replace(/\s+/g,' ').trim();
 const uniq=x=>[...new Set(x)];
+// Compare fully specified dates in GEDCOM and Portuguese without changing either original value.
+const months={JAN:1,JANEIRO:1,FEB:2,FEV:2,FEVEREIRO:2,MAR:3,MARCO:3,APR:4,ABR:4,ABRIL:4,MAY:5,MAI:5,MAIO:5,JUN:6,JUNHO:6,JUL:7,JULHO:7,AUG:8,AGO:8,AGOSTO:8,SEP:9,SET:9,SETEMBRO:9,OCT:10,OUT:10,OUTUBRO:10,NOV:11,NOVEMBRO:11,DEC:12,DEZ:12,DEZEMBRO:12};
+function dateKey(s){
+ const n=norm(s),m=/^(\d{1,2}) (?:DE )?([A-Z]+) (?:DE )?(\d{4})$/.exec(n);
+ if(!m||!months[m[2]])return n;
+ const day=+m[1],month=months[m[2]],year=+m[3],d=new Date(Date.UTC(year,month-1,day));
+ if(year<1000||d.getUTCFullYear()!==year||d.getUTCMonth()!==month-1||d.getUTCDate()!==day)return n;
+ return [year,month,day].join('-');
+}
+
 const fsPattern=/^[A-Z0-9]{4}-[A-Z0-9]{3}$/;
 const rootRE=/^0 (?:(@[^@\s]+@) )?([A-Za-z0-9_]+)(?: (.*))?$/;
 const linkRE=/^(\d+) ([A-Za-z0-9_]+) (@[^@\s]+@) *$/gm;
@@ -213,7 +223,7 @@ function consolidate(docs,onProgress=()=>{}){
  for(const d of docs)for(const r of d.records)if(r.type==='FAM'&&r.mapped.husb.length===1&&r.mapped.wife.length===1)addGroup(pairs,r.mapped.husb[0]+'|'+r.mapped.wife[0],r);
  for(const [key,rs] of pairs){
   const remaining=rs.filter(r=>!fg.has(r));if(remaining.length!==2||remaining.every(r=>r.fs.length)||remaining[0].f===remaining[1].f)continue;
-  const [a,b]=remaining,common=a.mapped.child.some(x=>b.mapped.child.includes(x)),sameDate=a.marriage&&b.marriage&&norm(a.marriage)===norm(b.marriage);
+  const [a,b]=remaining,common=a.mapped.child.some(x=>b.mapped.child.includes(x)),sameDate=a.marriage&&b.marriage&&dateKey(a.marriage)===dateKey(b.marriage);
   if((common||sameDate)&&(!a.marriage||!b.marriage||sameDate))famGroup(key,remaining,'Casal identificado e filho/data coincidente');
  }
  for(let f=0;f<docs.length;f++)for(const r of docs[f].records)if(r.type==='FAM'&&!fg.has(r)){const out=f===0?r.id:allocate();mark(r,out,f,'Família preservada sem fusão');maps[f].set(r.id,out);}
