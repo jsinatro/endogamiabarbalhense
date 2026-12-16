@@ -15,8 +15,22 @@
   const footerLinks=document.querySelector('.eb-footer-actions');
   if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Minha árvore genealógica →'}
 
+  // O NTA é um projeto independente, não uma opção de colaboração do Endogamia.
+  const ntaHref=new URL('/nta/',location.origin).href;
+  const isNtaLink=a=>{try{const u=new URL(a.href,location.href);return u.origin===location.origin&&u.pathname.replace(/\/+$/,'')==='/nta'}catch{return false}};
+  const makeNtaLink=(mobile=false)=>{
+    const a=document.createElement('a');a.className='eb-independent-project';a.href=ntaHref;
+    a.setAttribute('aria-label','Abrir as ferramentas independentes do Núcleo de Tecnologia Ancestral');
+    a.title='Projeto independente: Núcleo de Tecnologia Ancestral';
+    a.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v4H4zM14 15h6v4h-6z"/></svg><span>'+(mobile?'Ferramentas NTA':'NTA')+'</span>';
+    return a;
+  };
+  for(const container of [desktop,sheet])if(container)container.querySelectorAll('a').forEach(a=>{if(isNtaLink(a))a.remove()});
+  if(desktop){const a=makeNtaLink(),participate=desktop.querySelector('.eb-participate');desktop.insertBefore(a,participate||null)}
+  if(sheet){const a=makeNtaLink(true),participate=sheet.querySelector('.eb-participate');sheet.insertBefore(a,participate||null)}
+
   // Um único menu de participação, inclusive em páginas editoriais antigas.
-  const participationHTML="<details class=\"eb-participate\"><summary><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z\"/></svg><span>Participe</span><span class=\"eb-participate-chevron\" aria-hidden=\"true\">⌄</span></summary><div class=\"eb-participate-menu\"><a href=\"/#colabore\">Colabore com a pesquisa</a><a href=\"/#site-da-familia\">Seu site de família</a><a href=\"/nta/\">Ferramentas NTA</a><a href=\"/#apoio-projeto\">Apoie o projeto</a></div></details>";
+  const participationHTML="<details class=\"eb-participate\"><summary><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z\"/></svg><span>Participe</span><span class=\"eb-participate-chevron\" aria-hidden=\"true\">⌄</span></summary><div class=\"eb-participate-menu\"><a href=\"/#colabore\">Colabore com a pesquisa</a><a href=\"/#site-da-familia\">Seu site de família</a><a href=\"/#apoio-projeto\">Apoie o projeto</a></div></details>";
   for(const container of [desktop,sheet]){
     if(!container||container.querySelector('.eb-participate'))continue;
     const old=[...container.querySelectorAll('a')].find(a=>a.hash==='#colabore');
