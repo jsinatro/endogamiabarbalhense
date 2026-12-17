@@ -11,6 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from gerar_catalogo import build, PublicIdentityError, records, shared_notes, note_value, ROOT_FS, FS_ID, ATLAS_ID
 from gerar_seo import changes as seo_changes, apply as seo_apply
+from validar_publicacao import PublicationIntegrityError
 from editor_blog import open_editor
 
 BASE=Path(__file__).resolve().parent
@@ -116,9 +117,10 @@ def missing_master_ids(previous, db, source):
                 present.add('EB-'+v.replace('.','-'))
             elif k=='_ATLASID' and ATLAS_ID.fullmatch(v):
                 present.add(v)
-            elif k=='_FSFTID' and FS_ID.fullmatch(v):
-                present.add('0' if v==ROOT_FS else v)
-                present.add(v)
+            elif k=='_FSFTID' and FS_ID.fullmatch(v.upper()):
+                normalized=v.upper()
+                present.add('0' if normalized==ROOT_FS else normalized)
+                present.add(normalized)
             elif k in ('NOTE','SNOTE'):
                 note=notes.get(v,'') if re.fullmatch(r'@[^@]+@',v) else note_value(lines,i)
                 match=re.fullmatch(r'FamilySearch ID:\s*([A-Z0-9]+-[A-Z0-9]+)',note,re.I)
@@ -221,10 +223,13 @@ def gui():
         for combo in (cbio,cphoto):combo['values']=list(choices)
         status.set(f"Catálogo: {len(choices)} pessoas públicas · {db.get('meta',{}).get('totalFamilies',0)} famílias")
     def show_identity_report(exc):
-        dialog=tk.Toplevel(root);dialog.title('Revisar identificadores permanentes');dialog.geometry('820x460');dialog.minsize(540,320);dialog.transient(root)
+        integrity=isinstance(exc,PublicationIntegrityError)
+        title='Revisar integridade genealógica' if integrity else 'Revisar identificadores permanentes'
+        dialog=tk.Toplevel(root);dialog.title(title);dialog.geometry('820x460');dialog.minsize(540,320);dialog.transient(root)
         body=ttk.Frame(dialog,padding=14);body.pack(fill='both',expand=True)
         ttk.Label(body,text=str(exc),wraplength=740,font=('TkDefaultFont',11,'bold')).pack(anchor='w')
-        ttk.Label(body,text='Abra o GEDCOM mestre no Atlas Publicador para atribuir IDs permanentes. Nenhum registro foi publicado.',wraplength=740).pack(anchor='w',pady=(5,10))
+        instruction=('Revise os registros no GEDCOM mestre com o Crivo/Atlas, usando evidência documental. Nenhum registro foi publicado. A lista é privada: não envie ao repositório.' if integrity else 'Abra o GEDCOM mestre no Atlas Publicador para atribuir IDs permanentes. Nenhum registro foi publicado.')
+        ttk.Label(body,text=instruction,wraplength=740).pack(anchor='w',pady=(5,10))
         list_frame=ttk.Frame(body);list_frame.pack(fill='both',expand=True)
         scrollbar=ttk.Scrollbar(list_frame);scrollbar.pack(side='right',fill='y')
         detail=tk.Text(list_frame,wrap='word',yscrollcommand=scrollbar.set);detail.pack(side='left',fill='both',expand=True);scrollbar.config(command=detail.yview)
@@ -239,7 +244,7 @@ def gui():
         if not path:return
         try:
             db=build(Path(path).read_text(encoding='utf-8-sig'),read_json(DATA,{}));ged.set(path);set_choices(db)
-        except PublicIdentityError as e:show_identity_report(e)
+        except (PublicIdentityError,PublicationIntegrityError) as e:show_identity_report(e)
         except Exception as e:messagebox.showerror('GEDCOM não aceito',str(e))
     def pick_photo():
         path=filedialog.askopenfilename(title='Selecionar fotografia',filetypes=[('Imagens','*.jpg *.jpeg *.png *.webp *.avif'),('Todos','*')])
@@ -274,7 +279,7 @@ def gui():
             changes,db=prepare(ged.get() or None,bi,editor.get('1.0','end') if bi else None,photo.get() or None,pi,caption.get(),credit.get(),group.get(),existing.get() or None)
             prepared.update(changes);ged.set('');photo.set('');existing.set('');edit_bio.set(False);set_choices(db);cex['values']=['']+[x['file'] for x in read_json(INDEX,[])];status.set(f'Preparado: {len(prepared)} arquivo(s) público(s). Clique em Publicar quando estiver pronto.')
             publish_btn['state']='normal'
-        except PublicIdentityError as e:show_identity_report(e)
+        except (PublicIdentityError,PublicationIntegrityError) as e:show_identity_report(e)
         except Exception as e:messagebox.showerror('Não foi possível preparar',str(e))
     def publish(confirmed=False):
         nonlocal pending_push,staged_by_updater
@@ -338,8 +343,8 @@ def gui():
             seo_apply(seo)
             prepared.update(seo);prepared.add(DATA);set_choices(db);publish_btn['state']='normal'
             publish(confirmed=True)
-        except PublicIdentityError as e:
-            status.set('GEDCOM não publicado: revise os identificadores.');show_identity_report(e)
+        except (PublicIdentityError,PublicationIntegrityError) as e:
+            status.set('GEDCOM não publicado: revise as pendências.');show_identity_report(e)
         except Exception as e:
             status.set('GEDCOM não publicado. Revise o aviso.')
             messagebox.showerror('Atualização não concluída',git_error(e))

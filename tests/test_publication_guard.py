@@ -20,7 +20,12 @@ class TestPublicationGuard(unittest.TestCase):
         self.assertEqual(missing_master_ids(current,build(protected,current),protected),[])
     def test_private_note_and_renumbered_record(self):
         source=HEAD+ROOT+'0 @I2@ INDI\n1 NAME Pessoa /Fictícia/\n1 _FSFTID ABCD-123\n1 DEAT Y\n'+TAIL
-        current=build(source)
+        # Model an already published legacy URL; new publications must use
+        # a numbered ID instead of an unapproved private FS identifier.
+        current=build(source.replace('1 _FSFTID ABCD-123','1 REFN EXT.2\n1 _FSFTID ABCD-123'))
+        p=current['individuals'].pop('EB-EXT-2')
+        p.update(id='ABCD-123',bookId='',familySearchId='ABCD-123')
+        current['individuals']['ABCD-123']=p
         changed=source.replace('@I2@','@I777@').replace('1 _FSFTID ABCD-123','1 NOTE @N1@').replace('1 DEAT Y\n0 TRLR','1 DEAT Y\n1 RESN confidential\n0 @N1@ NOTE FamilySearch ID: ABCD-123\n0 TRLR')
         new=build(changed,current)
         # The generator can use the stable public identity for a protected record.

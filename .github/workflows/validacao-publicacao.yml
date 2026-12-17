@@ -1,0 +1,47 @@
+name: Validação de publicação (sem deploy)
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Testes locais com dados fictícios
+        run: |
+          python3 -m unittest discover -s tests -v
+          node --test tests/*.cjs nta/nexo/tests/*.js
+      - name: Catálogo público — preservar histórico, bloquear nova projeção inconsistente
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$BASE_SHA" ]; then
+            git show "$BASE_SHA:data/catalogo-publico.json" > "$RUNNER_TEMP/catalogo-base.json"
+            python3 validar_publicacao.py data/catalogo-publico.json --referencia "$RUNNER_TEMP/catalogo-base.json"
+          else
+            python3 validar_publicacao.py data/catalogo-publico.json
+          fi
+      - name: Verificar que não existem GEDCOMs privados rastreados
+        run: |
+          python3 - <<'PY'
+          import re, subprocess
+          tracked = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
+          allowed = {"nta/atlas/data/exemplo.ged", "nta/constelacao/data/exemplo.ged"}
+          forbidden = [p for p in tracked if p and p not in allowed and (
+              re.search(r"\.(?:ged|gedcom)(?:\.|$)", p, re.I)
+              or re.search(r"(?:^|/)(?:private|privad[oa])(?:/|$)", p, re.I))]
+          if forbidden:
+              raise SystemExit(f"Bloqueado: {len(forbidden)} caminho(s) de arquivo potencialmente privado. Revise localmente.")
+          print("Nenhum caminho GEDCOM particular rastreado; exemplos NTA permitidos.")
+          PY
