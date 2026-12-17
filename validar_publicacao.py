@@ -3,9 +3,16 @@
 import argparse
 from collections import Counter, deque
 import json
+import re
 from pathlib import Path
 
 MESSAGES = {
+    "FAMILIA_PONTEIRO": "Ponteiro explícito FAMC/FAMS incompatível com a família.",
+    "ORIGEM_QUALIFICADA": "Filiação qualificada ou contestada que o catálogo v1 não consegue representar.",
+    "CAMPO_NAO_PUBLICO": "Campo fora do esquema público autorizado.",
+    "ALIAS_PERDIDO": "Alias público anterior perdido ou reatribuído.",
+    "ID_NOVO": "Nova identidade sem numeração pública autorizada.",
+    "ID_PRIVADO_NOVO": "Novo identificador privado não autorizado no recorte.",
     "CATALOGO": "Estrutura ou totais do catálogo incompatíveis.",
     "PRIVACIDADE": "Pessoa pública sem elegibilidade explícita.",
     "ID": "Identificador canônico inconsistente.",
@@ -46,6 +53,57 @@ class PublicationIntegrityError(ValueError):
                          for code, *refs in self.findings)
 
 
+
+META_FIELDS = {"familyName", "generatedAt", "totalIndividuals", "totalFamilies",
+               "rootId", "source", "privacyPolicy"}
+PERSON_TEXT = {"id", "gedcomId", "bookId", "familySearchId", "atlasId", "name",
+               "sex", "birthDate", "deathDate", "birthPlace", "deathPlace", "place"}
+PERSON_FIELDS = PERSON_TEXT | {"alternateNames", "birthYear", "deathYear", "deathRecorded",
+                              "isLiving", "fatherId", "motherId", "childrenIds", "spouseIds"}
+PUBLIC_ID = re.compile(r"EB-(?:[0-9]+(?:-[A-Z0-9]+)*|EXT-[0-9]+)")
+
+
+def parse_catalog(raw):
+    """Reject duplicate JSON keys and non-JSON numbers without echoing contents."""
+    def unique(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise PublicationIntegrityError([finding("CATALOGO", "chave duplicada")])
+            result[key] = value
+        return result
+    def invalid_number(_):
+        raise PublicationIntegrityError([finding("CATALOGO", "número inválido")])
+    return json.loads(raw, object_pairs_hook=unique, parse_constant=invalid_number)
+
+
+def transition_findings(previous, candidate):
+    """Compare two public projections, without guessing a person's identity."""
+    errors = catalog_findings(candidate)
+    if errors:
+        return errors
+    op, np = previous["individuals"], candidate["individuals"]
+    oa, na = previous.get("legacyIds", {}), candidate.get("legacyIds", {})
+    for alias, target in oa.items():
+        if (alias in np or (alias in na and na[alias] != target)
+                or (target in np and na.get(alias) != target)):
+            errors.add(finding("ALIAS_PERDIDO", alias))
+    for ident, person in np.items():
+        if ident not in op and (ident != "0" and (not PUBLIC_ID.fullmatch(ident)
+                or ident != "EB-"+str(person.get("bookId", "")).replace(".", "-"))):
+            errors.add(finding("ID_NOVO", ident))
+        old = op.get(ident, {})
+        for key in ("familySearchId", "atlasId"):
+            if person.get(key) and person.get(key) != old.get(key):
+                errors.add(finding("ID_PRIVADO_NOVO", ident, key))
+    for ident in set(op)-set(np):
+        if ident in na:
+            errors.add(finding("ALIAS_PERDIDO", ident))
+    for alias, target in na.items():
+        if alias not in oa and alias != "EB-"+str(np[target].get("bookId", "")).replace(".", "-"):
+            errors.add(finding("ID_NOVO", alias))
+    return errors
+
 def catalog_findings(db):
     """Return deterministic structural findings, without mutating the input."""
     if not isinstance(db, dict) or not isinstance(db.get("individuals"), dict):
@@ -54,8 +112,14 @@ def catalog_findings(db):
     aliases = db.get("legacyIds", {})
     meta = db.get("meta", {})
     errors = set()
+    if set(db) - {"meta", "legacyIds", "individuals"}:
+        errors.add(finding("CAMPO_NAO_PUBLICO", "catalogo"))
+    if isinstance(meta, dict) and (set(meta) - META_FIELDS or
+            any(not isinstance(meta.get(k), str) for k in META_FIELDS-{"totalIndividuals", "totalFamilies"}) or
+            type(meta.get("totalFamilies")) is not int or meta.get("totalFamilies", -1) < 0):
+        errors.add(finding("CATALOGO", "meta"))
     if (not isinstance(meta, dict) or meta.get("rootId") != "0" or "0" not in people
-            or meta.get("totalIndividuals") != len(people)):
+            or type(meta.get("totalIndividuals")) is not int or meta.get("totalIndividuals") != len(people)):
         errors.add(finding("CATALOGO"))
     if not isinstance(aliases, dict):
         errors.add(finding("CATALOGO", "legacyIds"))
@@ -65,10 +129,33 @@ def catalog_findings(db):
                 errors.add(finding("ALIAS", alias))
     # Normalize only structurally valid references for the following graph checks.
     parents, children, spouses = {}, {}, {}
+    owners = {}
     for ident, p in people.items():
         if not isinstance(p, dict):
             errors.add(finding("CATALOGO", ident))
             p = {}
+        if set(p) - PERSON_FIELDS:
+            errors.add(finding("CAMPO_NAO_PUBLICO", ident))
+        if ((PERSON_FIELDS-{"atlasId"}) - set(p)
+                or not all(isinstance(p.get(k), str) for k in PERSON_TEXT-{"atlasId"})
+                or ("atlasId" in p and not isinstance(p["atlasId"], str))
+                or not p.get("name")
+                or not isinstance(p.get("alternateNames"), list)
+                or any(not isinstance(x, str) for x in p.get("alternateNames", []))
+                or any(p.get(k) is not None and type(p[k]) is not int for k in ("birthYear", "deathYear"))):
+            errors.add(finding("CATALOGO", ident))
+        if not re.fullmatch(r"[A-Za-z0-9-]+", ident):
+            errors.add(finding("ID", ident))
+        keys = {ident}
+        for field in ("familySearchId", "atlasId", "bookId"):
+            value = p.get(field)
+            if isinstance(value, str) and value:
+                keys.add("EB-"+value.replace(".", "-") if field == "bookId" else value)
+        for key in keys:
+            if owners.setdefault(key, ident) != ident:
+                errors.add(finding("IDENTIDADE_DUPLICADA", owners[key], ident))
+            if isinstance(aliases, dict) and key in aliases and aliases[key] != ident:
+                errors.add(finding("ALIAS", key))
         if p.get("id") != ident:
             errors.add(finding("ID", ident))
         if p.get("deathRecorded") is not True or p.get("isLiving") is not False:
@@ -150,7 +237,14 @@ def main():
                         help="Aceita alertas históricos apenas se o catálogo for idêntico byte a byte.")
     args = parser.parse_args()
     raw = args.catalogo.read_bytes()
-    issues = catalog_findings(json.loads(raw))
+    reference = args.referencia.read_bytes() if args.referencia else None
+    try:
+        candidate = parse_catalog(raw)
+        issues = (transition_findings(parse_catalog(reference), candidate)
+                  if reference is not None and raw != reference else catalog_findings(candidate))
+    except (PublicationIntegrityError, ValueError, UnicodeError):
+        print("Publicação bloqueada: JSON inválido ou ambíguo.")
+        return 1
     if not issues:
         print("Catálogo: nenhuma pendência estrutural detectada.")
         return 0
@@ -158,7 +252,7 @@ def main():
     print(error)
     if args.detalhes:
         print(error.report())
-    if args.referencia and raw == args.referencia.read_bytes():
+    if reference is not None and raw == reference:
         print("Catálogo inalterado: pendências históricas preservadas para revisão. "
               "Esta exceção não autoriza gerar/publicar um novo catálogo.")
         return 0

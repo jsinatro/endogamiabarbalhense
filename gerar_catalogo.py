@@ -295,6 +295,35 @@ def build(source, previous=None):
     indi_xrefs = {xref for xref, tag, _ in allrecs if tag == "INDI"}
     def add(p,k,v):
         if v not in p[k]: p[k].append(v)
+    # Only explicit pointers are checked; absent inverse declarations are not
+    # fabricated. The v1 graph cannot represent non-birth or disputed origin.
+    family_members = {}
+    for family_xref, family_tag, family_lines in allrecs:
+        if family_tag == "FAM":
+            roles = defaultdict(list)
+            for level, tag, value in family_lines:
+                if level == 1 and tag in ("HUSB", "WIFE", "CHIL"):
+                    roles[tag].append(value)
+            family_members[family_xref] = roles
+    for xref, tag, lines in allrecs:
+        if tag != "INDI" or xref not in xrefs:
+            continue
+        origin = None
+        for level, key, value in lines:
+            if level == 1:
+                origin = value if key == "FAMC" else None
+                if key in ("FAMC", "FAMS"):
+                    roles = family_members.get(value)
+                    expected = ((roles["CHIL"] if key == "FAMC" else roles["HUSB"] + roles["WIFE"])
+                                if roles is not None else [])
+                    if xref not in expected:
+                        family_issues.add(finding("FAMILIA_PONTEIRO", xref, value))
+            elif level == 2 and origin and key in ("PEDI", "STAT"):
+                roles = family_members.get(origin)
+                if roles and any(ref in xrefs for ref in roles["HUSB"]+roles["WIFE"]):
+                    if (key == "PEDI" and value.upper() != "BIRTH"
+                            or key == "STAT" and value.upper() != "PROVEN"):
+                        family_issues.add(finding("ORIGEM_QUALIFICADA", xref, origin))
     for xref,tag,lines in allrecs:
         if tag!="FAM": continue
         t=defaultdict(list)
@@ -303,6 +332,7 @@ def build(source, previous=None):
         partners = t["HUSB"] + t["WIFE"]
         if (len(t["HUSB"]) > 1 or len(t["WIFE"]) > 1
                 or len(set(partners)) != len(partners)
+                or len(set(t["CHIL"])) != len(t["CHIL"])
                 or set(partners) & set(t["CHIL"])
                 or any(ref not in indi_xrefs for ref in partners + t["CHIL"])):
             family_issues.add(finding("FAMILIA_INVALIDA", xref))

@@ -114,6 +114,24 @@ class GenealogyIntegrity(unittest.TestCase):
     def test_repeated_partners(self):
         self.blocked(ged(person(2, 2), family(1, 1, extra="1 HUSB @I2@\n")), "FAMILIA_INVALIDA")
 
+    def test_explicit_origin_pointer_must_match_family(self):
+        self.blocked(ged(person(2, 2, "1 FAMC @F99@\n")), "FAMILIA_PONTEIRO")
+        self.blocked(ged(person(2, 2, "1 FAMC @F1@\n"), family(1, 1, 2)), "FAMILIA_PONTEIRO")
+
+    def test_explicit_spouse_pointer_must_match_family(self):
+        self.blocked(ged(person(2, 2, "1 FAMS @F1@\n"), family(1, 1, child=2)), "FAMILIA_PONTEIRO")
+
+    def test_non_birth_or_disputed_origin_not_reduced_to_untyped_parent(self):
+        for qualifier in ("2 PEDI adopted\n", "2 PEDI foster\n", "2 STAT challenged\n", "2 STAT disproven\n"):
+            with self.subTest(qualifier=qualifier):
+                self.blocked(ged(person(2, 2, "1 FAMC @F1@\n"+qualifier),
+                                 family(1, 1, child=2)), "ORIGEM_QUALIFICADA")
+        db=build(ged(person(2, 2, "1 FAMC @F1@\n2 PEDI birth\n2 STAT proven\n"), family(1, 1, child=2)))
+        self.assertEqual(db["individuals"]["EB-EXT-2"]["fatherId"],"0")
+
+    def test_duplicate_child_pointer_rejected(self):
+        self.blocked(ged(person(2, 2), family(1, 1, child=2, extra="1 CHIL @I2@\n")), "FAMILIA_INVALIDA")
+
     def test_private_id_cannot_be_new_public_url(self):
         for id_tag in ("1 _FSFTID ABCD-123\n", "1 _ATLASID ATLAS-"+"A"*32+"\n"):
             with self.subTest(id_tag=id_tag), self.assertRaises(PublicIdentityError):

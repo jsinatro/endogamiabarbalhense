@@ -1,5 +1,7 @@
 # Fase 0 — segurança e validação genealógica
 
+A continuação técnica está em [Fase 1 — publicação transacional](FASE_1.md).
+
 Base de restauração do código: `dd55e212f553b42aeec29b0d45dd2f15890bfc4b`. A implementação é isolada na branch `auditoria/validacao-publicacao-v1`. O catálogo, as biografias, a galeria, o Atlas Visitante e a distribuição NTA não foram alterados.
 
 ## 1. Identifique e proteja o mestre (no computador local)
@@ -57,4 +59,4 @@ node --test tests/*.cjs nta/nexo/tests/*.js
 
 Os testes adicionais usam apenas dados sintéticos. O workflow `Validação de publicação (sem deploy)` é somente leitura e não publica nenhuma alteração. O atualizador local apresenta a lista de pendências, sem gravar catálogo se o gerador falhar. A integração do serviço Atlas Publicador local do NTA e a proteção obrigatória de main precisam de homologação separada; não se pressupõe que estejam configuradas.
 
-Fases seguintes: transação de publicação, revisão de proveniência de vínculos, validação de ida e volta com o mestre privado e suíte de integração do Publicador no NTA (somente após autorização). A primeira etapa de consolidação não modifica o motor do Atlas. Não faça merge sem aprovação explícita.
+A fase 1 implementa a transação no Atualizador do portal e guardas adicionais. Permanecem pendentes a revisão de proveniência dos 18 vínculos, a validação de ida e volta com o mestre privado e a suíte de integração do Publicador no NTA (somente após autorização). A primeira etapa de consolidação não modifica o motor do Atlas. Não faça merge sem aprovação explícita.

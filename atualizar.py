@@ -8,11 +8,11 @@ import re
 import subprocess
 import unicodedata
 from pathlib import Path
-from tempfile import TemporaryDirectory
 from gerar_catalogo import build, PublicIdentityError, records, shared_notes, note_value, ROOT_FS, FS_ID, ATLAS_ID
-from gerar_seo import changes as seo_changes, apply as seo_apply
+from gerar_seo import changes as seo_changes
 from validar_publicacao import PublicationIntegrityError
 from editor_blog import open_editor
+from publicacao_transacional import PublicationTransaction
 
 BASE=Path(__file__).resolve().parent
 DATA=BASE/'data/catalogo-publico.json'
@@ -52,8 +52,9 @@ def git(*args):
 
 
 def verify_repo():
-    origin=git('remote','get-url','origin').rstrip('/')
-    if not re.fullmatch(r'(?:https://github\.com/|git@github\.com:|ssh://git@github\.com/)jsinatro/endogamiabarbalhense(?:\.git)?',origin,re.I):
+    origins=[git('remote','get-url','--all','origin'),git('remote','get-url','--push','--all','origin')]
+    official=r'(?:https://github\.com/|git@github\.com:|ssh://git@github\.com/)jsinatro/endogamiabarbalhense(?:\.git)?'
+    if any(not re.fullmatch(official,origin.rstrip('/'),re.I) for origin in origins):
         raise ValueError('Use a cópia oficial jsinatro/endogamiabarbalhense.')
     if git('branch','--show-current')!='main':
         raise ValueError('Use a branch main do repositório oficial.')
@@ -69,7 +70,7 @@ def sync_repository():
     if ahead:
         raise ValueError('Existem commits locais não sincronizados. Revise-os antes de atualizar; nenhum envio foi feito.')
     if behind:
-        git('merge','--ff-only','origin/main')
+        git('merge','--ff-only','--no-overwrite-ignore','origin/main')
     return behind
 
 def catalog_preview(previous,db,bio_text,gallery):
@@ -82,7 +83,7 @@ def catalog_preview(previous,db,bio_text,gallery):
         return catalog.get('legacyIds',{}).get(ident,ident)
     references=set()
     for item in gallery:
-        for ident in item.get('ids',[]):
+        for ident in [*item.get('ids',[]),*item.get('portraits',{})]:
             references.add((str(ident),'Fotografia'))
     for m in HEADER.finditer(bio_text):
         if get_bio(bio_text,m[1]):
@@ -154,14 +155,8 @@ def guard_catalog_references(previous,db,source=None):
 def git_error(exc):
     return (exc.stderr or exc.stdout or str(exc)).strip() if isinstance(exc,subprocess.CalledProcessError) else str(exc)
 
-def write_atomic(path,content):
-    path.parent.mkdir(parents=True,exist_ok=True)
-    tmp=path.with_name(path.name+'.tmp')
-    tmp.write_bytes(content)
-    tmp.replace(path)
-
 def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,caption='',credit='',group=False,existing=None):
-    """Validate all inputs before making public-file changes."""
+    """Prepare public outputs in memory only; no worktree mutations."""
     previous=read_json(DATA,{})
     source=Path(gedcom).read_text(encoding='utf-8-sig') if gedcom else None
     db=build(source,previous) if gedcom else previous
@@ -189,6 +184,7 @@ def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,capti
             with Image.open(photo) as im:
                 im=ImageOps.exif_transpose(im).convert('RGB')
                 im.thumbnail((1600,1600))
+                im.info.clear()
                 buf=BytesIO();im.save(buf,'WEBP',quality=85,method=5)
             changes[GALLERY/filename]=buf.getvalue()
             gallery.append(dict(file=filename,ids=[photo_id],title=people[photo_id]['name'],caption=caption.strip(),credit=credit.strip(),portrait=not group))
@@ -203,20 +199,18 @@ def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,capti
     if not changes: raise ValueError('Escolha pelo menos um GEDCOM, uma biografia ou uma foto.')
     # Gere as páginas públicas antes de gravar, usando as alterações em memória.
     seo=seo_changes(db,changes.get(BIO,BIO.read_bytes()).decode("utf-8"),gallery,BASE)
-    for path,content in changes.items():write_atomic(path,content)
-    seo_apply(seo)
     changes.update(seo)
     return changes,db
 
 def gui():
     import tkinter as tk
     from tkinter import ttk,filedialog,messagebox
-    root=tk.Tk();root.title('Endogamia Barbalhense · Atualizar acervo');root.geometry('950x760');root.minsize(760,630)
+    root=tk.Tk();root.title('Endogamia Barbalhense · Atualizar acervo');root.geometry('950x760');root.minsize(790,630)
     main=ttk.Frame(root,padding=18);main.pack(fill='both',expand=True);main.columnconfigure(1,weight=1);main.rowconfigure(6,weight=1)
     ttk.Label(main,text='Atualizar o portal',font=('TkDefaultFont',20,'bold')).grid(row=0,column=0,columnspan=3,sticky='w')
     ttk.Label(main,text='Escolha apenas o que mudou. O GEDCOM mestre permanece no seu computador.').grid(row=1,column=0,columnspan=3,sticky='w',pady=(0,12))
     ged=tk.StringVar();photo=tk.StringVar();bio_choice=tk.StringVar();photo_choice=tk.StringVar();caption=tk.StringVar();credit=tk.StringVar();existing=tk.StringVar();group=tk.BooleanVar();edit_bio=tk.BooleanVar();status=tk.StringVar(value='Carregando catálogo público…')
-    current=read_json(DATA,{});choices={};prepared=set();pending_push=False;staged_by_updater=False
+    current=read_json(DATA,{});choices={};tx=PublicationTransaction(BASE)
     def set_choices(db):
         nonlocal choices,current
         current=db;choices={f"{p['name']} — {p.get('birthYear') or '?'} [{id}]":id for id,p in sorted(db['individuals'].items(),key=lambda kv:kv[1]['name'].casefold())}
@@ -240,6 +234,7 @@ def gui():
         copy_btn=ttk.Button(buttons,text='Copiar lista',command=copy_report);copy_btn.pack(side='left')
         ttk.Button(buttons,text='Fechar',command=dialog.destroy).pack(side='right')
     def choose_ged():
+        if tx.draft():messagebox.showwarning('Publicação pendente','Conclua ou descarte a revisão preparada.');return
         path=filedialog.askopenfilename(title='Selecionar GEDCOM mestre',filetypes=[('GEDCOM','*.ged *.gedcom'),('Todos','*')])
         if not path:return
         try:
@@ -267,55 +262,102 @@ def gui():
     def filter_combo(combo,var):
         value=var.get().casefold();combo['values']=[x for x in choices if value in x.casefold()] if value else list(choices)
     for combo,var in [(cbio,bio_choice),(cphoto,photo_choice)]:combo.bind('<KeyRelease>',lambda e,c=combo,v=var:filter_combo(c,v))
+    def refresh_pending(review=None):
+        candidate=tx.draft()
+        publish_btn['state']='normal' if candidate else 'disabled'
+        discard_btn['state']='normal' if candidate else 'disabled'
+        if candidate:
+            review=review or tx.review(candidate)
+            status.set(f"Revisão local preparada: {len(review['paths'])} arquivo(s). Nenhuma publicação automática. Revise e confirme.")
+        else:
+            set_choices(read_json(DATA,{}))
+            cex['values']=['']+[x['file'] for x in read_json(INDEX,[])]
+
+    def ensure_ready():
+        if tx.draft():
+            messagebox.showwarning('Publicação pendente','Conclua ou descarte a revisão preparada antes de iniciar outra.')
+            return False
+        status.set('Sincronizando com o GitHub…');root.update_idletasks()
+        if sync_repository():
+            status.set('Nova versão sincronizada. Reinicie o Atualizador.')
+            messagebox.showinfo('Nova versão','Feche e abra o Atualizador novamente para carregar os geradores atualizados.')
+            return False
+        return True
+
     def prepare_click():
-        nonlocal pending_push
-        if pending_push:messagebox.showwarning('Publicação pendente','Tente publicar o commit anterior antes de preparar outra atualização.');return
         try:
+            if not ensure_ready():return
+            base_head=tx.head()
             bi=choices.get(bio_choice.get()) if edit_bio.get() else None
             pi=choices.get(photo_choice.get()) if photo.get() or existing.get() else None
             if edit_bio.get() and not bi:raise ValueError('Selecione uma pessoa da lista para a biografia.')
             if (photo.get() or existing.get()) and not pi:raise ValueError('Selecione uma pessoa da lista para a foto.')
             if not messagebox.askyesno('Preparar arquivos públicos','Confirma que o texto e a fotografia podem ser publicados? O GEDCOM original ficará privado.'):return
             changes,db=prepare(ged.get() or None,bi,editor.get('1.0','end') if bi else None,photo.get() or None,pi,caption.get(),credit.get(),group.get(),existing.get() or None)
-            prepared.update(changes);ged.set('');photo.set('');existing.set('');edit_bio.set(False);set_choices(db);cex['values']=['']+[x['file'] for x in read_json(INDEX,[])];status.set(f'Preparado: {len(prepared)} arquivo(s) público(s). Clique em Publicar quando estiver pronto.')
-            publish_btn['state']='normal'
+            review=tx.stage(changes,base_head)
+            if not review:
+                status.set('Nenhuma alteração a preparar.');return
+            ged.set('');photo.set('');existing.set('');edit_bio.set(False)
+            refresh_pending(review)
         except (PublicIdentityError,PublicationIntegrityError) as e:show_identity_report(e)
-        except Exception as e:messagebox.showerror('Não foi possível preparar',str(e))
-    def publish(confirmed=False):
-        nonlocal pending_push,staged_by_updater
+        except Exception as e:messagebox.showerror('Não foi possível preparar',git_error(e))
+
+    def confirm_review(review):
+        dialog=tk.Toplevel(root);dialog.title('Revisar publicação');dialog.geometry('790x550');dialog.minsize(540,360);dialog.transient(root)
+        body=ttk.Frame(dialog,padding=14);body.pack(fill='both',expand=True)
+        ttk.Label(body,text=f"Pessoas públicas: {review['old_people']} → {review['new_people']} · famílias: {review['old_families']} → {review['new_families']}",font=('TkDefaultFont',12,'bold')).pack(anchor='w')
+        ttk.Label(body,text=f"Novos registros: {review['new_records']} · alterados: {review['changed_records']} · retirados: {review['withdrawn']} · aliases: {review['old_aliases']} → {review['new_aliases']}",wraplength=740).pack(anchor='w',pady=2)
+        ttk.Label(body,text=f"Arquivos: {review['added']} novos, {review['modified']} alterados, {review['deleted']} páginas retiradas.\nRevisão: {review['base'][:12]} → {review['candidate'][:12]}",wraplength=740).pack(anchor='w',pady=6)
+        ttk.Label(body,text='Revise os arquivos e confirme que nomes, relatos, vínculos e fotografias estão autorizados. O GEDCOM mestre não será enviado.',wraplength=740).pack(anchor='w',pady=6)
+        frame=ttk.Frame(body);frame.pack(fill='both',expand=True)
+        scroll=ttk.Scrollbar(frame);scroll.pack(side='right',fill='y')
+        detail=tk.Text(frame,wrap='word',yscrollcommand=scroll.set);detail.pack(side='left',fill='both',expand=True);scroll.config(command=detail.yview)
+        labels={'A':'Novo','M':'Alterado','D':'Retirada'}
+        detail.insert('1.0','\n'.join(f"{labels[action]} — {path}" for path,action in sorted(review['paths'].items())))
+        detail.config(state='disabled')
+        result=[False]
+        def approve():
+            result[0]=True;dialog.destroy()
+        buttons=ttk.Frame(body);buttons.pack(fill='x',pady=(10,0))
+        ttk.Button(buttons,text='Cancelar',command=dialog.destroy).pack(side='right')
+        ttk.Button(buttons,text='Confirmar publicação no GitHub',command=approve).pack(side='right',padx=8)
+        dialog.grab_set();root.wait_window(dialog)
+        return result[0]
+
+    def publish():
         try:
-            if not pending_push:
-                if not prepared:return
-                verify_repo()
-                paths=sorted(str(x.relative_to(BASE)) for x in prepared)
-                staged=set(git('diff','--cached','--name-only').splitlines())
-                if staged and (not staged_by_updater or not staged.issubset(paths)):raise ValueError('Há outros arquivos preparados no Git. Revise-os antes de publicar.')
-                git('var','GIT_AUTHOR_IDENT')
-                git('fetch','origin','main')
-                if git('rev-parse','HEAD')!=git('rev-parse','origin/main'):raise ValueError('A cópia local não está sincronizada com origin/main. Sincronize-a antes de publicar; não será feito envio forçado.')
-                if not confirmed and not messagebox.askyesno('Publicar no GitHub','Publicar somente as alterações preparadas no repositório oficial jsinatro/endogamiabarbalhense?'):return
-                git('add','--',*paths)
-                staged_by_updater=True
-                if not git('diff','--cached','--name-only'):
-                    prepared.clear();staged_by_updater=False;publish_btn['state']='disabled';status.set('Nenhuma alteração a publicar.');return
-                git('commit','-m','Atualiza acervo Endogamia Barbalhense')
-                pending_push=True
-            git('push','origin','main')
-            pending_push=False;staged_by_updater=False;prepared.clear();publish_btn['state']='disabled';status.set('Publicação enviada. Aguarde a atualização do GitHub Pages.')
-            messagebox.showinfo('Publicado','Atualização enviada ao GitHub. Aguarde alguns instantes para o site atualizar.')
-        except Exception as e:messagebox.showerror('Publicação não concluída',f'{git_error(e)}\n\nOs arquivos permanecem na sua cópia local. Verifique conexão/autenticação Git e tente publicar novamente.')
+            verify_repo()
+            candidate=tx.draft()
+            if not candidate:return
+            review=tx.review(candidate)
+            if not confirm_review(review):return
+            if review['withdrawn'] and not messagebox.askyesno('Confirmar retirada de fichas',f"Confirma a retirada intencional de {review['withdrawn']} ficha(s) públicas? O GEDCOM mestre não será alterado."):return
+            if review['deleted'] and not messagebox.askyesno('Confirmar retirada de páginas',f"Confirma a retirada de {review['deleted']} página(s) SEO derivadas? Fotos, biografias e o mestre não serão excluídos."):return
+            tx.publish(candidate,confirmed=True,withdrawal_confirmed=bool(review['withdrawn']),deletion_confirmed=bool(review['deleted']))
+            refresh_pending()
+            status.set('Publicação confirmada no GitHub. Aguarde a atualização do GitHub Pages.')
+            messagebox.showinfo('Publicado','A revisão foi confirmada no GitHub e a cópia local está sincronizada.')
+        except Exception as e:
+            status.set('Publicação não concluída ou sincronização pendente. A revisão local está preservada.')
+            messagebox.showerror('Revisar publicação',f'{git_error(e)}\n\nO rascunho não é descartado em caso de falha. Antes de reenviar, o atualizador verificará a revisão remota.')
+    def discard_draft():
+        try:
+            candidate=tx.draft()
+            if not candidate:return
+            if not messagebox.askyesno('Descartar revisão local','Descartar apenas o rascunho preparado? Isso não desfaz uma eventual publicação já realizada no GitHub.'):return
+            tx.discard(candidate);refresh_pending()
+        except Exception as e:messagebox.showerror('Rascunho preservado',git_error(e))
 
     def quick_gedcom():
-        if pending_push or prepared:
+        if tx.draft():
             messagebox.showwarning('Atualização pendente','Conclua a publicação pendente antes de iniciar outro GEDCOM.');return
         if ged.get() or photo.get() or existing.get() or edit_bio.get():
             messagebox.showwarning('Edição em andamento','Finalize a edição atual antes de usar a atualização direta de GEDCOM.');return
         path=filedialog.askopenfilename(title='Selecionar GEDCOM mestre privado',filetypes=[('GEDCOM','*.ged *.gedcom'),('Todos','*')])
         if not path:return
         try:
-            status.set('Sincronizando com o GitHub…');root.update_idletasks()
-            sync_repository()
-            base_head=git('rev-parse','HEAD')
+            if not ensure_ready():return
+            base_head=tx.head()
             previous=read_json(DATA,{})
             set_choices(previous)
             cex['values']=['']+[x['file'] for x in read_json(INDEX,[])]
@@ -331,46 +373,47 @@ def gui():
                      f"Novas pessoas: {summary['added']}\n"
                      f"Registros alterados: {summary['modified']}\n"
                      f"Removidas do recorte: {summary['removed']}\n\n"
-                     "Serão enviados o catálogo público e as páginas SEO derivadas dele. GEDCOM mestre, fotos e biografias não serão modificados.\n\nPublicar agora?")
+                     "Serão preparados o catálogo público e as páginas SEO derivadas dele. GEDCOM mestre, fotos e biografias não serão modificados.\n\nPreparar para revisão?")
             if summary['removed'] and not messagebox.askyesno('Confirmar retirada do catálogo',f"Confirma a retirada intencional de {summary['removed']} ficha(s) pública(s), ainda identificadas no GEDCOM mestre?"):
                 set_choices(previous);return
-            if not messagebox.askyesno('Revisar e publicar GEDCOM',preview):
+            if not messagebox.askyesno('Revisar e preparar GEDCOM',preview):
                 set_choices(previous);return
             if git('status','--porcelain','--untracked-files=all') or git('rev-parse','HEAD')!=base_head:
                 raise ValueError('A cópia local mudou durante a revisão. Nenhum catálogo foi gravado; tente novamente.')
             seo=seo_changes(db,BIO.read_text(encoding="utf-8"),read_json(INDEX,[]),BASE)
-            write_atomic(DATA,json.dumps(db,ensure_ascii=False,separators=(',',':')).encode())
-            seo_apply(seo)
-            prepared.update(seo);prepared.add(DATA);set_choices(db);publish_btn['state']='normal'
-            publish(confirmed=True)
+            changes={**seo,DATA:json.dumps(db,ensure_ascii=False,separators=(',',':')).encode()}
+            review=tx.stage(changes,base_head,allow_withdrawal=bool(summary['removed']))
+            if review:refresh_pending(review)
+            else:status.set('Nenhuma alteração a preparar.')
         except (PublicIdentityError,PublicationIntegrityError) as e:
             status.set('GEDCOM não publicado: revise as pendências.');show_identity_report(e)
         except Exception as e:
             status.set('GEDCOM não publicado. Revise o aviso.')
             messagebox.showerror('Atualização não concluída',git_error(e))
     def open_blog():
-        if pending_push or prepared or ged.get() or photo.get() or existing.get() or edit_bio.get():
+        if tx.draft() or ged.get() or photo.get() or existing.get() or edit_bio.get():
             messagebox.showwarning('Atualização em andamento','Conclua a atualização atual antes de editar o blog.');return
         try:
-            status.set('Sincronizando com o GitHub…');root.update_idletasks()
-            if sync_repository():
-                status.set('Nova versão sincronizada. Reinicie o Atualizador.')
-                messagebox.showinfo('Nova versão','Feche e abra o Atualizador novamente para carregar os geradores atualizados.');return
-            base_head=git('rev-parse','HEAD')
+            if not ensure_ready():return
+            base_head=tx.head()
             def accept(changes,url):
-                if git('status','--porcelain','--untracked-files=all') or git('rev-parse','HEAD')!=base_head:
-                    raise ValueError('A cópia local mudou durante a edição. Salve o rascunho, reinicie e tente novamente.')
-                for path,content in changes.items():
-                    if content is None:raise ValueError('A edição do blog não pode excluir fichas.')
-                    path.relative_to(BASE)
-                for path,content in changes.items():write_atomic(path,content)
-                prepared.update(changes);publish_btn['state']='normal'
-                status.set('Postagem preparada: '+url+' — clique em Publicar no GitHub.')
+                if any(content is None for content in changes.values()):
+                    raise ValueError('A edição do blog não pode excluir fichas.')
+                review=tx.stage(changes,base_head)
+                if review:refresh_pending(review)
             open_editor(root,BASE,accept)
         except Exception as e:messagebox.showerror('Editor do blog',git_error(e))
-    buttons=ttk.Frame(main);buttons.grid(row=12,column=0,columnspan=3,sticky='ew',pady=(14,4));ttk.Button(buttons,text='Atualizar GEDCOM direto',command=quick_gedcom).pack(side='left',padx=(0,12));ttk.Button(buttons,text='Preparar atualização',command=prepare_click).pack(side='left');ttk.Button(buttons,text='Blog / Postagens',command=open_blog).pack(side='left',padx=8);publish_btn=ttk.Button(buttons,text='Publicar no GitHub',command=publish,state='disabled');publish_btn.pack(side='left',padx=10)
-    ttk.Label(main,textvariable=status,wraplength=880).grid(row=13,column=0,columnspan=3,sticky='w',pady=5)
-    set_choices(current);root.mainloop()
+    buttons=ttk.Frame(main);buttons.grid(row=12,column=0,columnspan=3,sticky='ew',pady=(14,4))
+    ttk.Button(buttons,text='Atualizar GEDCOM direto',command=quick_gedcom).grid(row=0,column=0,padx=(0,8),pady=2,sticky='w')
+    ttk.Button(buttons,text='Preparar atualização',command=prepare_click).grid(row=0,column=1,padx=4,pady=2,sticky='w')
+    ttk.Button(buttons,text='Blog / Postagens',command=open_blog).grid(row=0,column=2,padx=4,pady=2,sticky='w')
+    publish_btn=ttk.Button(buttons,text='Publicar no GitHub',command=publish,state='disabled');publish_btn.grid(row=1,column=0,padx=(0,8),pady=2,sticky='w')
+    discard_btn=ttk.Button(buttons,text='Descartar revisão',command=discard_draft,state='disabled');discard_btn.grid(row=1,column=1,padx=4,pady=2,sticky='w')
+    ttk.Label(main,textvariable=status,wraplength=740).grid(row=13,column=0,columnspan=3,sticky='w',pady=5)
+    set_choices(current)
+    try:refresh_pending()
+    except Exception as e:messagebox.showerror('Revisar rascunho local',git_error(e))
+    root.mainloop()
 
 if __name__=='__main__':
     gui()
