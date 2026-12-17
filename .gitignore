@@ -19,3 +19,7 @@ private/
 privado/
 
 *.tmp
+
+# Modelos v2 de pesquisa local (podem conter pessoas vivas e fontes privadas).
+*.genealogia-privada.json
+.genealogia-v2-*
