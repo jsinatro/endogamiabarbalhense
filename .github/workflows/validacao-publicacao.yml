@@ -32,7 +32,7 @@ jobs:
           else
             python3 validar_publicacao.py data/catalogo-publico.json
           fi
-      - name: Verificar que não existem GEDCOMs privados rastreados
+      - name: Verificar que não existem GEDCOMs ou modelos privados rastreados
         run: |
           python3 - <<'PY'
           import re, subprocess
@@ -40,8 +40,9 @@ jobs:
           allowed = {"nta/atlas/data/exemplo.ged", "nta/constelacao/data/exemplo.ged"}
           forbidden = [p for p in tracked if p and p not in allowed and (
               re.search(r"\.(?:ged|gedcom)(?:\.|$)", p, re.I)
+              or re.search(r"\.genealogia-privada\.json$|(?:^|/)\.genealogia-v2-", p, re.I)
               or re.search(r"(?:^|/)(?:private|privad[oa])(?:/|$)", p, re.I))]
           if forbidden:
               raise SystemExit(f"Bloqueado: {len(forbidden)} caminho(s) de arquivo potencialmente privado. Revise localmente.")
-          print("Nenhum caminho GEDCOM particular rastreado; exemplos NTA permitidos.")
+          print("Nenhum caminho GEDCOM/modelo particular rastreado; exemplos NTA permitidos.")
           PY
