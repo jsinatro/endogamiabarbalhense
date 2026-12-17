@@ -3,11 +3,13 @@
 import argparse, datetime, json, re
 from collections import defaultdict, deque
 from pathlib import Path
+from validar_publicacao import PublicationIntegrityError, finding, require_catalog
 
 ROOT_FS = "KZJS-B46"
 ATLAS_ID = re.compile(r"ATLAS-[0-9A-F]{32}")
 FS_ID = re.compile(r"[A-Z0-9]+-[A-Z0-9]+")
 IDENTITY_VERSION = 3
+BOOK_ID = re.compile(r"(?:[0-9]+(?:\.[A-Z0-9]+)*|EXT\.[0-9]+)")
 
 class PublicIdentityError(ValueError):
     """Pendências locais de identificação, sem exportar registros."""
@@ -63,6 +65,77 @@ def shared_notes(allrecs):
             notes[xref] = note_value(lines, 0)
     return notes
 
+def identity_values(lines, notes):
+    """Collect every permanent identity locally, even for non-public persons."""
+    fs_values = set()
+    atlas_values = set()
+    book_values = set()
+    for i, (level, tag, val) in enumerate(lines):
+        if level != 1:
+            continue
+        if tag == "_FSFTID" and FS_ID.fullmatch(val.upper()):
+            fs_values.add(val.upper())
+        elif tag == "_ATLASID" and val:
+            atlas_values.add(val)
+        elif tag == "REFN" and BOOK_ID.fullmatch(val):
+            book_values.add(val)
+        elif tag in ("NOTE", "SNOTE"):
+            note = notes.get(val, "") if re.fullmatch(r"@[^@]+@", val) else note_value(lines, i)
+            match = re.fullmatch(r"FamilySearch ID:\s*([A-Z0-9]+-[A-Z0-9]+)", note, re.I)
+            if match:
+                fs_values.add(match.group(1).upper())
+    return fs_values, atlas_values, book_values
+
+
+def validate_source_identities(allrecs, notes):
+    """Do not allow ambiguous indexes before public filtering or legacy matching."""
+    errors = set()
+    seen_xrefs = set()
+    owners = {}
+    for xref, tag, lines in allrecs:
+        if not xref:
+            if tag in ("INDI", "FAM"):
+                errors.add(finding("XREF_AUSENTE", tag))
+            continue
+        if xref in seen_xrefs:
+            errors.add(finding("XREF_DUPLICADO", xref))
+        seen_xrefs.add(xref)
+        if tag != "INDI":
+            continue
+        fs, atlas, book = identity_values(lines, notes)
+        if any(len(values) > 1 for values in (fs, atlas, book)):
+            errors.add(finding("IDENTIDADE_CONFLITANTE", xref))
+        keys = fs | atlas | {"EB-" + value.replace(".", "-") for value in book}
+        if ROOT_FS in fs:
+            keys.add("0")
+        for key in keys:
+            owner = owners.setdefault(key, xref)
+            if owner != xref:
+                errors.add(finding("IDENTIDADE_DUPLICADA", *sorted((owner, xref))))
+    if errors:
+        raise PublicationIntegrityError(errors)
+
+
+def private_mark(tag, value):
+    return (tag in ("RESN", "_NEXO_PRIVACY")
+            or (tag in ("_LIVING", "LIVING") and value.upper() not in ("N", "NO", "FALSE", "0"))
+            or (tag == "_NEXO_ALT" and bool(re.match(r"DEAT\s+N(?:\s|$)|RESN(?:\s|$)", value, re.I))))
+
+
+def restricted_public_field(lines):
+    # Only fields used in the projection or its eligibility. Notes/sources
+    # themselves are not copied. A restriction on metadata inside a projected
+    # field is conservatively a review signal, not permission to discard it.
+    active = False
+    for level, tag, value in lines:
+        if level == 1:
+            active = tag in ("NAME", "NICK", "_AKA", "SEX", "BIRT", "DEAT", "BURI", "FAMC", "FAMS",
+                             "_FSFTID", "_ATLASID", "REFN")
+        elif active and private_mark(tag, value):
+            return True
+    return False
+
+
 def person(xref, lines, notes=None):
     tags = defaultdict(list)
     events = defaultdict(dict)
@@ -76,14 +149,7 @@ def person(xref, lines, notes=None):
             if val and not events[event].get(tag):
                 events[event][tag] = val
     # Older masters used _FSFTID; the new private master stores the same ID in NOTE.
-    fs_values = {v for v in tags["_FSFTID"] if FS_ID.fullmatch(v)}
-    notes = notes or {}
-    for i, (level, tag, val) in enumerate(lines):
-        if level != 1 or tag not in ("NOTE", "SNOTE"):
-            continue
-        note = notes.get(val, "") if re.fullmatch(r"@[^@]+@", val) else note_value(lines, i)
-        match = re.fullmatch(r"FamilySearch ID:\s*([A-Z0-9]+-[A-Z0-9]+)", note, re.I)
-        if match: fs_values.add(match.group(1).upper())
+    fs_values, _, _ = identity_values(lines, notes or {})
     if len(fs_values)>1: raise PublicIdentityError([(xref or "(sem referência)", "", "IDs FamilySearch conflitantes")])
     fs = next(iter(fs_values), "")
     atlas = next(iter(tags["_ATLASID"]), "")
@@ -110,6 +176,8 @@ def person(xref, lines, notes=None):
         return None
     if not death:
         return None
+    if restricted_public_field(lines):
+        raise PublicationIntegrityError([finding("CAMPO_RESTRITO", xref)])
     if any(int(y)>datetime.date.today().year for y in re.findall(r"(?<!\d)\d{4}(?!\d)", d.get("DATE", ""))):
         return None
     if by and dy and dy<by:
@@ -120,7 +188,7 @@ def person(xref, lines, notes=None):
     # The new reference number is the primary identity of the master.
     # Prior published links are resolved using the old catalog below; new records
     # use the stable numbered ID rather than exposing a private note.
-    book_id = next((v for v in tags["REFN"] if re.fullmatch(r"(?:[0-9]+(?:\.[A-Z0-9]+)*|EXT\.[0-9]+)",v)), "")
+    book_id = next((v for v in tags["REFN"] if BOOK_ID.fullmatch(v)), "")
     numbered = "EB-"+book_id.replace(".","-") if book_id else ""
     if not (numbered or atlas or fs):
         raise PublicIdentityError([(xref or "(sem referência)", name, "Numeração do livro/ID permanente ausente")])
@@ -157,7 +225,10 @@ def ordered_spouses(entries, fams):
 
 def build(source, previous=None):
     allrecs=records(source)
+    # The shared-note index already rejects duplicate note records. The source
+    # guard additionally checks all XREFs before public projection.
     notes=shared_notes(allrecs)
+    validate_source_identities(allrecs, notes)
     people={}; xrefs={}; issues=[]
     previous = previous or {}
     old_keys = {}
@@ -195,6 +266,10 @@ def build(source, previous=None):
                 if old_atlas and p.get("atlasId") != old_atlas:
                     raise ValueError(f'ID Atlas permanente ausente ou alterado: {p["name"]}. Use o GEDCOM mestre atualizado.')
                 p["id"] = candidate
+            elif p["id"] != "0" and not p["bookId"]:
+                # A private FS or Atlas ID is useful for matching, not a new URL.
+                # Previously published canonical URLs above are preserved.
+                raise PublicIdentityError([(xref, p["name"], "Numeração pública ausente; atribua REFN estável no mestre")])
             # Retain previously public identifiers, never expose new FamilySearch
             # note values or internal Atlas IDs in the public payload/aliases.
             previous_person = previous.get("individuals",{}).get(p["id"],{})
@@ -216,15 +291,61 @@ def build(source, previous=None):
     fams_by_person = {xrefs[xref]: [v for level,k,v in lines if level==1 and k=='FAMS']
                       for xref,tag,lines in allrecs if tag=='INDI' and xref in xrefs}
     spouse_entries = defaultdict(list)
+    family_issues = set()
+    indi_xrefs = {xref for xref, tag, _ in allrecs if tag == "INDI"}
     def add(p,k,v):
         if v not in p[k]: p[k].append(v)
+    # Only explicit pointers are checked; absent inverse declarations are not
+    # fabricated. The v1 graph cannot represent non-birth or disputed origin.
+    family_members = {}
+    for family_xref, family_tag, family_lines in allrecs:
+        if family_tag == "FAM":
+            roles = defaultdict(list)
+            for level, tag, value in family_lines:
+                if level == 1 and tag in ("HUSB", "WIFE", "CHIL"):
+                    roles[tag].append(value)
+            family_members[family_xref] = roles
+    for xref, tag, lines in allrecs:
+        if tag != "INDI" or xref not in xrefs:
+            continue
+        origin = None
+        for level, key, value in lines:
+            if level == 1:
+                origin = value if key == "FAMC" else None
+                if key in ("FAMC", "FAMS"):
+                    roles = family_members.get(value)
+                    expected = ((roles["CHIL"] if key == "FAMC" else roles["HUSB"] + roles["WIFE"])
+                                if roles is not None else [])
+                    if xref not in expected:
+                        family_issues.add(finding("FAMILIA_PONTEIRO", xref, value))
+            elif level == 2 and origin and key in ("PEDI", "STAT"):
+                roles = family_members.get(origin)
+                if roles and any(ref in xrefs for ref in roles["HUSB"]+roles["WIFE"]):
+                    if (key == "PEDI" and value.upper() != "BIRTH"
+                            or key == "STAT" and value.upper() != "PROVEN"):
+                        family_issues.add(finding("ORIGEM_QUALIFICADA", xref, origin))
     for xref,tag,lines in allrecs:
         if tag!="FAM": continue
         t=defaultdict(list)
         for level,k,v in lines:
             if level==1: t[k].append(v)
+        partners = t["HUSB"] + t["WIFE"]
+        if (len(t["HUSB"]) > 1 or len(t["WIFE"]) > 1
+                or len(set(partners)) != len(partners)
+                or len(set(t["CHIL"])) != len(t["CHIL"])
+                or set(partners) & set(t["CHIL"])
+                or any(ref not in indi_xrefs for ref in partners + t["CHIL"])):
+            family_issues.add(finding("FAMILIA_INVALIDA", xref))
+            continue
         dad=xrefs.get(next(iter(t["HUSB"]),None)); mom=xrefs.get(next(iter(t["WIFE"]),None))
         children=[xrefs[c] for c in t["CHIL"] if c in xrefs]
+        if any(private_mark(k, v) for _, k, v in lines):
+            if (dad and mom) or ((dad or mom) and children):
+                # Do not silently withdraw a relationship or publish it.
+                # User must review the restriction and prepare an authorized
+                # projection. No output is written on this path.
+                family_issues.add(finding("FAMILIA_RESTRITA", xref))
+            continue
         if dad and mom:
             families+=1
             married = marriage_year(lines)
@@ -239,6 +360,8 @@ def build(source, previous=None):
             for parent in (dad,mom):
                 if parent and parent!=child:
                     add(people[parent],"childrenIds",child)
+    if family_issues:
+        raise PublicationIntegrityError(family_issues)
     for ident, entries in spouse_entries.items():
         people[ident]['spouseIds'] = ordered_spouses(entries, fams_by_person.get(ident, []))
     aliases={}
@@ -250,18 +373,28 @@ def build(source, previous=None):
     for alias, canonical in current_keys.items():
         if alias != canonical and alias not in people:
             aliases[alias] = canonical
-    return {"meta":{"familyName":"Acervo genealógico do Endogamia Barbalhense","generatedAt":datetime.date.today().isoformat(),"totalIndividuals":len(people),"totalFamilies":families,"rootId":"0","source":"Endogamia_Barbalhense_Base_Privada.ged","privacyPolicy":"Apenas pessoas com falecimento ou sepultamento registrado e sem marca de pessoa viva/protegida. Pessoas vivas ou sem evidência de óbito são excluídas, inclusive vínculos, notas e fontes. IDs antigos preservados; novos IDs derivados da numeração do livro; 0 reservado ao Capitão Reinaldo."},"legacyIds":aliases,"individuals":people}
+    db = {"meta":{"familyName":"Acervo genealógico do Endogamia Barbalhense","generatedAt":datetime.date.today().isoformat(),"totalIndividuals":len(people),"totalFamilies":families,"rootId":"0","source":"Endogamia_Barbalhense_Base_Privada.ged","privacyPolicy":"Apenas pessoas com falecimento ou sepultamento registrado e sem marca de pessoa viva/protegida. Pessoas vivas ou sem evidência de óbito são excluídas, inclusive vínculos, notas e fontes. IDs antigos preservados; novos IDs derivados da numeração do livro; 0 reservado ao Capitão Reinaldo."},"legacyIds":aliases,"individuals":people}
+    return require_catalog(db)
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("gedcom",type=Path);ap.add_argument("output",type=Path);ap.add_argument("--previous",type=Path)
+    ap.add_argument("gedcom",type=Path)
+    ap.add_argument("output",type=Path,nargs="?")
+    ap.add_argument("--previous",type=Path)
+    ap.add_argument("--somente-validar",action="store_true",help="Valida em memória; não grava catálogo.")
     args=ap.parse_args()
+    if args.somente_validar == bool(args.output):
+        ap.error("Informe um arquivo de saída OU --somente-validar, sem saída.")
+    if args.output and (args.output.resolve() == args.gedcom.resolve()
+                        or (args.output.exists() and args.gedcom.exists() and args.output.samefile(args.gedcom))):
+        ap.error("O catálogo de saída não pode sobrescrever o GEDCOM mestre.")
     previous=json.loads(args.previous.read_text(encoding="utf-8")) if args.previous else None
     try:
         db=build(args.gedcom.read_text(encoding="utf-8-sig"),previous)
-    except PublicIdentityError as exc:
+    except (PublicIdentityError, PublicationIntegrityError) as exc:
         ap.exit(1, f"{exc}\n{exc.report()}\n")
-    args.output.write_text(json.dumps(db,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+    if not args.somente_validar:
+        args.output.write_text(json.dumps(db,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
     print(f"{db['meta']['totalIndividuals']} registros públicos, {db['meta']['totalFamilies']} famílias com ambos os cônjuges públicos.")
 if __name__=="__main__": main()
 
