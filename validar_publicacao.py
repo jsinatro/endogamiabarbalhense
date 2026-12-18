@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Auditoria local, somente leitura, do recorte público. Nunca carrega o mestre."""
 import argparse
-from collections import Counter, deque
+from collections import Counter, defaultdict, deque
+from datetime import date
 import json
 import re
 from pathlib import Path
 
 MESSAGES = {
+    "PESSOA_COLETIVA": "Possível registro coletivo sem datas ou locais.",
+    "GENITOR_JOVEM": "Genitor e filho com intervalo inferior a 13 anos (pode ser aproximado).",
+    "LONGEVIDADE": "Possível longevidade superior a 110 anos.",
+    "POSSIVEL_DUPLICATA": "Mesmo nome, nascimento completo e pais. Verificar possível gemelaridade.",
     "FAMILIA_PONTEIRO": "Ponteiro explícito FAMC/FAMS incompatível com a família.",
     "ORIGEM_QUALIFICADA": "Filiação qualificada ou contestada que o catálogo v1 não consegue representar.",
     "CAMPO_NAO_PUBLICO": "Campo fora do esquema público autorizado.",
@@ -222,6 +227,93 @@ def catalog_findings(db):
     return errors
 
 
+MONTHS = "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()
+COLLECTIVE_CHILDREN = 10
+
+
+def event_date(person, event):
+    """Retorna ano e data exata opcional. ABT só serve para triagem por ano."""
+    value = person[event + "Date"].strip().upper()
+    year = person[event + "Year"]
+    match = re.fullmatch(r"(?:(\d{1,2})\s+([A-Z]{3})\s+)?(\d{4})", value)
+    if match:
+        day, month, number = match.groups()
+        year = int(number)
+        if day and month in MONTHS:
+            try:
+                return year, date(year, MONTHS.index(month) + 1, int(day))
+            except ValueError:
+                return None, None
+    elif value:
+        approx = re.fullmatch(r"ABT\s+(?:[A-Z]{3}\s+)?(\d{4})", value)
+        if approx:
+            year = int(approx[1])
+        elif re.match(r"(BEF|AFT|BET|FROM|TO)\b", value):
+            return None, None
+    return year, None
+
+
+def elapsed_years(start, end):
+    a, b = start[1], end[1]
+    if a and b:
+        return b.year - a.year - ((b.month, b.day) < (a.month, a.day))
+    if start[0] is not None and end[0] is not None:
+        return end[0] - start[0]
+    return None
+
+
+def genealogy_warnings(db):
+    """Triagem do catálogo já verificado. Não infere filiação de listas divergentes."""
+    people = db["individuals"]
+    births = {key: event_date(p, "birth") for key, p in people.items()}
+    warnings = set()
+    duplicates = defaultdict(list)
+    groups = defaultdict(dict)
+    couples = {frozenset((key, spouse)) for key, p in people.items()
+               for spouse in p["spouseIds"]}
+    for key, p in people.items():
+        birth = births[key]
+        age = elapsed_years(birth, event_date(p, "death"))
+        if age is not None and age > 110:
+            warnings.add(finding("LONGEVIDADE", key))
+
+        parents = p["fatherId"], p["motherId"]
+        for child in p["childrenIds"]:
+            if frozenset((key, child)) in couples:
+                warnings.add(finding("PARENTESCO_CONJUGAL", key, child))
+        for parent in parents:
+            if frozenset((key, parent)) in couples:
+                warnings.add(finding("PARENTESCO_CONJUGAL", parent, key))
+            if parent not in people:
+                continue
+            gap = elapsed_years(births[parent], birth)
+            if gap is not None and gap < 13:
+                warnings.add(finding("GENITOR_JOVEM", parent, key))
+
+        name = " ".join(p["name"].casefold().split())
+        if (name and birth[1] and parents[0] != parents[1]
+                and all(parent in people for parent in parents)):
+            duplicates[name, birth[1], parents].append(key)
+
+        if (p["birthYear"] is None and p["deathYear"] is None
+                and not any(p[field].strip() for field in
+                            ("birthDate", "deathDate", "birthPlace", "deathPlace", "place"))):
+            if len(set(p["childrenIds"])) >= COLLECTIVE_CHILDREN:
+                warnings.add(finding("PESSOA_COLETIVA", key))
+            # Inclui ramos sem filhos quando há vários rótulos do mesmo grupo.
+            label = re.fullmatch(r"(\w+s) d[ao]s? .+", name)
+            if label:
+                groups[label[1]][key] = name
+
+    for labels in groups.values():
+        if len(set(labels.values())) > 1:
+            warnings.update(finding("PESSOA_COLETIVA", key) for key in labels)
+    for keys in duplicates.values():
+        if len(keys) > 1:
+            warnings.add(finding("POSSIVEL_DUPLICATA", *sorted(keys)))
+    return warnings
+
+
 def require_catalog(db):
     issues = catalog_findings(db)
     if issues:
@@ -233,6 +325,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("catalogo", type=Path)
     parser.add_argument("--detalhes", action="store_true", help="Mostra IDs públicos; sem nomes.")
+    parser.add_argument("--estrito", action="store_true",
+                        help="Trata avisos genealógicos como erros, inclusive com referência idêntica.")
     parser.add_argument("--referencia", type=Path,
                         help="Aceita alertas históricos apenas se o catálogo for idêntico byte a byte.")
     args = parser.parse_args()
@@ -245,14 +339,34 @@ def main():
     except (PublicationIntegrityError, ValueError, UnicodeError):
         print("Publicação bloqueada: JSON inválido ou ambíguo.")
         return 1
+    # Preserva os bloqueios estruturais do gerador e da publicação.
+    warnings = set()
+    if not any(item[0] in {"CATALOGO", "REFERENCIA", "PRIVACIDADE", "ID"} for item in issues):
+        warnings = genealogy_warnings(candidate)
+        # Somente na auditoria avulsa. A transição para outro catálogo
+        # e require_catalog continuam bloqueando parentesco conjugal.
+        overlap = {item for item in issues if item[0] == "PARENTESCO_CONJUGAL"}
+        if reference is None or raw == reference:
+            issues -= overlap
+        else:
+            warnings -= overlap
+    if warnings:
+        level = "Erros" if args.estrito else "Avisos"
+        print(f"{level} de integridade genealógica ({len(warnings)}):")
+        for code, count in sorted(Counter(item[0] for item in warnings).items()):
+            print(f"{code} ({count}) — {MESSAGES[code]}")
+        if args.detalhes:
+            print(PublicationIntegrityError(warnings).report())
+    strict_failure = args.estrito and bool(warnings)
     if not issues:
-        print("Catálogo: nenhuma pendência estrutural detectada.")
-        return 0
+        if not warnings:
+            print("Catálogo: nenhuma pendência estrutural detectada.")
+        return 1 if strict_failure else 0
     error = PublicationIntegrityError(issues)
     print(error)
     if args.detalhes:
         print(error.report())
-    if reference is not None and raw == reference:
+    if reference is not None and raw == reference and not strict_failure:
         print("Catálogo inalterado: pendências históricas preservadas para revisão. "
               "Esta exceção não autoriza gerar/publicar um novo catálogo.")
         return 0
