@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from gerar_catalogo import build, PublicIdentityError
-from validar_publicacao import PublicationIntegrityError, catalog_findings
+from validar_publicacao import PublicationIntegrityError, catalog_findings, genealogy_warnings
 
 HEAD = "0 HEAD\n1 CHAR UTF-8\n"
 ROOT = "0 @I1@ INDI\n1 NAME Pessoa /Central Fictícia/\n1 _FSFTID KZJS-B46\n1 DEAT Y\n"
@@ -199,6 +199,102 @@ class GenealogyIntegrity(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("CICLO", result.stderr)
             self.assertEqual(out.read_text(), "original")
+
+
+class GenealogyWarnings(unittest.TestCase):
+    def setUp(self):
+        self.db = build(ged(person(2, 2), person(3, 3), person(4, 4),
+                            family(1, 1, 2, 3, "1 CHIL @I4@\n")))
+        self.people = self.db["individuals"]
+        self.parent = self.people["0"]
+        self.child = self.people["EB-EXT-3"]
+
+    def cli(self, *flags):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "test.json"
+            path.write_text(json.dumps(self.db))
+            command = [sys.executable, str(Path(__file__).resolve().parents[1] /
+                                           "validar_publicacao.py"), str(path)]
+            result = subprocess.run(command + list(flags), capture_output=True, text=True)
+            self.assertEqual(json.loads(path.read_text()), self.db)
+            return result.returncode, result.stdout
+
+    def test_spouse_parent_both_directions_and_structural_guard(self):
+        for role in ("fatherId", "motherId"):
+            parent = self.child[role]
+            with self.subTest(role=role):
+                self.child["spouseIds"] = [parent]
+                self.people[parent]["spouseIds"].append(self.child["id"])
+                expected = {("PARENTESCO_CONJUGAL", parent, self.child["id"])}
+                self.assertEqual(genealogy_warnings(self.db), expected)
+                self.assertEqual(catalog_findings(self.db), expected)
+                self.assertEqual(self.cli()[0], 0)
+                self.assertEqual(self.cli("--estrito")[0], 1)
+                with tempfile.TemporaryDirectory() as directory:
+                    base = Path(directory) / "base.json"
+                    base.write_text(json.dumps(self.db, indent=2))
+                    self.assertEqual(self.cli("--referencia", str(base))[0], 1)
+                self.child[role] = None
+                self.assertEqual(genealogy_warnings(self.db), expected)
+                self.assertEqual(self.cli()[0], 1)  # origem divergente
+                self.child[role] = parent
+                self.people[parent]["spouseIds"].pop()
+
+    def test_collective_threshold_and_labels(self):
+        self.parent["childrenIds"] = list(map(str, range(1, 10)))
+        self.assertFalse(genealogy_warnings(self.db))
+        self.parent["childrenIds"].append("10")
+        self.assertEqual(genealogy_warnings(self.db), {("PESSOA_COLETIVA", "0")})
+        for field, value in (("place", "Vila"), ("birthYear", 1800), ("deathDate", "ABT 1900")):
+            old = self.parent[field]
+            self.parent[field] = value
+            self.assertFalse(genealogy_warnings(self.db))
+            self.parent[field] = old
+        self.parent["childrenIds"] = []
+        self.parent["name"] = "Fictícios do Norte"
+        self.assertFalse(genealogy_warnings(self.db))
+        self.child["name"] = "Fictícios do Sul"
+        self.assertEqual(len(genealogy_warnings(self.db)), 2)
+
+    def test_parent_age(self):
+        self.parent.update(birthDate="2 MAY 1800")
+        for value, flagged in (("2 MAY 1813", False), ("1 MAY 1813", True),
+                               ("ABT 1812", True), ("1800", True), ("1799", True),
+                               ("BEF 1800", False), ("", False)):
+            self.child.update(birthDate=value)
+            self.assertEqual(bool(genealogy_warnings(self.db)), flagged, value)
+
+    def test_lifespan_and_cli(self):
+        self.parent.update(birthYear=1800, deathYear=1910)
+        self.assertFalse(genealogy_warnings(self.db))
+        self.assertEqual(self.cli("--estrito")[0], 0)
+        self.parent.update(deathYear=1911)
+        before = copy.deepcopy(self.db)
+        self.assertEqual(genealogy_warnings(self.db), {("LONGEVIDADE", "0")})
+        self.assertEqual(before, self.db)
+        code, output = self.cli("--detalhes")
+        self.assertEqual(code, 0)
+        self.assertIn("LONGEVIDADE: 0", output)
+        self.assertNotIn(self.parent["name"], output)
+        self.assertEqual(self.cli("--estrito")[0], 1)
+        with tempfile.TemporaryDirectory() as directory:
+            ref = Path(directory) / "base.json"
+            ref.write_text(json.dumps(self.db))
+            self.assertEqual(self.cli("--referencia", str(ref))[0], 0)
+            self.assertEqual(self.cli("--referencia", str(ref), "--estrito")[0], 1)
+
+    def test_possible_twins_require_two_parents_and_full_valid_date(self):
+        other = self.people["EB-EXT-4"]
+        self.child.update(name="Nome Fictício", birthDate="9 JAN 1880")
+        other.update(name="nome  FICTÍCIO", birthDate="09 jan 1880")
+        self.assertEqual(genealogy_warnings(self.db),
+                         {("POSSIVEL_DUPLICATA", "EB-EXT-3", "EB-EXT-4")})
+        for value in ("1880", "JAN 1880", "ABT 1880", "31 FEB 1880", "8 JAN 1880"):
+            other["birthDate"] = value
+            self.assertFalse(genealogy_warnings(self.db))
+        other["birthDate"] = self.child["birthDate"]
+        other["motherId"] = self.child["motherId"] = None
+        self.assertFalse(genealogy_warnings(self.db))
 
 
 if __name__ == "__main__":
