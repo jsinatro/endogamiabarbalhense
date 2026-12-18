@@ -1,6 +1,9 @@
 /* Navegação do portal. Não controla o motor genealógico. */
 (()=>{
   const body=document.body, header=document.querySelector('.eb-header'), mobile=document.querySelector('.eb-mobile-nav');
+  // Sincroniza também o rodapé das páginas publicadas com o modelo anterior.
+  const facebook=document.querySelector('.eb-footer-social a[href^="https://www.facebook.com/"]');
+  if(facebook)facebook.href='https://www.facebook.com/endogamiabarbalhense';
   if(!header||!mobile)return;
   // Um único service worker para todas as páginas, sem alternar a URL de registro.
   if('serviceWorker' in navigator)navigator.serviceWorker.register(new URL('./sw.js',document.baseURI),{updateViaCache:'none'}).catch(()=>{});
