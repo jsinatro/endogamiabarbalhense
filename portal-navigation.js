@@ -15,6 +15,13 @@
   const footerLinks=document.querySelector('.eb-footer-actions');
   if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Minha árvore genealógica →'}
 
+  if(footerLinks && !footerLinks.querySelector('a[href$="metodologia.html"]')){
+    const methodology=document.createElement('a');
+    methodology.href='/metodologia.html';
+    methodology.textContent='Metodologia e fontes →';
+    footerLinks.insertBefore(methodology,footerLinks.querySelector('a[href$="/blog/"]'));
+  }
+
   // Um único menu de participação, inclusive em páginas editoriais antigas.
   const participationHTML="<details class=\"eb-participate\"><summary><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z\"/></svg><span>Participe</span><span class=\"eb-participate-chevron\" aria-hidden=\"true\">⌄</span></summary><div class=\"eb-participate-menu\"><a href=\"/#colabore\">Colabore com a pesquisa</a><a href=\"/#site-da-familia\">Seu site de família</a><a href=\"/nta/\">Ferramentas NTA</a><a href=\"/#apoio-projeto\">Apoie o projeto</a></div></details>";
   for(const container of [desktop,sheet]){
