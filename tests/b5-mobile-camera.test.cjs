@@ -49,7 +49,7 @@ function fixture(width, mode, hasRoot = true) {
 }
 
 for (const mode of ['ancestors', 'descendants']) {
-  test(\`celular centraliza a pessoa raiz em \${mode} com zoom de 100%\`, () => {
+  test('celular centraliza a pessoa raiz em ' + mode + ' com zoom de 100%', () => {
     const result = fixture(390, mode);
     assert.equal(result.context.treeZoom, 1);
     assert.equal(result.calls[0], 'apply');
