@@ -79,3 +79,10 @@ test('sem pessoa raiz, usa ajuste integral como alternativa segura', () => {
   assert.ok(result.calls.includes('fit'));
   assert.ok(!result.calls.some(call => Array.isArray(call) && call[0] === 'focus'));
 });
+
+test('controles de zoom e gestos de pan continuam ligados ao viewport', () => {
+  assert.match(html, /if\\(action==='minus'\\)setTreeZoom\\(section,treeZoom\\/1\\.25\\)/);
+  assert.match(html, /if\\(action==='plus'\\)setTreeZoom\\(section,treeZoom\\*1\\.25\\)/);
+  assert.match(html, /v\\.addEventListener\\('pointerdown'/);
+  assert.match(html, /v\\.addEventListener\\('pointermove'/);
+});
