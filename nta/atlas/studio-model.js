@@ -51,7 +51,17 @@ function index(doc,people){
 }
 function ancestry(graph,start,depth=8,limit=18000){depth=Math.max(1,Math.min(12,Number(depth)||8));const paths=new Map(),levels=Array(depth+1).fill(0),stack=[[start]],cycles=new Set();let visited=0,truncated=false;while(stack.length){const path=stack.pop(),id=path.at(-1),d=path.length-1;if(++visited>limit){truncated=true;break}if(!paths.has(id))paths.set(id,[]);paths.get(id).push(path);levels[d]++;if(d<depth)for(const parent of new Set(graph.get(id)||[])){if(path.includes(parent)){cycles.add(id+' → '+parent);continue}stack.push([...path,parent])}}return {paths,levels,cycles:[...cycles],truncated,occurrences:visited-(truncated?1:0)-1,unique:Math.max(0,paths.size-1),repeated:[...paths].filter(([id,p])=>id!==start&&p.length>1).map(([id,p])=>({id,count:p.length,paths:p})).sort((a,b)=>b.count-a.count)}}
 function relationship(graph,a,b,depth=8){const left=ancestry(graph,a,depth),right=ancestry(graph,b,depth),common=[];let checks=0,truncated=left.truncated||right.truncated;for(const [id,lp] of left.paths){const rp=right.paths.get(id);if(!rp)continue;let independent=0,examples=[],closest=null;outer:for(const l of lp){const lower=new Set(l.slice(0,-1));for(const r of rp){if(++checks>120000){truncated=true;break outer}if(r.slice(0,-1).some(x=>lower.has(x)))continue;independent++;const ds=[l.length-1,r.length-1];if(!closest||ds[0]+ds[1]<closest[0]+closest[1])closest=ds;if(examples.length<4)examples.push([l,r])}}common.push({id,left:lp.length,right:rp.length,minLeft:Math.min(...lp.map(x=>x.length-1)),minRight:Math.min(...rp.map(x=>x.length-1)),independent,examples,closest});if(checks>120000)break}common.sort((a,b)=>(a.closest?a.closest[0]+a.closest[1]:Infinity)-(b.closest?b.closest[0]+b.closest[1]:Infinity)||a.minLeft+a.minRight-b.minLeft-b.minRight||b.independent-a.independent);return {left,right,common,truncated}}
+function documentedCommonAncestors(data,a,b,depth=8){
+ const limit=Math.max(1,Math.min(8,Number(depth)||8)),graph=data?.graph;
+ if(!(graph instanceof Map)||!graph.has(a)||!graph.has(b))return {common:[],truncated:false,incomplete:true,depth:limit};
+ const result=relationship(graph,a,b,limit),frontier=paths=>[...paths.values()].some(list=>list.some(path=>{
+  const id=path.at(-1),parents=graph.get(id);
+  return !graph.has(id)||(!parents?.length&&path.length-1<limit);
+ }));
+ const depthLimited=[result.left,result.right].some(side=>[...side.paths.values()].some(list=>list.some(path=>path.length-1===limit&&(graph.get(path.at(-1))||[]).length>0)));
+ return {common:result.common.filter(item=>item.independent>0),truncated:result.truncated,incomplete:frontier(result.left.paths)||frontier(result.right.paths),depthLimited,depth:limit};
+}
 function relationshipLabel(a,b){if(a===0&&b===0)return 'Mesma pessoa';if(a===0||b===0)return 'Ascendência direta · '+Math.max(a,b)+' geração(ões)';if(a===1&&b===1)return 'Irmãos (ancestral comum)';if(Math.min(a,b)===1)return 'Tio(a) / sobrinho(a) · diferença '+Math.abs(a-b)+' geração(ões)';return 'Primos de '+(Math.min(a,b)-1)+'º grau'+(a!==b?' · '+Math.abs(a-b)+' geração(ões) de diferença':'')}
 function csv(rows){return '\uFEFF'+rows.map(row=>row.map(v=>{let s=String(v??'');if(/^[\s\x00-\x1f]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}).join(';')).join('\r\n')}
-return {index,saveTask,saveImportedTask,saveBio,linkMedia,setPortrait,saveMarriage,addName,addAssociation,ancestry,relationship,relationshipLabel,csv,taskTypes,states,norm};
+return {index,saveTask,saveImportedTask,saveBio,linkMedia,setPortrait,saveMarriage,addName,addAssociation,ancestry,relationship,documentedCommonAncestors,relationshipLabel,csv,taskTypes,states,norm};
 })();

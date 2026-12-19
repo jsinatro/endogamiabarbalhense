@@ -1,8 +1,10 @@
 'use strict';
 /* Contextual person editor. It delegates writes to existing, validated editors. */
 const AtlasPersonUI=(()=>{
- const W=AtlasWorkspace,I=AtlasPersonInput,{el}=W;let memoBytes=null,memoDoc=null;
+ const W=AtlasWorkspace,I=AtlasPersonInput,G=AtlasStudioModel,{el}=W;let memoBytes=null,memoDoc=null,memoKinshipBytes=null,memoKinship=null;
  const doc=()=>{if(memoBytes!==activeBytes){memoDoc=AtlasEdit.parse(decodeAtlasGedcom(activeBytes));memoBytes=activeBytes}return memoDoc};
+  const genealogy=()=>{if(memoKinshipBytes!==activeBytes){memoKinship=G.index(doc(),people);memoKinshipBytes=activeBytes}return memoKinship};
+  function coupleKinship(a,b){const result=G.documentedCommonAncestors(genealogy(),a,b,8),box=el('div',undefined,'atlas-couple-kinship');box.append(el('strong',result.common.length?'Ancestral(is) comum(ns) documentado(s)':'Nenhum ancestral comum localizado'));if(result.common.length){for(const item of result.common.slice(0,5)){const line=el('div',undefined,'atlas-couple-ancestor');line.append(relative(item.id,'Ancestral comum'),el('small',G.relationshipLabel(...item.closest)+' · '+item.independent+' caminho(s) independente(s)'));box.append(line)}if(result.common.length>5)box.append(el('small',(result.common.length-5)+' outro(s) ancestral(is) comum(ns) no horizonte.'))}else box.append(el('small',result.incomplete?'Ascendência incompleta: os registros disponíveis não permitem concluir ausência de parentesco.':'Não localizado até 8 gerações; isso não comprova ausência de parentesco.'));if(result.common.length&&result.incomplete)box.append(el('small','Há ramos sem progenitores registrados; os ancestrais listados são os vínculos comuns encontrados, não uma reconstrução completa.'));if(result.truncated||result.depthLimited)box.append(el('small','Busca limitada: '+(result.truncated?'limite computacional atingido. ':'')+(result.depthLimited?'há ascendência além de 8 gerações.':'')));return box}
  function button(label,action,cls='atlas-context-action'){const b=el('button',label,'tool-btn '+cls);b.type='button';b.onclick=action;return b}
  const text=(label,value)=>{const b=el('div',undefined,'atlas-context-copy');b.append(el('small',label),el('strong',value||'Não informado',value?'':'atlas-unknown'));return b};
  function line(label,value,action,actionLabel='Editar',extras=[]){
@@ -95,7 +97,7 @@ const AtlasPersonUI=(()=>{
   else {
    unions.forEach((f,i)=>{
     const g=group(unions.length>1?'União / família '+(i+1):'Cônjuges e filhos',f.id);
-    const spouses=f.parents.filter(x=>x!==id&&people[x]);for(const spouse of spouses)g.append(relative(spouse,'Cônjuge / parceiro(a)'));
+    const spouses=f.parents.filter(x=>x!==id&&people[x]);for(const spouse of spouses){g.append(relative(spouse,'Cônjuge / parceiro(a)'),coupleKinship(id,spouse));}
     if(!spouses.length)g.append(addRelative(id,'partner','Adicionar cônjuge',f.id));
     const marriages=events.filter(e=>e.record===f.id&&e.tag==='MARR');
     if(!marriages.length)g.append(eventLine(f.id,'Casamento',null,'MARR'));

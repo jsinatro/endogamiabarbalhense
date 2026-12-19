@@ -93,3 +93,7 @@
 .atlas-crop-review{position:relative;width:140px;margin:10px 0}.atlas-crop-review img{display:block}
 .atlas-crop-side label{width:100%}.atlas-crop-side input[type=range]{width:100%;padding:0}
 @media(max-width:560px){.atlas-crop-workspace{grid-template-columns:1fr}.atlas-crop-side{grid-template-columns:1fr 1fr;align-items:center}.atlas-crop-side strong{grid-column:1/-1}.atlas-crop-side .tool-btn{grid-column:2}}
+
+/* Ancestrais comuns documentados entre cônjuges na aba Família. */
+.atlas-couple-kinship{margin:7px 0 10px 42px;padding:9px 11px;border-left:2px solid var(--accent);background:var(--surface);display:grid;gap:6px;font-size:12px;color:var(--muted)}
+.atlas-couple-kinship>strong{font-size:12px;color:var(--ink)}.atlas-couple-ancestor{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.atlas-couple-ancestor .tool-btn{min-height:27px;padding:4px 8px}.atlas-couple-ancestor small,.atlas-couple-kinship>small{font-size:11px;color:var(--muted)}
