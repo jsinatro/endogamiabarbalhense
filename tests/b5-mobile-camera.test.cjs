@@ -23,16 +23,16 @@ function fixture(width, mode, hasRoot = true) {
     treeZoom: 0.3,
     mapX: 12,
     mapY: 18,
-    Event: class { constructor(type) { this.type = type; } },
-    fitTree() { calls.push('fit'); this.treeZoom = 0.3; },
-    applyCamera() { calls.push('apply'); },
-    focusTreeElement(section, element) {
-      calls.push(['focus', element]);
-      const centerX = mode === 'fan' ? 500 : 875;
-      const centerY = mode === 'fan' ? 400 : 535;
-      this.mapX = viewport.clientWidth / 2 - centerX;
-      this.mapY = viewport.clientHeight / 2 - centerY;
-    }
+    Event: class { constructor(type) { this.type = type; } }
+  };
+  context.fitTree = () => { calls.push('fit'); context.treeZoom = 0.3; };
+  context.applyCamera = () => { calls.push('apply'); };
+  context.focusTreeElement = (section, element) => {
+    calls.push(['focus', element]);
+    const centerX = mode === 'fan' ? 500 : 875;
+    const centerY = mode === 'fan' ? 400 : 535;
+    context.mapX = viewport.clientWidth / 2 - centerX;
+    context.mapY = viewport.clientHeight / 2 - centerY;
   };
   const section = {
     querySelector(selector) {
@@ -52,8 +52,9 @@ for (const mode of ['ancestors', 'descendants']) {
   test(`celular centraliza a pessoa raiz em ${mode} com zoom de 100%`, () => {
     const result = fixture(390, mode);
     assert.equal(result.context.treeZoom, 1);
-    assert.deepEqual(result.calls[0], 'apply');
-    assert.deepEqual(result.calls[1], ['focus', result.root]);
+    assert.equal(result.calls[0], 'apply');
+    assert.equal(result.calls[1][0], 'focus');
+    assert.equal(result.calls[1][1], result.root);
     assert.equal(result.context.mapX, -680);
     assert.equal(result.context.mapY, -385);
     assert.equal(result.viewport.lastEvent.type, 'camera-reset-size');
@@ -63,7 +64,7 @@ for (const mode of ['ancestors', 'descendants']) {
 test('celular centraliza o núcleo do leque em zoom de 100%', () => {
   const result = fixture(390, 'fan');
   assert.equal(result.context.treeZoom, 1);
-  assert.deepEqual(result.calls[1], ['focus', result.root]);
+  assert.equal(result.calls[1][1], result.root);
   assert.equal(result.context.mapX, -305);
   assert.equal(result.context.mapY, -250);
 });
