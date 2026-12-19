@@ -120,3 +120,6 @@ footer{padding:12px clamp(14px,3vw,44px);font-size:10px;color:var(--muted)}
 /* V23: superfície neutra e sem textura para destacar vínculos e cartões. */
 #genealogical-tree .tree-viewport{--atlas-map-bg:#f7f7f7;background-color:var(--atlas-map-bg);background-image:none!important}
 [data-theme=dark] #genealogical-tree .tree-viewport{--atlas-map-bg:#151515}
+
+/* B7: contexto de filiação nos resultados da busca. */
+.browse .person-result{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left}.browse .person-result-parents{font-size:11px;line-height:1.35;color:var(--muted);font-weight:500;white-space:normal}

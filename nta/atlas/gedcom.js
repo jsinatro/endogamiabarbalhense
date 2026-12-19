@@ -11,7 +11,7 @@ function parseAtlasGedcom(text){
  for(const r of records){
   if(r.tag==='FAM'){families.push(r);continue;}if(r.tag!=='INDI'||!r.id)continue;
   if(people[r.id])throw Error('Identificador duplicado no GEDCOM: '+r.id);
-  let p={id:r.id,name:'Nome não informado',sex:'U',birthYear:null,deathYear:null,birthDate:'',deathDate:'',birthPlace:'',deathPlace:'',place:'',fatherId:null,motherId:null,spouseIds:[],childrenIds:[],names:[],unions:[],parentFamilies:[]},event='',named=false;
+  let p={id:r.id,name:'Nome não informado',sex:'U',birthYear:null,deathYear:null,birthDate:'',deathDate:'',birthPlace:'',deathPlace:'',place:'',fatherId:null,motherId:null,spouseIds:[],childrenIds:[],names:[],unions:[],parentFamilies:[],restricted:r.lines.some(x=>x.level===1&&x.tag==='RESN'&&/^(privacy|confidential|confidentiality)$/i.test(x.value))},event='',named=false;
   for(const {level,tag,value} of r.lines){
    if(level===1){event=tag;if(tag==='NAME'&&!named){p.name=value.replace(/\//g,' ').replace(/\s+/g,' ').trim()||p.name;named=true;}if(tag==='SEX')p.sex=value.toUpperCase();if(tag==='DEAT'&&value.toUpperCase()==='Y')p.deathRecorded=true;}
    if(level===2&&(event==='BIRT'||event==='DEAT')){
@@ -26,7 +26,7 @@ function parseAtlasGedcom(text){
  if(!Object.keys(people).length)throw Error('O GEDCOM não contém registros INDI.');
  const ref=v=>v.match(/^@([^@]+)@$/)?.[1],add=(p,key,id)=>{if(id&&people[id]&&!p[key].includes(id))p[key].push(id)};
  for(const fam of families){const husband=ref(fam.lines.find(x=>x.level===1&&x.tag==='HUSB')?.value||''),wife=ref(fam.lines.find(x=>x.level===1&&x.tag==='WIFE')?.value||'');const children=fam.lines.filter(x=>x.level===1&&x.tag==='CHIL').map(x=>ref(x.value)).filter(id=>people[id]);
-  const family={id:fam.id||'',parents:[husband,wife].filter(id=>id&&people[id]),husbandId:people[husband]?husband:null,wifeId:people[wife]?wife:null,children,marriageDate:'',marriagePlace:''};
+  const family={id:fam.id||'',parents:[husband,wife].filter(id=>id&&people[id]),husbandId:people[husband]?husband:null,wifeId:people[wife]?wife:null,children,restricted:fam.lines.some(x=>x.level===1&&x.tag==='RESN'&&/^(privacy|confidential|confidentiality)$/i.test(x.value)),marriageDate:'',marriagePlace:''};
   let inMarriage=false;for(const x of fam.lines){if(x.level===1)inMarriage=x.tag==='MARR';else if(inMarriage&&x.level===2){if(x.tag==='DATE')family.marriageDate=x.value;if(x.tag==='PLAC')family.marriagePlace=x.value;}}
   for(const id of new Set(family.parents))people[id].unions.push(family);
   for(const id of new Set(children))people[id].parentFamilies.push(family);
@@ -51,7 +51,7 @@ function parseAtlasGedcom(text){
   for(const block of blocks(r?.lines||[])){if(block.tag==='FAMC'){const get=t=>block.children.find(x=>x.level===2&&x.tag===t)?.value||'';const mark=get('_CRIVO_PEDI').toLowerCase(),status=get('_NEXO_STATUS');links.push({id:valRef(block.value),pedigree:mark||get('PEDI').toLowerCase(),hypothesis:!!status||['pesquisa','hipotese'].includes(mark)})}}
   p.parentFamilyStatus=Object.fromEntries(links.map(x=>[x.id,{pedigree:x.pedigree,hypothesis:x.hypothesis}]));
   const ordered=p.parentFamilies.filter(f=>!p.parentFamilyStatus[f.id]?.hypothesis).sort((a,b)=>{const rank=f=>{const k=links.findIndex(x=>x.id===f.id);return k>=0&&links[k].pedigree==='birth'?0:k>=0?1:2};return rank(a)-rank(b)});
-  const primary=ordered[0];p.primaryParentFamilyId=primary?.id||null;
+  const primary=ordered[0];p.primaryParentFamilyId=primary?.id||null;p.parentRestricted=!!primary?.restricted;
   p.fatherId=primary?.husbandId!==id?primary?.husbandId||null:null;p.motherId=primary?.wifeId!==id?primary?.wifeId||null:null;
  }
 
