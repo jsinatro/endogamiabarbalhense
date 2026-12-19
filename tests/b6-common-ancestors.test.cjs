@@ -1,3 +1,4 @@
+// Fixtures sintéticas: o GEDCOM mestre do usuário não é incluído no repositório.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
