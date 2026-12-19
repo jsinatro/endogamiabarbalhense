@@ -70,5 +70,37 @@ const AtlasPersonInput=(()=>{
   const hay=normalized(personText(p,people)+' '+(p.names||[]).join(' '));
   return normalized(query).split(/\s+/).filter(Boolean).every(q=>hay.includes(q));
  }
- return {splitName,name,dateDisplay,date,personText,matches};
+ function searchRank(p,query){
+  const q=normalized(query);if(!q)return 0;
+  const names=[p.name,...(p.names||[])].filter(Boolean).map(normalized);
+  const primary=names[0]||'',alternates=names.slice(1);
+  if(names.some(n=>n===q))return 0;
+  if(primary.startsWith(q))return 1;
+  if(alternates.some(n=>n===q||n.startsWith(q)))return 2;
+  if(primary.includes(q))return 3;
+  if(alternates.some(n=>n.includes(q)))return 4;
+  const id=normalized(p.id||'');
+  if(id===q)return 5;
+  if(id.includes(q))return 6;
+  const places=[p.place,p.birthPlace,p.deathPlace].filter(Boolean).map(normalized);
+  if(places.some(v=>v===q))return 7;
+  if(places.some(v=>v.includes(q)))return 8;
+  return Infinity;
+ }
+ function searchResults(items,query){
+  const q=String(query??'').trim();
+  if(!q)return [...items];
+  return items.map((person,index)=>({person,index,rank:searchRank(person,q)}))
+   .filter(x=>Number.isFinite(x.rank))
+   .sort((a,b)=>a.rank-b.rank||String(a.person.name||'').localeCompare(String(b.person.name||''),'pt-BR')||a.index-b.index)
+   .map(x=>x.person);
+ }
+ function parentSummary(p,people={},canView=()=>true){
+  const ids=[p.fatherId,p.motherId].filter((id,i,all)=>id&&all.indexOf(id)===i&&people[id]&&canView(id,people[id]));
+  const names=ids.map(id=>people[id].name).filter(Boolean);
+  if(!names.length)return '';
+  const subject=p.sex==='M'?'Filho':p.sex==='F'?'Filha':'Filho(a)';
+  return subject+' de '+names.join(' e ');
+ }
+ return {splitName,name,dateDisplay,date,personText,matches,searchRank,searchResults,parentSummary};
 })();
