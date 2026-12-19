@@ -503,7 +503,7 @@ function renderFan(section,reset){
     
     g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(n);}else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();const keys=[...fanData.slots.keys()].sort((a,b)=>a-b);let next=e.key==='ArrowUp'?Math.floor(n/2):e.key==='ArrowDown'?n*2:keys[keys.indexOf(n)+(e.key==='ArrowLeft'?-1:1)];if(fanData.slots.has(next))select(next,true);}};
   });
-  if(reset)fitTree(section);
+  if(reset)initialTreeView(section);
 }
 function exportFan(section){
   const svg=section.querySelector('.fan-svg');if(!svg)return;
@@ -564,6 +564,16 @@ function fitTree(section){
   treeZoom=Math.min(1,Math.max(.025,Math.min(Math.max(30,v.clientWidth-76)/c.offsetWidth,availableHeight/c.offsetHeight)));
   mapX=(v.clientWidth-40-c.offsetWidth*treeZoom)/2;mapY=space.top+(availableHeight-c.offsetHeight*treeZoom)/2;applyCamera(section);v.dispatchEvent(new Event('camera-reset-size'));
 }
+function initialTreeView(section){
+  const v=section.querySelector('.tree-viewport');
+  if(!v||v.clientWidth>520){fitTree(section);return;}
+  // Em telas estreitas, prioriza a pessoa central em escala legível;
+  // o restante da árvore continua acessível por pan e zoom para fora.
+  treeZoom=1;mapX=0;mapY=0;applyCamera(section);
+  const root=section.querySelector(treeMode==='fan'?'[data-fan-slot="1"]':'.tree-card.root');
+  if(root)focusTreeElement(section,root);else fitTree(section);
+  v.dispatchEvent(new Event('camera-reset-size'));
+}
 function setTreeFull(section,value){
   const v=section.querySelector('.tree-viewport'),w=v.clientWidth,h=v.clientHeight;
   treeFull=value;section.classList.toggle('expanded',value);document.body.classList.toggle('tree-full',value);
@@ -598,7 +608,7 @@ function renderTree(reset=true,anchor=null){
     renderTree(false,{key,x:rect.left,y:rect.top});
   });
   applyCamera(section);
-  if(reset){fitTree(section);}
+  if(reset){initialTreeView(section);}
   else if(anchor){const b=[...canvas.querySelectorAll('[data-branch]')].find(b=>b.dataset.branch===anchor.key);if(b){const r=b.getBoundingClientRect();moveCameraBy(section,anchor.x-r.left,anchor.y-r.top);b.focus({preventScroll:true});}}
 }
 function mountTree(){
