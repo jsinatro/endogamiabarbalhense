@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'arvore.html'), 'utf8');
-const match = html.match(/function initialTreeView\\(section\\)\\{[\\s\\S]*?\\n\\}/);
+const match = html.match(/function initialTreeView\(section\)\{[\s\S]*?\n\}/);
 assert.ok(match, 'initialTreeView deve existir no Atlas');
 const initialTreeViewSource = match[0];
 
@@ -49,7 +49,7 @@ function fixture(width, mode, hasRoot = true) {
 }
 
 for (const mode of ['ancestors', 'descendants']) {
-  test(`celular centraliza a pessoa raiz em ${mode} com zoom de 100%`, () => {
+  test(\`celular centraliza a pessoa raiz em \${mode} com zoom de 100%\`, () => {
     const result = fixture(390, mode);
     assert.equal(result.context.treeZoom, 1);
     assert.equal(result.calls[0], 'apply');
@@ -81,8 +81,8 @@ test('sem pessoa raiz, usa ajuste integral como alternativa segura', () => {
 });
 
 test('controles de zoom e gestos de pan continuam ligados ao viewport', () => {
-  assert.match(html, /if\\(action==='minus'\\)setTreeZoom\\(section,treeZoom\\/1\\.25\\)/);
-  assert.match(html, /if\\(action==='plus'\\)setTreeZoom\\(section,treeZoom\\*1\\.25\\)/);
-  assert.match(html, /v\\.addEventListener\\('pointerdown'/);
-  assert.match(html, /v\\.addEventListener\\('pointermove'/);
+  assert.match(html, /if\(action==='minus'\)setTreeZoom\(section,treeZoom\/1\.25\)/);
+  assert.match(html, /if\(action==='plus'\)setTreeZoom\(section,treeZoom\*1\.25\)/);
+  assert.match(html, /v\.addEventListener\('pointerdown'/);
+  assert.match(html, /v\.addEventListener\('pointermove'/);
 });
