@@ -57,7 +57,7 @@ test('o parser respeita restrição de privacidade na família de origem', () =>
   const parserContext = {};
   vm.runInNewContext(parserSource, parserContext);
   const parse = vm.runInNewContext('parseAtlasGedcom', parserContext);
-  const ged = ['0 HEAD','0 @F@ INDI','1 NAME Pai /Privado/','0 @M@ INDI','1 NAME Mãe /Privada/','0 @C@ INDI','1 NAME Criança /Teste/','0 @FAM1@ FAM','1 HUSB @F@','1 WIFE @M@','1 CHIL @C@','1 RESN privacy','0 TRLR'].join('\\n');
+  const ged = ['0 HEAD','0 @F@ INDI','1 NAME Pai /Privado/','0 @M@ INDI','1 NAME Mãe /Privada/','0 @C@ INDI','1 NAME Criança /Teste/','0 @FAM1@ FAM','1 HUSB @F@','1 WIFE @M@','1 CHIL @C@','1 RESN privacy','0 TRLR'].join('\n');
   const data = parse(ged).individuals;
   assert.equal(data.C.parentRestricted, true);
   assert.equal(model.parentSummary(data.C, data), '');
