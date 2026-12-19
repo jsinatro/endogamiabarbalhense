@@ -297,9 +297,21 @@ body .eb-site-footer .eb-footer-social a{transition:background .2s,transform .2s
 
 body.memorial-home .home-explore a:focus-visible,body.memorial-home .tile:focus-visible,body.memorial-home .branch-card a:focus-visible,body.memorial-home .collab-card a:focus-visible,body.memorial-home .portrait-rail-item:focus-visible{outline:3px solid var(--eb-ocean);outline-offset:3px}
 
-/* O blog é o oitavo destino no desktop; no celular fica em Mais. */
-@media(min-width:761px){body .eb-header .eb-nav:has(a[href$='/blog/']){grid-template-columns:repeat(8,minmax(0,1fr))}}
+/* Blog e NTA são acessos próprios; o NTA permanece fora do menu de participação. */
+@media(min-width:761px){
+ body .eb-header .eb-nav:has(a[href$='/blog/']){grid-template-columns:repeat(8,minmax(0,1fr))}
+ body .eb-header .eb-nav:has(a.eb-independent-project){grid-template-columns:repeat(9,minmax(0,1fr))}
+}
 body .eb-header .eb-nav a[href$='/blog/'],body .eb-mobile-nav a[href$='/blog/']{--eb-link-color:var(--eb-wine);--eb-link-tint:var(--eb-wine-tint)}
+
+/* Identidade própria para o acesso ao NTA, separado do projeto Endogamia. */
+body .eb-header .eb-nav a.eb-independent-project{--eb-link-color:#5B4B7A;--eb-link-tint:#EEEAF5;border-left:1px solid var(--nav-line);font-weight:700}
+body .eb-mobile-nav .eb-more-sheet a.eb-independent-project{color:#5B4B7A;border-top:1px solid #D7D0E2;font-weight:700}
+@media(min-width:761px) and (max-width:1000px){
+ body .eb-header .eb-nav:has(a.eb-independent-project){gap:2px}
+ body .eb-header .eb-nav:has(a.eb-independent-project) a svg,body .eb-header .eb-nav:has(a.eb-independent-project) .eb-participate>summary svg{display:none}
+ body .eb-header .eb-nav:has(a.eb-independent-project) a,body .eb-header .eb-nav:has(a.eb-independent-project) .eb-participate>summary{font-size:12px;padding-left:1px;padding-right:1px}
+}
 
 
 
