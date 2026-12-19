@@ -96,6 +96,7 @@ const AtlasPersonInput=(()=>{
    .map(x=>x.person);
  }
  function parentSummary(p,people={},canView=()=>true){
+  if(p.parentRestricted)return '';
   const ids=[p.fatherId,p.motherId].filter((id,i,all)=>id&&all.indexOf(id)===i&&people[id]&&canView(id,people[id]));
   const names=ids.map(id=>people[id].name).filter(Boolean);
   if(!names.length)return '';
