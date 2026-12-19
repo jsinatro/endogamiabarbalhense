@@ -9,12 +9,12 @@
 
   function formatQualifiedDate(value) {
     const raw = String(value ?? '').trim();
-    const match = raw.match(/^(ABT|BEF|AFT)\\s+(.+)$/i);
+    const match = raw.match(/^(ABT|BEF|AFT)\s+(.+)$/i);
     if (!match) return '';
 
     const qualifier = match[1].toUpperCase();
     const sourceDate = match[2].trim();
-    const parsed = sourceDate.match(/^(?:(\\d{1,2})\\s+)?(?:(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\\s+)?(\\d{3,4})$/i);
+    const parsed = sourceDate.match(/^(?:(\d{1,2})\s+)?(?:(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\s+)?(\d{3,4})$/i);
     let date = sourceDate;
 
     if (parsed) {
