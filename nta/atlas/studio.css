@@ -26,3 +26,6 @@
 #atlas-studio button:focus-visible,#atlas-studio input:focus-visible,#atlas-studio select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:800px){.studio-shell{grid-template-columns:minmax(0,1fr);gap:10px}.studio-nav{position:static;display:flex;gap:5px;overflow-x:auto;max-height:none;flex-wrap:nowrap;padding:7px}.studio-nav-label{display:none}.studio-nav-item,.studio-mode{flex:0 0 auto;white-space:nowrap;padding:8px 10px;margin:0}.studio-content{padding:13px}.studio-row{flex-wrap:wrap;gap:8px}.studio-row .studio-actions{justify-content:flex-start}.studio-pair{grid-template-columns:1fr}.studio-thumb{width:58px;height:58px;flex-basis:58px}}
 @media(max-width:450px){.studio-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.studio-stat{padding:9px}.studio-stat>strong{font-size:22px}.studio-row{padding:10px}.studio-top{align-items:flex-start}.studio-row>.studio-actions{width:100%}}
+
+/* B8: sugestões explícitas e desambiguação no comparador de parentesco. */
+.kinship-picker{align-content:start}.kinship-picker>small{font-size:12px;line-height:1.45}.kinship-suggestions{display:grid;gap:5px;max-height:240px;overflow:auto}.kinship-suggestion{width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere;font-size:12px;line-height:1.4}
