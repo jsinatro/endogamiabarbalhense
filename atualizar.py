@@ -158,13 +158,13 @@ def git_error(exc):
 def prepare_photo(photo, ids, title, caption="", credit="", group=False, gallery=None,
                   max_bytes=None, max_pixels=None, allowed_formats=None, gallery_dir=None):
     """Converte uma foto e monta a entrada do índice usando a regra do Atualizador."""
-    from io import BytesIO
-    from PIL import Image, ImageOps
     path=Path(photo)
     if max_bytes is not None and (path.is_symlink() or not path.is_file()):
         raise ValueError("O arquivo precisa ser uma fotografia normal, não um atalho.")
     if max_bytes is not None and (path.stat().st_size <= 0 or path.stat().st_size > max_bytes):
         raise ValueError("A fotografia deve ter até 20 MB.")
+    from io import BytesIO
+    from PIL import Image, ImageOps
     if max_bytes is not None:
         with Image.open(path) as probe:
             if allowed_formats and probe.format not in allowed_formats:
