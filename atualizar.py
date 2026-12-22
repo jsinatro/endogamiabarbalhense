@@ -156,7 +156,7 @@ def git_error(exc):
     return (exc.stderr or exc.stdout or str(exc)).strip() if isinstance(exc,subprocess.CalledProcessError) else str(exc)
 
 def prepare_photo(photo, ids, title, caption="", credit="", group=False, gallery=None,
-                  max_bytes=None, max_pixels=None, allowed_formats=None):
+                  max_bytes=None, max_pixels=None, allowed_formats=None, gallery_dir=None):
     """Converte uma foto e monta a entrada do índice usando a regra do Atualizador."""
     from io import BytesIO
     from PIL import Image, ImageOps
@@ -171,9 +171,10 @@ def prepare_photo(photo, ids, title, caption="", credit="", group=False, gallery
                 raise ValueError("A fotografia ultrapassa o limite de 40 megapixels.")
             probe.verify()
     gallery=gallery if gallery is not None else read_json(INDEX,[])
+    gallery_dir=Path(gallery_dir) if gallery_dir is not None else GALLERY
     prefix=f'{ids[0]}--{slug(title)}'
     filename=prefix+'.webp';n=2
-    while (GALLERY/filename).exists() or any(x.get('file')==filename for x in gallery):
+    while (gallery_dir/filename).exists() or any(x.get('file')==filename for x in gallery):
         filename=f'{prefix}-{n}.webp';n+=1
     with Image.open(path) as im:
         im=ImageOps.exif_transpose(im).convert('RGB')
