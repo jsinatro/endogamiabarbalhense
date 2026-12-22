@@ -95,7 +95,7 @@ def process(relatorio=None, lista_alteracoes=None):
         return report, []
     previous = json.loads(CATALOG.read_text(encoding="utf-8"))
     source = INPUT.read_text(encoding="utf-8-sig")
-    candidate = build(source, previous)
+    candidate = build(source, previous, allow_historical_graph=True)
     validate_public_source(source, candidate, previous)
 
     old_people = previous.get("individuals", {})
