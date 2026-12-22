@@ -38,6 +38,7 @@ jobs:
           exit 0
 
       - name: Gravar os resultados na própria branch
+        id: gravar
         env:
           PR_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
@@ -78,6 +79,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
           PROCESS_STATUS: ${{ steps.entrada.outputs.status }}
+          COMMIT_STATUS: ${{ steps.gravar.outcome }}
           TEST_STATUS: ${{ steps.validacao.outcome }}
         run: |
           if [ -f "$RUNNER_TEMP/relatorio-entrada.md" ]; then
@@ -93,6 +95,7 @@ jobs:
             echo "## Verificações automáticas"
             echo
             echo "- Processador: código de saída $PROCESS_STATUS (0 = sem recusas; 2 = há recusas ou falha grave)."
+            echo "- Gravação dos resultados na branch: $COMMIT_STATUS."
             echo "- Testes e validação existentes: $TEST_STATUS."
             echo
             echo "O processamento não faz merge nem publica diretamente no site. Revise os arquivos alterados antes de mesclar."
@@ -104,10 +107,15 @@ jobs:
         if: always()
         env:
           PROCESS_STATUS: ${{ steps.entrada.outputs.status }}
+          COMMIT_STATUS: ${{ steps.gravar.outcome }}
           TEST_STATUS: ${{ steps.validacao.outcome }}
         run: |
           if [ "$PROCESS_STATUS" != "0" ]; then
             echo "Há arquivos recusados ou uma falha grave. Corrija-os e atualize o Pull Request."
+            exit 1
+          fi
+          if [ "$COMMIT_STATUS" != "success" ]; then
+            echo "Não foi possível gravar os resultados na branch do Pull Request."
             exit 1
           fi
           if [ "$TEST_STATUS" != "success" ]; then
