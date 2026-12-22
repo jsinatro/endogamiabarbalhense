@@ -111,6 +111,7 @@ def sanitize(source, previous):
             previous_fs = _previous_identity(previous, public_id, "familySearchId")
             previous_atlas = _previous_identity(previous, public_id, "atlasId")
             output.append(f"0 {xref} INDI")
+            wrote_fs = False
             index = 0
             while index < len(lines):
                 level, key, value = lines[index]
@@ -139,6 +140,7 @@ def sanitize(source, previous):
                     output.append(_line(level, key, value))
                 elif key == "_FSFTID" and ((previous_fs and value.upper() == previous_fs.upper()) or public_id == "0" and value.upper() == ROOT_FS):
                     output.append(_line(level, key, value.upper()))
+                    wrote_fs = True
                 elif key == "_ATLASID" and previous_atlas and value == previous_atlas:
                     output.append(_line(level, key, value))
                 elif key in ("FAMC", "FAMS") and (key, value) in valid_pointers.get(xref, set()):
@@ -152,6 +154,12 @@ def sanitize(source, previous):
                     index = cursor
                     continue
                 index += 1
+            projected_fs = eligible[xref].get("familySearchId", "")
+            if not wrote_fs and (
+                previous_fs and projected_fs.upper() == previous_fs.upper()
+                or public_id == "0" and projected_fs.upper() == ROOT_FS
+            ):
+                output.append(_line(1, "_FSFTID", projected_fs.upper()))
 
         elif tag == "FAM" and xref in family_roles:
             roles = family_roles[xref]
