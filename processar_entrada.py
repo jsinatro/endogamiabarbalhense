@@ -49,6 +49,9 @@ def read_credits(path):
         if not separator or not filename or not credit or "\n" in credit or "\r" in credit:
             malformed.append(f"creditos.txt, linha {number}: use arquivo = crédito.")
             continue
+        if filename in credits:
+            malformed.append(f"creditos.txt, linha {number}: crédito repetido para {filename}.")
+            continue
         credits[filename] = credit
     return credits, malformed
 
@@ -141,6 +144,8 @@ def process(base=BASE):
             if path.stat().st_size > MAX_TEXT_BYTES:
                 raise ValueError("O texto ultrapassa o limite de 300 KB.")
             body = path.read_text(encoding="utf-8-sig").strip()
+            if "\x00" in body:
+                raise ValueError("O texto contém caractere nulo e não pode ser publicado.")
             if not body:
                 raise ValueError("O texto está vazio.")
             if re.search(r"^##[ \t]+ID:", body, re.I | re.M):
@@ -165,6 +170,8 @@ def process(base=BASE):
             if path.stat().st_size > MAX_TEXT_BYTES:
                 raise ValueError("O artigo ultrapassa o limite de 300 KB.")
             text = path.read_text(encoding="utf-8-sig")
+            if "\x00" in text:
+                raise ValueError("O artigo contém caractere nulo e não pode ser publicado.")
             load_posts(base, ARTICLES, {path.name: text})
             image_match = re.search(r"^image:\s*(.*?)\s*$", text, re.M)
             if image_match and image_match.group(1):
