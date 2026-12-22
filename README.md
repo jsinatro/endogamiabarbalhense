@@ -1,5 +1,8 @@
 # Endogamia Barbalhense — genealogia e ancestralidade
 
+**[Como atualizar o portal — guia passo a passo](COMO_ATUALIZAR.md)**
+
+
 [Abrir o portal](https://jsinatro.github.io/endogamiabarbalhense/) · [Explorador](https://jsinatro.github.io/endogamiabarbalhense/arvore.html)
 
 Portal oficial do projeto de genealogia e ancestralidade. A pesquisa passa a ser alimentada exclusivamente por três componentes:
