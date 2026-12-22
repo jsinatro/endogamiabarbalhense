@@ -41,7 +41,7 @@ jobs:
           python3 - <<'PY'
           import re, subprocess
           tracked = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
-          allowed = {"nta/atlas/data/exemplo.ged", "nta/constelacao/data/exemplo.ged", "fonte/gedcom-publico.ged"}
+          allowed = {"nta/atlas/data/exemplo.ged", "nta/constelacao/data/exemplo.ged", "entrada/gedcom-publico.ged", "fonte/gedcom-publico.ged"}
           forbidden = [p for p in tracked if p and p not in allowed and (
               re.search(r"\.(?:ged|gedcom)(?:\.|$)", p, re.I)
               or re.search(r"(?:^|/)(?:private|privad[oa])(?:/|$)", p, re.I))]
