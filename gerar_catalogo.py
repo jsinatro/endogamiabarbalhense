@@ -3,7 +3,8 @@
 import argparse, datetime, json, re
 from collections import defaultdict, deque
 from pathlib import Path
-from validar_publicacao import PublicationIntegrityError, finding, require_catalog
+from validar_publicacao import (PublicationIntegrityError, finding, require_catalog,
+                                transition_findings_allow_historical_graph)
 
 ROOT_FS = "KZJS-B46"
 ATLAS_ID = re.compile(r"ATLAS-[0-9A-F]{32}")
@@ -223,7 +224,7 @@ def ordered_spouses(entries, fams):
     return list(dict.fromkeys(spouse for _, spouse, _ in ordered))
 
 
-def build(source, previous=None):
+def build(source, previous=None, allow_historical_graph=False):
     allrecs=records(source)
     # The shared-note index already rejects duplicate note records. The source
     # guard additionally checks all XREFs before public projection.
@@ -374,6 +375,11 @@ def build(source, previous=None):
         if alias != canonical and alias not in people:
             aliases[alias] = canonical
     db = {"meta":{"familyName":"Acervo genealógico do Endogamia Barbalhense","generatedAt":datetime.date.today().isoformat(),"totalIndividuals":len(people),"totalFamilies":families,"rootId":"0","source":"Endogamia_Barbalhense_Base_Privada.ged","privacyPolicy":"Apenas pessoas com falecimento ou sepultamento registrado e sem marca de pessoa viva/protegida. Pessoas vivas ou sem evidência de óbito são excluídas, inclusive vínculos, notas e fontes. IDs antigos preservados; novos IDs derivados da numeração do livro; 0 reservado ao Capitão Reinaldo."},"legacyIds":aliases,"individuals":people}
+    if allow_historical_graph:
+        issues = transition_findings_allow_historical_graph(previous, db)
+        if issues:
+            raise PublicationIntegrityError(issues)
+        return db
     return require_catalog(db)
 
 def main():
