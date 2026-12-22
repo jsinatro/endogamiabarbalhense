@@ -80,13 +80,23 @@ def parse_catalog(raw):
 def transition_findings(previous, candidate):
     """Compare two public projections, without guessing a person's identity."""
     errors = catalog_findings(candidate)
+    if (not isinstance(candidate, dict) or not isinstance(candidate.get("individuals"), dict)
+            or not isinstance(previous, dict) or not isinstance(previous.get("individuals"), dict)):
+        return errors | {finding("CATALOGO", "referência de transição")}
     op, np = previous["individuals"], candidate["individuals"]
-    oa, na = previous.get("legacyIds", {}), candidate.get("legacyIds", {})
+    oa = previous.get("legacyIds", {})
+    na = candidate.get("legacyIds", {})
+    if not isinstance(oa, dict):
+        oa = {}
+    if not isinstance(na, dict):
+        na = {}
     for alias, target in oa.items():
         if (alias in np or (alias in na and na[alias] != target)
                 or (target in np and na.get(alias) != target)):
             errors.add(finding("ALIAS_PERDIDO", alias))
     for ident, person in np.items():
+        if not isinstance(person, dict):
+            continue
         if ident not in op and (ident != "0" and (not PUBLIC_ID.fullmatch(ident)
                 or ident != "EB-"+str(person.get("bookId", "")).replace(".", "-"))):
             errors.add(finding("ID_NOVO", ident))
@@ -98,7 +108,7 @@ def transition_findings(previous, candidate):
         if ident in na:
             errors.add(finding("ALIAS_PERDIDO", ident))
     for alias, target in na.items():
-        if alias not in oa and alias != "EB-"+str(np[target].get("bookId", "")).replace(".", "-"):
+        if alias not in oa and target in np and alias != "EB-"+str(np[target].get("bookId", "")).replace(".", "-"):
             errors.add(finding("ID_NOVO", alias))
     return errors
 
