@@ -38,8 +38,9 @@ def resolve_id(value, people, aliases):
 def read_credits(path):
     credits = {}
     malformed = []
+    invalid_names = set()
     if not path.is_file():
-        return credits, malformed
+        return credits, malformed, invalid_names
     for number, raw in enumerate(path.read_text(encoding="utf-8-sig").splitlines(), 1):
         line = raw.strip()
         if not line or line.startswith("#"):
@@ -47,13 +48,17 @@ def read_credits(path):
         filename, separator, credit = line.partition("=")
         filename, credit = filename.strip(), credit.strip()
         if not separator or not filename or not credit or "\n" in credit or "\r" in credit:
+            if filename:
+                invalid_names.add(filename)
             malformed.append(f"creditos.txt, linha {number}: use arquivo = crédito.")
             continue
-        if filename in credits:
+        if filename in credits or filename in invalid_names:
+            invalid_names.add(filename)
+            credits.pop(filename, None)
             malformed.append(f"creditos.txt, linha {number}: crédito repetido para {filename}.")
             continue
         credits[filename] = credit
-    return credits, malformed
+    return credits, malformed, invalid_names
 
 
 def atomic_write(path, data):
@@ -91,12 +96,14 @@ def process(base=BASE):
 
     # Fotos: ID--legenda.ext. O ID pode conter vários IDs separados por +.
     credits_path = photo_dir / "creditos.txt"
-    credits, credit_errors = read_credits(credits_path)
+    credits, credit_errors, invalid_credit_names = read_credits(credits_path)
     refused.extend(credit_errors)
     for path in sorted(photo_dir.iterdir()) if photo_dir.is_dir() else []:
         if not path.is_file() or path.name == "creditos.txt" or path.name.startswith("_EXEMPLO"):
             continue
         try:
+            if path.name in invalid_credit_names:
+                raise ValueError("Crédito ausente ou repetido em creditos.txt. Corrija a linha antes de enviar.")
             if path.suffix.lower() not in PHOTO_EXTENSIONS:
                 raise ValueError("Formato não aceito. Use JPG, JPEG, PNG ou WebP.")
             if "--" not in path.stem:
