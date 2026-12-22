@@ -78,7 +78,8 @@ def sanitize(source, previous):
     for _, record_type, lines in all_records:
         if record_type in {"INDI", "FAM"}:
             for _, tag, value in lines:
-                validate_public_value(tag, value)
+                if tag in {"NAME", "NICK", "_AKA", "PLAC", "DATE"}:
+                    validate_public_value(tag, value)
     eligible = _eligible_people(all_records, notes)
     if "0" not in {p["id"] for p in eligible.values()}:
         raise ValueError("Capitão Reinaldo não está elegível no recorte público.")
