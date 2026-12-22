@@ -172,7 +172,9 @@ def process(base=BASE):
                 if not re.fullmatch(r"/galeria/[A-Za-z0-9._/-]+\.(?:webp|png|jpe?g)", image_ref, re.I) or ".." in image_ref:
                     raise ValueError("A imagem do artigo deve apontar para um arquivo autorizado em /galeria/.")
                 image_path = base / image_ref.lstrip("/")
-                if not image_path.is_file() and image_path.name not in reserved_photo_names:
+                if image_path.is_symlink() or not image_path.resolve().is_relative_to((base / "galeria").resolve()):
+                    raise ValueError("A imagem precisa ser um arquivo dentro da galeria pública.")
+                if not image_path.is_file() and image_ref.lstrip("/") not in {f"galeria/{name}" for name in reserved_photo_names}:
                     raise ValueError("A fotografia indicada no artigo não existe na galeria.")
             post_overrides[path.name] = text
             successful_inputs.append(path)
@@ -234,7 +236,7 @@ def process(base=BASE):
     report_lines.extend(f"- {item}" for item in accepted) if accepted else report_lines.append("- Nenhum arquivo processado.")
     report_lines.extend(["", "## Recusados — permanecem em entrada/"])
     report_lines.extend(f"- {item}" for item in refused) if refused else report_lines.append("- Nenhuma recusa.")
-    report_lines.extend(["", "Arquivos \`_EXEMPLO\` são ignorados e nunca são processados."])
+    report_lines.extend(["", "Arquivos de exemplo são ignorados e nunca são processados."])
     return "\n".join(report_lines) + "\n", sorted(changed_paths)
 
 
