@@ -183,8 +183,8 @@ def sanitize(source, previous):
     sanitized = "\n".join(output) + "\n"
 
     # The public GEDCOM must reproduce every public field, ID, alias and link.
-    master_catalog = build(source, previous)
-    public_catalog = build(sanitized, previous)
+    master_catalog = build(source, previous, allow_historical_graph=True)
+    public_catalog = build(sanitized, previous, allow_historical_graph=True)
     if master_catalog != public_catalog:
         old_people = master_catalog.get("individuals", {})
         new_people = public_catalog.get("individuals", {})
