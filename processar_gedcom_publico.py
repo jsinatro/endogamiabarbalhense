@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from gerar_catalogo import build, records, person, shared_notes
+from gerar_catalogo import build, records, person, shared_notes, ROOT_FS
 from gerar_seo import changes as seo_changes
 from atualizar import catalog_preview
 from validar_publicacao import PublicationIntegrityError, transition_findings_allow_historical_graph
@@ -30,10 +30,14 @@ def atomic_write(path, data):
     temporary.replace(path)
 
 
-def validate_public_source(source, catalog):
+def validate_public_source(source, catalog, previous):
     all_records = records(source)
     notes = shared_notes(all_records)
     indi_count = 0
+    public_by_xref = {
+        item.get("gedcomId"): (ident, item)
+        for ident, item in catalog.get("individuals", {}).items()
+    }
     for xref, record_type, lines in all_records:
         if record_type not in {"HEAD", "INDI", "FAM", "TRLR"}:
             raise ValueError("O GEDCOM público contém um tipo de registro não permitido.")
@@ -47,6 +51,22 @@ def validate_public_source(source, catalog):
             projected = person(xref, lines, notes)
             if projected is None:
                 raise ValueError("O GEDCOM público contém pessoa sem óbito documentado ou protegida.")
+            public_record = public_by_xref.get(str(xref or "").strip("@"))
+            if not public_record:
+                raise ValueError("Pessoa do GEDCOM público sem correspondência no catálogo.")
+            public_id, _ = public_record
+            old_identity = previous.get("individuals", {}).get(public_id, {})
+            for level, tag, value in lines:
+                if level != 1:
+                    continue
+                if tag == "_FSFTID":
+                    allowed_fs = old_identity.get("familySearchId", "")
+                    if value.upper() != (allowed_fs or "").upper() and not (
+                        public_id == "0" and value.upper() == ROOT_FS
+                    ):
+                        raise ValueError("O GEDCOM público contém ID FamilySearch que não estava autorizado no catálogo anterior.")
+                elif tag == "_ATLASID" and value != old_identity.get("atlasId", ""):
+                    raise ValueError("O GEDCOM público contém ID Atlas que não estava autorizado no catálogo anterior.")
         elif record_type == "FAM":
             for level, tag, value in lines:
                 allowed = (tag in FAM_LEVEL1 if level == 1 else tag == "DATE" if level == 2 else False)
@@ -76,7 +96,7 @@ def process(relatorio=None, lista_alteracoes=None):
     previous = json.loads(CATALOG.read_text(encoding="utf-8"))
     source = INPUT.read_text(encoding="utf-8-sig")
     candidate = build(source, previous)
-    validate_public_source(source, candidate)
+    validate_public_source(source, candidate, previous)
 
     old_people = previous.get("individuals", {})
     new_people = candidate.get("individuals", {})
