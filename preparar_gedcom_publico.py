@@ -133,9 +133,11 @@ def sanitize(source, previous):
                     continue
                 if key == "SEX" and value:
                     output.append(_line(level, key, value))
+                elif key in ("NICK", "_AKA") and value:
+                    output.append(_line(level, key, value))
                 elif key == "REFN" and re.fullmatch(r"(?:[0-9]+(?:\.[A-Z0-9]+)*|EXT\.[0-9]+)", value):
                     output.append(_line(level, key, value))
-                elif key == "_FSFTID" and previous_fs and value.upper() == previous_fs.upper():
+                elif key == "_FSFTID" and ((previous_fs and value.upper() == previous_fs.upper()) or public_id == "0" and value.upper() == ROOT_FS):
                     output.append(_line(level, key, value.upper()))
                 elif key == "_ATLASID" and previous_atlas and value == previous_atlas:
                     output.append(_line(level, key, value))
