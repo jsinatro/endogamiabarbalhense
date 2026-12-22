@@ -1,0 +1,2 @@
+Este arquivo é apenas um exemplo e nunca será processado.
+Substitua-o por uma fotografia nomeada no formato ID--legenda.jpg.
