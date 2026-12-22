@@ -110,6 +110,13 @@ class ProcessarEntradaTests(unittest.TestCase):
         self.assertTrue(photo.exists())
         self.assertIn("ID não encontrado no catálogo público: NAO-PUBLICO", report)
 
+    def test_foto_acima_de_20_mb_e_recusada_sem_ser_removida(self):
+        photo = self.base / "entrada/fotos/EB-1--arquivo-grande.jpg"
+        photo.write_bytes(b"x" * (entrada.MAX_PHOTO_BYTES + 1))
+        report, _ = entrada.process(self.base)
+        self.assertTrue(photo.exists())
+        self.assertIn("A fotografia deve ter até 20 MB", report)
+
     def test_pasta_vazia_nao_altera_arquivos(self):
         report, changed = entrada.process(self.base)
         self.assertEqual(changed, [])
