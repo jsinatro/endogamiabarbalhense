@@ -130,6 +130,7 @@ jobs:
       - name: Marcar recusas ou falhas de validação
         if: always()
         env:
+          GEDCOM_STATUS: ${{ steps.gedcom.outputs.status }}
           PROCESS_STATUS: ${{ steps.entrada.outputs.status }}
           COMMIT_STATUS: ${{ steps.gravar.outcome }}
           TEST_STATUS: ${{ steps.validacao.outcome }}
