@@ -67,15 +67,15 @@ class PublicGedcomPreparationTests(unittest.TestCase):
         previous = build(MASTER, {})
         email_source = MASTER.replace(
             "1 NAME Maria /Moreira/",
-            "1 NAME Maria /Moreira/\\n1 NICK maria@example.invalid",
+            "1 NAME Maria /Moreira/\n1 NICK maria@example.invalid",
         )
         phone_source = MASTER.replace(
             "1 NAME Maria /Moreira/",
-            "1 NAME Maria /Moreira/\\n1 NICK Telefone 88 99999-9999",
+            "1 NAME Maria /Moreira/\n1 NICK Telefone 88 99999-9999",
         )
         address_source = MASTER.replace(
             "1 NAME Maria /Moreira/",
-            "1 NAME Maria /Moreira/\\n1 BIRT\\n2 PLAC Rua das Flores, 123, Barbalha",
+            "1 NAME Maria /Moreira/\n1 BIRT\n2 PLAC Rua das Flores, 123, Barbalha",
         )
 
         with self.assertRaisesRegex(ValueError, "e-mail"):
