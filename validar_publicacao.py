@@ -80,19 +80,29 @@ def parse_catalog(raw):
 def transition_findings(previous, candidate):
     """Compare two public projections, without guessing a person's identity."""
     errors = catalog_findings(candidate)
-    if errors:
-        return errors
+    if (not isinstance(candidate, dict) or not isinstance(candidate.get("individuals"), dict)
+            or not isinstance(previous, dict) or not isinstance(previous.get("individuals"), dict)):
+        return errors | {finding("CATALOGO", "referência de transição")}
     op, np = previous["individuals"], candidate["individuals"]
-    oa, na = previous.get("legacyIds", {}), candidate.get("legacyIds", {})
+    oa = previous.get("legacyIds", {})
+    na = candidate.get("legacyIds", {})
+    if not isinstance(oa, dict):
+        oa = {}
+    if not isinstance(na, dict):
+        na = {}
     for alias, target in oa.items():
         if (alias in np or (alias in na and na[alias] != target)
                 or (target in np and na.get(alias) != target)):
             errors.add(finding("ALIAS_PERDIDO", alias))
     for ident, person in np.items():
+        if not isinstance(person, dict):
+            continue
         if ident not in op and (ident != "0" and (not PUBLIC_ID.fullmatch(ident)
                 or ident != "EB-"+str(person.get("bookId", "")).replace(".", "-"))):
             errors.add(finding("ID_NOVO", ident))
         old = op.get(ident, {})
+        if not isinstance(old, dict):
+            old = {}
         for key in ("familySearchId", "atlasId"):
             if person.get(key) and person.get(key) != old.get(key):
                 errors.add(finding("ID_PRIVADO_NOVO", ident, key))
@@ -100,9 +110,30 @@ def transition_findings(previous, candidate):
         if ident in na:
             errors.add(finding("ALIAS_PERDIDO", ident))
     for alias, target in na.items():
-        if alias not in oa and alias != "EB-"+str(np[target].get("bookId", "")).replace(".", "-"):
+        if (alias not in oa and isinstance(target, str) and target in np
+                and alias != "EB-"+str(np[target].get("bookId", "")).replace(".", "-")):
             errors.add(finding("ID_NOVO", alias))
     return errors
+
+HISTORICAL_GRAPH_CODES = {
+    "RECIPROCIDADE_PAI", "ORIGEM_DIVERGENTE", "RECIPROCIDADE_CONJUGE",
+    "PARENTESCO_CONJUGAL", "CICLO",
+}
+
+
+def transition_findings_allow_historical_graph(previous, candidate):
+    """Allow only graph inconsistencies already present in the trusted baseline.
+
+    New graph defects remain blocking. Structural, privacy, identity and alias
+    findings are never grandfathered by this compatibility mode.
+    """
+    errors = transition_findings(previous, candidate)
+    historical = {
+        issue for issue in catalog_findings(previous)
+        if issue[0] in HISTORICAL_GRAPH_CODES
+    }
+    return errors - historical
+
 
 def catalog_findings(db):
     """Return deterministic structural findings, without mutating the input."""
@@ -234,14 +265,21 @@ def main():
     parser.add_argument("catalogo", type=Path)
     parser.add_argument("--detalhes", action="store_true", help="Mostra IDs públicos; sem nomes.")
     parser.add_argument("--referencia", type=Path,
-                        help="Aceita alertas históricos apenas se o catálogo for idêntico byte a byte.")
+                        help="Catálogo anterior usado para validar a transição.")
+    parser.add_argument("--preservar-inconsistencias-genealogicas-historicas", action="store_true",
+                        help="Em transições, tolera somente inconsistências de vínculos já presentes na referência.")
     args = parser.parse_args()
     raw = args.catalogo.read_bytes()
     reference = args.referencia.read_bytes() if args.referencia else None
     try:
         candidate = parse_catalog(raw)
-        issues = (transition_findings(parse_catalog(reference), candidate)
-                  if reference is not None and raw != reference else catalog_findings(candidate))
+        if reference is not None and raw != reference:
+            previous = parse_catalog(reference)
+            issues = (transition_findings_allow_historical_graph(previous, candidate)
+                      if args.preservar_inconsistencias_genealogicas_historicas
+                      else transition_findings(previous, candidate))
+        else:
+            issues = catalog_findings(candidate)
     except (PublicationIntegrityError, ValueError, UnicodeError):
         print("Publicação bloqueada: JSON inválido ou ambíguo.")
         return 1

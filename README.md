@@ -7,7 +7,7 @@
 
 Portal oficial do projeto de genealogia e ancestralidade. A pesquisa passa a ser alimentada exclusivamente por três componentes:
 
-1. **GEDCOM mestre**, mantido localmente (base privada: `Endogamia_Barbalhense_Base_Privada.ged`). O gerador produz `data/catalogo-publico.json`, filtrando pessoas protegidas. O arquivo original nunca deve ser enviado ao GitHub público.
+1. **GEDCOM mestre**, mantido localmente (base privada: `Endogamia_Barbalhense_Base_Privada.ged`). O mestre nunca é enviado ao GitHub. O script local `preparar_gedcom_publico.py` gera um GEDCOM separado e saneado; somente essa cópia pode ser enviada ao repositório público. O catálogo `data/catalogo-publico.json` é reconstruído a partir dela e deve ser idêntico ao resultado calculado diretamente do mestre.
 2. **`biografias.md`** — blocos por ID estável. A ficha exibe o texto editorial quando preenchido; caso contrário, gera um resumo do catálogo.
 3. **`galeria/`** — fotografias e índice gerenciado pelo atualizador. O ID conecta a foto à ficha e à árvore. As imagens são otimizadas em WebP sem metadados EXIF; originais permanecem com o pesquisador.
 
@@ -38,6 +38,22 @@ Para atualizações de biografias, fotos ou operações combinadas:
 - Clique em **Publicar no GitHub**. O Git precisa estar autenticado e sincronizado; o envio é feito sem força e somente com confirmação.
 
 É possível atualizar apenas um componente por vez. Nunca coloque GEDCOMs privados no repositório público. O atualizador não copia o GEDCOM bruto, não pede tokens e não armazena credenciais.
+
+### GEDCOM público — exportação local e envio por Pull Request
+
+A exportação pública é feita localmente, a partir do GEDCOM mestre privado. Na raiz do repositório, execute:
+
+```sh
+sh PREPARAR-GEDCOM.sh
+```
+
+Selecione o GEDCOM mestre. O script cria `entrada/gedcom-publico.ged` somente se todos os registros elegíveis tiverem identidade permanente e se o catálogo reconstruído a partir do arquivo saneado for idêntico ao catálogo gerado diretamente do mestre. Notas, fontes, mídia, endereços e contatos não são copiados. O mestre permanece no computador e não é aberto pelo workflow do GitHub.
+
+Revise o arquivo gerado antes de enviá-lo. Em seguida, no GitHub, crie uma branch e um Pull Request contendo somente `entrada/gedcom-publico.ged`. O workflow valida novamente o conteúdo, atualiza o catálogo e as páginas SEO, e move o GEDCOM aprovado para `fonte/gedcom-publico.ged`. O processamento não faz merge. Revise o relatório automático antes de mesclar.
+
+Se a contribuição retirar pessoas do catálogo, o workflow bloqueia a atualização quando houver fotos ou biografias vinculadas. Para confirmar retiradas intencionais sem esses vínculos, inclua `entrada/CONFIRMAR-RETIRADAS.txt` contendo somente o número exato de pessoas retiradas. Não use esse arquivo para contornar bloqueios de fotos ou biografias.
+
+**Atenção:** o repositório e os Pull Requests são públicos. Nunca selecione nem envie o GEDCOM mestre para `entrada/gedcom-publico.ged`. O workflow não consegue tornar privado um arquivo que já entrou em um Pull Request público.
 
 ### Atualização manual (alternativa)
 
