@@ -165,16 +165,19 @@ def sanitize(source, previous):
         elif tag == "FAM" and xref in family_roles:
             roles = family_roles[xref]
             output.append(f"0 {xref} FAM")
+            active_event = None
             for level, key, value in lines:
-                if level == 1 and key in ("HUSB", "WIFE", "CHIL") and value in roles[key]:
-                    output.append(_line(level, key, value))
-                elif level == 1 and key == "MARR":
-                    output.append(_line(level, key, value))
-                elif level == 2 and key == "DATE":
+                if level == 1:
+                    active_event = key if key == "MARR" else None
+                    if key in ("HUSB", "WIFE", "CHIL") and value in roles[key]:
+                        output.append(_line(level, key, value))
+                    elif key == "MARR":
+                        output.append(_line(level, key, value))
+                    elif private_mark(key, value):
+                        # Preserve restrictive family markers so build() can fail closed.
+                        output.append(_line(level, key, value))
+                elif level == 2 and active_event == "MARR" and key == "DATE":
                     # Marriage date is used only to order spouses.
-                    output.append(_line(level, key, value))
-                elif level == 1 and private_mark(key, value):
-                    # Preserve restrictive family markers so build() can fail closed.
                     output.append(_line(level, key, value))
     output.append("0 TRLR")
     sanitized = "\n".join(output) + "\n"
