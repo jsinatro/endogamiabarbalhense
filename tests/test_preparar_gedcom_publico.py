@@ -62,6 +62,29 @@ class PublicGedcomPreparationTests(unittest.TestCase):
         self.assertNotIn("Pessoa /Viva/", sanitized)
         self.assertNotIn("1882", sanitized)
 
+
+    def test_rejects_contact_and_street_address_embedded_in_public_fields(self):
+        previous = build(MASTER, {})
+        email_source = MASTER.replace(
+            "1 NAME Maria /Moreira/",
+            "1 NAME Maria /Moreira/\\n1 NICK maria@example.invalid",
+        )
+        phone_source = MASTER.replace(
+            "1 NAME Maria /Moreira/",
+            "1 NAME Maria /Moreira/\\n1 NICK Telefone 88 99999-9999",
+        )
+        address_source = MASTER.replace(
+            "1 NAME Maria /Moreira/",
+            "1 NAME Maria /Moreira/\\n1 BIRT\\n2 PLAC Rua das Flores, 123, Barbalha",
+        )
+
+        with self.assertRaisesRegex(ValueError, "e-mail"):
+            sanitize(email_source, previous)
+        with self.assertRaisesRegex(ValueError, "telefone"):
+            sanitize(phone_source, previous)
+        with self.assertRaisesRegex(ValueError, "endereço"):
+            sanitize(address_source, previous)
+
     def test_eligible_person_without_permanent_identity_is_rejected(self):
         source = """0 HEAD
 1 CHAR UTF-8
