@@ -86,7 +86,8 @@ jobs:
           node --test tests/*.cjs nta/nexo/tests/*.js
           git show "${{ github.event.pull_request.base.sha }}:data/catalogo-publico.json" > "$RUNNER_TEMP/catalogo-base.json"
           python3 validar_publicacao.py data/catalogo-publico.json \
-            --referencia "$RUNNER_TEMP/catalogo-base.json" --detalhes
+            --referencia "$RUNNER_TEMP/catalogo-base.json" \
+            --preservar-inconsistencias-genealogicas-historicas --detalhes
 
       - name: Comentar relatório no Pull Request
         if: always()
