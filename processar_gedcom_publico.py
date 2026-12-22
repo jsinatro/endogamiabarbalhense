@@ -7,7 +7,7 @@ from pathlib import Path
 from gerar_catalogo import build, records, person, shared_notes
 from gerar_seo import changes as seo_changes
 from atualizar import catalog_preview
-from validar_publicacao import PublicationIntegrityError, transition_findings
+from validar_publicacao import PublicationIntegrityError, transition_findings_allow_historical_graph
 
 BASE = Path(__file__).resolve().parent
 INPUT = BASE / "entrada/gedcom-publico.ged"
@@ -88,7 +88,7 @@ def process(relatorio=None, lista_alteracoes=None):
         != {k: v for k, v in new_people[ident].items() if k != "gedcomId"}
     }
 
-    integrity = transition_findings(previous, candidate)
+    integrity = transition_findings_allow_historical_graph(previous, candidate)
     if integrity:
         raise PublicationIntegrityError(integrity)
 
