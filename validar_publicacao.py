@@ -80,8 +80,6 @@ def parse_catalog(raw):
 def transition_findings(previous, candidate):
     """Compare two public projections, without guessing a person's identity."""
     errors = catalog_findings(candidate)
-    if errors:
-        return errors
     op, np = previous["individuals"], candidate["individuals"]
     oa, na = previous.get("legacyIds", {}), candidate.get("legacyIds", {})
     for alias, target in oa.items():
