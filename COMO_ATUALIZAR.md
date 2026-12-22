@@ -151,7 +151,7 @@ Os arquivos chamados `_EXEMPLO` são ignorados. Não os renomeie para usar como 
 - Entre em `entrada/historias/` e envie um arquivo chamado exatamente com o ID público, seguido de `.md`: por exemplo, `EB-123.md`.
 - Escreva o texto em Markdown. Use `###` para subtítulos.
 - Não inclua um segundo cabeçalho `## ID:`: o processador cria ou atualiza o bloco correto em `biografias.md`.
-- O ID precisa estar no catálogo público. Um ID desconhecido ou um cabeçalho interno é recusado e o arquivo permanece na pasta de entrada.
+- O texto deve ter até 300 KB. O ID precisa estar no catálogo público. Um ID desconhecido ou um cabeçalho interno é recusado e o arquivo permanece na pasta de entrada.
 
 ### Artigo do blog
 
