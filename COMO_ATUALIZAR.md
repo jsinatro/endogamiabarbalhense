@@ -121,3 +121,59 @@ Se a mensagem não estiver nesta lista, copie o texto completo do erro para aná
 - A interface e o código do portal mostram que o gerador aceita a numeração do livro, ID Atlas ou ID FamilySearch em situações previstas. O procedimento operacional exato para atribuir e exportar IDs no Atlas Publicador não está documentado neste repositório: **a confirmar com o Sinatro**.
 - O atualizador exige Linux com Tkinter e Git; os comandos de instalação para distribuições diferentes de Debian/Ubuntu dependem da versão instalada.
 - O processo atual não é uma publicação pelo navegador. A proposta para reduzir essa dependência está descrita no plano das Partes 2 e 3.
+
+## 10. Publicar fotos, histórias e artigos pelo navegador
+
+Depois que a Parte 2 estiver mesclada, você poderá enviar esses materiais pelo site do GitHub, sem instalar o atualizador local. O envio cria uma proposta de alteração; **nada vai ao ar até você revisar e fazer o merge do Pull Request**.
+
+### Preparação comum
+
+1. Abra o repositório oficial `jsinatro/endogamiabarbalhense` no GitHub.
+2. Crie uma branch nova a partir de `main`. No seletor de branch, digite um nome, por exemplo `contribuicao-fotos-dezembro`, e escolha a opção de criar a branch (rótulo do botão a confirmar na interface atual do GitHub).
+3. Abra a pasta `entrada/` e entre na subpasta adequada: `fotos/`, `historias/` ou `blog/`.
+4. Use **Add file → Upload files** (rótulos a confirmar) e selecione os arquivos. Faça o envio na branch nova, nunca diretamente em `main`.
+5. Crie um Pull Request dessa branch para `main`. O workflow processa os arquivos, grava os resultados na mesma branch e comenta um relatório em português.
+6. Leia o relatório e a aba **Files changed**. Se houver recusa, corrija o arquivo indicado e envie uma nova alteração. O workflow falha enquanto houver recusas.
+7. Só depois de conferir texto, imagens, créditos, privacidade e diferenças, faça o merge. O site será atualizado pelo GitHub Pages após o merge.
+
+Os arquivos chamados `_EXEMPLO` são ignorados. Não os renomeie para usar como conteúdo; crie um arquivo novo seguindo o modelo.
+
+### Foto
+
+- Entre em `entrada/fotos/` e envie um arquivo com o padrão `ID--legenda.jpg`. Também são aceitos `.jpeg`, `.png` e `.webp`.
+- O ID deve existir no catálogo público. Para ligar uma foto a mais de uma pessoa, separe os IDs por `+`, por exemplo `EB-123+EB-456--reuniao-familiar.jpg`.
+- O arquivo original pode ter até **20 MB** e **40 megapixels**. O processador converte a imagem para WebP, limita o lado maior a 1600 pixels e remove os metadados incorporados.
+- Para registrar crédito, edite `entrada/fotos/creditos.txt` com uma linha por arquivo: `nome-exato-da-foto.jpg = Acervo pessoal de ...`. O crédito é opcional; a autorização de uso não é.
+- O processador adiciona a fotografia à galeria e atualiza `galeria/indice.json`. Uma foto ligada a várias pessoas é marcada como foto de grupo.
+
+### História de uma pessoa
+
+- Entre em `entrada/historias/` e envie um arquivo chamado exatamente com o ID público, seguido de `.md`: por exemplo, `EB-123.md`.
+- Escreva o texto em Markdown. Use `###` para subtítulos.
+- Não inclua um segundo cabeçalho `## ID:`: o processador cria ou atualiza o bloco correto em `biografias.md`.
+- O texto deve ter até 300 KB. O ID precisa estar no catálogo público. Um ID desconhecido ou um cabeçalho interno é recusado e o arquivo permanece na pasta de entrada.
+
+### Artigo do blog
+
+- Entre em `entrada/blog/` e envie um arquivo com nome em letras minúsculas, números e hífens, terminado em `.md`, por exemplo `historia-da-familia.md`.
+- Copie o formato de um artigo existente em `blog/posts/`. O cabeçalho entre dois separadores `---` precisa conter `title`, `description`, `category` e `date` (AAAA-MM-DD). Depois do segundo `---`, escreva o artigo.
+- Use uma das categorias já existentes: Comece por aqui; Fotografias e histórias; Pesquisa genealógica; Conceitos de genealogia; História de Barbalha.
+- A data não pode ser futura. Se incluir imagem, indique um arquivo existente da galeria em `image: /galeria/nome-da-foto.webp` e preencha também `alt` e `credit`.
+- O processador cria o arquivo em `blog/posts/` e regenera as páginas, o índice, o RSS e o sitemap. Não sobrescreve um artigo que já exista.
+
+### Como entender o relatório
+
+- **Processado com sucesso:** o arquivo foi incorporado às estruturas públicas e removido de `entrada/` na branch da proposta.
+- **Recusado:** o arquivo permanece em `entrada/`; o relatório explica o motivo. Corrija o nome, ID, formato ou conteúdo e envie novamente.
+- **Falha de validação:** os testes ou a validação do catálogo não passaram. Não faça merge até a causa ser resolvida.
+- **Workflow não executado:** confira se a alteração foi feita em uma branch do próprio repositório, se o Pull Request tem como destino `main` e se algum arquivo em `entrada/**` foi alterado. Pull Requests originados de forks são ignorados.
+
+O processador pode ser usado localmente, na raiz de uma cópia de trabalho:
+
+```sh
+python3 -m pip install Pillow==11.3.0
+python3 processar_entrada.py
+```
+
+Esse comando altera os arquivos da cópia local e remove da pasta `entrada/` somente os arquivos processados com sucesso. Faça-o apenas em uma branch/cópia que possa revisar. O script não lê nem envia GEDCOM.
+

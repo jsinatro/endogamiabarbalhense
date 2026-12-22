@@ -155,6 +155,39 @@ def guard_catalog_references(previous,db,source=None):
 def git_error(exc):
     return (exc.stderr or exc.stdout or str(exc)).strip() if isinstance(exc,subprocess.CalledProcessError) else str(exc)
 
+def prepare_photo(photo, ids, title, caption="", credit="", group=False, gallery=None,
+                  max_bytes=None, max_pixels=None, allowed_formats=None, gallery_dir=None):
+    """Converte uma foto e monta a entrada do índice usando a regra do Atualizador."""
+    path=Path(photo)
+    if max_bytes is not None and (path.is_symlink() or not path.is_file()):
+        raise ValueError("O arquivo precisa ser uma fotografia normal, não um atalho.")
+    if max_bytes is not None and (path.stat().st_size <= 0 or path.stat().st_size > max_bytes):
+        raise ValueError("A fotografia deve ter até 20 MB.")
+    from io import BytesIO
+    from PIL import Image, ImageOps
+    if max_bytes is not None:
+        with Image.open(path) as probe:
+            if allowed_formats and probe.format not in allowed_formats:
+                raise ValueError("O conteúdo não é uma imagem JPG, PNG ou WebP válida.")
+            if max_pixels is not None and probe.width*probe.height > max_pixels:
+                raise ValueError("A fotografia ultrapassa o limite de 40 megapixels.")
+            probe.verify()
+    gallery=gallery if gallery is not None else read_json(INDEX,[])
+    gallery_dir=Path(gallery_dir) if gallery_dir is not None else GALLERY
+    prefix=f'{ids[0]}--{slug(title)}'
+    filename=prefix+'.webp';n=2
+    while (gallery_dir/filename).exists() or any(x.get('file')==filename for x in gallery):
+        filename=f'{prefix}-{n}.webp';n+=1
+    with Image.open(path) as im:
+        im=ImageOps.exif_transpose(im).convert('RGB')
+        im.thumbnail((1600,1600))
+        im.info.clear()
+        buf=BytesIO();im.save(buf,'WEBP',quality=85,method=5)
+    item=dict(file=filename,ids=list(ids),title=title,caption=caption.strip(),
+              credit=credit.strip(),portrait=not group)
+    return filename,buf.getvalue(),item
+
+
 def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,caption='',credit='',group=False,existing=None):
     """Prepare public outputs in memory only; no worktree mutations."""
     previous=read_json(DATA,{})
@@ -175,19 +208,9 @@ def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,capti
     if photo or existing:
         if photo_id not in people: raise ValueError('Escolha uma pessoa pública para vincular a foto.')
         if photo:
-            from PIL import Image,ImageOps
-            prefix=f'{photo_id}--{slug(people[photo_id]["name"])}'
-            filename=prefix+'.webp';n=2
-            while (GALLERY/filename).exists() or any(x['file']==filename for x in gallery):
-                filename=f'{prefix}-{n}.webp';n+=1
-            from io import BytesIO
-            with Image.open(photo) as im:
-                im=ImageOps.exif_transpose(im).convert('RGB')
-                im.thumbnail((1600,1600))
-                im.info.clear()
-                buf=BytesIO();im.save(buf,'WEBP',quality=85,method=5)
-            changes[GALLERY/filename]=buf.getvalue()
-            gallery.append(dict(file=filename,ids=[photo_id],title=people[photo_id]['name'],caption=caption.strip(),credit=credit.strip(),portrait=not group))
+            filename,photo_data,item=prepare_photo(photo,[photo_id],people[photo_id]['name'],caption,credit,group,gallery)
+            changes[GALLERY/filename]=photo_data
+            gallery.append(item)
         else:
             item=next((x for x in gallery if x['file']==existing),None)
             if item is None or not (GALLERY/existing).is_file(): raise ValueError('Foto não encontrada.')
