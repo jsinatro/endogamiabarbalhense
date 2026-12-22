@@ -19,6 +19,7 @@ from validar_publicacao import PublicationIntegrityError
 INDIVIDUAL_TAGS = {"NAME", "SEX", "BIRT", "DEAT", "BURI", "NICK", "_AKA",
                    "REFN", "FAMC", "FAMS", "_FSFTID", "_ATLASID"}
 EVENT_TAGS = {"BIRT", "DEAT", "BURI"}
+BASE = Path(__file__).resolve().parent
 
 
 def _line(level, tag, value=""):
@@ -203,8 +204,13 @@ def main(argv=None):
     parser.add_argument("--previous", type=Path, default=Path("data/catalogo-publico.json"))
     args = parser.parse_args(argv)
     try:
+        master_path = args.mestre.resolve()
+        if master_path.is_relative_to(BASE):
+            raise ValueError("O GEDCOM mestre deve ficar fora da pasta do repositório público.")
+        if args.saida.exists():
+            raise ValueError(f"A saída já existe: {args.saida}. Revise ou mova o arquivo antes de gerar outro.")
         previous = json.loads(args.previous.read_text(encoding="utf-8"))
-        source = args.mestre.read_text(encoding="utf-8-sig")
+        source = master_path.read_text(encoding="utf-8-sig")
         sanitized, catalog = sanitize(source, previous)
         args.saida.parent.mkdir(parents=True, exist_ok=True)
         temporary = args.saida.with_name(args.saida.name + ".tmp")
