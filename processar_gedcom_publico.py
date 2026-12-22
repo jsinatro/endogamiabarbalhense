@@ -4,7 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
-from gerar_catalogo import build, records, person, shared_notes, ROOT_FS
+from gerar_catalogo import build, records, person, shared_notes, ROOT_FS, BOOK_ID
+from preparar_gedcom_publico import validate_public_value
 from gerar_seo import changes as seo_changes
 from atualizar import catalog_preview
 from validar_publicacao import PublicationIntegrityError, transition_findings_allow_historical_graph
@@ -44,6 +45,9 @@ def validate_public_source(source, catalog, previous):
         if record_type == "INDI":
             indi_count += 1
             for level, tag, value in lines:
+                validate_public_value(tag, value)
+                if level == 1 and tag == "REFN" and not BOOK_ID.fullmatch(value):
+                    raise ValueError("Numeração REFN inválida no GEDCOM público.")
                 allowed = (tag in INDI_LEVEL1 if level == 1 else
                            tag in {"DATE", "PLAC", "NICK", "_AKA", "PEDI", "STAT"} if level == 2 else False)
                 if not allowed:
@@ -69,6 +73,7 @@ def validate_public_source(source, catalog, previous):
                     raise ValueError("O GEDCOM público contém ID Atlas que não estava autorizado no catálogo anterior.")
         elif record_type == "FAM":
             for level, tag, value in lines:
+                validate_public_value(tag, value)
                 allowed = (tag in FAM_LEVEL1 if level == 1 else tag == "DATE" if level == 2 else False)
                 if not allowed:
                     raise ValueError(f"Campo não permitido em família no GEDCOM público: {tag}.")
