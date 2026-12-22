@@ -34,6 +34,8 @@ MASTER = """0 HEAD
 1 CHIL @I3@
 1 MARR
 2 DATE 1860
+1 DIV Y
+2 DATE 1882
 0 @N1@ NOTE endereço e informação privada
 0 @S1@ SOUR documento privado
 0 TRLR
@@ -58,6 +60,7 @@ class PublicGedcomPreparationTests(unittest.TestCase):
         self.assertNotIn("endereço e informação privada", sanitized)
         self.assertNotIn("documento privado", sanitized)
         self.assertNotIn("Pessoa /Viva/", sanitized)
+        self.assertNotIn("1882", sanitized)
 
     def test_eligible_person_without_permanent_identity_is_rejected(self):
         source = """0 HEAD
