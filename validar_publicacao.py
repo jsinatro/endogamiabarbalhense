@@ -101,6 +101,8 @@ def transition_findings(previous, candidate):
                 or ident != "EB-"+str(person.get("bookId", "")).replace(".", "-"))):
             errors.add(finding("ID_NOVO", ident))
         old = op.get(ident, {})
+        if not isinstance(old, dict):
+            old = {}
         for key in ("familySearchId", "atlasId"):
             if person.get(key) and person.get(key) != old.get(key):
                 errors.add(finding("ID_PRIVADO_NOVO", ident, key))
@@ -108,7 +110,8 @@ def transition_findings(previous, candidate):
         if ident in na:
             errors.add(finding("ALIAS_PERDIDO", ident))
     for alias, target in na.items():
-        if alias not in oa and target in np and alias != "EB-"+str(np[target].get("bookId", "")).replace(".", "-"):
+        if (alias not in oa and isinstance(target, str) and target in np
+                and alias != "EB-"+str(np[target].get("bookId", "")).replace(".", "-")):
             errors.add(finding("ID_NOVO", alias))
     return errors
 
