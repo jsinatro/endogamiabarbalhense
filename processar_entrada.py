@@ -11,7 +11,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from atualizar import upsert_bio
+from atualizar import prepare_photo, upsert_bio
 from blog_editorial import load_posts
 from gerar_seo import ARTICLES, changes as seo_changes
 
@@ -58,51 +58,6 @@ def read_credits(path):
             continue
         credits[filename] = credit
     return credits, malformed
-
-
-def convert_photo(path):
-    if path.is_symlink() or not path.is_file():
-        raise ValueError("O arquivo precisa ser uma fotografia normal, não um atalho.")
-    if path.suffix.lower() not in PHOTO_EXTENSIONS:
-        raise ValueError("Formato não aceito. Use JPG, JPEG, PNG ou WebP.")
-    size = path.stat().st_size
-    if size <= 0 or size > MAX_PHOTO_BYTES:
-        raise ValueError("A fotografia deve ter até 20 MB.")
-    try:
-        from io import BytesIO
-        from PIL import Image, ImageOps, UnidentifiedImageError
-        with Image.open(path) as probe:
-            if probe.format not in {"JPEG", "PNG", "WEBP"}:
-                raise ValueError("O conteúdo não é uma imagem JPG, PNG ou WebP válida.")
-            width, height = probe.size
-            if width <= 0 or height <= 0 or width * height > MAX_PHOTO_PIXELS:
-                raise ValueError("A fotografia ultrapassa o limite de 40 megapixels.")
-            probe.verify()
-        with Image.open(path) as image:
-            image = ImageOps.exif_transpose(image).convert("RGB")
-            image.thumbnail((1600, 1600))
-            image.info.clear()
-            buffer = BytesIO()
-            image.save(buffer, "WEBP", quality=85, method=5)
-            data = buffer.getvalue()
-    except ImportError as exc:
-        raise ValueError("A biblioteca Pillow não está instalada.") from exc
-    except (OSError, UnidentifiedImageError) as exc:
-        raise ValueError("Não foi possível ler a fotografia. Verifique o arquivo.") from exc
-    if not (data[:4] == b"RIFF" and data[8:12] == b"WEBP"):
-        raise ValueError("A conversão para WebP não foi confirmada.")
-    return data
-
-
-def next_photo_name(gallery_dir, index, first_id, caption, reserved):
-    stem = f"{first_id}--{slug(caption)}"
-    existing = {item.get("file") for item in index if isinstance(item, dict)}
-    name = stem + ".webp"
-    suffix = 2
-    while name in existing or name in reserved or (gallery_dir / name).exists():
-        name = f"{stem}-{suffix}.webp"
-        suffix += 1
-    return name
 
 
 def atomic_write(path, data):
@@ -163,18 +118,15 @@ def process(base=BASE):
                     canonical_ids.append(canonical)
             if len(canonical_ids) != len(supplied_ids):
                 raise ValueError("O mesmo ID foi informado mais de uma vez.")
-            filename = next_photo_name(base / "galeria", gallery,
-                                       canonical_ids[0], caption, reserved_photo_names)
-            image_bytes = convert_photo(path)
+            title = people[canonical_ids[0]].get("name") or caption.strip()
+            filename, image_bytes, item = prepare_photo(
+                path, canonical_ids, title, caption, credits.get(path.name, ""),
+                group=len(canonical_ids) > 1, gallery=gallery,
+                max_bytes=MAX_PHOTO_BYTES, max_pixels=MAX_PHOTO_PIXELS,
+                allowed_formats={"JPEG", "PNG", "WEBP"},
+            )
             reserved_photo_names.add(filename)
-            gallery.append({
-                "file": filename,
-                "ids": canonical_ids,
-                "title": caption.strip(),
-                "caption": caption.strip(),
-                "credit": credits.get(path.name, ""),
-                "portrait": len(canonical_ids) == 1,
-            })
+            gallery.append(item)
             output_files[base / "galeria" / filename] = image_bytes
             successful_inputs.append(path)
             processed_credit_names.add(path.name)
