@@ -26,6 +26,8 @@ O GEDCOM mestre é a fonte oficial de genealogia e permanece privado, fora do re
 
 O exportador deve reutilizar as regras de elegibilidade e identidade de `gerar_catalogo.py`, retirar notas, fontes, mídia e dados de contato, preservar apenas IDs permanentes já autorizados e interromper quando houver pessoa elegível sem identificação permanente. Antes de gravar, deve reconstruir o catálogo a partir do GEDCOM saneado e exigir igualdade com o catálogo gerado diretamente do mestre. O workflow revalida o arquivo recebido, compara IDs e vínculos com o catálogo anterior, bloqueia pessoas com fotos ou biografias órfãs e exige confirmação numérica exata para retiradas intencionais.
 
+Na validação de transições, inconsistências genealógicas de vínculo já presentes no catálogo de referência podem ser preservadas, mas somente quando os mesmos alertas permanecem inalterados. Não permita novos alertas de grafo nem flexibilize verificações de estrutura, privacidade, identidade ou aliases.
+
 Verifique os arquivos finais antes da publicação, inclusive nomes, datas, vínculos, textos livres, mídias, índices e arquivos acessíveis diretamente ou em cache. Ocultar informações na tela é insuficiente.
 
 Mantenha o Atlas do portal exclusivamente em modo visitante, para leitura. Nunca habilite edição de pessoas ou famílias, importação ou exportação do GEDCOM mestre, acesso a dados particulares ou protegidos, nem funções administrativas ou comerciais.
