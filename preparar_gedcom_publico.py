@@ -20,9 +20,9 @@ INDIVIDUAL_TAGS = {"NAME", "SEX", "BIRT", "DEAT", "BURI", "NICK", "_AKA",
                    "REFN", "FAMC", "FAMS", "_FSFTID", "_ATLASID"}
 EVENT_TAGS = {"BIRT", "DEAT", "BURI"}
 BASE = Path(__file__).resolve().parent
-EMAIL_VALUE = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}", re.I)
-PHONE_VALUE = re.compile(r"(?<!\\d)(?:\\+?55[ .-]*)?\\(?\\d{2}\\)?[ .-]*9?\\d{4}[ .-]?\\d{4}(?!\\d)")
-ADDRESS_VALUE = re.compile(r"\\b(?:rua|avenida|av\\.?|travessa|alameda|rodovia|estrada|praça)\\b.*\\b\\d{1,5}\\b|\\bCEP\\b", re.I)
+EMAIL_VALUE = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.I)
+PHONE_VALUE = re.compile(r"(?<!\d)(?:\+?55[ .-]*)?\(?\d{2}\)?[ .-]*9?\d{4}[ .-]?\d{4}(?!\d)")
+ADDRESS_VALUE = re.compile(r"\b(?:rua|avenida|av\.?|travessa|alameda|rodovia|estrada|praça)\b.*\b\d{1,5}\b|\bCEP\b", re.I)
 
 
 def validate_public_value(tag, value):
