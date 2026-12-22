@@ -123,7 +123,7 @@ def process(base=BASE):
                 path, canonical_ids, title, caption, credits.get(path.name, ""),
                 group=len(canonical_ids) > 1, gallery=gallery,
                 max_bytes=MAX_PHOTO_BYTES, max_pixels=MAX_PHOTO_PIXELS,
-                allowed_formats={"JPEG", "PNG", "WEBP"},
+                allowed_formats={"JPEG", "PNG", "WEBP"}, gallery_dir=base / "galeria",
             )
             reserved_photo_names.add(filename)
             gallery.append(item)
