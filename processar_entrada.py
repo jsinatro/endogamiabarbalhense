@@ -8,7 +8,6 @@ import argparse
 import json
 import re
 import sys
-import unicodedata
 from pathlib import Path
 
 from atualizar import prepare_photo, upsert_bio
@@ -25,12 +24,6 @@ ID_PATTERN = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]{0,63}\Z")
 
 def read_json(path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else default
-
-
-def slug(value, limit=72):
-    normalized = unicodedata.normalize("NFKD", value)
-    ascii_value = normalized.encode("ascii", "ignore").decode("ascii").lower()
-    return re.sub(r"[^a-z0-9]+", "-", ascii_value).strip("-")[:limit].rstrip("-") or "foto"
 
 
 def resolve_id(value, people, aliases):
