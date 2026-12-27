@@ -4,3 +4,7 @@
 @media(max-width:800px){.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--border);padding:10px 14px}aside nav{display:flex;overflow:auto;margin:5px 0}aside nav button{width:auto;white-space:nowrap}aside>button{display:inline-block;width:auto;font-size:11px}aside>p,aside>hr,aside>.eyebrow{display:none}.grid2{grid-template-columns:1fr}header .pill{display:none}main{padding:17px}.candidate{grid-template-columns:1fr}.brand small{font-size:9px}}
 
 .wide{width:100%;text-align:left;overflow-wrap:anywhere;white-space:normal}
+
+.nta-file-hidden{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.nta-file-picker{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nta-file-status{overflow-wrap:anywhere}
