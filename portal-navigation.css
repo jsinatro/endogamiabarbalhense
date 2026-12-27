@@ -490,3 +490,9 @@ body .eb-mobile-nav .eb-participate-menu>a{padding:11px 8px 11px 32px;font-size:
 body .eb-mobile-nav .eb-participate.eb-current>summary{color:var(--nav-active)}
 #apoio-projeto{scroll-margin-top:110px}
 @media print{body .eb-participate{display:none!important}}
+
+/* Rodada 1: alinhamento do chevron Participe, respiro em Meu ramo e botoes de compartilhar */
+body .eb-participate-chevron{display:inline-flex;align-items:center;flex:none;transition:transform .18s ease}
+body .eb-header .eb-participate>summary{line-height:1.25;height:100%}
+body.memorial-home #ramo-result .actions,body.memorial-home #meu-ramo .actions{margin-top:12px;gap:8px}
+body.memorial-editorial.eb-blog .blog-share button,body.memorial-editorial.eb-blog .blog-share a{min-height:40px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;line-height:1.2}
