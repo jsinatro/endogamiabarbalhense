@@ -38,7 +38,7 @@ function evidence(c){const ev=c.evidence;if(!ev&&!c.paths&&!c.mentions)return ''
  return h;}
 function render(){renderNav();$('welcome').hidden=!!doc;$('work').hidden=!doc;for(const id of ['save','original','report','atlas-report','export','undo','redo','rescan'])$(id).disabled=!doc;if(!doc)return;
  const s=stats(queue);$('file-label').textContent=filename+' · GEDCOM '+doc.version+' · '+analysis.model.people.size.toLocaleString('pt-BR')+' pessoas · '+analysis.model.families.size.toLocaleString('pt-BR')+' famílias · '+analysis.errors.length+' alertas estruturais';
- $('module-title').textContent=module;$('module-desc').textContent=descriptions[module];$('overall').value=s.pct;$('overall-percent').textContent=s.pct+'%';
+ $('module-title').textContent=module;$('module-desc').textContent=descriptions[module];if($('catalog-open'))$('catalog-open').hidden=module!=='Lugares';$('overall').value=s.pct;$('overall-percent').textContent=s.pct+'%';
  $('metrics').innerHTML=[[s.seen,'Analisados'],[s.done,'Resolvidos'],[s.ignored,'Ignorados'],[s.pending+s.later,'Pendentes (incl. adiados)']].map(([v,k])=>'<div class="metric"><b>'+v.toLocaleString('pt-BR')+'</b><span>'+k+'</span></div>').join('');
  const filter=$('filter').value,searchNorm=v=>String(v||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase(),q=searchNorm($('query').value.trim()),size=+$('page-size').value,priority=$('priority').value;
  const category=c=>c.severity==='alta'||c.severity==='forte indício'?'high':c.severity==='informativa'?'info':'other';
