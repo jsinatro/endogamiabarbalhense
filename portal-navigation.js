@@ -14,6 +14,8 @@
   if(sheet&&!Array.from(sheet.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(sheet.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/'));const link=makeBlogLink();sheet.insertBefore(link,book||null);if(book)book.querySelector('span').textContent='Minha árvore genealógica'}
   const footerLinks=document.querySelector('.eb-footer-actions');
   if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Minha árvore genealógica →'}
+  const dossiersHref=new URL('/dossies/',location.origin).href;
+  if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(a=>a.href===dossiersHref)){const link=document.createElement('a');link.href=dossiersHref;link.textContent='Dossiês & Sites';footerLinks.insertBefore(link,footerLinks.querySelector('a'))}
 
   // O NTA é um projeto independente, não uma opção de colaboração do Endogamia.
   const ntaHref=new URL('/nta/',location.origin).href;
@@ -30,7 +32,7 @@
   if(sheet){const a=makeNtaLink(true),participate=sheet.querySelector('.eb-participate');sheet.insertBefore(a,participate||null)}
 
   // Um único menu de participação, inclusive em páginas editoriais antigas.
-  const participationHTML="<details class=\"eb-participate\"><summary><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z\"/></svg><span>Participe</span><svg class=\"eb-participate-chevron\" viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><div class=\"eb-participate-menu\"><a href=\"/#colabore\">Colabore com a pesquisa</a><a href=\"/#site-da-familia\">Seu site de família</a><a href=\"/#apoio-projeto\">Apoie o projeto</a></div></details>";
+  const participationHTML="<details class=\"eb-participate\"><summary><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z\"/></svg><span>Participe</span><svg class=\"eb-participate-chevron\" viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><div class=\"eb-participate-menu\"><a href=\"/#colabore\">Colabore com a pesquisa</a><a href=\"/dossies/\">Dossiês &amp; Sites Familiares</a><a href=\"/#apoio-projeto\">Apoie o projeto</a></div></details>";
   for(const container of [desktop,sheet]){
     if(!container||container.querySelector('.eb-participate'))continue;
     const old=[...container.querySelectorAll('a')].find(a=>a.hash==='#colabore');
@@ -92,7 +94,7 @@
       body.dataset.portalView=key;
       for(const a of document.querySelectorAll('.family-tabs a'))a.toggleAttribute('aria-current',a.hash==='#'+key);
     }
-    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Ramo do Autor',parentesco:'Parentesco',colabore:'Colabore com a pesquisa','site-da-familia':'Seu site de família'}[key]||'Início')):authorBranch?'Ramo do Autor':gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
+    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Ramo do Autor',parentesco:'Parentesco',colabore:'Colabore com a pesquisa'}[key]||'Início')):authorBranch?'Ramo do Autor':gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
     for(const a of document.querySelectorAll('.eb-nav a,.eb-mobile-nav a')){
       if(a.textContent.trim()===label||a.hash==='#apoio-projeto'&&location.hash==='#apoio-projeto')a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
