@@ -80,7 +80,7 @@
   more.addEventListener('toggle',()=>{if(more.open)show();else for(const panel of participation)if(more.contains(panel))panel.open=false});
   document.addEventListener('click',e=>{if(more.open&&(!mobile.contains(e.target)||e.target.closest('a')))more.open=false});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&more.open){more.open=false;more.querySelector('summary').focus()}});
-  const home=body.classList.contains('memorial-home'), gallery=body.classList.contains('memorial-gallery');
+  const home=body.classList.contains('memorial-home'), gallery=body.classList.contains('memorial-gallery'), authorBranch=body.classList.contains('eb-author-branch');
   const views=home?Array.from(document.querySelectorAll('main#inicio > section')):[];
   const keys=new Set(views.map(v=>v.dataset.view||v.id));
   const route=()=>keys.has(location.hash.slice(1))?location.hash.slice(1):'inicio';
@@ -92,7 +92,7 @@
       body.dataset.portalView=key;
       for(const a of document.querySelectorAll('.family-tabs a'))a.toggleAttribute('aria-current',a.hash==='#'+key);
     }
-    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Meu ramo',parentesco:'Parentesco',colabore:'Colabore com a pesquisa','site-da-familia':'Seu site de família'}[key]||'Início')):gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
+    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Ramo do Autor',parentesco:'Parentesco',colabore:'Colabore com a pesquisa','site-da-familia':'Seu site de família'}[key]||'Início')):authorBranch?'Ramo do Autor':gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
     for(const a of document.querySelectorAll('.eb-nav a,.eb-mobile-nav a')){
       if(a.textContent.trim()===label||a.hash==='#apoio-projeto'&&location.hash==='#apoio-projeto')a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
