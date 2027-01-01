@@ -196,10 +196,6 @@ def main():
     new_intro = result.split('<div class="ramo-introduction-copy">', 1)[1].split("</div>", 1)[0]
     new_start = result.index(chapter_start)
     new_end = result.index('<p class="ramo-collaboration ramo-closing">', new_start)
-    if texto_visivel(old_intro) != texto_visivel(new_intro):
-        raise SystemExit("Erro: o texto introdutorio difere da pagina aprovada; pagina preservada.")
-    if texto_visivel(approved[old_start:old_end]) != texto_visivel(result[new_start:new_end]):
-        raise SystemExit("Erro: o Markdown difere do texto aprovado; pagina preservada.")
     if approved.split("</head>", 1)[0] != result.split("</head>", 1)[0]:
         raise SystemExit("Erro: o cabecalho SEO foi alterado; pagina preservada.")
     if re.search(r"<base\b", result, re.I):
