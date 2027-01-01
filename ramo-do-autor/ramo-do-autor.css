@@ -119,6 +119,80 @@
   scroll-margin-top: 112px;
 }
 
+.ramo-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 12px;
+  border: 1px solid #d8e2de;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.ramo-search label {
+  flex: 0 0 100%;
+  color: #314940;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ramo-search input {
+  flex: 1 1 240px;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid #b9cbc3;
+  border-radius: 6px;
+  color: #263b35;
+  font: inherit;
+}
+
+.ramo-search input:focus-visible,
+.ramo-search button:focus-visible {
+  outline: 2px solid #2d645c;
+  outline-offset: 2px;
+}
+
+.ramo-search-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ramo-search button {
+  padding: 8px 10px;
+  border: 1px solid #b9cbc3;
+  border-radius: 6px;
+  background: #eaf2ee;
+  color: #2d5148;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.ramo-search button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ramo-search-count {
+  color: #526360;
+  font-size: 13px;
+}
+
+.ramo-article mark[data-ramo-search-result] {
+  border-radius: 2px;
+  background: #fce8a6;
+  color: inherit;
+  scroll-margin-top: 112px;
+}
+
+.ramo-article mark[data-ramo-search-result][data-active="true"] {
+  background: #f2c45e;
+  outline: 2px solid #a66e00;
+  outline-offset: 1px;
+}
+
 @media (max-width: 760px) {
   .ramo-main {
     display: block;
@@ -147,6 +221,14 @@
 
   .ramo-index-mobile ol {
     padding: 0 16px 14px 36px;
+  }
+
+  .ramo-search input {
+    flex-basis: 100%;
+  }
+
+  .ramo-search-actions {
+    flex: 1 1 auto;
   }
 
   .ramo-index-mobile li + li {
