@@ -12,6 +12,7 @@
     'ficha-arvore':['/medicao/ficha-arvore/','Ficha no Atlas'], galeria:['/galeria.html','Galeria'], foto:['/medicao/foto/','Fotografia'],
     pessoas:['/pessoas/','Catálogo de pessoas'], ficha:['/medicao/ficha-historica/','Ficha histórica'],
     familia:['/medicao/familia/','Página de família'], livro:['/livro-2/','Livro'], metodologia:['/metodologia.html','Metodologia'],
+    'ramo-do-autor':['/ramo-do-autor/','Ramo do Autor'], dossies:['/dossies/','Dossiês e Sites Familiares'],
     artigos:['/blog/','Artigos'], erro:['/medicao/404/','Página não encontrada']
   });
   const tell=type=>parent.postMessage({type},origin);

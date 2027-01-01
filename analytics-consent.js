@@ -31,7 +31,9 @@
     if(p.startsWith('/pessoas/'))return ['ficha','ficha'];
     if(p==='/familias/')return ['familias','familias'];
     if(p.startsWith('/familias/'))return ['familia','familia'];
-    if(p==='/livro-2/'||p.startsWith('/livro/'))return ['livro','livro'];
+    if(p==='/ramo-do-autor/'||p==='/ramo-do-autor')return ['ramo-do-autor','ramo-do-autor'];
+    if(p==='/dossies/'||p==='/dossies')return ['dossies','dossies'];
+    if(p==='/livro-2/'||p==='/livro-2'||p.startsWith('/livro/'))return null;
     if(p==='/metodologia.html')return ['metodologia','metodologia'];
     if(p==='/'||p===''){
       const v=document.body.dataset.portalView||'inicio',key=homeViews.has(v)?v:'inicio';
@@ -45,7 +47,7 @@
     if(frame||choice!=='yes'||gpc())return;
     initAt=Date.now();last='';pending=null;ready=false;
     frame=document.createElement('iframe');frame.hidden=true;frame.title='Medição estatística opcional';frame.setAttribute('sandbox','allow-scripts');frame.referrerPolicy='no-referrer';
-    frame.src=new URL('analytics-frame.html?v=1',root).href;
+    frame.src=new URL('analytics-frame.html?v=2',root).href;
     document.body.append(frame);timer=setInterval(measure,700);measure();
   }
   function stop(){
