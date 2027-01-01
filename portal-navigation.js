@@ -3,10 +3,10 @@
   const body=document.body, header=document.querySelector('.eb-header'), mobile=document.querySelector('.eb-mobile-nav');
   if(!header||!mobile)return;
   // Um único service worker para todas as páginas, sem alternar a URL de registro.
-  if('serviceWorker' in navigator)navigator.serviceWorker.register(new URL('./sw.js',document.baseURI),{updateViaCache:'none'}).catch(()=>{});
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});
   const more=mobile.querySelector('details'), chrome=[header,mobile];
   // Blog em toda a navegação, inclusive páginas editoriais geradas anteriormente.
-  const blogHref=new URL('blog/',new URL('./',document.baseURI)).href;
+  const blogHref=new URL('/blog/',location.origin).href;
   const makeBlogLink=()=>{const a=document.createElement('a');a.href=blogHref;a.innerHTML="<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM4 17h15M8 8h7M8 12h7\"/></svg><span>Blog</span>";return a};
   const isBlogLink=a=>a.href===blogHref;
   const desktop=header.querySelector('.eb-nav'),sheet=more?.querySelector('.eb-more-sheet');
@@ -131,6 +131,6 @@
     window.addEventListener('popstate',focusFooter);
   }
   const share=document.querySelector('.eb-site-footer #share-site'), feedback=document.querySelector('#site-share-feedback');
-  if(share)share.addEventListener('click',async()=>{const url=new URL('./',document.baseURI).href;try{if(navigator.share){await navigator.share({title:'Endogamia Barbalhense',text:'Conheça a história da nossa família.',url});return}await navigator.clipboard.writeText(url);feedback.textContent='Link copiado para compartilhar.'}catch(e){if(e.name!=='AbortError')feedback.textContent='Copie o endereço do portal para compartilhar.'}});
+  if(share)share.addEventListener('click',async()=>{const url=new URL('/',location.origin).href;try{if(navigator.share){await navigator.share({title:'Endogamia Barbalhense',text:'Conheça a história da nossa família.',url});return}await navigator.clipboard.writeText(url);feedback.textContent='Link copiado para compartilhar.'}catch(e){if(e.name!=='AbortError')feedback.textContent='Copie o endereço do portal para compartilhar.'}});
 })();
 
