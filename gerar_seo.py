@@ -57,9 +57,84 @@ def eligible(p,year):
 def years(p):
     b=p.get('birthYear');d=p.get('deathYear')
     return f'{b}–{d}' if b and d else f'nasc. {b}' if b else f'fal. {d}' if d else ''
+MONTHS={'JAN':1,'FEB':2,'MAR':3,'APR':4,'MAY':5,'JUN':6,'JUL':7,'AUG':8,'SEP':9,'OCT':10,'NOV':11,'DEC':12,
+ 'janeiro':1,'fevereiro':2,'março':3,'marco':3,'abril':4,'maio':5,'junho':6,'julho':7,'agosto':8,
+ 'setembro':9,'outubro':10,'novembro':11,'dezembro':12,
+ 'january':1,'february':2,'march':3,'april':4,'june':6,'july':7,'august':8,'september':9,'october':10,'november':11,'december':12}
+MONTH_PT=['','janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']
+
+def esc(x):return html.escape(str(x or ''),quote=True)
+def norm(s):return ''.join(c for c in unicodedata.normalize('NFD',str(s).lower()) if unicodedata.category(c)!='Mn')
+def eligible(p):return bool(p.get('name') and p.get('name')!='Pessoa protegida' and p.get('isLiving') is False and p.get('deathRecorded') is True)
+def years(p):
+    b=p.get('birthYear');d=p.get('deathYear')
+    return f'{b}–{d}' if b and d else f'nasc. {b}' if b else f'fal. {d}' if d else ''
+def slugify(name):
+    s=re.sub(r'[^a-z0-9]+','-',norm(name)).strip('-')
+    return s or 'pessoa'
+def assign_slugs(people):
+    # Slug legível com ano de nascimento; colisão resolve com o ID, sempre igual entre execuções.
+    bases={}
+    for i,p in people.items():
+        base=slugify(p['name'])
+        if base=='pessoa':base='pessoa-'+slugify(i)
+        base+=(f"-{p['birthYear']}" if p.get('birthYear') else '')
+        bases.setdefault(base,[]).append(i)
+    slugs={}
+    for base,ids in bases.items():
+        for n,i in enumerate(sorted(ids)):
+            if n==0: slugs[i]=base
+            else:
+                cand=base+'-'+slugify(i)
+                k=2
+                while cand in slugs.values(): cand=f'{base}-{slugify(i)}-{k}';k+=1
+                slugs[i]=cand
+    assert len(set(slugs.values()))==len(slugs)
+    return slugs
+
+def parse_date(value):
+    """Devolve (texto em português, ISO ou None). Sem inventar precisão."""
+    v=str(value or '').strip().strip('()').strip()
+    if not v:return ('',None)
+    low=v.lower().rstrip('.')
+    qual=''
+    m=re.match(r'^(abt|est|cal|about|aproximadamente|aproxima|cerca de|c\.)\s+',low)
+    if m: qual='aproximadamente '; v=v[m.end():]; low=v.lower()
+    m=re.match(r'^(bef|before|antes de|antes)\s+',low)
+    if m: qual='antes de '; v=v[m.end():]; low=v.lower()
+    m=re.match(r'^(aft|after|depois de|após|apos)\s+',low)
+    if m: qual='depois de '; v=v[m.end():]; low=v.lower()
+    m=re.match(r'^(?:bet\s+(\d{3,4})\s+and|de\s+(\d{3,4})\s+a)\s+(\d{3,4})$',low)
+    if m:return (f'entre {m[1] or m[2]} e {m[3]}',None)
+    m=re.match(r'^início da década de (\d{3,4})$',low)
+    if m:return (f'início da década de {m[1]}',None)
+    def iso(y,mo=None,d=None):
+        if qual:return None
+        if d:return f'{int(y):04d}-{mo:02d}-{int(d):02d}'
+        if mo:return f'{int(y):04d}-{mo:02d}'
+        return f'{int(y):04d}'
+    m=re.match(r'^(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{3,4})$',v)
+    if m and (m[2].upper() in MONTHS or m[2].lower() in MONTHS):
+        mo=MONTHS.get(m[2].upper()) or MONTHS[m[2].lower()]
+        return (f'{qual}{int(m[1])} de {MONTH_PT[mo]} de {m[3]}',iso(m[3],mo,m[1]))
+    m=re.match(r'^(\d{1,2})\s+de\s+([a-zç]+)\s+de\s+(\d{3,4})$',low)
+    if m and m[2] in MONTHS:
+        mo=MONTHS[m[2]]
+        return (f'{qual}{int(m[1])} de {MONTH_PT[mo]} de {m[3]}',iso(m[3],mo,m[1]))
+    m=re.match(r'^([A-Za-z]{3,9})\s+(\d{3,4})$',v)
+    if m and (m[1].upper() in MONTHS or m[1].lower() in MONTHS):
+        mo=MONTHS.get(m[1].upper()) or MONTHS[m[1].lower()]
+        return (f'{qual}{MONTH_PT[mo]} de {m[2]}',iso(m[2],mo))
+    m=re.match(r'^([a-zç]+)\s+de\s+(\d{3,4})$',low)
+    if m and m[1] in MONTHS:
+        mo=MONTHS[m[1]]
+        return (f'{qual}{MONTH_PT[mo]} de {m[2]}',iso(m[2],mo))
+    m=re.match(r'^(\d{3,4})$',v)
+    if m:return (f'{qual}{m[1]}',iso(m[1]))
+    return (v,None)
+
 def card(url,title,desc):
     return f'<a class="seo-card" href="{esc(url)}"><strong>{esc(title)}</strong><small>{esc(desc)}</small></a>'
-def url_person(i):return '/pessoas/'+quote(i,safe='-')+'/'
 def url_atlas(i):return '/arvore.html#pessoa='+quote(i,safe='-')
 def parse_bios(text):
     headers=list(re.finditer(r'^##[ \t]+ID:[ \t]*(\S+)[ \t]*$',text,re.M|re.I))
@@ -125,10 +200,11 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     if '0' not in people:raise ValueError('Catálogo público sem registro elegível do Capitão Reinaldo.')
     aliases=db.get('legacyIds',{})
     bios={aliases.get(i,i):b for i,b in parse_bios(bio_text).items() if b and aliases.get(i,i) in people}
-    selected=sorted((set(FEATURED)|set(bios))&set(people),key=lambda i:(i!='0',norm(people[i]['name']),i))
-    selected_set=set(selected)
+    slugs=assign_slugs(people)
+    lastmod=str(db.get('meta',{}).get('generatedAt') or datetime.date.today().isoformat())[:10]
+    def url_person(i):return '/pessoas/'+slugs[i]+'/'
     files={};canon=['','arvore.html','galeria.html','ramo-do-autor/','dossies/']
-    def page(path,title,desc,body,blog='',image=''):
+    def page(path,title,desc,body,blog='',image='',jsonld=None):
         assert path.endswith('/') or path.endswith('.html')
         url=ORIGIN+'/'+path
         filename=path+'index.html' if path.endswith('/') else path
@@ -139,6 +215,11 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
             s=s.replace('</body>','<script src="/blog/blog.js?v=1"></script></body>')
             if blog=='article':s=s.replace('property="og:type" content="website"','property="og:type" content="article"')
             if image:s=s.replace('property="og:image" content="https://endogamiabarbalhense.com.br/images/brasao-sousa-transparente.webp"','property="og:image" content="'+esc(ORIGIN+image)+'"')
+        if image and not blog:
+            s=s.replace('property="og:image" content="https://endogamiabarbalhense.com.br/images/brasao-sousa-transparente.webp"','property="og:image" content="'+esc(ORIGIN+image)+'"')
+            s=s.replace('property="og:type" content="website"','property="og:type" content="profile"')
+        if jsonld is not None:
+            s=s.replace('</head>','<script type="application/ld+json">'+json.dumps(jsonld,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+'</script></head>')
         if '@@' in s:raise ValueError('Marcador de template não resolvido.')
         files[filename]=s.encode('utf-8');canon.append(path)
     def redirect(path,target):
@@ -147,25 +228,31 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     def person_link(i):
         if i not in people:return ''
         p=people[i];name=esc(p['name']);date=esc(years(p))
-        return f'<a href="{url_person(i) if i in selected_set else url_atlas(i)}">{name}</a>'+(' · '+date if date else '')
+        return f'<a href="{url_person(i)}">{name}</a>'+(' · '+date if date else '')
     def person_card(i):
-        p=people[i];return card(url_person(i) if i in selected_set else url_atlas(i),p['name'],years(p) or 'Ficha histórica')
+        p=people[i];return card(url_person(i),p['name'],years(p) or 'Ficha histórica')
     def grid(items):return '<div class="seo-grid">'+''.join(items)+'</div>'
     def note():return '<p class="seo-note">O recorte público omite pessoas protegidas e relações não publicadas. A ausência de um nome não comprova ausência de parentesco. Consulte os documentos originais.</p>'
     def intro(title,desc):return '<p class="seo-kicker">Endogamia Barbalhense · Acervo editorial</p><h1>'+esc(title)+'</h1><p class="seo-lede">'+esc(desc)+'</p>'
-    # The full alphabetical directory lists every eligible person, also those
-    # without editorial biographies or a connection to the central tree.
+    # Índice por letra: a lista inteira numa página só pesava demais.
     ordered=sorted(people,key=lambda i:(norm(people[i]['name']),i))
     groups={}
     for i in ordered:
-        initial=norm(people[i]['name'])[:1].upper() or 'Outros'
+        initial=norm(people[i]['name'])[:1].upper()
+        if not initial.isalpha():initial='Outros'
         groups.setdefault(initial,[]).append(i)
-    directory='<p><strong>'+str(len(ordered))+' pessoas com falecimento registrado.</strong> Procure pelo nome no Atlas ou percorra a lista alfabética.</p><p><a class="seo-button" href="/arvore.html">Pesquisar no Atlas</a></p>'
-    directory+='<p>'+ ' · '.join('<a href="#letra-'+esc(letter)+'">'+esc(letter)+'</a>' for letter in groups)+'</p>'
-    for letter,ids in groups.items():
-        directory+='<section id="letra-'+esc(letter)+'"><h2>'+esc(letter)+'</h2>'+grid([person_card(i) for i in ids])+'</section>'
-    page('pessoas/','Pessoas e fichas históricas','Lista alfabética de todas as pessoas falecidas no acervo genealógico do Endogamia Barbalhense.',intro('Pessoas e fichas históricas','Catálogo público completo, consultável no Atlas.')+directory+note())
-    for i in selected:
+    letters=sorted(groups,key=lambda x:(x=='Outros',x))
+    directory=f'<p><strong>{len(ordered)} pessoas com falecimento registrado.</strong> Cada nome tem página própria; procure pelo nome na Árvore ou percorra a lista por letra.</p><p><a class="seo-button" href="/arvore.html">Pesquisar na Árvore</a></p>'
+    directory+=grid([card('/pessoas/letra-'+l.lower()+'/',l,f'{len(groups[l])} pessoas') for l in letters])
+    page('pessoas/','Pessoas e fichas históricas','Lista de todas as pessoas falecidas no acervo genealógico do Endogamia Barbalhense, por letra.',intro('Pessoas e fichas históricas','Catálogo público completo, uma página para cada pessoa.')+directory+note())
+    for l in letters:
+        ids=groups[l]
+        body=intro(f'Pessoas — {l}',f'{len(ids)} pessoas do acervo cujo nome começa com {l}.')
+        body+='<p>'+ ' · '.join('<a href="/pessoas/letra-'+x.lower()+'/">'+esc(x)+'</a>' for x in letters)+'</p>'
+        body+=grid([person_card(i) for i in ids])+note()
+        page('pessoas/letra-'+l.lower()+'/',f'Pessoas — {l}',f'Pessoas do acervo genealógico do Endogamia Barbalhense com nome começando por {l}.',body)
+    # Uma página para cada pessoa do catálogo público.
+    for i in ordered:
         p=people[i];name=p['name'];date=years(p)
         title='Capitão Reinaldo Alves de Sousa' if i=='0' else name
         desc=f'{title}'+(f' ({date})' if date else '')+' — ficha histórica do acervo genealógico de Barbalha e do Cariri.'
@@ -180,15 +267,40 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         if portrait_file:
             body+=f'<figure><img class="seo-photo" src="/galeria/{quote(portrait_file)}" alt="{esc(title)}" loading="lazy"><figcaption>Acervo fotográfico · <a href="/galeria.html">Galeria</a></figcaption></figure>'
         if i in bios:body+='<article>'+markdown_safe(bios[i])+'</article>'
+        birth_text,birth_iso=parse_date(p.get('birthDate') or (str(p['birthYear']) if p.get('birthYear') else ''))
+        death_text,death_iso=parse_date(p.get('deathDate') or (str(p['deathYear']) if p.get('deathYear') else ''))
         body+='<h2>Registro histórico</h2><dl>'
-        for label,value in [('Nome',name),('Nascimento',p.get('birthDate') or p.get('birthYear')),('Local de nascimento',p.get('birthPlace')),('Falecimento',p.get('deathDate') or p.get('deathYear')),('Local de falecimento',p.get('deathPlace'))]:
+        rows=[('Nome',name)]
+        if p.get('alternateNames'):rows.append(('Também registrado como',', '.join(p['alternateNames'])))
+        rows+=[('Nascimento',birth_text),('Local de nascimento',p.get('birthPlace')),('Falecimento',death_text),('Local de falecimento',p.get('deathPlace'))]
+        for label,value in rows:
             if value:body+=f'<dt><strong>{esc(label)}</strong></dt><dd>{esc(value)}</dd>'
         body+='</dl>'
         for label,ids in [('Pais',[p.get('fatherId'),p.get('motherId')]),('Cônjuges',p.get('spouseIds',[])),('Filhos no catálogo histórico',p.get('childrenIds',[]))]:
             links=[person_link(j) for j in ids if j in people]
             if links:body+=f'<h2>{label}</h2><ul class="seo-list">'+''.join('<li>'+x+'</li>' for x in links)+'</ul>'
         body+=f'<p><a class="seo-button" href="{url_atlas(i)}">Abrir ficha e árvore no Atlas</a></p>'+note()
-        page(url_person(i).lstrip('/'),title,desc,body)
+        def ref(j):
+            return {'@type':'Person','name':people[j]['name'],'url':ORIGIN+url_person(j)}
+        ld={'@context':'https://schema.org','@type':'Person','name':name,'url':ORIGIN+url_person(i)}
+        if p.get('alternateNames'):ld['alternateName']=list(p['alternateNames'])
+        if birth_iso:ld['birthDate']=birth_iso
+        if death_iso:ld['deathDate']=death_iso
+        if p.get('birthPlace'):ld['birthPlace']={'@type':'Place','name':p['birthPlace']}
+        if p.get('deathPlace'):ld['deathPlace']={'@type':'Place','name':p['deathPlace']}
+        if portrait_file:ld['image']=ORIGIN+'/galeria/'+quote(portrait_file)
+        parents=[ref(j) for j in [p.get('fatherId'),p.get('motherId')] if j in people]
+        if parents:ld['parent']=parents
+        spouses=[ref(j) for j in p.get('spouseIds',[]) if j in people]
+        if spouses:ld['spouse']=spouses
+        children=[ref(j) for j in p.get('childrenIds',[]) if j in people]
+        if children:ld['children']=children
+        if p.get('familySearchId'):
+            ld['sameAs']=['https://www.familysearch.org/tree/person/details/'+quote(str(p['familySearchId']),safe='-')]
+        page(url_person(i).lstrip('/'),title,desc,body,jsonld=ld,image=('/galeria/'+quote(portrait_file)) if portrait_file else '')
+    # Endereços antigos por ID continuam funcionando, apontando para o slug.
+    for i in sorted((set(FEATURED)|set(bios))&set(people)):
+        redirect('pessoas/'+quote(i,safe='-')+'/',url_person(i))
     fcards=[]
     for slug,(name,pattern) in FAMILIES.items():
         ids=sorted([i for i,p in people.items() if re.search(pattern,norm(' '.join([p['name'],*p.get('alternateNames',[])])))],key=lambda i:(norm(people[i]['name']),i))
@@ -210,11 +322,13 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     for slug in ('fotos-parte-01','fotos-parte-2','fotos-parte-3','fotos-parte-4','fotos-parte-5','tag/fotos-de-familia'):
         redirect(slug+'/','/galeria.html')
     for slug,i in [('josefa-alves-de-sousa','G6MD-VQH'),('reinaldo-severino-de-sousa','GDCS-D1D'),('severo-de-sousa-lima-mestre-sousa','GDLM-86C')]:
-        if i in selected_set:redirect(slug+'/',url_person(i))
+        if i in people:redirect(slug+'/',url_person(i))
     redirect('tag/sosa-stradonitz/','/numeracao-de-sosa-stradonitz/')
     redirect('tag/viardo/','/familias/viardo/')
+    # Mapa slug↔ID para a Árvore e usos futuros.
+    files['data/pessoas-slugs.json']=(json.dumps({i:slugs[i] for i in ordered},ensure_ascii=False,indent=1,sort_keys=True)+'\n').encode()
     # O sitemap contém apenas URLs canônicos, não redirecionamentos.
-    files['sitemap.xml']=('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+xml_escape(ORIGIN+'/'+p)+'</loc></url>\n' for p in dict.fromkeys(canon))+'</urlset>\n').encode()
+    files['sitemap.xml']=('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+xml_escape(ORIGIN+'/'+p)+'</loc><lastmod>'+lastmod+'</lastmod></url>\n' for p in dict.fromkeys(canon))+'</urlset>\n').encode()
     files[MANIFEST]=(json.dumps(sorted(files),ensure_ascii=False,indent=2)+'\n').encode()
     return files
 
