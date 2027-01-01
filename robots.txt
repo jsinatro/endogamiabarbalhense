@@ -6,6 +6,8 @@ Allow: /$
 Allow: /index.html
 Allow: /arvore.html
 Allow: /galeria.html
+Allow: /ramo-do-autor/
+Allow: /dossies/
 Allow: /sitemap.xml
 Allow: /google*.html$
 Allow: /*.css

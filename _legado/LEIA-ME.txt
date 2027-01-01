@@ -1,0 +1,3 @@
+ATUALIZAR.sh foi arquivado por ser o atalho antigo da interface gráfica.
+O arquivo atualizar.py foi restaurado na raiz porque ainda fornece funções
+importadas por processar_entrada.py, processar_gedcom_publico.py e pelos testes.
