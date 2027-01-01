@@ -1,0 +1,3 @@
+ATUALIZAR.sh e atualizar.py foram arquivados: nenhum fluxo de producao ativo os chama.
+O atualizador antigo dependia de tarefas locais mais amplas que este gerador simples.
+Para gerar a pagina do Ramo do Autor, use: python3 scripts/gerar_site.py
