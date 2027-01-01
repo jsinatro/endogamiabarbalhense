@@ -329,6 +329,11 @@ function treeRelatives(p,mode){
  if(mode==='descendants')ids.sort((a,b)=>(Number(people[a].birthYear)||Infinity)-(Number(people[b].birthYear)||Infinity)||String(people[a].name).localeCompare(String(people[b].name),'pt-BR')||a.localeCompare(b));
  return ids;
 }
+function descendantRelation(level,sex){
+ const names=[['Filho','Filha','Filho(a)'],['Neto','Neta','Neto(a)'],['Bisneto','Bisneta','Bisneto(a)'],['Trineto','Trineta','Trineto(a)'],['Tetraneto','Tetraneta','Tetraneto(a)'],['Pentaneto','Pentaneta','Pentaneto(a)']];
+ const row=names[level-1];if(!row)return 'Descendente · geração '+level;
+ return sex==='M'?row[0]:sex==='F'?row[1]:row[2];
+}
 function buildTree(id,mode,depth){
  const key=String(id),state={count:0,truncated:false,cycles:0,unique:0,omitted:0,alternate:0};
  if(!treePublic(people[key]))return {root:null,...state};
@@ -344,7 +349,7 @@ function buildTree(id,mode,depth){
   for(const rid of relatives){
    if(node.path.includes(rid)){state.cycles++;continue}
    if(state.count>=treeLimit){state.truncated=true;state.omitted++;node.limited=true;continue}
-   const relation=mode==='ancestors'?(String(p.fatherId)===rid?'Pai':'Mãe'):'Filho(a)';
+   const relation=mode==='ancestors'?(String(p.fatherId)===rid?'Pai':'Mãe'):descendantRelation(node.level+1,people[rid].sex);
    const child=make(rid,node.level+1,node.branchKey+'/'+encodeURIComponent(rid),[...node.path,rid],relation);
    node.children.push(child);queue.push(child);state.count++;counts.set(rid,(counts.get(rid)||0)+1);
   }
@@ -567,8 +572,22 @@ function fitTree(section){
   mapX=(v.clientWidth-40-c.offsetWidth*treeZoom)/2;mapY=space.top+(availableHeight-c.offsetHeight*treeZoom)/2;applyCamera(section);v.dispatchEvent(new Event('camera-reset-size'));
 }
 function initialTreeView(section){
-  const v=section.querySelector('.tree-viewport');
-  if(!v||v.clientWidth>520){fitTree(section);return;}
+  const v=section.querySelector('.tree-viewport'),c=section.querySelector('.tree-canvas');
+  if(!v)return;
+  if(treeMode==='descendants'&&c&&c.offsetWidth&&c.offsetHeight){
+    const space=updateTreeToolbarSpace(section),availableHeight=Math.max(30,v.clientHeight-space.top-space.bottom);
+    const fitZoom=Math.min(1,Math.max(.025,Math.min(Math.max(30,v.clientWidth-76)/c.offsetWidth,availableHeight/c.offsetHeight)));
+    if(fitZoom<.55){
+      // Descendência grande: abrir ampliada na pessoa central, com nomes
+      // legíveis. Encolher tudo para caber na tela deixava o zoom em 3%.
+      treeZoom=.85;mapX=0;mapY=0;applyCamera(section);
+      const root=section.querySelector('.tree-card.root');
+      if(root){focusTreeElement(section,root);if(v.clientWidth>520)moveCameraBy(section,-Math.round(v.clientWidth*.27),0);}
+      else fitTree(section);
+      v.dispatchEvent(new Event('camera-reset-size'));return;
+    }
+  }
+  if(v.clientWidth>520){fitTree(section);return;}
   // Em telas estreitas, prioriza a pessoa central em escala legível;
   // o restante da árvore continua acessível por pan e zoom para fora.
   treeZoom=1;mapX=0;mapY=0;applyCamera(section);
@@ -591,15 +610,18 @@ function renderTree(reset=true,anchor=null){
   const depthSelect=section.querySelector('#tree-depth');depthSelect.innerHTML=Array.from({length:treeMode==='fan'?8:6},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'</option>').join('');depthSelect.value=treeMode==='fan'?fanDepth:treeDepth;
   section.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===treeMode)));updateTreeToolbarSpace(section);
   if(treeMode==='fan'){renderFan(section,reset);return;}
-  section.querySelector('.tree-intro').textContent='Arraste para explorar, use + ou − em cada ramo e clique no nome para abrir a ficha. No celular, deslize a árvore.';
   const result=buildTree(selected,treeMode,treeDepth),canvas=section.querySelector('.tree-canvas'),v=section.querySelector('.tree-viewport');
+  section.querySelector('.tree-intro').textContent=treeMode==='descendants'&&result.count>41
+    ?'São muitos descendentes, então a árvore abre ampliada na pessoa central. Arraste para explorar, recolha ramos com − ou diminua as gerações para ver menos gente de uma vez. Clique no nome para abrir a ficha.'
+    :'Arraste para explorar, use + ou − em cada ramo e clique no nome para abrir a ficha. No celular, deslize a árvore.';
   canvas.innerHTML=result.root?treeDiagram(result.root,treeMode):'<p class="tree-message">Árvore indisponível: não há informação temporal suficiente para exibir seus vínculos com segurança.</p>';
-  const parts=[result.root?(result.count-1)+' ocorrências · '+(result.unique-1)+' parentes distintos · '+(treeMode==='ancestors'?'pais, avós e antepassados':'filhos, netos e descendentes'):'Nenhuma árvore exibida'];
+  const repeatedPlaces=result.count-result.unique;
+  const parts=[result.root?(result.count-1)+' lugares na árvore · '+(result.unique-1)+' pessoas diferentes'+(repeatedPlaces>0?' (a mesma pessoa aparece mais de uma vez porque os pais eram parentes)':'')+' · '+(treeMode==='ancestors'?'pais, avós e antepassados':'filhos, netos e descendentes'):'Nenhuma árvore exibida'];
   if(result.root&&result.count===1&&!treeCollapsed.size)parts.push('Não há parentes elegíveis nesta direção.');
   if(result.truncated)parts.push('Limite de '+treeLimit+' cartões; '+result.omitted+' expansões adicionais omitidas. Recolha ramos para explorar.');
   if(result.cycles)parts.push(result.cycles+' vínculos circulares omitidos.');if(result.alternate)parts.push('Há famílias de origem alternativas: esta visualização segue o par principal registrado.');
   if(treeCollapsed.size)parts.push('Ramos recolhidos: '+treeCollapsed.size+'.');
-  parts.push('Pessoas protegidas ou sem evidência temporal suficiente são omitidas. Repetições legítimas em ramos distintos são preservadas.');
+  parts.push('Pessoas protegidas ou sem evidência temporal suficiente são omitidas. Quem aparece repetido está em mais de um ramo da família.');
   section.querySelector('.tree-foot').textContent=parts.join(' ');
   section.querySelector('[data-action="back"]').disabled=!treeHistory.length;
   section.querySelector('[data-action="unfold"]').disabled=!treeCollapsed.size;
