@@ -24,6 +24,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           ref: main
+          token: ${{ secrets.PAGES_DEPLOY_TOKEN }}
 
       - name: Preparar Python
         uses: actions/setup-python@v6
