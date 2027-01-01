@@ -1,3 +1,3 @@
-ATUALIZAR.sh e atualizar.py foram arquivados: nenhum fluxo de producao ativo os chama.
-O atualizador antigo dependia de tarefas locais mais amplas que este gerador simples.
-Para gerar a pagina do Ramo do Autor, use: python3 scripts/gerar_site.py
+ATUALIZAR.sh foi arquivado por ser o atalho antigo da interface gráfica.
+O arquivo atualizar.py foi restaurado na raiz porque ainda fornece funções
+importadas por processar_entrada.py, processar_gedcom_publico.py e pelos testes.
