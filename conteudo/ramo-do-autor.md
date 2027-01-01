@@ -306,7 +306,7 @@ Casou com **Ana Aparecida Padilha**, com quem teve duas filhas:
 
 Nasceu em **Barbalha – CE** no dia 15 de setembro de 1965.
 
-Antônio faleceu de **meningite** em sua cidade natal por volta do ano de **1985**.
+Antônio faleceu de **meningite** por volta do ano de **1985**.
 
 #### 6.7.4. Maria do Socorro de Sousa
 
