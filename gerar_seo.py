@@ -127,7 +127,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     bios={aliases.get(i,i):b for i,b in parse_bios(bio_text).items() if b and aliases.get(i,i) in people}
     selected=sorted((set(FEATURED)|set(bios))&set(people),key=lambda i:(i!='0',norm(people[i]['name']),i))
     selected_set=set(selected)
-    files={};canon=['','arvore.html','galeria.html']
+    files={};canon=['','arvore.html','galeria.html','ramo-do-autor/','dossies/']
     def page(path,title,desc,body,blog='',image=''):
         assert path.endswith('/') or path.endswith('.html')
         url=ORIGIN+'/'+path
@@ -153,7 +153,6 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     def grid(items):return '<div class="seo-grid">'+''.join(items)+'</div>'
     def note():return '<p class="seo-note">O recorte público omite pessoas protegidas e relações não publicadas. A ausência de um nome não comprova ausência de parentesco. Consulte os documentos originais.</p>'
     def intro(title,desc):return '<p class="seo-kicker">Endogamia Barbalhense · Acervo editorial</p><h1>'+esc(title)+'</h1><p class="seo-lede">'+esc(desc)+'</p>'
-    page('livro-2/',"Minha árvore genealógica","Ascendentes diretos da pesquisa familiar, organizados por geração e pela numeração Sosa-Stradonitz.",render_sosa(people))
     # The full alphabetical directory lists every eligible person, also those
     # without editorial biographies or a connection to the central tree.
     ordered=sorted(people,key=lambda i:(norm(people[i]['name']),i))
@@ -204,8 +203,9 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     page('familias/','Famílias e linhagens','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias e linhagens','Explore os sobrenomes presentes na pesquisa familiar.')+grid(fcards)+note())
     render_blog(ARTICLES,base,page,files,post_overrides)
     page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
-    redirect('livro/','/livro-2/');redirect('arvore/','/arvore.html')
-    redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/livro-2/#sosa-4')
+    redirect('livro/','/ramo-do-autor/');redirect('livro-2/','/ramo-do-autor/')
+    redirect('arvore/','/arvore.html')
+    redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/ramo-do-autor/')
     redirect('galeria/','/galeria.html')
     for slug in ('fotos-parte-01','fotos-parte-2','fotos-parte-3','fotos-parte-4','fotos-parte-5','tag/fotos-de-familia'):
         redirect(slug+'/','/galeria.html')
