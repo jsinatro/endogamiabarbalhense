@@ -902,7 +902,8 @@ function rootRelation(id){
  const rootParents=[root.fatherId,root.motherId].filter(v=>v!=null).map(String);
  if([p.fatherId,p.motherId].filter(v=>v!=null).map(String).some(x=>rootParents.includes(x)))
   return (p.sex==='F'?'Irmã':p.sex==='M'?'Irmão':'Irmão/irmã')+' de Reinaldo Alves de Sousa.';
- return 'Parente de Reinaldo Alves de Sousa.';
+ const linked=bfs('0',x=>[...(x.childrenIds||[]),...(x.spouseIds||[]),x.fatherId,x.motherId].filter(v=>v!=null));
+ return linked.has(String(id))?'Parente de Reinaldo Alves de Sousa.':'';
 }
 function atlasWrap(id){
  const header=P.querySelector('.person-header'),tree=P.querySelector('#genealogical-tree');
