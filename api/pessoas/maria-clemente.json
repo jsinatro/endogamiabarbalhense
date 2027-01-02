@@ -1,0 +1,29 @@
+{
+ "id": "P83Z-QNV",
+ "slug": "maria-clemente",
+ "name": "Maria Clemente",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1827",
+ "birthYear": 1827,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P83C-Z1R",
+   "name": "Francisco Saraiva",
+   "slug": "francisco-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-clemente/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

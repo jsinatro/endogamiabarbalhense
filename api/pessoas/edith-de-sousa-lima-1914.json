@@ -1,0 +1,70 @@
+{
+ "id": "GDV6-D15",
+ "slug": "edith-de-sousa-lima-1914",
+ "name": "Edith de Sousa Lima",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "5 de maio de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "16 de maio de 2000",
+ "deathYear": 2000,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "GDCS-81Y",
+   "name": "Venâncio Saraiva de Sousa",
+   "slug": "venancio-saraiva-de-sousa-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/venancio-saraiva-de-sousa-1912/"
+  },
+  {
+   "id": "GK68-GT7",
+   "name": "Jonas José de Sousa",
+   "slug": "jonas-jose-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jonas-jose-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-24-25-2-2",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1938/"
+  },
+  {
+   "id": "GK65-KZL",
+   "name": "Francisco Saraiva de Sousa",
+   "slug": "francisco-saraiva-de-sousa-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-sousa-1940/"
+  },
+  {
+   "id": "EB-24-25-2-4",
+   "name": "José Maurício de Sousa",
+   "slug": "jose-mauricio-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-mauricio-de-sousa/"
+  },
+  {
+   "id": "GJ7T-Q32",
+   "name": "Vicente Saraiva de Sousa",
+   "slug": "vicente-saraiva-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-saraiva-de-sousa-1936/"
+  }
+ ],
+ "familySearchId": "GDV6-D15",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/edith-de-sousa-lima-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

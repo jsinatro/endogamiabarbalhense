@@ -1,0 +1,39 @@
+{
+ "id": "GCWV-9TM",
+ "slug": "isaac-duarte-senior-sarayva-1602",
+ "name": "Isaac Duarte Senior Sarayva",
+ "alternateNames": [
+  "Isaac Duarte Sarayva",
+  "Yshac Duarte Senior Coronel Saraiva",
+  "Pedro Homem Coronel",
+  "Yshac 'Duarte' Jehosua Nunes Sarayva Senior Coronel"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1602",
+ "birthYear": 1602,
+ "birthPlace": "Amsterdam, Holland, Netherlands",
+ "deathDate": "7 de outubro de 1664",
+ "deathYear": 1664,
+ "deathPlace": "Holland, Reusel-de Mierden, Noord-Brabant, Netherlands",
+ "father": {
+  "id": "PW84-17Z",
+  "name": "Saraivas da Silva no Nordeste",
+  "slug": "saraivas-da-silva-no-nordeste",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-da-silva-no-nordeste/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LHB1-T9Q",
+   "name": "Sarah ben Joshua Thomas Sarfaty da Pinha",
+   "slug": "sarah-ben-joshua-thomas-sarfaty-da-pinha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sarah-ben-joshua-thomas-sarfaty-da-pinha/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isaac-duarte-senior-sarayva-1602/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

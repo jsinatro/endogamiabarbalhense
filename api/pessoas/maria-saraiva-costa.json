@@ -1,0 +1,29 @@
+{
+ "id": "G36G-4H3",
+ "slug": "maria-saraiva-costa",
+ "name": "Maria Saraiva Costa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1858",
+ "birthYear": 1858,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "L5R2-JR6",
+   "name": "José Saraiva Costa Saraiva",
+   "slug": "jose-saraiva-costa-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-costa-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-costa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

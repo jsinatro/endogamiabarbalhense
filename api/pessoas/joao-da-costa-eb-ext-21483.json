@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21483",
+ "slug": "joao-da-costa-eb-ext-21483",
+ "name": "João da Costa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1665",
+ "birthYear": 1665,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21494",
+  "name": "Domingos da Costa",
+  "slug": "domingos-da-costa-1645",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-1645/"
+ },
+ "mother": {
+  "id": "EB-EXT-21501",
+  "name": "Maria Gonçalves",
+  "slug": "maria-goncalves-1645",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-goncalves-1645/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21491",
+   "name": "Maria Gonçalves",
+   "slug": "maria-goncalves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-goncalves/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21476",
+   "name": "Antônio da Costa Souto",
+   "slug": "antonio-da-costa-souto-1696",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-da-costa-souto-1696/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-costa-eb-ext-21483/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

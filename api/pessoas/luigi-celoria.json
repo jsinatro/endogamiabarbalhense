@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21451",
+ "slug": "luigi-celoria",
+ "name": "Luigi Celoria",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1835",
+ "birthYear": 1835,
+ "birthPlace": "Piemonte, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21453",
+   "name": "Luigia Castanzano",
+   "slug": "luigia-castanzano",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luigia-castanzano/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21443",
+   "name": "Dorina Celoria",
+   "slug": "dorina-celoria-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dorina-celoria-1868/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/luigi-celoria/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "EB-EXT-21513",
+ "slug": "anna-maria-do-espirito-santo-1855",
+ "name": "Anna Maria do Espírito Santo",
+ "alternateNames": [
+  "Ana Maria de Jesus",
+  "Ana Maria de Queiroz"
+ ],
+ "sex": "F",
+ "birthDate": "1 de outubro de 1855",
+ "birthYear": 1855,
+ "birthPlace": "Batalhão, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21464",
+  "name": "Hilário Maria Correia de Queiroz",
+  "slug": "hilario-maria-correia-de-queiroz-1805",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/hilario-maria-correia-de-queiroz-1805/"
+ },
+ "mother": {
+  "id": "EB-EXT-21465",
+  "name": "Manuela Maria de Queiroz",
+  "slug": "manuela-maria-de-queiroz-1814",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manuela-maria-de-queiroz-1814/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21512",
+   "name": "José Maria Corrêa de Queirós",
+   "slug": "jose-maria-correa-de-queiros",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-maria-correa-de-queiros/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E011",
+   "name": "Maria José da Conceição",
+   "slug": "maria-jose-da-conceicao-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-conceicao-1874/"
+  },
+  {
+   "id": "EB-1-2-E008",
+   "name": "José Correia Filho",
+   "slug": "jose-correia-filho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-filho/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-do-espirito-santo-1855/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

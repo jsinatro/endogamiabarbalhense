@@ -1,0 +1,29 @@
+{
+ "id": "GZCK-F5C",
+ "slug": "antonio-jose-de-carvalho",
+ "name": "Antonio José de Carvalho",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Pernambuco, Brasil",
+ "deathDate": "antes de 1925",
+ "deathYear": 1925,
+ "deathPlace": "Granito, Pernambuco, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G2ZX-R3G",
+   "name": "Maria Duarte Saraiva",
+   "slug": "maria-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-jose-de-carvalho/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

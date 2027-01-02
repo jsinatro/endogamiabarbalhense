@@ -1,0 +1,39 @@
+{
+ "id": "P6RH-GMV",
+ "slug": "raimunda-casimiro-de-andrade-1916",
+ "name": "Raimunda Casimiro de Andrade",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1916",
+ "birthYear": 1916,
+ "birthPlace": null,
+ "deathDate": "14 de agosto de 1971",
+ "deathYear": 1971,
+ "deathPlace": "Marizópolis, Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "GZCJ-SGN",
+  "name": "Josué Alves Casimiro",
+  "slug": "josue-alves-casimiro-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/"
+ },
+ "mother": {
+  "id": "GZCJ-C51",
+  "name": "Joaquina Constância de Andrade",
+  "slug": "joaquina-constancia-de-andrade-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-constancia-de-andrade-1898/"
+ },
+ "spouses": [
+  {
+   "id": "P6RC-NGV",
+   "name": "Joaquim Antunes de Oliveira",
+   "slug": "joaquim-antunes-de-oliveira-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-antunes-de-oliveira-1910/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "P6RH-GMV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-casimiro-de-andrade-1916/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

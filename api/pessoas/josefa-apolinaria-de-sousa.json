@@ -1,0 +1,55 @@
+{
+ "id": "LDJ7-G56",
+ "slug": "josefa-apolinaria-de-sousa",
+ "name": "Josefa Apolinária de Sousa",
+ "alternateNames": [
+  "Josefa Apolinariaa de Sousa",
+  "Josefa Apollinaria de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1889",
+ "birthYear": 1889,
+ "birthPlace": "Sítio Cabiceira, Barbalha, Ceará, Brasil",
+ "deathDate": "3 de agosto de 1945",
+ "deathYear": 1945,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-8BX",
+  "name": "Raymundo Apolinário de Luna",
+  "slug": "raymundo-apolinario-de-luna-1861",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/"
+ },
+ "mother": {
+  "id": "KLGC-DM9",
+  "name": "Maria Sebastiana da Conceição",
+  "slug": "maria-sebastiana-da-conceicao-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+ },
+ "spouses": [
+  {
+   "id": "LDJ7-P3M",
+   "name": "Antônio Canuto da Silva",
+   "slug": "antonio-canuto-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-canuto-da-silva/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GYKB-44Z",
+   "name": "Maria Canuto da Silva",
+   "slug": "maria-canuto-da-silva-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-canuto-da-silva-1910/"
+  },
+  {
+   "id": "PM78-L8Z",
+   "name": "Maria Canuto da Silva",
+   "slug": "maria-canuto-da-silva-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-canuto-da-silva-1924/"
+  }
+ ],
+ "familySearchId": "LDJ7-G56",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-apolinaria-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

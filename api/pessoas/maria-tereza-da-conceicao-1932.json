@@ -1,0 +1,39 @@
+{
+ "id": "G5D5-BMP",
+ "slug": "maria-tereza-da-conceicao-1932",
+ "name": "Maria Tereza da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "17 de fevereiro de 1932",
+ "birthYear": 1932,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "EB-16-17-1-2-C2-D2",
+  "name": "Antônia Maria da Conceição",
+  "slug": "antonia-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "GBN3-HFC",
+   "name": "Clovis Vicente de Sousa",
+   "slug": "clovis-vicente-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/clovis-vicente-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G5D5-BMP",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-tereza-da-conceicao-1932/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

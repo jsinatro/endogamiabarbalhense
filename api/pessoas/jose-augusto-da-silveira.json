@@ -1,0 +1,42 @@
+{
+ "id": "GP4J-LBM",
+ "slug": "jose-augusto-da-silveira",
+ "name": "José Augusto da Silveira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GP4J-VQH",
+   "name": "Maria Olindina da Nóbrega",
+   "slug": "maria-olindina-da-nobrega-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olindina-da-nobrega-1914/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GP4V-3J9",
+   "name": "José Nóbrega da Silveira",
+   "slug": "jose-nobrega-da-silveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-nobrega-da-silveira/"
+  },
+  {
+   "id": "PMWZ-85Z",
+   "name": "Zirlando Nóbrega da Silveira",
+   "slug": "zirlando-nobrega-da-silveira-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/zirlando-nobrega-da-silveira-1940/"
+  }
+ ],
+ "familySearchId": "GP4J-LBM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-augusto-da-silveira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

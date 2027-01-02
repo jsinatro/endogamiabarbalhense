@@ -1,0 +1,54 @@
+{
+ "id": "GGV2-4PY",
+ "slug": "miguel-de-freitas-cavalcante",
+ "name": "Miguel de Freitas Cavalcante",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1835",
+ "birthYear": 1835,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "22 de janeiro de 1870",
+ "deathYear": 1870,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-36-F9-C1-D2-C2",
+   "name": "Maria Joaquina do Espírito Santo",
+   "slug": "maria-joaquina-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-do-espirito-santo/"
+  },
+  {
+   "id": "GGVK-P2R",
+   "name": "Cândida Maria da Conceição",
+   "slug": "candida-maria-da-conceicao-1841",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-maria-da-conceicao-1841/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P3RT-GRT",
+   "name": "Olímpia",
+   "slug": "olimpia-1864",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/olimpia-1864/"
+  },
+  {
+   "id": "GTNL-53P",
+   "name": "Josefa de Freitas Cavalcante",
+   "slug": "josefa-de-freitas-cavalcante-1865",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-de-freitas-cavalcante-1865/"
+  },
+  {
+   "id": "GB17-6BJ",
+   "name": "Maria de Freitas Cavalcante",
+   "slug": "maria-de-freitas-cavalcante-1870",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-freitas-cavalcante-1870/"
+  }
+ ],
+ "familySearchId": "GGV2-4PY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-de-freitas-cavalcante/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

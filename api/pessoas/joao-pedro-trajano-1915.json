@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21386",
+ "slug": "joao-pedro-trajano-1915",
+ "name": "João Pedro Trajano",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1915",
+ "birthYear": 1915,
+ "birthPlace": "Araruna, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21335",
+   "name": "Adelaide Alves de Sousa",
+   "slug": "adelaide-alves-de-sousa-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/adelaide-alves-de-sousa-1918/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21356",
+   "name": "Francisca Alves de Souza",
+   "slug": "francisca-alves-de-souza-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-alves-de-souza-1945/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-pedro-trajano-1915/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

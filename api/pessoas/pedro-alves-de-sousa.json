@@ -1,0 +1,52 @@
+{
+ "id": "EB-36-F10-F2",
+ "slug": "pedro-alves-de-sousa",
+ "name": "Pedro Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": {
+  "id": "MQRB-PFT",
+  "name": "Dario Alves de Sousa",
+  "slug": "dario-alves-de-sousa-1862",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/dario-alves-de-sousa-1862/"
+ },
+ "mother": {
+  "id": "MQRB-PNR",
+  "name": "Joana Maria Lina da Anunciação",
+  "slug": "joana-maria-lina-da-anunciacao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-maria-lina-da-anunciacao/"
+ },
+ "spouses": [
+  {
+   "id": "KZDG-DXH",
+   "name": "Maria da Penha dos Anjos",
+   "slug": "maria-da-penha-dos-anjos-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-penha-dos-anjos-1892/"
+  }
+ ],
+ "children": [
+  {
+   "id": "MQRB-RQ9",
+   "name": "Luiz Alves de Sousa",
+   "slug": "luiz-alves-de-sousa-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luiz-alves-de-sousa-1913/"
+  },
+  {
+   "id": "MQRB-R3W",
+   "name": "Emygdio Alves de Sousa",
+   "slug": "emygdio-alves-de-sousa-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/emygdio-alves-de-sousa-1912/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

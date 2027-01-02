@@ -1,0 +1,29 @@
+{
+ "id": "GV4Y-J8S",
+ "slug": "raimundo-luiz-de-mello-1931",
+ "name": "Raimundo Luiz de Mello",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "13 de setembro de 1931",
+ "birthYear": 1931,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "20 de novembro de 2023",
+ "deathYear": 2023,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDPY-YH7",
+   "name": "Maria Lourdes de Sousa",
+   "slug": "maria-lourdes-de-sousa-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lourdes-de-sousa-1937/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GV4Y-J8S",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-luiz-de-mello-1931/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

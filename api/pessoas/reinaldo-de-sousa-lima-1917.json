@@ -1,0 +1,39 @@
+{
+ "id": "EB-26-27-10",
+ "slug": "reinaldo-de-sousa-lima-1917",
+ "name": "Reinaldo de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "3 de abril de 1917",
+ "birthYear": 1917,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "antes de 1995",
+ "deathYear": 1995,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GDLM-RDT",
+   "name": "Maria de Lourdes Vieira",
+   "slug": "maria-de-lourdes-vieira-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-vieira-1924/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-de-sousa-lima-1917/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

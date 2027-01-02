@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21491",
+ "slug": "maria-goncalves",
+ "name": "Maria Gonçalves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1670",
+ "birthYear": 1670,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21493",
+  "name": "Vicente Gonçalves",
+  "slug": "vicente-goncalves-1640",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-goncalves-1640/"
+ },
+ "mother": {
+  "id": "EB-EXT-21499",
+  "name": "Francisca Gonçalves",
+  "slug": "francisca-goncalves-1645",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-goncalves-1645/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21483",
+   "name": "João da Costa",
+   "slug": "joao-da-costa-eb-ext-21483",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-costa-eb-ext-21483/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21476",
+   "name": "Antônio da Costa Souto",
+   "slug": "antonio-da-costa-souto-1696",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-da-costa-souto-1696/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-goncalves/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

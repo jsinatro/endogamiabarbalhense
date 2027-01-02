@@ -1,0 +1,39 @@
+{
+ "id": "GW82-C5W",
+ "slug": "otavio-de-sousa-lima-1917",
+ "name": "Otávio de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "7 de maio de 1917",
+ "birthYear": 1917,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de maio de 2013",
+ "deathYear": 2013,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "GW82-Z4Z",
+   "name": "Maria Eliza de Sousa Malaquias",
+   "slug": "maria-eliza-de-sousa-malaquias-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-eliza-de-sousa-malaquias-1921/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GW82-C5W",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/otavio-de-sousa-lima-1917/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

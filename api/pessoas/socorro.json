@@ -1,0 +1,32 @@
+{
+ "id": "GG3Y-JH7",
+ "slug": "socorro",
+ "name": "Socorro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GDLM-86C",
+  "name": "Severo de Sousa Lima",
+  "slug": "severo-de-sousa-lima-1903",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+ },
+ "mother": {
+  "id": "GG3Y-WHT",
+  "name": "Maria Pereira Ramalho",
+  "slug": "maria-pereira-ramalho",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pereira-ramalho/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GG3Y-JH7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/socorro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

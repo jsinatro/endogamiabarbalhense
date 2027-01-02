@@ -1,0 +1,29 @@
+{
+ "id": "PJDR-RYF",
+ "slug": "josefa-maria-do-espirito-santo",
+ "name": "Josefa Maria do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PF93-Y1R",
+   "name": "Manoel Saraiva de Moura",
+   "slug": "manoel-saraiva-de-moura",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-saraiva-de-moura/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-do-espirito-santo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

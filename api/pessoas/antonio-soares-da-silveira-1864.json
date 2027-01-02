@@ -1,0 +1,32 @@
+{
+ "id": "27NK-BQ7",
+ "slug": "antonio-soares-da-silveira-1864",
+ "name": "Antônio Soares da Silveira",
+ "alternateNames": [
+  "Véi Silveira",
+  "Antônio Suares da Silveira"
+ ],
+ "sex": "M",
+ "birthDate": "5 de outubro de 1864",
+ "birthYear": 1864,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "26 de março de 1948",
+ "deathYear": 1948,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PX5F-KZG",
+   "name": "Maria Olímpia da Silveira",
+   "slug": "maria-olimpia-da-silveira-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olimpia-da-silveira-1900/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "27NK-BQ7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-soares-da-silveira-1864/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

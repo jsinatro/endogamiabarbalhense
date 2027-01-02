@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21498",
+ "slug": "isabel-rodrigues",
+ "name": "Isabel Rodrigues",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1658",
+ "birthYear": 1658,
+ "birthPlace": "Nossa Senhora das Neves, Paraíba, Brasil",
+ "deathDate": "1720",
+ "deathYear": 1720,
+ "deathPlace": "Queimadas, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21495",
+   "name": "Pascácio de Oliveira Lêdo",
+   "slug": "pascacio-de-oliveira-ledo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pascacio-de-oliveira-ledo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21485",
+   "name": "Isabel Rodrigues de Oliveira",
+   "slug": "isabel-rodrigues-de-oliveira-eb-ext-21485",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira-eb-ext-21485/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

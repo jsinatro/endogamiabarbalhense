@@ -1,0 +1,29 @@
+{
+ "id": "PZR5-DZ2",
+ "slug": "maria-thereza-de-jesus",
+ "name": "Maria Thereza de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1815",
+ "birthYear": 1815,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PZR5-ZLG",
+   "name": "Januário Saraiva de Moreira",
+   "slug": "januario-saraiva-de-moreira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/januario-saraiva-de-moreira/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-thereza-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

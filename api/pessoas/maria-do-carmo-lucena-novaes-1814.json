@@ -1,0 +1,36 @@
+{
+ "id": "PW45-JR4",
+ "slug": "maria-do-carmo-lucena-novaes-1814",
+ "name": "Maria Do Carmo Lucena Novaes",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1814",
+ "birthYear": 1814,
+ "birthPlace": "Portugal",
+ "deathDate": "1858",
+ "deathYear": 1858,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PW4P-PSD",
+   "name": "José Moreira Carneiro",
+   "slug": "jose-moreira-carneiro-1814",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-moreira-carneiro-1814/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GWZZ-2JM",
+   "name": "Margarida Carneiro",
+   "slug": "margarida-carneiro-1620",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/margarida-carneiro-1620/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-lucena-novaes-1814/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

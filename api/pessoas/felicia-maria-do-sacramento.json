@@ -1,0 +1,39 @@
+{
+ "id": "P6B3-S2B",
+ "slug": "felicia-maria-do-sacramento",
+ "name": "Felicia Maria do Sacramento",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "P8GS-SS1",
+  "name": "OUTROS PROVÁVEIS FILHOS DE LOURENÇO QUE AINDA NÃO FORAM CONFIRMADOS",
+  "slug": "outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados/"
+ },
+ "spouses": [
+  {
+   "id": "P6BQ-9LY",
+   "name": "José das Cruz Neves",
+   "slug": "jose-das-cruz-neves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-das-cruz-neves/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-maria-do-sacramento/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

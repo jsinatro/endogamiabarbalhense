@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21427",
+ "slug": "felicia-la-torre",
+ "name": "Felicia La Torre",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21426",
+   "name": "Domenico Francica",
+   "slug": "domenico-francica",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domenico-francica/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21425",
+   "name": "Paolo Francica",
+   "slug": "paolo-francica-1769",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/paolo-francica-1769/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-la-torre/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

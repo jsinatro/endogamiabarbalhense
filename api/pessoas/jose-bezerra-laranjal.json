@@ -1,0 +1,29 @@
+{
+ "id": "GGQQ-45Y",
+ "slug": "jose-bezerra-laranjal",
+ "name": "José Bezerra Laranjal",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1835",
+ "birthYear": 1835,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GGQ7-J2R",
+   "name": "Jesuina Francisca Saraiva",
+   "slug": "jesuina-francisca-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jesuina-francisca-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bezerra-laranjal/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

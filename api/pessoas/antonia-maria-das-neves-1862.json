@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21380",
+ "slug": "antonia-maria-das-neves-1862",
+ "name": "Antônia Maria das Neves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "22 de setembro de 1862",
+ "birthYear": 1862,
+ "birthPlace": "Caldas, Barbalha, Ceará, Brasil",
+ "deathDate": "1918",
+ "deathYear": 1918,
+ "deathPlace": "Jamacaru, Missão Velha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21341",
+  "name": "Daniel Cordeiro das Neves",
+  "slug": "daniel-cordeiro-das-neves-1842",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/"
+ },
+ "mother": {
+  "id": "EB-EXT-21344",
+  "name": "Alexandrina Maria de Jesus",
+  "slug": "alexandrina-maria-de-jesus-1843",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-de-jesus-1843/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21414",
+   "name": "Antônio Ribeiro da Cruz",
+   "slug": "antonio-ribeiro-da-cruz-1865",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-ribeiro-da-cruz-1865/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-das-neves-1862/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

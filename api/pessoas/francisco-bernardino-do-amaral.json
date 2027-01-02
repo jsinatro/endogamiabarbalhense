@@ -1,0 +1,29 @@
+{
+ "id": "PX4X-3BY",
+ "slug": "francisco-bernardino-do-amaral",
+ "name": "Francisco Bernardino do Amaral",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PX46-CHT",
+   "name": "Antônia Maria do Espírito Santo",
+   "slug": "antonia-maria-do-espirito-santo-px46-cht",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-do-espirito-santo-px46-cht/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-bernardino-do-amaral/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

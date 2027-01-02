@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21438",
+ "slug": "kojiro-tino",
+ "name": "Kojiro Tino",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21449",
+   "name": "UME TINO",
+   "slug": "ume-tino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ume-tino/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21435",
+   "name": "Kiyoshi Tino",
+   "slug": "kiyoshi-tino-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/kiyoshi-tino-1899/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/kojiro-tino/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

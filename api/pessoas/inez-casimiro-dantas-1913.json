@@ -1,0 +1,39 @@
+{
+ "id": "GXZQ-ZZV",
+ "slug": "inez-casimiro-dantas-1913",
+ "name": "Inez Casimiro Dantas",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1913",
+ "birthYear": 1913,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G8B7-14Y",
+  "name": "Pedro Lopes Casimiro",
+  "slug": "pedro-lopes-casimiro-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+ },
+ "mother": {
+  "id": "G8BW-9TR",
+  "name": "Raimunda Idalina Dantas",
+  "slug": "raimunda-idalina-dantas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/"
+ },
+ "spouses": [
+  {
+   "id": "GXZQ-XLY",
+   "name": "José Antônio de Sousa",
+   "slug": "jose-antonio-de-sousa-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-antonio-de-sousa-1910/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GXZQ-ZZV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/inez-casimiro-dantas-1913/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

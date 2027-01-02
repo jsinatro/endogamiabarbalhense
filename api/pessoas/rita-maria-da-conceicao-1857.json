@@ -1,0 +1,34 @@
+{
+ "id": "GGSH-9XM",
+ "slug": "rita-maria-da-conceicao-1857",
+ "name": "Rita Maria da Conceição",
+ "alternateNames": [
+  "Rita Alves de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "11 de outubro de 1857",
+ "birthYear": 1857,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "25 de outubro de 1857",
+ "deathYear": 1857,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GGSH-9XM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-da-conceicao-1857/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

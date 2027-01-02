@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21462",
+ "slug": "manoel-correa-de-queiros",
+ "name": "Manoel Corrêa de Queirós",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21463",
+   "name": "Joanna Maria Baptista do Espírito Santo",
+   "slug": "joanna-maria-baptista-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joanna-maria-baptista-do-espirito-santo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21512",
+   "name": "José Maria Corrêa de Queirós",
+   "slug": "jose-maria-correa-de-queiros",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-maria-correa-de-queiros/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-correa-de-queiros/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

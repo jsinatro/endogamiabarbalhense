@@ -1,0 +1,29 @@
+{
+ "id": "MQTN-8DT",
+ "slug": "jose-antonio-de-sousa-1899",
+ "name": "José Antônio de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "10 de novembro de 1899",
+ "birthYear": 1899,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "29 de abril de 1980",
+ "deathYear": 1980,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GHXV-K96",
+   "name": "Celcina Casimiro de Sousa",
+   "slug": "celcina-casimiro-de-sousa-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/celcina-casimiro-de-sousa-1909/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "MQTN-8DT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-antonio-de-sousa-1899/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "GTQC-HP1",
+ "slug": "juvencio-vieira-cavalcante",
+ "name": "Juvencio Vieira Cavalcante",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1906",
+ "birthYear": 1906,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDRR-6L9",
+   "name": "Antônia de Sousa Lima",
+   "slug": "antonia-de-sousa-lima-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-de-sousa-lima-1904/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GTQC-HP1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/juvencio-vieira-cavalcante/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

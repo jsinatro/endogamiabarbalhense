@@ -1,0 +1,39 @@
+{
+ "id": "GPZ4-P39",
+ "slug": "maria-de-sousa-lima-1945",
+ "name": "Maria de Sousa Lima",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "24 de maio de 1945",
+ "birthYear": 1945,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GPCD-RV5",
+  "name": "Lídio de Sousa Lima",
+  "slug": "lidio-de-sousa-lima-1912",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lidio-de-sousa-lima-1912/"
+ },
+ "mother": {
+  "id": "KLGC-CPG",
+  "name": "Anna de Sousa Lima",
+  "slug": "anna-de-sousa-lima-1908",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-sousa-lima-1908/"
+ },
+ "spouses": [
+  {
+   "id": "GBT5-5PL",
+   "name": "Francisco de Sousa Lima",
+   "slug": "francisco-de-sousa-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-sousa-lima/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPZ4-P39",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1945/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

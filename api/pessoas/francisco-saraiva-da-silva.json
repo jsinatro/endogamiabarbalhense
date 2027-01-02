@@ -1,0 +1,34 @@
+{
+ "id": "GJP7-1ZQ",
+ "slug": "francisco-saraiva-da-silva",
+ "name": "Francisco Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GJPW-MX6",
+   "name": "Felícia Maria das Flores",
+   "slug": "felicia-maria-das-flores",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-maria-das-flores/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

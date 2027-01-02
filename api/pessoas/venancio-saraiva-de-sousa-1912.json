@@ -1,0 +1,64 @@
+{
+ "id": "GDCS-81Y",
+ "slug": "venancio-saraiva-de-sousa-1912",
+ "name": "Venâncio Saraiva de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "18 de maio de 1912",
+ "birthYear": 1912,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "22 de novembro de 1940",
+ "deathYear": 1940,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDCS-7TJ",
+  "name": "Jerônimo Alves de Sousa",
+  "slug": "jeronimo-alves-de-sousa-1885",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jeronimo-alves-de-sousa-1885/"
+ },
+ "mother": {
+  "id": "KLQW-QQ2",
+  "name": "Raimunda Saraiva da Silva",
+  "slug": "raimunda-saraiva-da-silva-1887",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-saraiva-da-silva-1887/"
+ },
+ "spouses": [
+  {
+   "id": "GDV6-D15",
+   "name": "Edith de Sousa Lima",
+   "slug": "edith-de-sousa-lima-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/edith-de-sousa-lima-1914/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-24-25-2-2",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1938/"
+  },
+  {
+   "id": "GK65-KZL",
+   "name": "Francisco Saraiva de Sousa",
+   "slug": "francisco-saraiva-de-sousa-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-sousa-1940/"
+  },
+  {
+   "id": "EB-24-25-2-4",
+   "name": "José Maurício de Sousa",
+   "slug": "jose-mauricio-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-mauricio-de-sousa/"
+  },
+  {
+   "id": "GJ7T-Q32",
+   "name": "Vicente Saraiva de Sousa",
+   "slug": "vicente-saraiva-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-saraiva-de-sousa-1936/"
+  }
+ ],
+ "familySearchId": "GDCS-81Y",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/GDCS-81Y--venancio-saraiva-de-sousa.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/venancio-saraiva-de-sousa-1912/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "K23Z-RRH",
+ "slug": "rosa-francisca-do-espirito-santo",
+ "name": "Rosa Francisca do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1775",
+ "birthYear": 1775,
+ "birthPlace": "Icó, Ceará, Brasil",
+ "deathDate": "antes de 1820",
+ "deathYear": 1820,
+ "deathPlace": "Ceara, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GZF8-MK7",
+   "name": "Lourenço Saraiva da Silva",
+   "slug": "lourenco-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PX5K-PR3",
+   "name": "Florêncio Saraiva da Silva",
+   "slug": "florencio-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/florencio-saraiva-da-silva/"
+  },
+  {
+   "id": "GCRL-G6X",
+   "name": "Monteiro Saraiva Francisco",
+   "slug": "monteiro-saraiva-francisco-1804",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/monteiro-saraiva-francisco-1804/"
+  },
+  {
+   "id": "PXH3-XRX",
+   "name": "Joaquim Saraiva da Silva",
+   "slug": "joaquim-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-saraiva-da-silva/"
+  },
+  {
+   "id": "P8GS-TRD",
+   "name": "Lourenço Saraiva da Silva Júnior",
+   "slug": "lourenco-saraiva-da-silva-junior",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva-junior/"
+  },
+  {
+   "id": "P88D-JVQ",
+   "name": "José Saraiva da Silva",
+   "slug": "jose-saraiva-da-silva-p88d-jvq",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva-p88d-jvq/"
+  },
+  {
+   "id": "LZG8-73G",
+   "name": "Josefa Maria do Espírito Santo",
+   "slug": "josefa-maria-do-espirito-santo-1800",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-do-espirito-santo-1800/"
+  },
+  {
+   "id": "GFBH-37K",
+   "name": "Ana Rita do Espírito Santo",
+   "slug": "ana-rita-do-espirito-santo-1795",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+  },
+  {
+   "id": "P83H-2XR",
+   "name": "Manoel Saraiva da Silva",
+   "slug": "manoel-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-saraiva-da-silva/"
+  },
+  {
+   "id": "GRH6-CV6",
+   "name": "Joaquina Saraiva de Jesus",
+   "slug": "joaquina-saraiva-de-jesus-1807",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-saraiva-de-jesus-1807/"
+  },
+  {
+   "id": "P6FX-9CZ",
+   "name": "Francisca Saraiva da Silva",
+   "slug": "francisca-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-saraiva-da-silva/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-francisca-do-espirito-santo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

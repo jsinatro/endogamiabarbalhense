@@ -1,0 +1,43 @@
+{
+ "id": "LZG8-73G",
+ "slug": "josefa-maria-do-espirito-santo-1800",
+ "name": "Josefa Maria do Espírito Santo",
+ "alternateNames": [
+  "Josefa Maria do Espirito Santo",
+  "Maria do Espirito Santo",
+  "Josefa Maria De Jesus"
+ ],
+ "sex": "F",
+ "birthDate": "1800",
+ "birthYear": 1800,
+ "birthPlace": "Brasil",
+ "deathDate": "aproximadamente 1864",
+ "deathYear": 1864,
+ "deathPlace": null,
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "K23Z-RRH",
+  "name": "Rosa Francisca do Espírito Santo",
+  "slug": "rosa-francisca-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-francisca-do-espirito-santo/"
+ },
+ "spouses": [
+  {
+   "id": "KP49-WR5",
+   "name": "Manuel Ignácio da Cruz",
+   "slug": "manuel-ignacio-da-cruz-1799",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-ignacio-da-cruz-1799/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-do-espirito-santo-1800/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

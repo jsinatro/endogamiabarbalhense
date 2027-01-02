@@ -1,0 +1,51 @@
+{
+ "id": "MQC4-NYD",
+ "slug": "juvelino-furtado-de-medeiros-1885",
+ "name": "Juvelino Furtado de Medeiros",
+ "alternateNames": [
+  "Juvelino Furtado de Medeiro",
+  "Joviniano Furtado Leite"
+ ],
+ "sex": "M",
+ "birthDate": "12 de dezembro de 1885",
+ "birthYear": 1885,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "depois de 1918",
+ "deathYear": 1918,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KCLG-P1G",
+   "name": "Ana Apolinário de Sousa",
+   "slug": "ana-apolinario-de-sousa-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-apolinario-de-sousa-1890/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-53-F4-F2",
+   "name": "Ana Furtado de Sousa",
+   "slug": "ana-furtado-de-sousa-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-furtado-de-sousa-1921/"
+  },
+  {
+   "id": "EB-53-F4-F3",
+   "name": "Francisco Furtado de Sousa",
+   "slug": "francisco-furtado-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-furtado-de-sousa/"
+  },
+  {
+   "id": "EB-53-F4-F4",
+   "name": "Maria",
+   "slug": "maria-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1924/"
+  }
+ ],
+ "familySearchId": "MQC4-NYD",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/juvelino-furtado-de-medeiros-1885/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

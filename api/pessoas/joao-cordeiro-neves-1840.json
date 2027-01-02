@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21361",
+ "slug": "joao-cordeiro-neves-1840",
+ "name": "João Cordeiro Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1840",
+ "birthYear": 1840,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21348",
+  "name": "Antônio Cordeiro Das Neves",
+  "slug": "antonio-cordeiro-das-neves-1820",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-das-neves-1820/"
+ },
+ "mother": {
+  "id": "EB-EXT-21347",
+  "name": "Luíza Maria de França",
+  "slug": "luiza-maria-de-franca-1822",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luiza-maria-de-franca-1822/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21403",
+   "name": "Maria Joaquina do Espírito Santo",
+   "slug": "maria-joaquina-do-espirito-santo-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-do-espirito-santo-1842/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1840/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

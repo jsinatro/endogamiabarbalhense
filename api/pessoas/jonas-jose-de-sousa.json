@@ -1,0 +1,29 @@
+{
+ "id": "GK68-GT7",
+ "slug": "jonas-jose-de-sousa",
+ "name": "Jonas José de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1928",
+ "birthYear": 1928,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "9 de junho de 2026",
+ "deathYear": 2026,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDV6-D15",
+   "name": "Edith de Sousa Lima",
+   "slug": "edith-de-sousa-lima-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/edith-de-sousa-lima-1914/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GK68-GT7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jonas-jose-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "P654-7SJ",
+ "slug": "emilio-odorico-de-moraes",
+ "name": "Emílio Odorico de Moraes",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P654-8QB",
+   "name": "Josefa Odorica Saraiva",
+   "slug": "josefa-odorica-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-odorica-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/emilio-odorico-de-moraes/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

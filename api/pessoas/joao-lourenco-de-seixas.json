@@ -1,0 +1,54 @@
+{
+ "id": "G2HD-161",
+ "slug": "joao-lourenco-de-seixas",
+ "name": "João Lourenço de Seixas",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1640",
+ "birthYear": 1640,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G2HD-6LJ",
+   "name": "Isabel Silva Freyre",
+   "slug": "isabel-silva-freyre-1645",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-silva-freyre-1645/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PNDZ-KKY",
+   "name": "Manuel Lourenço de Seixas",
+   "slug": "manuel-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-lourenco-de-seixas/"
+  },
+  {
+   "id": "GKW5-DB4",
+   "name": "Amélia Lourenço de Seixas",
+   "slug": "amelia-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/amelia-lourenco-de-seixas/"
+  },
+  {
+   "id": "GKWP-21S",
+   "name": "Caetano Lourenço de Seixas",
+   "slug": "caetano-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/caetano-lourenco-de-seixas/"
+  },
+  {
+   "id": "GKW5-98F",
+   "name": "Laura Adelaide Lourenço de Seixas",
+   "slug": "laura-adelaide-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/laura-adelaide-lourenco-de-seixas/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lourenco-de-seixas/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "PF9S-4NT",
+ "slug": "eliseu-francisco-da-cruz-neves",
+ "name": "Eliseu Francisco da Cruz Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PF99-YVC",
+   "name": "Maria Saraiva da Conceição",
+   "slug": "maria-saraiva-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eliseu-francisco-da-cruz-neves/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

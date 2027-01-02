@@ -1,0 +1,82 @@
+{
+ "id": "LY1K-BPV",
+ "slug": "jose-batista-casimiro-1895",
+ "name": "José Batista Casimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "6 de outubro de 1895",
+ "birthYear": 1895,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "3 de agosto de 1956",
+ "deathYear": 1956,
+ "deathPlace": "Piquet Carneiro, Ceará, Brasil",
+ "father": {
+  "id": "G7JZ-RK8",
+  "name": "João Batista da Silva",
+  "slug": "joao-batista-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-da-silva/"
+ },
+ "mother": {
+  "id": "MSPF-YDF",
+  "name": "Maria Izabel da Conceição",
+  "slug": "maria-izabel-da-conceicao-1874",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1874/"
+ },
+ "spouses": [
+  {
+   "id": "G7JZ-KS7",
+   "name": "Catarina Casimiro de Oliveira",
+   "slug": "catarina-casimiro-de-oliveira-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/catarina-casimiro-de-oliveira-1903/"
+  },
+  {
+   "id": "GKCR-1TZ",
+   "name": "Carolina Lopes Casimiro",
+   "slug": "carolina-lopes-casimiro-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-lopes-casimiro-1902/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GLF2-8N3",
+   "name": "Raimunda Casimiro de Oliveira",
+   "slug": "raimunda-casimiro-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-casimiro-de-oliveira/"
+  },
+  {
+   "id": "LY12-328",
+   "name": "Antônio Batista Casimiro",
+   "slug": "antonio-batista-casimiro-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-batista-casimiro-1932/"
+  },
+  {
+   "id": "GF5Q-GYF",
+   "name": "Batista Casimiro",
+   "slug": "batista-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/batista-casimiro/"
+  },
+  {
+   "id": "GF5S-MMJ",
+   "name": "Euclides Batista de Morais",
+   "slug": "euclides-batista-de-morais",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-batista-de-morais/"
+  },
+  {
+   "id": "GWLX-KN2",
+   "name": "Eladio Batista Casimiro",
+   "slug": "eladio-batista-casimiro-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eladio-batista-casimiro-1928/"
+  },
+  {
+   "id": "GWLX-MN7",
+   "name": "Analia Gomes dos Santos",
+   "slug": "analia-gomes-dos-santos-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/analia-gomes-dos-santos-1921/"
+  }
+ ],
+ "familySearchId": "LY1K-BPV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

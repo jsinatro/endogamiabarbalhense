@@ -1,0 +1,162 @@
+{
+ "id": "EB-36-F5-C1",
+ "slug": "antonio-alves-cassimiro",
+ "name": "Antônio Alves Cassimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "27F2-XW7",
+   "name": "Isabel Maria da Conceição",
+   "slug": "isabel-maria-da-conceicao-1850",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+  },
+  {
+   "id": "MTGL-GZH",
+   "name": "Anna Maria da Conceição",
+   "slug": "anna-maria-da-conceicao-1877",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-da-conceicao-1877/"
+  }
+ ],
+ "children": [
+  {
+   "id": "9SQH-SB5",
+   "name": "Cândida Olindina da Nóbrega",
+   "slug": "candida-olindina-da-nobrega-1880",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-olindina-da-nobrega-1880/"
+  },
+  {
+   "id": "ML8W-XBJ",
+   "name": "João Alves Casimiro",
+   "slug": "joao-alves-casimiro-1881",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-casimiro-1881/"
+  },
+  {
+   "id": "G4V7-VHT",
+   "name": "Manoel Alves Cassimiro",
+   "slug": "manoel-alves-cassimiro-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-cassimiro-1882/"
+  },
+  {
+   "id": "MKS6-FP2",
+   "name": "José Alves Casimiro Sobrinho",
+   "slug": "jose-alves-casimiro-sobrinho-1872",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-casimiro-sobrinho-1872/"
+  },
+  {
+   "id": "GD8K-4H7",
+   "name": "Laurindo Lopes Casimiro",
+   "slug": "laurindo-lopes-casimiro-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-lopes-casimiro-1895/"
+  },
+  {
+   "id": "M439-ZZ6",
+   "name": "Francisca Alves Casimiro",
+   "slug": "francisca-alves-casimiro-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-alves-casimiro-1885/"
+  },
+  {
+   "id": "KGFK-XH3",
+   "name": "Raymunda Alves Cassimiro",
+   "slug": "raymunda-alves-cassimiro-1896",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymunda-alves-cassimiro-1896/"
+  },
+  {
+   "id": "PFM9-L7X",
+   "name": "Raimundo",
+   "slug": "raimundo-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-1874/"
+  },
+  {
+   "id": "27FB-JG1",
+   "name": "Joaquim Lopes Casimiro",
+   "slug": "joaquim-lopes-casimiro-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-lopes-casimiro-1887/"
+  },
+  {
+   "id": "9XV7-YBN",
+   "name": "Regina Alves Casimiro",
+   "slug": "regina-alves-casimiro-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/regina-alves-casimiro-1884/"
+  },
+  {
+   "id": "GZCJ-SGN",
+   "name": "Josué Alves Casimiro",
+   "slug": "josue-alves-casimiro-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/"
+  },
+  {
+   "id": "GFP2-FY2",
+   "name": "Antônio Alves Casimiro",
+   "slug": "antonio-alves-casimiro-1880",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-casimiro-1880/"
+  },
+  {
+   "id": "9NLQ-BNP",
+   "name": "Anna",
+   "slug": "anna-1875",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-1875/"
+  },
+  {
+   "id": "GL2S-9ZY",
+   "name": "Anna Maria Casimiro",
+   "slug": "anna-maria-casimiro-1886",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-casimiro-1886/"
+  },
+  {
+   "id": "27F2-XW9",
+   "name": "Ildefonso Alves Casimiro",
+   "slug": "ildefonso-alves-casimiro-1888",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ildefonso-alves-casimiro-1888/"
+  },
+  {
+   "id": "GHXV-FFM",
+   "name": "Francisca Casimiro de Sousa",
+   "slug": "francisca-casimiro-de-sousa-1879",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/"
+  },
+  {
+   "id": "27FT-3CR",
+   "name": "Alexlandrino Alves Paserniro",
+   "slug": "alexlandrino-alves-paserniro-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alexlandrino-alves-paserniro-1892/"
+  },
+  {
+   "id": "P6Q6-2Y6",
+   "name": "Cândida",
+   "slug": "candida-1877",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-1877/"
+  },
+  {
+   "id": "G8B7-14Y",
+   "name": "Pedro Lopes Casimiro",
+   "slug": "pedro-lopes-casimiro-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+  },
+  {
+   "id": "KGXT-8FJ",
+   "name": "Raquel da Circuncisão do Senhor",
+   "slug": "raquel-da-circuncisao-do-senhor-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-da-circuncisao-do-senhor-1873/"
+  },
+  {
+   "id": "MSPF-YDF",
+   "name": "Maria Izabel da Conceição",
+   "slug": "maria-izabel-da-conceicao-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1874/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

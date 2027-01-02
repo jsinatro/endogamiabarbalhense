@@ -1,0 +1,38 @@
+{
+ "id": "EB-14-15-1-C2",
+ "slug": "maria-teresinha-silva",
+ "name": "Maria Teresinha Silva",
+ "alternateNames": [
+  "Terezinha Balbino de Sousa",
+  "Maria Terezinha da Silva"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1933",
+ "birthYear": 1933,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PWFC-S2P",
+   "name": "Antônio Toin",
+   "slug": "antonio-toin",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-toin/"
+  },
+  {
+   "id": "GDRT-M96",
+   "name": "Francisco de Assis de Sousa",
+   "slug": "francisco-de-assis-de-sousa-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-assis-de-sousa-1932/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-teresinha-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

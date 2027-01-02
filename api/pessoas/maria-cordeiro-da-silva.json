@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21407",
+ "slug": "maria-cordeiro-da-silva",
+ "name": "Maria Cordeiro da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21388",
+   "name": "Miguel Cordeiro das Neves",
+   "slug": "miguel-cordeiro-das-neves-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-cordeiro-das-neves-1923/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-cordeiro-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

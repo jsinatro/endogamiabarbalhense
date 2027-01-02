@@ -1,0 +1,29 @@
+{
+ "id": "GDQP-SXH",
+ "slug": "maria-dantas-da-nobrega-1913",
+ "name": "Maria Dantas da Nóbrega",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "14 de outubro de 1913",
+ "birthYear": 1913,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "12 de fevereiro de 1997",
+ "deathYear": 1997,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GKF1-PBK",
+   "name": "Pedro Alves da Nóbrega",
+   "slug": "pedro-alves-da-nobrega-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-da-nobrega-1911/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDQP-SXH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dantas-da-nobrega-1913/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

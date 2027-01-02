@@ -1,0 +1,70 @@
+{
+ "id": "GZCJ-SGN",
+ "slug": "josue-alves-casimiro-1889",
+ "name": "Josué Alves Casimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "27 de julho de 1889",
+ "birthYear": 1889,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "29 de março de 1966",
+ "deathYear": 1966,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "GZCJ-C51",
+   "name": "Joaquina Constância de Andrade",
+   "slug": "joaquina-constancia-de-andrade-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-constancia-de-andrade-1898/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZ3Q-4W9",
+   "name": "Otoniel Casimiro de Oliveira",
+   "slug": "otoniel-casimiro-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/otoniel-casimiro-de-oliveira/"
+  },
+  {
+   "id": "GL83-YRF",
+   "name": "Manoel Casimiro de Oliveira",
+   "slug": "manoel-casimiro-de-oliveira-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-casimiro-de-oliveira-1929/"
+  },
+  {
+   "id": "P6RH-GMV",
+   "name": "Raimunda Casimiro de Andrade",
+   "slug": "raimunda-casimiro-de-andrade-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-casimiro-de-andrade-1916/"
+  },
+  {
+   "id": "PZ3G-HXK",
+   "name": "Francisco Casimiro de Oliveira",
+   "slug": "francisco-casimiro-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-casimiro-de-oliveira/"
+  },
+  {
+   "id": "GKT9-6DG",
+   "name": "Hermes Casimiro de Oliveira",
+   "slug": "hermes-casimiro-de-oliveira-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-casimiro-de-oliveira-1932/"
+  }
+ ],
+ "familySearchId": "GZCJ-SGN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

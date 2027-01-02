@@ -1,0 +1,29 @@
+{
+ "id": "GM86-1NF",
+ "slug": "joao-saraiva-monteiro",
+ "name": "João Saraiva Monteiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1868",
+ "birthYear": 1868,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "aproximadamente 1928",
+ "deathYear": 1928,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GCM8-Q3N",
+   "name": "Antonia Saraiva de Jesus",
+   "slug": "antonia-saraiva-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-de-jesus/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-saraiva-monteiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

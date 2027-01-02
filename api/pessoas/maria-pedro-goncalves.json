@@ -1,0 +1,29 @@
+{
+ "id": "G18T-DW3",
+ "slug": "maria-pedro-goncalves",
+ "name": "Maria Pedro Gonçalves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1905",
+ "birthYear": 1905,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLQW-SV4",
+   "name": "Vicente Apolinário de Sousa",
+   "slug": "vicente-apolinario-de-sousa-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G18T-DW3",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pedro-goncalves/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

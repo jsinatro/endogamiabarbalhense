@@ -1,0 +1,127 @@
+{
+ "id": "0",
+ "slug": "reinaldo-alves-de-sousa-1840",
+ "name": "Reinaldo Alves de Sousa",
+ "alternateNames": [
+  "Reinaldo",
+  "Reinaldo Alexandre de Sousa"
+ ],
+ "sex": "M",
+ "birthDate": "7 de maio de 1840",
+ "birthYear": 1840,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de novembro de 1910",
+ "deathYear": 1910,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [
+  {
+   "id": "KHVR-ZH9",
+   "name": "Sebastiana Maria da Conceição",
+   "slug": "sebastiana-maria-da-conceicao-1846",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-maria-da-conceicao-1846/"
+  },
+  {
+   "id": "G6ML-RJ9",
+   "name": "Silvana Gonçalves de Sousa",
+   "slug": "silvana-goncalves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/silvana-goncalves-de-sousa/"
+  },
+  {
+   "id": "KLGC-ZW9",
+   "name": "Ana Maria da Conceição",
+   "slug": "ana-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G6ML-4LZ",
+   "name": "Francisco Silvano de Sousa",
+   "slug": "francisco-silvano-de-sousa-1879",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-silvano-de-sousa-1879/"
+  },
+  {
+   "id": "LDF2-7DZ",
+   "name": "Antônia Alves de Carvalho Leite",
+   "slug": "antonia-alves-de-carvalho-leite",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+  },
+  {
+   "id": "KLGC-Z4Q",
+   "name": "Antônio Reinaldo Alves de Sousa",
+   "slug": "antonio-reinaldo-alves-de-sousa-1891",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-reinaldo-alves-de-sousa-1891/"
+  },
+  {
+   "id": "G6MD-VQH",
+   "name": "Josefa Alves de Sousa",
+   "slug": "josefa-alves-de-sousa-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-alves-de-sousa-1890/"
+  },
+  {
+   "id": "GDCS-7TJ",
+   "name": "Jerônimo Alves de Sousa",
+   "slug": "jeronimo-alves-de-sousa-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jeronimo-alves-de-sousa-1885/"
+  },
+  {
+   "id": "LDNL-1R8",
+   "name": "Thereza Alves de Sousa",
+   "slug": "thereza-alves-de-sousa-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-alves-de-sousa-1887/"
+  },
+  {
+   "id": "GLNR-KVN",
+   "name": "André Alves de Sousa",
+   "slug": "andre-alves-de-sousa-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/andre-alves-de-sousa-1883/"
+  },
+  {
+   "id": "PJ2F-PHF",
+   "name": "Sebastião Alves de Sousa",
+   "slug": "sebastiao-alves-de-sousa-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-alves-de-sousa-1874/"
+  },
+  {
+   "id": "GD2K-BY5",
+   "name": "Raymundo Alves de Sousa",
+   "slug": "raymundo-alves-de-sousa-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+  },
+  {
+   "id": "KLGC-CJR",
+   "name": "Joaquim Alves de Sousa",
+   "slug": "joaquim-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+  },
+  {
+   "id": "KLGC-HYG",
+   "name": "Severo Alves de Sousa",
+   "slug": "severo-alves-de-sousa-1865",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+  },
+  {
+   "id": "KLGC-DM9",
+   "name": "Maria Sebastiana da Conceição",
+   "slug": "maria-sebastiana-da-conceicao-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+  }
+ ],
+ "familySearchId": "KZJS-B46",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

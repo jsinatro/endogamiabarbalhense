@@ -1,0 +1,46 @@
+{
+ "id": "GF5S-MMJ",
+ "slug": "euclides-batista-de-morais",
+ "name": "Euclides Batista de Morais",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "LY1K-BPV",
+  "name": "José Batista Casimiro",
+  "slug": "jose-batista-casimiro-1895",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/"
+ },
+ "mother": {
+  "id": "GKCR-1TZ",
+  "name": "Carolina Lopes Casimiro",
+  "slug": "carolina-lopes-casimiro-1902",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-lopes-casimiro-1902/"
+ },
+ "spouses": [
+  {
+   "id": "PJDT-N5Q",
+   "name": "Francisca Henrrique Neta",
+   "slug": "francisca-henrrique-neta",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-henrrique-neta/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PJDT-BZ3",
+   "name": "Francisco de Assis Batista Casimiro",
+   "slug": "francisco-de-assis-batista-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-assis-batista-casimiro/"
+  }
+ ],
+ "familySearchId": "GF5S-MMJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-batista-de-morais/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

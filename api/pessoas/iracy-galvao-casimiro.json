@@ -1,0 +1,50 @@
+{
+ "id": "P6HD-RVH",
+ "slug": "iracy-galvao-casimiro",
+ "name": "Iracy Galvão Casimiro",
+ "alternateNames": [
+  "Iraci Galvão Cassimiro"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6H8-HLD",
+   "name": "Amancio Casimiro Dantas",
+   "slug": "amancio-casimiro-dantas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/amancio-casimiro-dantas/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PX49-R9X",
+   "name": "Ivanildo",
+   "slug": "ivanildo-1961",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ivanildo-1961/"
+  },
+  {
+   "id": "PX4M-6Q5",
+   "name": "Maria Aparecida da Silva",
+   "slug": "maria-aparecida-da-silva-1978",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-aparecida-da-silva-1978/"
+  },
+  {
+   "id": "PX4M-4GN",
+   "name": "Ednaldo Casimiro Galvão",
+   "slug": "ednaldo-casimiro-galvao-1974",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ednaldo-casimiro-galvao-1974/"
+  }
+ ],
+ "familySearchId": "P6HD-RVH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/iracy-galvao-casimiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

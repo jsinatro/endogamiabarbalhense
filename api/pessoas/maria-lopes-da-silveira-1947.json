@@ -1,0 +1,32 @@
+{
+ "id": "PHX7-8G1",
+ "slug": "maria-lopes-da-silveira-1947",
+ "name": "Maria Lopes da Silveira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1947",
+ "birthYear": 1947,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "26 de junho de 1982",
+ "deathYear": 1982,
+ "deathPlace": null,
+ "father": {
+  "id": "PHX7-QNM",
+  "name": "Antônio Lopes Cassimiro",
+  "slug": "antonio-lopes-cassimiro-1921",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-lopes-cassimiro-1921/"
+ },
+ "mother": {
+  "id": "GHT3-MT5",
+  "name": "Alzira Lopes Casimiro",
+  "slug": "alzira-lopes-casimiro-1919",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/alzira-lopes-casimiro-1919/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PHX7-8G1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-da-silveira-1947/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

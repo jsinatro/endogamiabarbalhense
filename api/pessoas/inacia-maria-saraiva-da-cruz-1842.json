@@ -1,0 +1,31 @@
+{
+ "id": "K2SW-YWF",
+ "slug": "inacia-maria-saraiva-da-cruz-1842",
+ "name": "Inácia Maria Saraiva da Cruz",
+ "alternateNames": [
+  "Inácia Maria Saraiva"
+ ],
+ "sex": "F",
+ "birthDate": "1842",
+ "birthYear": 1842,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "K2SW-YH8",
+   "name": "Vicente Duarte Saraiva",
+   "slug": "vicente-duarte-saraiva-1835",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-duarte-saraiva-1835/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/inacia-maria-saraiva-da-cruz-1842/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

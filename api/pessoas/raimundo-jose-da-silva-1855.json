@@ -1,0 +1,39 @@
+{
+ "id": "GBRP-CNB",
+ "slug": "raimundo-jose-da-silva-1855",
+ "name": "Raimundo José da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "5 de janeiro de 1855",
+ "birthYear": 1855,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-102",
+  "name": "Marcos José da Silva",
+  "slug": "marcos-jose-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/marcos-jose-da-silva/"
+ },
+ "mother": {
+  "id": "EB-103",
+  "name": "Josefa Saraiva de Jesus",
+  "slug": "josefa-saraiva-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-saraiva-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "GBRG-1PQ",
+   "name": "Jesuina Maria da Conceição",
+   "slug": "jesuina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jesuina-maria-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-jose-da-silva-1855/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

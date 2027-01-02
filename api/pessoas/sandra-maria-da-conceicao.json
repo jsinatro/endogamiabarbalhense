@@ -1,0 +1,31 @@
+{
+ "id": "PZGZ-GQV",
+ "slug": "sandra-maria-da-conceicao",
+ "name": "Sandra Maria Da Conceição",
+ "alternateNames": [
+  "Sancha Maria da Conceição"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1906",
+ "birthYear": 1906,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-50",
+   "name": "Joaquim Francisco Viardo",
+   "slug": "joaquim-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sandra-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

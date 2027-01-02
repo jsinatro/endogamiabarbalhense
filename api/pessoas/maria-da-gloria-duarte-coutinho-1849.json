@@ -1,0 +1,29 @@
+{
+ "id": "P88V-KKD",
+ "slug": "maria-da-gloria-duarte-coutinho-1849",
+ "name": "Maria da Glória Duarte Coutinho",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "2 de janeiro de 1849",
+ "birthYear": 1849,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P88V-7T6",
+   "name": "Nicomedio Duarte Saraiva",
+   "slug": "nicomedio-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/nicomedio-duarte-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-duarte-coutinho-1849/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

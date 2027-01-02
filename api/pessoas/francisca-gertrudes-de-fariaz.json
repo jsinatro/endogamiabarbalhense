@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21404",
+ "slug": "francisca-gertrudes-de-fariaz",
+ "name": "Francisca Gertrudes de Fariaz",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21371",
+   "name": "José Geraldo de Sousa",
+   "slug": "jose-geraldo-de-sousa-1810",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-geraldo-de-sousa-1810/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-gertrudes-de-fariaz/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

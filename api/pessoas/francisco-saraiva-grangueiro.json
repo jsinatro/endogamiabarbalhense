@@ -1,0 +1,34 @@
+{
+ "id": "PX3D-BK7",
+ "slug": "francisco-saraiva-grangueiro",
+ "name": "Francisco Saraiva Grangueiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1815",
+ "birthYear": 1815,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PX36-NPM",
+   "name": "Candida Justina",
+   "slug": "candida-justina",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-justina/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-grangueiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

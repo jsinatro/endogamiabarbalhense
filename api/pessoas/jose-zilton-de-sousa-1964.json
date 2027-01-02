@@ -1,0 +1,29 @@
+{
+ "id": "GDCS-YP1",
+ "slug": "jose-zilton-de-sousa-1964",
+ "name": "José Zilton de Sousa",
+ "alternateNames": [
+  "Zé Rico"
+ ],
+ "sex": "M",
+ "birthDate": "17 de maio de 1964",
+ "birthYear": 1964,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "14 de dezembro de 2021",
+ "deathYear": 2021,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-KS2",
+  "name": "Raimundo Severino de Sousa",
+  "slug": "raimundo-severino-de-sousa-1935",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-severino-de-sousa-1935/"
+ },
+ "mother": null,
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GDCS-YP1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-zilton-de-sousa-1964/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "GD52-KPV",
+ "slug": "ney-benicio-maciel-alves-1938",
+ "name": "Ney Benício Maciel Alves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1938",
+ "birthYear": 1938,
+ "birthPlace": null,
+ "deathDate": "3 de junho de 1994",
+ "deathYear": 1994,
+ "deathPlace": "Brasil",
+ "father": {
+  "id": "KLGC-D1C",
+  "name": "José Benício Alves de Sousa",
+  "slug": "jose-benicio-alves-de-sousa-1904",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-benicio-alves-de-sousa-1904/"
+ },
+ "mother": {
+  "id": "LBLS-LYG",
+  "name": "Amorita Vieira Maciel",
+  "slug": "amorita-vieira-maciel-1913",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/amorita-vieira-maciel-1913/"
+ },
+ "spouses": [
+  {
+   "id": "GR27-JN5",
+   "name": "Wilma Moura de Sá Alves de Sá Alves",
+   "slug": "wilma-moura-de-sa-alves-de-sa-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/wilma-moura-de-sa-alves-de-sa-alves/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GD52-KPV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ney-benicio-maciel-alves-1938/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

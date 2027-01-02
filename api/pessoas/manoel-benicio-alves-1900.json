@@ -1,0 +1,52 @@
+{
+ "id": "G69W-M23",
+ "slug": "manoel-benicio-alves-1900",
+ "name": "Manoel Benício Alves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "25 de setembro de 1900",
+ "birthYear": 1900,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "1 de agosto de 1970",
+ "deathYear": 1970,
+ "deathPlace": "Barra do Piraí, Rio de Janeiro, Brasil",
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "9QR5-PBG",
+  "name": "Maria Joaquina da Conceição",
+  "slug": "maria-joaquina-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-DCT",
+   "name": "Maria Júlia de Jesus",
+   "slug": "maria-julia-de-jesus-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-julia-de-jesus-1905/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZDH-TY2",
+   "name": "Maria",
+   "slug": "maria-pzdh-ty2",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pzdh-ty2/"
+  },
+  {
+   "id": "PZDH-M14",
+   "name": "Oldyr Benício Alves",
+   "slug": "oldyr-benicio-alves-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/oldyr-benicio-alves-1933/"
+  }
+ ],
+ "familySearchId": "G69W-M23",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-benicio-alves-1900/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

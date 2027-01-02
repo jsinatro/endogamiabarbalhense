@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21366",
+ "slug": "manoel-geraldo-de-souza",
+ "name": "Manoel Geraldo de Souza",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "antes de 1903",
+ "deathYear": 1903,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21349",
+  "name": "João Geraldo de Souza",
+  "slug": "joao-geraldo-de-souza-1817",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-geraldo-de-souza-1817/"
+ },
+ "mother": {
+  "id": "EB-EXT-21346",
+  "name": "Thereza Maria de Jesus",
+  "slug": "thereza-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21400",
+   "name": "Maria Francisca de Jesus",
+   "slug": "maria-francisca-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-geraldo-de-souza/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

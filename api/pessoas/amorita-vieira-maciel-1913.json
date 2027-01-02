@@ -1,0 +1,36 @@
+{
+ "id": "LBLS-LYG",
+ "slug": "amorita-vieira-maciel-1913",
+ "name": "Amorita Vieira Maciel",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "12 de outubro de 1913",
+ "birthYear": 1913,
+ "birthPlace": "Campos dos Goytacazes, Rio de Janeiro, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Rio de Janeiro, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D1C",
+   "name": "José Benício Alves de Sousa",
+   "slug": "jose-benicio-alves-de-sousa-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-benicio-alves-de-sousa-1904/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GD52-KPV",
+   "name": "Ney Benício Maciel Alves",
+   "slug": "ney-benicio-maciel-alves-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ney-benicio-maciel-alves-1938/"
+  }
+ ],
+ "familySearchId": "LBLS-LYG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/amorita-vieira-maciel-1913/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

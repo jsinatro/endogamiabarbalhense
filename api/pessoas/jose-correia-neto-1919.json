@@ -1,0 +1,49 @@
+{
+ "id": "EB-1-2-E005",
+ "slug": "jose-correia-neto-1919",
+ "name": "José Correia Neto",
+ "alternateNames": [
+  "José Correia Neto III",
+  "Zéu Corrêa"
+ ],
+ "sex": "M",
+ "birthDate": "19 de maio de 1919",
+ "birthYear": 1919,
+ "birthPlace": "Taperoá, Paraíba, Brasil",
+ "deathDate": "1 de setembro de 1984",
+ "deathYear": 1984,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "EB-1-2-E008",
+  "name": "José Correia Filho",
+  "slug": "jose-correia-filho",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-filho/"
+ },
+ "mother": {
+  "id": "EB-1-2-E009",
+  "name": "Francisca Fausta do Amor Divino",
+  "slug": "francisca-fausta-do-amor-divino",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-fausta-do-amor-divino/"
+ },
+ "spouses": [
+  {
+   "id": "EB-1-2-E006",
+   "name": "Rita Malaquias de Queiroz",
+   "slug": "rita-malaquias-de-queiroz-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita-malaquias-de-queiroz-1918/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E002",
+   "name": "Martin Queiroz Correia",
+   "slug": "martin-queiroz-correia-1954",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/martin-queiroz-correia-1954/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-neto-1919/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

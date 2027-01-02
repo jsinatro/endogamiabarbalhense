@@ -1,0 +1,42 @@
+{
+ "id": "KLGC-DN4",
+ "slug": "antonia-maria-do-espirito-santo",
+ "name": "Antônia Maria do Espirito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1887",
+ "birthYear": 1887,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "26 de outubro de 1917",
+ "deathYear": 1917,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D7W",
+   "name": "Benício Alves de Sousa",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G1RJ-61Y",
+   "name": "Maria Antônia do Espírito Santo",
+   "slug": "maria-antonia-do-espirito-santo-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-antonia-do-espirito-santo-1911/"
+  },
+  {
+   "id": "G6MX-G8Y",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1913/"
+  }
+ ],
+ "familySearchId": "KLGC-DN4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-do-espirito-santo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

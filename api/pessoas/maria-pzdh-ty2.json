@@ -1,0 +1,32 @@
+{
+ "id": "PZDH-TY2",
+ "slug": "maria-pzdh-ty2",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "12 de julho de 1926",
+ "deathYear": 1926,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "G69W-M23",
+  "name": "Manoel Benício Alves",
+  "slug": "manoel-benicio-alves-1900",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-benicio-alves-1900/"
+ },
+ "mother": {
+  "id": "KLGC-DCT",
+  "name": "Maria Júlia de Jesus",
+  "slug": "maria-julia-de-jesus-1905",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-julia-de-jesus-1905/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PZDH-TY2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pzdh-ty2/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

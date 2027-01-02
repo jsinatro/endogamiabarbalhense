@@ -1,0 +1,29 @@
+{
+ "id": "P619-QPK",
+ "slug": "rosa-maria-da-conceicao",
+ "name": "Rosa Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1824",
+ "birthYear": 1824,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P619-W64",
+   "name": "Noé de Alencar de Luna",
+   "slug": "noe-de-alencar-de-luna",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/noe-de-alencar-de-luna/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

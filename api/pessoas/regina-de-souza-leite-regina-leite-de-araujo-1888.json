@@ -1,0 +1,31 @@
+{
+ "id": "EB-EXT-21405",
+ "slug": "regina-de-souza-leite-regina-leite-de-araujo-1888",
+ "name": "Regina de Souza Leite REGINA LEITE DE ARAUJO",
+ "alternateNames": [
+  "REGINA DE SOUZA LEITE"
+ ],
+ "sex": "F",
+ "birthDate": "1888",
+ "birthYear": 1888,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21365",
+   "name": "David Cordeiro das Neves",
+   "slug": "david-cordeiro-das-neves-1886",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/david-cordeiro-das-neves-1886/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/regina-de-souza-leite-regina-leite-de-araujo-1888/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

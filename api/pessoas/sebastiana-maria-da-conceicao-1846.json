@@ -1,0 +1,65 @@
+{
+ "id": "KHVR-ZH9",
+ "slug": "sebastiana-maria-da-conceicao-1846",
+ "name": "Sebastiana Maria da Conceição",
+ "alternateNames": [
+  "Sebastiana Leite de Melo",
+  "Sebastiana Maria do Espirito Santo",
+  "Sebastiana Alves de Sousa",
+  "Sebastiana Alves de Souza"
+ ],
+ "sex": "F",
+ "birthDate": "1846",
+ "birthYear": 1846,
+ "birthPlace": "Sítio Cabiceira, Barbalha, Ceará, Brasil",
+ "deathDate": "15 de fevereiro de 1874",
+ "deathYear": 1874,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "0",
+   "name": "Reinaldo Alves de Sousa",
+   "slug": "reinaldo-alves-de-sousa-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PJ2F-PHF",
+   "name": "Sebastião Alves de Sousa",
+   "slug": "sebastiao-alves-de-sousa-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-alves-de-sousa-1874/"
+  },
+  {
+   "id": "GD2K-BY5",
+   "name": "Raymundo Alves de Sousa",
+   "slug": "raymundo-alves-de-sousa-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+  },
+  {
+   "id": "KLGC-CJR",
+   "name": "Joaquim Alves de Sousa",
+   "slug": "joaquim-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+  },
+  {
+   "id": "KLGC-HYG",
+   "name": "Severo Alves de Sousa",
+   "slug": "severo-alves-de-sousa-1865",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+  },
+  {
+   "id": "KLGC-DM9",
+   "name": "Maria Sebastiana da Conceição",
+   "slug": "maria-sebastiana-da-conceicao-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+  }
+ ],
+ "familySearchId": "KHVR-ZH9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-maria-da-conceicao-1846/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

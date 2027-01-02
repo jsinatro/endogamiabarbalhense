@@ -1,0 +1,32 @@
+{
+ "id": "EB-1-2-E002",
+ "slug": "martin-queiroz-correia-1954",
+ "name": "Martin Queiroz Correia",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "2 de novembro de 1954",
+ "birthYear": 1954,
+ "birthPlace": "Taperoá, Paraíba, Brasil",
+ "deathDate": "27 de maio de 2017",
+ "deathYear": 2017,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "EB-1-2-E005",
+  "name": "José Correia Neto",
+  "slug": "jose-correia-neto-1919",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-neto-1919/"
+ },
+ "mother": {
+  "id": "EB-1-2-E006",
+  "name": "Rita Malaquias de Queiroz",
+  "slug": "rita-malaquias-de-queiroz-1918",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rita-malaquias-de-queiroz-1918/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/martin-queiroz-correia-1954/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

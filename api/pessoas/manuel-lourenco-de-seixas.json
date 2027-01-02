@@ -1,0 +1,82 @@
+{
+ "id": "PNDZ-KKY",
+ "slug": "manuel-lourenco-de-seixas",
+ "name": "Manuel Lourenço de Seixas",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1665",
+ "birthYear": 1665,
+ "birthPlace": "Portugal",
+ "deathDate": "aproximadamente 1761",
+ "deathYear": 1761,
+ "deathPlace": null,
+ "father": {
+  "id": "G2HD-161",
+  "name": "João Lourenço de Seixas",
+  "slug": "joao-lourenco-de-seixas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lourenco-de-seixas/"
+ },
+ "mother": {
+  "id": "G2HD-6LJ",
+  "name": "Isabel Silva Freyre",
+  "slug": "isabel-silva-freyre-1645",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-silva-freyre-1645/"
+ },
+ "spouses": [
+  {
+   "id": "LTDC-5FN",
+   "name": "Faustina de Araújo",
+   "slug": "faustina-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/faustina-de-araujo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PJ79-NZM",
+   "name": "João Saraiva da Silva",
+   "slug": "joao-saraiva-da-silva-pj79-nzm",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-saraiva-da-silva-pj79-nzm/"
+  },
+  {
+   "id": "LBDL-F3M",
+   "name": "Antônio Saraiva da Silva",
+   "slug": "antonio-saraiva-da-silva-1680",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-da-silva-1680/"
+  },
+  {
+   "id": "LBN9-4ZW",
+   "name": "Manoel Ferreira da Silva",
+   "slug": "manoel-ferreira-da-silva-1702",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-ferreira-da-silva-1702/"
+  },
+  {
+   "id": "PNG9-C8Q",
+   "name": "Alferes Lourenço Saraiva da Silva",
+   "slug": "alferes-lourenco-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alferes-lourenco-saraiva-da-silva/"
+  },
+  {
+   "id": "LBDL-8B1",
+   "name": "João Ferreira da Silva",
+   "slug": "joao-ferreira-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-ferreira-da-silva/"
+  },
+  {
+   "id": "LTDC-NZ4",
+   "name": "Inácio Saraiva de Araújo",
+   "slug": "inacio-saraiva-de-araujo-1690",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/inacio-saraiva-de-araujo-1690/"
+  },
+  {
+   "id": "LBN9-ZS8",
+   "name": "Ana Ferreira da Silva",
+   "slug": "ana-ferreira-da-silva-1700",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-ferreira-da-silva-1700/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-lourenco-de-seixas/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

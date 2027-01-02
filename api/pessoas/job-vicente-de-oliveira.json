@@ -1,0 +1,36 @@
+{
+ "id": "GG15-KWH",
+ "slug": "job-vicente-de-oliveira",
+ "name": "Job Vicente de Oliveira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-36-F2",
+   "name": "Alexandrina Maria da Conceição",
+   "slug": "alexandrina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GT8K-DCL",
+   "name": "Raimundo Oliveira",
+   "slug": "raimundo-oliveira-1878",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-oliveira-1878/"
+  }
+ ],
+ "familySearchId": "GG15-KWH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/job-vicente-de-oliveira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

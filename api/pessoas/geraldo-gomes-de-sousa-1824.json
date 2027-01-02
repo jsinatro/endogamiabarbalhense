@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21364",
+ "slug": "geraldo-gomes-de-sousa-1824",
+ "name": "Geraldo Gomes de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1824",
+ "birthYear": 1824,
+ "birthPlace": "Caldas, Barbalha, Ceará, Brasil",
+ "deathDate": "22 de agosto de 1864",
+ "deathYear": 1864,
+ "deathPlace": "Caldas, Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21352",
+  "name": "Geraldo Gomes de Souza",
+  "slug": "geraldo-gomes-de-souza-1785",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-gomes-de-souza-1785/"
+ },
+ "mother": {
+  "id": "EB-EXT-21350",
+  "name": "Cosma Maria da Conceição",
+  "slug": "cosma-maria-da-conceicao-1785",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cosma-maria-da-conceicao-1785/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21408",
+   "name": "Maria Joaquina do Espírito Santo",
+   "slug": "maria-joaquina-do-espirito-santo-eb-ext-21408",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-do-espirito-santo-eb-ext-21408/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-gomes-de-sousa-1824/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

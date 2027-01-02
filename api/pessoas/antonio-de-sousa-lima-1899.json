@@ -1,0 +1,39 @@
+{
+ "id": "G6MX-LVK",
+ "slug": "antonio-de-sousa-lima-1899",
+ "name": "Antônio de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "16 de abril de 1899",
+ "birthYear": 1899,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-HYG",
+  "name": "Severo Alves de Sousa",
+  "slug": "severo-alves-de-sousa-1865",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+ },
+ "mother": {
+  "id": "KLGC-HB2",
+  "name": "Maria Vidal de Lima",
+  "slug": "maria-vidal-de-lima-1874",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vidal-de-lima-1874/"
+ },
+ "spouses": [
+  {
+   "id": "P428-8RW",
+   "name": "Raimunda Maria de Lima",
+   "slug": "raimunda-maria-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-maria-de-lima/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G6MX-LVK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1899/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

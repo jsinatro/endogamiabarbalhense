@@ -1,0 +1,29 @@
+{
+ "id": "PJJ3-X8Z",
+ "slug": "domingas-de-oliveira-da-cruz",
+ "name": "Domingas de Oliveira da Cruz",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Bahia, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJJ3-6H9",
+   "name": "Agostinho Duarte Coutinho",
+   "slug": "agostinho-duarte-coutinho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/agostinho-duarte-coutinho/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/domingas-de-oliveira-da-cruz/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

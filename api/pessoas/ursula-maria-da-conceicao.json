@@ -1,0 +1,65 @@
+{
+ "id": "EB-99",
+ "slug": "ursula-maria-da-conceicao",
+ "name": "Úrsula Maria da Conceição",
+ "alternateNames": [
+  "Úrçula Maria da Conceição",
+  "Francisca Vieira da Conceição",
+  "Úrsula Maria Da Conceição",
+  "Úrsula Ribeiro"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": "Jardim, Crateús, Ceará, Brasil",
+ "deathDate": "depois de 1860",
+ "deathYear": 1860,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-98",
+   "name": "José Ribeiro de Castro",
+   "slug": "jose-ribeiro-de-castro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-ribeiro-de-castro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KLGC-ZW9",
+   "name": "Ana Maria da Conceição",
+   "slug": "ana-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+  },
+  {
+   "id": "G11M-F98",
+   "name": "Cosme Ribeiro de Castro",
+   "slug": "cosme-ribeiro-de-castro-1852",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cosme-ribeiro-de-castro-1852/"
+  },
+  {
+   "id": "PHJB-8YN",
+   "name": "Gregório Ribeiro de Castro",
+   "slug": "gregorio-ribeiro-de-castro-1835",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gregorio-ribeiro-de-castro-1835/"
+  },
+  {
+   "id": "LDNG-S3D",
+   "name": "Damiana Maria da Conceição",
+   "slug": "damiana-maria-da-conceicao-1852",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/damiana-maria-da-conceicao-1852/"
+  },
+  {
+   "id": "PZZ1-W8D",
+   "name": "Vicente Ribeiro de Castro",
+   "slug": "vicente-ribeiro-de-castro-1844",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-ribeiro-de-castro-1844/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ursula-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

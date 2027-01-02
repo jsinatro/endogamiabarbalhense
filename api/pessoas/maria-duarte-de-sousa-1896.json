@@ -1,0 +1,48 @@
+{
+ "id": "PCYW-CKZ",
+ "slug": "maria-duarte-de-sousa-1896",
+ "name": "Maria Duarte de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1896",
+ "birthYear": 1896,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PCBG-VMS",
+   "name": "Joaquim Antônio de Sousa",
+   "slug": "joaquim-antonio-de-sousa-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-antonio-de-sousa-1883/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GHTP-FZ5",
+   "name": "Manoel Joaquim de Sousa",
+   "slug": "manoel-joaquim-de-sousa-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-joaquim-de-sousa-1897/"
+  },
+  {
+   "id": "PCBP-VD7",
+   "name": "Vircencia Antônia de Sousa",
+   "slug": "vircencia-antonia-de-sousa-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vircencia-antonia-de-sousa-1883/"
+  },
+  {
+   "id": "PCBP-8X6",
+   "name": "Antônio Duarte de Sousa",
+   "slug": "antonio-duarte-de-sousa-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-duarte-de-sousa-1882/"
+  }
+ ],
+ "familySearchId": "PCYW-CKZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-de-sousa-1896/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

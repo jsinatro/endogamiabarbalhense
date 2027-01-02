@@ -1,0 +1,46 @@
+{
+ "id": "PHX7-QNM",
+ "slug": "antonio-lopes-cassimiro-1921",
+ "name": "Antônio Lopes Cassimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "27 de novembro de 1921",
+ "birthYear": 1921,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GD8K-4H7",
+  "name": "Laurindo Lopes Casimiro",
+  "slug": "laurindo-lopes-casimiro-1895",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-lopes-casimiro-1895/"
+ },
+ "mother": {
+  "id": "GHT3-MYL",
+  "name": "Francisca Lopes Casimiro",
+  "slug": "francisca-lopes-casimiro-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-lopes-casimiro-1892/"
+ },
+ "spouses": [
+  {
+   "id": "GHT3-MT5",
+   "name": "Alzira Lopes Casimiro",
+   "slug": "alzira-lopes-casimiro-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alzira-lopes-casimiro-1919/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PHX7-8G1",
+   "name": "Maria Lopes da Silveira",
+   "slug": "maria-lopes-da-silveira-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-da-silveira-1947/"
+  }
+ ],
+ "familySearchId": "PHX7-QNM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-lopes-cassimiro-1921/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "EB-EXT-21442",
+ "slug": "gaspare-nazzaro-1862",
+ "name": "Gaspare Nazzaro",
+ "alternateNames": [
+  "Gaspare Maurizio Nazzaro",
+  "Gaspar Nazarro",
+  "Gaspare Nazario",
+  "Gaspare Nazari"
+ ],
+ "sex": "M",
+ "birthDate": "13 de janeiro de 1862",
+ "birthYear": 1862,
+ "birthPlace": "Chivasso, Torino, Piemonte, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Itália",
+ "father": {
+  "id": "EB-EXT-21458",
+  "name": "Angelo Nazzaro",
+  "slug": "angelo-nazzaro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/angelo-nazzaro/"
+ },
+ "mother": {
+  "id": "EB-EXT-21455",
+  "name": "Delfina Juva",
+  "slug": "delfina-juva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/delfina-juva/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21443",
+   "name": "Dorina Celoria",
+   "slug": "dorina-celoria-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dorina-celoria-1868/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21430",
+   "name": "Angela Nazzaro",
+   "slug": "angela-nazzaro-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/angela-nazzaro-1889/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/gaspare-nazzaro-1862/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

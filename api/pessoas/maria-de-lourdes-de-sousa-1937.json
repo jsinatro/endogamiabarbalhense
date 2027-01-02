@@ -1,0 +1,32 @@
+{
+ "id": "EB-14-15-4",
+ "slug": "maria-de-lourdes-de-sousa-1937",
+ "name": "Maria de Lourdes de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "28 de abril de 1937",
+ "birthYear": 1937,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "29 de março de 2023",
+ "deathYear": 2023,
+ "deathPlace": null,
+ "father": {
+  "id": "GDHQ-X5H",
+  "name": "João de Sousa Lima",
+  "slug": "joao-de-sousa-lima-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1907/"
+ },
+ "mother": {
+  "id": "GDHQ-NT3",
+  "name": "Maria do Carmo de Sousa",
+  "slug": "maria-do-carmo-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-de-sousa-1937/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

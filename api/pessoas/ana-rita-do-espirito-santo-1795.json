@@ -1,0 +1,166 @@
+{
+ "id": "GFBH-37K",
+ "slug": "ana-rita-do-espirito-santo-1795",
+ "name": "Ana Rita do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1795",
+ "birthYear": 1795,
+ "birthPlace": null,
+ "deathDate": "25 de julho de 1897",
+ "deathYear": 1897,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "K23Z-RRH",
+  "name": "Rosa Francisca do Espírito Santo",
+  "slug": "rosa-francisca-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-francisca-do-espirito-santo/"
+ },
+ "spouses": [
+  {
+   "id": "PX45-GCY",
+   "name": "Raimundo Pereira Luna",
+   "slug": "raimundo-pereira-luna",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-pereira-luna/"
+  },
+  {
+   "id": "G6F3-CVK",
+   "name": "Saturnino Gomes Duarte",
+   "slug": "saturnino-gomes-duarte-1802",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PD79-K4T",
+   "name": "Manoel Gomes Duarte",
+   "slug": "manoel-gomes-duarte",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-gomes-duarte/"
+  },
+  {
+   "id": "EB-101",
+   "name": "Ana Rita Saraiva",
+   "slug": "ana-rita-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+  },
+  {
+   "id": "PNM7-3PT",
+   "name": "José Lourenço Saturnino",
+   "slug": "jose-lourenco-saturnino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-lourenco-saturnino/"
+  },
+  {
+   "id": "P61M-1SG",
+   "name": "Maria Perpétua do Espírito Santo",
+   "slug": "maria-perpetua-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-perpetua-do-espirito-santo/"
+  },
+  {
+   "id": "PF1R-274",
+   "name": "Raimundo Gomes Duarte",
+   "slug": "raimundo-gomes-duarte",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-gomes-duarte/"
+  },
+  {
+   "id": "P61M-R5J",
+   "name": "Saturnino Gomes Duarte Júnior",
+   "slug": "saturnino-gomes-duarte-junior",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-junior/"
+  },
+  {
+   "id": "PNFM-HZZ",
+   "name": "Severina Duarte Saraiva",
+   "slug": "severina-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severina-duarte-saraiva/"
+  },
+  {
+   "id": "PX4P-G9W",
+   "name": "João Gomes Duarte",
+   "slug": "joao-gomes-duarte",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-gomes-duarte/"
+  },
+  {
+   "id": "GXZB-5NC",
+   "name": "David Gomes Duarte",
+   "slug": "david-gomes-duarte-1824",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/david-gomes-duarte-1824/"
+  },
+  {
+   "id": "PD74-G2G",
+   "name": "Raimundo Duarte Saraiva",
+   "slug": "raimundo-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-duarte-saraiva/"
+  },
+  {
+   "id": "PD7C-DDQ",
+   "name": "Leonel Duarte Saraiva",
+   "slug": "leonel-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/leonel-duarte-saraiva/"
+  },
+  {
+   "id": "K2SW-YH8",
+   "name": "Vicente Duarte Saraiva",
+   "slug": "vicente-duarte-saraiva-1835",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-duarte-saraiva-1835/"
+  },
+  {
+   "id": "G63X-MLL",
+   "name": "Sufia Florisbela do Amor Divino",
+   "slug": "sufia-florisbela-do-amor-divino-1835",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sufia-florisbela-do-amor-divino-1835/"
+  },
+  {
+   "id": "PF2G-MW2",
+   "name": "Antônio Duarte Saraiva",
+   "slug": "antonio-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-duarte-saraiva/"
+  },
+  {
+   "id": "P8KX-PJK",
+   "name": "Deolindo Saraiva da Silva",
+   "slug": "deolindo-saraiva-da-silva-1838",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/deolindo-saraiva-da-silva-1838/"
+  },
+  {
+   "id": "PF1G-K1N",
+   "name": "Pedro Duarte Saraiva",
+   "slug": "pedro-duarte-saraiva-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-duarte-saraiva-1873/"
+  },
+  {
+   "id": "P8Q3-QKR",
+   "name": "José Gomes Duarte",
+   "slug": "jose-gomes-duarte-p8q3-qkr",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-gomes-duarte-p8q3-qkr/"
+  },
+  {
+   "id": "P88V-7T6",
+   "name": "Nicomedio Duarte Saraiva",
+   "slug": "nicomedio-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/nicomedio-duarte-saraiva/"
+  },
+  {
+   "id": "P619-W64",
+   "name": "Noé de Alencar de Luna",
+   "slug": "noe-de-alencar-de-luna",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/noe-de-alencar-de-luna/"
+  },
+  {
+   "id": "PNGM-8Z1",
+   "name": "Abel Pereira Alencar de Luna",
+   "slug": "abel-pereira-alencar-de-luna-1822",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/abel-pereira-alencar-de-luna-1822/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

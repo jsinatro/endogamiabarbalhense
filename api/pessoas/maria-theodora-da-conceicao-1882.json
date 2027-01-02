@@ -1,0 +1,29 @@
+{
+ "id": "PC9L-K9B",
+ "slug": "maria-theodora-da-conceicao-1882",
+ "name": "Maria Theodora da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1882",
+ "birthYear": 1882,
+ "birthPlace": "Viracao, Exu, Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PC9L-SNS",
+   "name": "Antonio Saraiva da Silva",
+   "slug": "antonio-saraiva-da-silva-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-da-silva-1874/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-theodora-da-conceicao-1882/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

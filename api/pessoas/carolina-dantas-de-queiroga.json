@@ -1,0 +1,38 @@
+{
+ "id": "GKF1-HCB",
+ "slug": "carolina-dantas-de-queiroga",
+ "name": "Carolina Dantas de Queiroga",
+ "alternateNames": [
+  "Carolina Dantas Nóbrega"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1915",
+ "birthYear": 1915,
+ "birthPlace": "Pombal, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GKF1-ZFW",
+   "name": "José Euclides da Nóbrega",
+   "slug": "jose-euclides-da-nobrega",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-euclides-da-nobrega/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G6CP-SJH",
+   "name": "Francisco Nóbrega de Queiroga",
+   "slug": "francisco-nobrega-de-queiroga",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-nobrega-de-queiroga/"
+  }
+ ],
+ "familySearchId": "GKF1-HCB",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-dantas-de-queiroga/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

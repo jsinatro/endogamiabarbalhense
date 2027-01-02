@@ -1,0 +1,31 @@
+{
+ "id": "GDLM-RDT",
+ "slug": "maria-de-lourdes-vieira-1924",
+ "name": "Maria de Lourdes Vieira",
+ "alternateNames": [
+  "Maria Lourdes Vieira de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "1924",
+ "birthYear": 1924,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de fevereiro de 1995",
+ "deathYear": 1995,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-26-27-10",
+   "name": "Reinaldo de Sousa Lima",
+   "slug": "reinaldo-de-sousa-lima-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-de-sousa-lima-1917/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDLM-RDT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-vieira-1924/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

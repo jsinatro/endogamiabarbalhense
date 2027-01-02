@@ -1,0 +1,63 @@
+{
+ "id": "GP62-1N4",
+ "slug": "luisa-joana-de-lima",
+ "name": "Luisa Joana de Lima",
+ "alternateNames": [
+  "Luzia Joana de Oliveira",
+  "Luzia Joana de Lima"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1800",
+ "birthYear": 1800,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GP62-ZTK",
+   "name": "João José Viardo",
+   "slug": "joao-jose-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-jose-viardo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-100",
+   "name": "Aureliano Francisco Viardo",
+   "slug": "aureliano-francisco-viardo-1834",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+  },
+  {
+   "id": "G1FM-DYQ",
+   "name": "Antônia Viardo",
+   "slug": "antonia-viardo-1835",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-viardo-1835/"
+  },
+  {
+   "id": "GP62-ZTZ",
+   "name": "Joaquim Francisco Viardo",
+   "slug": "joaquim-francisco-viardo-gp62-ztz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo-gp62-ztz/"
+  },
+  {
+   "id": "G5LM-KHS",
+   "name": "Pedro Francisco Viardo",
+   "slug": "pedro-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-francisco-viardo/"
+  },
+  {
+   "id": "PJS1-DMH",
+   "name": "Maria Candida do Carmo",
+   "slug": "maria-candida-do-carmo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-do-carmo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/luisa-joana-de-lima/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "PXGC-TMK",
+ "slug": "pessoa-pxgc-tmk",
+ "name": ".",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXGC-1TP",
+   "name": ".",
+   "slug": "pessoa-pxgc-1tp",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pessoa-pxgc-1tp/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pessoa-pxgc-tmk/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

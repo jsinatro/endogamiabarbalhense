@@ -1,0 +1,32 @@
+{
+ "id": "PJ2F-PHF",
+ "slug": "sebastiao-alves-de-sousa-1874",
+ "name": "Sebastião Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "12 de fevereiro de 1874",
+ "birthYear": 1874,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "29 de abril de 1874",
+ "deathYear": 1874,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "KHVR-ZH9",
+  "name": "Sebastiana Maria da Conceição",
+  "slug": "sebastiana-maria-da-conceicao-1846",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-maria-da-conceicao-1846/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PJ2F-PHF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-alves-de-sousa-1874/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

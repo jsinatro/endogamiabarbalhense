@@ -1,0 +1,31 @@
+{
+ "id": "PFHV-442",
+ "slug": "josefa-soares-da-costa-1906",
+ "name": "Josefa Soares da Costa",
+ "alternateNames": [
+  "Josefa Soares de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "4 de julho de 1906",
+ "birthYear": 1906,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "20 de junho de 1950",
+ "deathYear": 1950,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GGSG-F6R",
+   "name": "Antônio Apolinário de Sousa",
+   "slug": "antonio-apolinario-de-sousa-1894",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-apolinario-de-sousa-1894/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PFHV-442",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-soares-da-costa-1906/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

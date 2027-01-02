@@ -1,0 +1,46 @@
+{
+ "id": "GDFX-7LF",
+ "slug": "veronica-tiberia-de-sousa-1930",
+ "name": "Verônica Tiberia de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "24 de fevereiro de 1930",
+ "birthYear": 1930,
+ "birthPlace": "Pinheira, Palhoça, Santa Catarina, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GHTP-FZ5",
+  "name": "Manoel Joaquim de Sousa",
+  "slug": "manoel-joaquim-de-sousa-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-joaquim-de-sousa-1897/"
+ },
+ "mother": {
+  "id": "LCZB-HPX",
+  "name": "Tiberia Tomazia da Silveira",
+  "slug": "tiberia-tomazia-da-silveira-1905",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/tiberia-tomazia-da-silveira-1905/"
+ },
+ "spouses": [
+  {
+   "id": "9XB4-5CP",
+   "name": "Francisco Estanislau Martins",
+   "slug": "francisco-estanislau-martins-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-estanislau-martins-1917/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDVK-R49",
+   "name": "José Francisco Martins",
+   "slug": "jose-francisco-martins",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-francisco-martins/"
+  }
+ ],
+ "familySearchId": "GDFX-7LF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/veronica-tiberia-de-sousa-1930/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

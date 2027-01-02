@@ -1,0 +1,124 @@
+{
+ "id": "KLGC-CJR",
+ "slug": "joaquim-alves-de-sousa",
+ "name": "Joaquim Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1873",
+ "birthYear": 1873,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "18 de agosto de 1941",
+ "deathYear": 1941,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "KHVR-ZH9",
+  "name": "Sebastiana Maria da Conceição",
+  "slug": "sebastiana-maria-da-conceicao-1846",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-maria-da-conceicao-1846/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-CVL",
+   "name": "Antônia Vidal de Lima",
+   "slug": "antonia-vidal-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDV6-D15",
+   "name": "Edith de Sousa Lima",
+   "slug": "edith-de-sousa-lima-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/edith-de-sousa-lima-1914/"
+  },
+  {
+   "id": "GW82-C5W",
+   "name": "Otávio de Sousa Lima",
+   "slug": "otavio-de-sousa-lima-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/otavio-de-sousa-lima-1917/"
+  },
+  {
+   "id": "KLGC-CPG",
+   "name": "Anna de Sousa Lima",
+   "slug": "anna-de-sousa-lima-1908",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-sousa-lima-1908/"
+  },
+  {
+   "id": "PMKC-T9B",
+   "name": "Delmira Maria da Conceição",
+   "slug": "delmira-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/delmira-maria-da-conceicao/"
+  },
+  {
+   "id": "LB6Q-4PL",
+   "name": "Clóvis de Sousa Lima",
+   "slug": "clovis-de-sousa-lima-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/clovis-de-sousa-lima-1915/"
+  },
+  {
+   "id": "KLGC-CRH",
+   "name": "Alderora de Sousa Lima",
+   "slug": "alderora-de-sousa-lima-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alderora-de-sousa-lima-1911/"
+  },
+  {
+   "id": "KLGC-C58",
+   "name": "Eliza de Sousa Lima",
+   "slug": "eliza-de-sousa-lima-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eliza-de-sousa-lima-1909/"
+  },
+  {
+   "id": "KLGC-CGJ",
+   "name": "João Cavalcante de Sousa Lima",
+   "slug": "joao-cavalcante-de-sousa-lima-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cavalcante-de-sousa-lima-1907/"
+  },
+  {
+   "id": "KLGC-C2F",
+   "name": "Maria do Rosário de Sousa",
+   "slug": "maria-do-rosario-de-sousa-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-rosario-de-sousa-1905/"
+  },
+  {
+   "id": "G1RJ-9KH",
+   "name": "Etelvina de Sousa Lima",
+   "slug": "etelvina-de-sousa-lima-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/etelvina-de-sousa-lima-1912/"
+  },
+  {
+   "id": "GRHC-26H",
+   "name": "João Alves de Sousa",
+   "slug": "joao-alves-de-sousa-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1907/"
+  },
+  {
+   "id": "KLGC-CLV",
+   "name": "Cecilia de Sousa Lima",
+   "slug": "cecilia-de-sousa-lima-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-de-sousa-lima-1906/"
+  },
+  {
+   "id": "KLGC-CYV",
+   "name": "Chaves de Sousa Lima",
+   "slug": "chaves-de-sousa-lima-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/chaves-de-sousa-lima-1915/"
+  },
+  {
+   "id": "GKWF-WBK",
+   "name": "Emília Alves de Sousa",
+   "slug": "emilia-alves-de-sousa-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/emilia-alves-de-sousa-1906/"
+  }
+ ],
+ "familySearchId": "KLGC-CJR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

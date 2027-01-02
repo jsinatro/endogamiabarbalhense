@@ -1,0 +1,52 @@
+{
+ "id": "G335-4XP",
+ "slug": "escolastica-de-araujo-1659",
+ "name": "Escolástica de Araújo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1659",
+ "birthYear": 1659,
+ "birthPlace": "São Nicolau, Porto, Porto, Portugal",
+ "deathDate": "1727",
+ "deathYear": 1727,
+ "deathPlace": null,
+ "father": {
+  "id": "GWZZ-29P",
+  "name": "Manoel de Araújo Aranha",
+  "slug": "manoel-de-araujo-aranha",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-de-araujo-aranha/"
+ },
+ "mother": {
+  "id": "GWZZ-2JM",
+  "name": "Margarida Carneiro",
+  "slug": "margarida-carneiro-1620",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/margarida-carneiro-1620/"
+ },
+ "spouses": [
+  {
+   "id": "G335-H6F",
+   "name": "Manuel Rodrigues",
+   "slug": "manuel-rodrigues",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-rodrigues/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GWZZ-WR6",
+   "name": "Francisco Rodrigues",
+   "slug": "francisco-rodrigues",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-rodrigues/"
+  },
+  {
+   "id": "LTDC-5FN",
+   "name": "Faustina de Araújo",
+   "slug": "faustina-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/faustina-de-araujo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/escolastica-de-araujo-1659/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

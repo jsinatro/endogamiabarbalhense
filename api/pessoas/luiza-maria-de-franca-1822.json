@@ -1,0 +1,42 @@
+{
+ "id": "EB-EXT-21347",
+ "slug": "luiza-maria-de-franca-1822",
+ "name": "Luíza Maria de França",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1822",
+ "birthYear": 1822,
+ "birthPlace": null,
+ "deathDate": "28 de julho de 1850",
+ "deathYear": 1850,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21348",
+   "name": "Antônio Cordeiro Das Neves",
+   "slug": "antonio-cordeiro-das-neves-1820",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-das-neves-1820/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21341",
+   "name": "Daniel Cordeiro das Neves",
+   "slug": "daniel-cordeiro-das-neves-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/"
+  },
+  {
+   "id": "EB-EXT-21361",
+   "name": "João Cordeiro Neves",
+   "slug": "joao-cordeiro-neves-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1840/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/luiza-maria-de-franca-1822/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

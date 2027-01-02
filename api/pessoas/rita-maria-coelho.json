@@ -1,0 +1,29 @@
+{
+ "id": "PC23-JLB",
+ "slug": "rita-maria-coelho",
+ "name": "Rita Maria Coelho",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1820",
+ "birthYear": 1820,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PC2Q-J6P",
+   "name": "José Joaquim Saraiva",
+   "slug": "jose-joaquim-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-joaquim-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-coelho/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

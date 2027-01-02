@@ -1,0 +1,36 @@
+{
+ "id": "GRBV-P6Z",
+ "slug": "josina-casimiro-lopes-1909",
+ "name": "Josina Casimiro Lopes",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "4 de junho de 1909",
+ "birthYear": 1909,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "26 de dezembro de 2003",
+ "deathYear": 2003,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GGSD-N8C",
+   "name": "Antônio Cassimiro do Nascimento",
+   "slug": "antonio-cassimiro-do-nascimento-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cassimiro-do-nascimento-1914/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GRBV-LNS",
+   "name": "Evandro Lopes Casimiro",
+   "slug": "evandro-lopes-casimiro-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/evandro-lopes-casimiro-1940/"
+  }
+ ],
+ "familySearchId": "GRBV-P6Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josina-casimiro-lopes-1909/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

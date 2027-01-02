@@ -1,0 +1,32 @@
+{
+ "id": "LDNG-S6F",
+ "slug": "joao-alves-de-sousa-1888",
+ "name": "João Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "2 de janeiro de 1888",
+ "birthYear": 1888,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "depois de 1922",
+ "deathYear": 1922,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "PZMB-KYD",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa-pzmb-kyd",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-pzmb-kyd/"
+ },
+ "mother": {
+  "id": "LDNG-S3D",
+  "name": "Damiana Maria da Conceição",
+  "slug": "damiana-maria-da-conceicao-1852",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/damiana-maria-da-conceicao-1852/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "LDNG-S6F",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1888/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

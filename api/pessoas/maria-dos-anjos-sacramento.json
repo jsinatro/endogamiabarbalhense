@@ -1,0 +1,40 @@
+{
+ "id": "EB-EXT-21507",
+ "slug": "maria-dos-anjos-sacramento",
+ "name": "Maria dos Anjos Sacramento",
+ "alternateNames": [
+  "Maria dos Anjos Sacramento de Vasconcellos",
+  "Maria dos Anjos Paschoal",
+  "Maria do Sacramento Oliveira"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1623",
+ "birthYear": 1623,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21504",
+   "name": "Custódio de Oliveira Lêdo",
+   "slug": "custodio-de-oliveira-ledo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/custodio-de-oliveira-ledo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21495",
+   "name": "Pascácio de Oliveira Lêdo",
+   "slug": "pascacio-de-oliveira-ledo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pascacio-de-oliveira-ledo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dos-anjos-sacramento/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

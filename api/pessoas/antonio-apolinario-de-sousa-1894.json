@@ -1,0 +1,41 @@
+{
+ "id": "GGSG-F6R",
+ "slug": "antonio-apolinario-de-sousa-1894",
+ "name": "Antônio Apolinário de Sousa",
+ "alternateNames": [
+  "Antônio Reinaldo de Sousa"
+ ],
+ "sex": "M",
+ "birthDate": "5 de abril de 1894",
+ "birthYear": 1894,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLGC-8BX",
+  "name": "Raymundo Apolinário de Luna",
+  "slug": "raymundo-apolinario-de-luna-1861",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/"
+ },
+ "mother": {
+  "id": "KLGC-DM9",
+  "name": "Maria Sebastiana da Conceição",
+  "slug": "maria-sebastiana-da-conceicao-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+ },
+ "spouses": [
+  {
+   "id": "PFHV-442",
+   "name": "Josefa Soares da Costa",
+   "slug": "josefa-soares-da-costa-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-soares-da-costa-1906/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GGSG-F6R",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-apolinario-de-sousa-1894/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

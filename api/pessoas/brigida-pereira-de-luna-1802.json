@@ -1,0 +1,29 @@
+{
+ "id": "P8GS-H24",
+ "slug": "brigida-pereira-de-luna-1802",
+ "name": "Brigida Pereira de Luna",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1802",
+ "birthYear": 1802,
+ "birthPlace": "Missao Velha, Missão Velha, Ceará, Brasil",
+ "deathDate": "1859",
+ "deathYear": 1859,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GZF8-MK7",
+   "name": "Lourenço Saraiva da Silva",
+   "slug": "lourenco-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/brigida-pereira-de-luna-1802/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

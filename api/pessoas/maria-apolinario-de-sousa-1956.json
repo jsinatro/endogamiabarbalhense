@@ -1,0 +1,32 @@
+{
+ "id": "PFCR-LL4",
+ "slug": "maria-apolinario-de-sousa-1956",
+ "name": "Maria Apolinário de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "8 de outubro de 1956",
+ "birthYear": 1956,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "11 de agosto de 1994",
+ "deathYear": 1994,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "KLQW-SV4",
+  "name": "Vicente Apolinário de Sousa",
+  "slug": "vicente-apolinario-de-sousa-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+ },
+ "mother": {
+  "id": "GG32-BSG",
+  "name": "Maria Raimunda da Conceição",
+  "slug": "maria-raimunda-da-conceicao-1906",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1906/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PFCR-LL4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-apolinario-de-sousa-1956/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

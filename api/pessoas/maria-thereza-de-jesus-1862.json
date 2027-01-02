@@ -1,0 +1,32 @@
+{
+ "id": "EB-EXT-21391",
+ "slug": "maria-thereza-de-jesus-1862",
+ "name": "Maria Thereza de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "15 de maio de 1862",
+ "birthYear": 1862,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21349",
+  "name": "João Geraldo de Souza",
+  "slug": "joao-geraldo-de-souza-1817",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-geraldo-de-souza-1817/"
+ },
+ "mother": {
+  "id": "EB-EXT-21346",
+  "name": "Thereza Maria de Jesus",
+  "slug": "thereza-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-maria-de-jesus/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-thereza-de-jesus-1862/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

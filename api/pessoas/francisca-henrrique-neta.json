@@ -1,0 +1,36 @@
+{
+ "id": "PJDT-N5Q",
+ "slug": "francisca-henrrique-neta",
+ "name": "Francisca Henrrique Neta",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GF5S-MMJ",
+   "name": "Euclides Batista de Morais",
+   "slug": "euclides-batista-de-morais",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-batista-de-morais/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PJDT-BZ3",
+   "name": "Francisco de Assis Batista Casimiro",
+   "slug": "francisco-de-assis-batista-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-assis-batista-casimiro/"
+  }
+ ],
+ "familySearchId": "PJDT-N5Q",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-henrrique-neta/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

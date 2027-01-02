@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21354",
+ "slug": "clara-furtado-leite-1883",
+ "name": "Clara Furtado Leite",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1883",
+ "birthYear": 1883,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21341",
+   "name": "Daniel Cordeiro das Neves",
+   "slug": "daniel-cordeiro-das-neves-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21389",
+   "name": "Antônio Cordeiro Leite Antõe Donara",
+   "slug": "antonio-cordeiro-leite-antoe-donara",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-leite-antoe-donara/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/clara-furtado-leite-1883/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "P6FX-Q9B",
+ "slug": "geronima-maria-da-conceicao",
+ "name": "Geronima Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PCNN-KX5",
+   "name": "João Saraiva da Silva",
+   "slug": "joao-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/geronima-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "G6ML-RJ9",
+ "slug": "silvana-goncalves-de-sousa",
+ "name": "Silvana Gonçalves de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "aproximadamente 1884",
+ "deathYear": 1884,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "0",
+   "name": "Reinaldo Alves de Sousa",
+   "slug": "reinaldo-alves-de-sousa-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G6ML-4LZ",
+   "name": "Francisco Silvano de Sousa",
+   "slug": "francisco-silvano-de-sousa-1879",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-silvano-de-sousa-1879/"
+  }
+ ],
+ "familySearchId": "G6ML-RJ9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/silvana-goncalves-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

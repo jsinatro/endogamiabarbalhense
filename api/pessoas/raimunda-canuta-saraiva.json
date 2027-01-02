@@ -1,0 +1,31 @@
+{
+ "id": "G28X-J13",
+ "slug": "raimunda-canuta-saraiva",
+ "name": "Raimunda Canuta Saraiva",
+ "alternateNames": [
+  "Raymmunda Saraiva Canuta"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1848",
+ "birthYear": 1848,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "9Z6C-8J2",
+   "name": "Joaquim Saraiva da Silva",
+   "slug": "joaquim-saraiva-da-silva-1831",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-saraiva-da-silva-1831/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-canuta-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

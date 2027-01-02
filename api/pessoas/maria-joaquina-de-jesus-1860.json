@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21343",
+ "slug": "maria-joaquina-de-jesus-1860",
+ "name": "Maria Joaquina De Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1860",
+ "birthYear": 1860,
+ "birthPlace": "Barbalha, CE, Brasil",
+ "deathDate": "1960",
+ "deathYear": 1960,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21342",
+   "name": "Sebastiao Jose Da Gama",
+   "slug": "sebastiao-jose-da-gama-1850",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-jose-da-gama-1850/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21336",
+   "name": "Maria Joaquina De Jesus",
+   "slug": "maria-joaquina-de-jesus-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1893/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1860/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

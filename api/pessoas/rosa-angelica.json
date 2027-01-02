@@ -1,0 +1,29 @@
+{
+ "id": "PXLJ-4MF",
+ "slug": "rosa-angelica",
+ "name": "Rosa Angélica",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXLJ-XGZ",
+   "name": "José Jovino Saraiva",
+   "slug": "jose-jovino-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-jovino-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-angelica/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

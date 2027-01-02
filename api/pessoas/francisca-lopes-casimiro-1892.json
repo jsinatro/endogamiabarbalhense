@@ -1,0 +1,36 @@
+{
+ "id": "GHT3-MYL",
+ "slug": "francisca-lopes-casimiro-1892",
+ "name": "Francisca Lopes Casimiro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "3 de setembro de 1892",
+ "birthYear": 1892,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GD8K-4H7",
+   "name": "Laurindo Lopes Casimiro",
+   "slug": "laurindo-lopes-casimiro-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-lopes-casimiro-1895/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PHX7-QNM",
+   "name": "Antônio Lopes Cassimiro",
+   "slug": "antonio-lopes-cassimiro-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-lopes-cassimiro-1921/"
+  }
+ ],
+ "familySearchId": "GHT3-MYL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-lopes-casimiro-1892/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

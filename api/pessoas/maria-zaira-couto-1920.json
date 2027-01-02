@@ -1,0 +1,39 @@
+{
+ "id": "GSTY-QFD",
+ "slug": "maria-zaira-couto-1920",
+ "name": "Maria Zaíra Couto",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1920",
+ "birthYear": 1920,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "LDNL-1BF",
+  "name": "Claudio Alves Couto Filho",
+  "slug": "claudio-alves-couto-filho-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/claudio-alves-couto-filho-1893/"
+ },
+ "mother": {
+  "id": "G6MD-VQH",
+  "name": "Josefa Alves de Sousa",
+  "slug": "josefa-alves-de-sousa-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-alves-de-sousa-1890/"
+ },
+ "spouses": [
+  {
+   "id": "GSTT-1FG",
+   "name": "José Alfredo da Costa",
+   "slug": "jose-alfredo-da-costa-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alfredo-da-costa-1920/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GSTY-QFD",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-zaira-couto-1920/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "P6FT-1D7",
+ "slug": "joao-saraiva-do-monte-1871",
+ "name": "João Saraiva do Monte",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1871",
+ "birthYear": 1871,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "novembro de 1899",
+ "deathYear": 1899,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6FY-9J3",
+   "name": "Antônia Saraiva da Silva",
+   "slug": "antonia-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-saraiva-do-monte-1871/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

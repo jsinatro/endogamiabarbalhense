@@ -1,0 +1,32 @@
+{
+ "id": "LZFR-HWZ",
+ "slug": "manoel-alves-de-sousa-1900",
+ "name": "Manoel Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "25 de setembro de 1900",
+ "birthYear": 1900,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "9QR5-PBG",
+  "name": "Maria Joaquina da Conceição",
+  "slug": "maria-joaquina-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "LZFR-HWZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-sousa-1900/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

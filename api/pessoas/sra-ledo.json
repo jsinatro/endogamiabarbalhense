@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21510",
+ "slug": "sra-ledo",
+ "name": "Sra. Lêdo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1600",
+ "birthYear": 1600,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21511",
+   "name": "Lêdo",
+   "slug": "ledo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ledo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21504",
+   "name": "Custódio de Oliveira Lêdo",
+   "slug": "custodio-de-oliveira-ledo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/custodio-de-oliveira-ledo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sra-ledo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

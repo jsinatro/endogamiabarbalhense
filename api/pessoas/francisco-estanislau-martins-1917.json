@@ -1,0 +1,42 @@
+{
+ "id": "9XB4-5CP",
+ "slug": "francisco-estanislau-martins-1917",
+ "name": "Francisco Estanislau Martins",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "13 de agosto de 1917",
+ "birthYear": 1917,
+ "birthPlace": "Enseada do Brito, Palhoça, Santa Catarina, Brasil",
+ "deathDate": "13 de maio de 1995",
+ "deathYear": 1995,
+ "deathPlace": "Paulo Lopes, Santa Catarina, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-36-X001",
+   "name": "Irací Maria dos Santos",
+   "slug": "iraci-maria-dos-santos-1922",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/iraci-maria-dos-santos-1922/"
+  },
+  {
+   "id": "GDFX-7LF",
+   "name": "Verônica Tiberia de Sousa",
+   "slug": "veronica-tiberia-de-sousa-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/veronica-tiberia-de-sousa-1930/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDVK-R49",
+   "name": "José Francisco Martins",
+   "slug": "jose-francisco-martins",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-francisco-martins/"
+  }
+ ],
+ "familySearchId": "9XB4-5CP",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-estanislau-martins-1917/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

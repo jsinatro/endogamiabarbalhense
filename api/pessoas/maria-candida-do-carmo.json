@@ -1,0 +1,39 @@
+{
+ "id": "PJS1-DMH",
+ "slug": "maria-candida-do-carmo",
+ "name": "Maria Candida do Carmo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": {
+  "id": "GP62-ZTK",
+  "name": "João José Viardo",
+  "slug": "joao-jose-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-jose-viardo/"
+ },
+ "mother": {
+  "id": "GP62-1N4",
+  "name": "Luisa Joana de Lima",
+  "slug": "luisa-joana-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luisa-joana-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "PJS1-PZX",
+   "name": "Candido Rodrigues Vasques",
+   "slug": "candido-rodrigues-vasques",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candido-rodrigues-vasques/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-do-carmo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

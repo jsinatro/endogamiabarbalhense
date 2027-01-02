@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21420",
+ "slug": "yole-montoro-machado-1912",
+ "name": "Yole Montoro Machado",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "6 de julho de 1912",
+ "birthYear": 1912,
+ "birthPlace": "Araraquara, São Paulo, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21437",
+  "name": "Francesco Montoro",
+  "slug": "francesco-montoro-1883",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-montoro-1883/"
+ },
+ "mother": {
+  "id": "EB-EXT-21430",
+  "name": "Angela Nazzaro",
+  "slug": "angela-nazzaro-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/angela-nazzaro-1889/"
+ },
+ "spouses": [
+  {
+   "id": "EB-1-2-E007",
+   "name": "João dos Reis Machado",
+   "slug": "joao-dos-reis-machado-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-dos-reis-machado-1904/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/yole-montoro-machado-1912/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

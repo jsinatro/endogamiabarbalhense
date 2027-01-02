@@ -1,0 +1,36 @@
+{
+ "id": "GG91-Z3X",
+ "slug": "antonio-rodrigues",
+ "name": "Antonio Rodrigues",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1630",
+ "birthYear": 1630,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG9B-8HT",
+   "name": "Isabel Rodrigues",
+   "slug": "isabel-rodrigues-gg9b-8ht",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-gg9b-8ht/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G335-H6F",
+   "name": "Manuel Rodrigues",
+   "slug": "manuel-rodrigues",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-rodrigues/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-rodrigues/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

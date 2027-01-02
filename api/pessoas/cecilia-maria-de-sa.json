@@ -1,0 +1,34 @@
+{
+ "id": "G21G-Z2W",
+ "slug": "cecilia-maria-de-sa",
+ "name": "Cecília Maria de Sá",
+ "alternateNames": [
+  "Cicilia Maria Da Conceição",
+  "Cecília Maria Saraiva",
+  "Cecilia Saraiva de Jesus",
+  "Cecília Saraiva de Sá"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G28W-76D",
+   "name": "José Saraiva da Silva",
+   "slug": "jose-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-maria-de-sa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

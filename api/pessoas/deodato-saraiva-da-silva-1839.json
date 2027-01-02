@@ -1,0 +1,29 @@
+{
+ "id": "PX27-3C3",
+ "slug": "deodato-saraiva-da-silva-1839",
+ "name": "Deodato Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1839",
+ "birthYear": 1839,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXL2-ZNB",
+   "name": "Antônia Francisca Saraiva",
+   "slug": "antonia-francisca-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-francisca-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/deodato-saraiva-da-silva-1839/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

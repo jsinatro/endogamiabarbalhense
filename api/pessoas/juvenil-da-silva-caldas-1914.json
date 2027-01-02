@@ -1,0 +1,32 @@
+{
+ "id": "G6MX-5T7",
+ "slug": "juvenil-da-silva-caldas-1914",
+ "name": "Juvenil da Silva Caldas",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "22 de agosto de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G6MX-5T7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/juvenil-da-silva-caldas-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

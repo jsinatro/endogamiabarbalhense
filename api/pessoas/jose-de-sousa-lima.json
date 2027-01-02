@@ -1,0 +1,41 @@
+{
+ "id": "GTQH-NJH",
+ "slug": "jose-de-sousa-lima",
+ "name": "José de Sousa Lima",
+ "alternateNames": [
+  "Dumba"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1905",
+ "birthYear": 1905,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "19 de setembro de 1982",
+ "deathYear": 1982,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GBDM-4QY",
+   "name": "Erotides Vieira Cavalcante",
+   "slug": "erotides-vieira-cavalcante-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/erotides-vieira-cavalcante-1914/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GTQH-NJH",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/GTQH-NJH--jose-de-sousa-lima.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-lima/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

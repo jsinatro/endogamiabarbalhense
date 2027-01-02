@@ -1,0 +1,29 @@
+{
+ "id": "PXQR-6N5",
+ "slug": "delmira-monteiro-saraiva",
+ "name": "Delmira Monteiro Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P8ZX-9YD",
+   "name": "Pedro Monteiro Saraiva",
+   "slug": "pedro-monteiro-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-monteiro-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/delmira-monteiro-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

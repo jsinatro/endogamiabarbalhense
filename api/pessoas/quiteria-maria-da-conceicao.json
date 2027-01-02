@@ -1,0 +1,34 @@
+{
+ "id": "PX99-3TZ",
+ "slug": "quiteria-maria-da-conceicao",
+ "name": "Quitéria Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "PZRP-5KH",
+  "name": "Saraivas do Rio Grande do Norte",
+  "slug": "saraivas-do-rio-grande-do-norte",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-rio-grande-do-norte/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P8H6-1PD",
+   "name": "João Lopes Caminha",
+   "slug": "joao-lopes-caminha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lopes-caminha/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/quiteria-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

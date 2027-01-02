@@ -1,0 +1,42 @@
+{
+ "id": "GDZR-NSS",
+ "slug": "joao-cordeiro",
+ "name": "João Cordeiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1616",
+ "birthYear": 1616,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G8BJ-765",
+   "name": "Maria Benta",
+   "slug": "maria-benta",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-benta/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDZR-JM7",
+   "name": "Leonardo Cordeiro",
+   "slug": "leonardo-cordeiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/leonardo-cordeiro/"
+  },
+  {
+   "id": "GDZR-NJ9",
+   "name": "Innocencia Cordeiro",
+   "slug": "innocencia-cordeiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/innocencia-cordeiro/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

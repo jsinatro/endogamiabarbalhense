@@ -1,0 +1,29 @@
+{
+ "id": "GW82-Z4Z",
+ "slug": "maria-eliza-de-sousa-malaquias-1921",
+ "name": "Maria Eliza de Sousa Malaquias",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1 de maio de 1921",
+ "birthYear": 1921,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "15 de março de 2020",
+ "deathYear": 2020,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GW82-C5W",
+   "name": "Otávio de Sousa Lima",
+   "slug": "otavio-de-sousa-lima-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/otavio-de-sousa-lima-1917/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GW82-Z4Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-eliza-de-sousa-malaquias-1921/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

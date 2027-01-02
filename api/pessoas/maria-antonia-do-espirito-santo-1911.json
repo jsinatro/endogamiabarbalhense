@@ -1,0 +1,39 @@
+{
+ "id": "G1RJ-61Y",
+ "slug": "maria-antonia-do-espirito-santo-1911",
+ "name": "Maria Antônia do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "31 de maio de 1911",
+ "birthYear": 1911,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-DN4",
+  "name": "Antônia Maria do Espirito Santo",
+  "slug": "antonia-maria-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-do-espirito-santo/"
+ },
+ "spouses": [
+  {
+   "id": "G1RJ-STK",
+   "name": "Rozendo Benedicto de Sousa",
+   "slug": "rozendo-benedicto-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rozendo-benedicto-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G1RJ-61Y",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-antonia-do-espirito-santo-1911/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

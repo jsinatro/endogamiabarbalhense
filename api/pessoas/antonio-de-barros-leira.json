@@ -1,0 +1,49 @@
+{
+ "id": "EB-EXT-21480",
+ "slug": "antonio-de-barros-leira",
+ "name": "Antônio de Barros Leira",
+ "alternateNames": [
+  "Antônio de Barros",
+  "Antônio de Barros Lira"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1700",
+ "birthYear": 1700,
+ "birthPlace": "Leiria, Portugal",
+ "deathDate": "aproximadamente 1768",
+ "deathYear": 1768,
+ "deathPlace": "São João do Cariri, Paraíba, Brazil",
+ "father": {
+  "id": "EB-EXT-21488",
+  "name": "João de Barros",
+  "slug": "joao-de-barros",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros/"
+ },
+ "mother": {
+  "id": "EB-EXT-21487",
+  "name": "Domingas João",
+  "slug": "domingas-joao-1675",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingas-joao-1675/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21477",
+   "name": "Anna de Farias Castro",
+   "slug": "anna-de-farias-castro-1715",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-farias-castro-1715/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21470",
+   "name": "Joana Batista do Sacramento",
+   "slug": "joana-batista-do-sacramento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joana-batista-do-sacramento/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-barros-leira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

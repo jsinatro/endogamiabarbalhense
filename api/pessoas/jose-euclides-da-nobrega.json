@@ -1,0 +1,46 @@
+{
+ "id": "GKF1-ZFW",
+ "slug": "jose-euclides-da-nobrega",
+ "name": "José Euclides da Nóbrega",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1912",
+ "birthYear": 1912,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "13 de janeiro de 1976",
+ "deathYear": 1976,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": {
+  "id": "KNTS-F7H",
+  "name": "Euclides Ferreira de Sousa Nóbrega",
+  "slug": "euclides-ferreira-de-sousa-nobrega-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-ferreira-de-sousa-nobrega-1884/"
+ },
+ "mother": {
+  "id": "9SQH-SB5",
+  "name": "Cândida Olindina da Nóbrega",
+  "slug": "candida-olindina-da-nobrega-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/candida-olindina-da-nobrega-1880/"
+ },
+ "spouses": [
+  {
+   "id": "GKF1-HCB",
+   "name": "Carolina Dantas de Queiroga",
+   "slug": "carolina-dantas-de-queiroga",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-dantas-de-queiroga/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G6CP-SJH",
+   "name": "Francisco Nóbrega de Queiroga",
+   "slug": "francisco-nobrega-de-queiroga",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-nobrega-de-queiroga/"
+  }
+ ],
+ "familySearchId": "GKF1-ZFW",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-euclides-da-nobrega/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

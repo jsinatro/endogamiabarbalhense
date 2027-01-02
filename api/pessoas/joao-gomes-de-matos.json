@@ -1,0 +1,29 @@
+{
+ "id": "GX8X-93X",
+ "slug": "joao-gomes-de-matos",
+ "name": "João Gomes de Matos",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GWLX-MN7",
+   "name": "Analia Gomes dos Santos",
+   "slug": "analia-gomes-dos-santos-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/analia-gomes-dos-santos-1921/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GX8X-93X",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-gomes-de-matos/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

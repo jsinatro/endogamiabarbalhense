@@ -1,0 +1,39 @@
+{
+ "id": "GDKP-JJC",
+ "slug": "jose-severino-de-sousa-1933",
+ "name": "José Severino de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "17 de janeiro de 1933",
+ "birthYear": 1933,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "15 de janeiro de 1982",
+ "deathYear": 1982,
+ "deathPlace": "Serrita, Pernambuco, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-F1L",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/"
+ },
+ "spouses": [
+  {
+   "id": "GBTT-WRB",
+   "name": "Maria Saraiva dos Santos",
+   "slug": "maria-saraiva-dos-santos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-dos-santos/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDKP-JJC",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-severino-de-sousa-1933/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

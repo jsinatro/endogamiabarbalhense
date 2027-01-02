@@ -1,0 +1,76 @@
+{
+ "id": "GGVK-P2R",
+ "slug": "candida-maria-da-conceicao-1841",
+ "name": "Cândida Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "28 de maio de 1841",
+ "birthYear": 1841,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "depois de 1908",
+ "deathYear": 1908,
+ "deathPlace": null,
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [
+  {
+   "id": "GGV2-4PY",
+   "name": "Miguel de Freitas Cavalcante",
+   "slug": "miguel-de-freitas-cavalcante",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-de-freitas-cavalcante/"
+  },
+  {
+   "id": "EB-36-F9-C1",
+   "name": "João Paz de Sousa",
+   "slug": "joao-paz-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-paz-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PFM9-KC1",
+   "name": "Gregorio",
+   "slug": "gregorio-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gregorio-1883/"
+  },
+  {
+   "id": "PJVC-7YD",
+   "name": "José Paz de Sousa",
+   "slug": "jose-paz-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-paz-de-sousa/"
+  },
+  {
+   "id": "P3RT-GRT",
+   "name": "Olímpia",
+   "slug": "olimpia-1864",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/olimpia-1864/"
+  },
+  {
+   "id": "GTNL-53P",
+   "name": "Josefa de Freitas Cavalcante",
+   "slug": "josefa-de-freitas-cavalcante-1865",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-de-freitas-cavalcante-1865/"
+  },
+  {
+   "id": "GB17-6BJ",
+   "name": "Maria de Freitas Cavalcante",
+   "slug": "maria-de-freitas-cavalcante-1870",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-freitas-cavalcante-1870/"
+  }
+ ],
+ "familySearchId": "GGVK-P2R",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/candida-maria-da-conceicao-1841/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

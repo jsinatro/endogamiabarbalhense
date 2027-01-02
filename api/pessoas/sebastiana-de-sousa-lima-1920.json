@@ -1,0 +1,42 @@
+{
+ "id": "G6MF-Q7K",
+ "slug": "sebastiana-de-sousa-lima-1920",
+ "name": "Sebastiana de Sousa Lima",
+ "alternateNames": [
+  "Santinha",
+  "Sebastiana Lima de Santana"
+ ],
+ "sex": "F",
+ "birthDate": "2 de agosto de 1920",
+ "birthYear": 1920,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "24 de novembro de 2004",
+ "deathYear": 2004,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GPFQ-NCV",
+   "name": "Miguel David de Sant'Ana",
+   "slug": "miguel-david-de-sant-ana-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-david-de-sant-ana-1926/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G6MF-Q7K",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-de-sousa-lima-1920/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

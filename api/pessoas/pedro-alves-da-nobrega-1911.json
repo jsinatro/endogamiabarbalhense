@@ -1,0 +1,39 @@
+{
+ "id": "GKF1-PBK",
+ "slug": "pedro-alves-da-nobrega-1911",
+ "name": "Pedro Alves da Nóbrega",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "2 de outubro de 1911",
+ "birthYear": 1911,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "1 de dezembro de 1981",
+ "deathYear": 1981,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": {
+  "id": "KNTS-F7H",
+  "name": "Euclides Ferreira de Sousa Nóbrega",
+  "slug": "euclides-ferreira-de-sousa-nobrega-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-ferreira-de-sousa-nobrega-1884/"
+ },
+ "mother": {
+  "id": "9SQH-SB5",
+  "name": "Cândida Olindina da Nóbrega",
+  "slug": "candida-olindina-da-nobrega-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/candida-olindina-da-nobrega-1880/"
+ },
+ "spouses": [
+  {
+   "id": "GDQP-SXH",
+   "name": "Maria Dantas da Nóbrega",
+   "slug": "maria-dantas-da-nobrega-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dantas-da-nobrega-1913/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GKF1-PBK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-da-nobrega-1911/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

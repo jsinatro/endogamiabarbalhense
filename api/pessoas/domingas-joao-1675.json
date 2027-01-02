@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21487",
+ "slug": "domingas-joao-1675",
+ "name": "Domingas João",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1675",
+ "birthYear": 1675,
+ "birthPlace": "Carviol, Arcebispado de Leiria, Portugal",
+ "deathDate": "1735",
+ "deathYear": 1735,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21488",
+   "name": "João de Barros",
+   "slug": "joao-de-barros",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21480",
+   "name": "Antônio de Barros Leira",
+   "slug": "antonio-de-barros-leira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-barros-leira/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/domingas-joao-1675/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

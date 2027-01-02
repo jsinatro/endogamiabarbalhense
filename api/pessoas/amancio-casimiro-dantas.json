@@ -1,0 +1,60 @@
+{
+ "id": "P6H8-HLD",
+ "slug": "amancio-casimiro-dantas",
+ "name": "Amancio Casimiro Dantas",
+ "alternateNames": [
+  "Amancio Casimiro"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1924",
+ "birthYear": 1924,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "18 de fevereiro de 1981",
+ "deathYear": 1981,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "G8B7-14Y",
+  "name": "Pedro Lopes Casimiro",
+  "slug": "pedro-lopes-casimiro-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+ },
+ "mother": {
+  "id": "G8BW-9TR",
+  "name": "Raimunda Idalina Dantas",
+  "slug": "raimunda-idalina-dantas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/"
+ },
+ "spouses": [
+  {
+   "id": "P6HD-RVH",
+   "name": "Iracy Galvão Casimiro",
+   "slug": "iracy-galvao-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/iracy-galvao-casimiro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PX49-R9X",
+   "name": "Ivanildo",
+   "slug": "ivanildo-1961",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ivanildo-1961/"
+  },
+  {
+   "id": "PX4M-6Q5",
+   "name": "Maria Aparecida da Silva",
+   "slug": "maria-aparecida-da-silva-1978",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-aparecida-da-silva-1978/"
+  },
+  {
+   "id": "PX4M-4GN",
+   "name": "Ednaldo Casimiro Galvão",
+   "slug": "ednaldo-casimiro-galvao-1974",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ednaldo-casimiro-galvao-1974/"
+  }
+ ],
+ "familySearchId": "P6H8-HLD",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/amancio-casimiro-dantas/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

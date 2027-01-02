@@ -1,0 +1,32 @@
+{
+ "id": "G6MF-6N8",
+ "slug": "jose-de-sousa-lima-1939",
+ "name": "José de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "27 de março de 1939",
+ "birthYear": 1939,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "5 de novembro de 1939",
+ "deathYear": 1939,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDHQ-X5H",
+  "name": "João de Sousa Lima",
+  "slug": "joao-de-sousa-lima-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1907/"
+ },
+ "mother": {
+  "id": "GDHQ-NT3",
+  "name": "Maria do Carmo de Sousa",
+  "slug": "maria-do-carmo-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G6MF-6N8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-lima-1939/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

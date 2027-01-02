@@ -1,0 +1,29 @@
+{
+ "id": "PZ33-TFS",
+ "slug": "jose-casimiro-de-oliveira-1917",
+ "name": "José Casimiro de Oliveira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "21 de abril de 1917",
+ "birthYear": 1917,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "9 de outubro de 2015",
+ "deathYear": 2015,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PZ3Q-8NM",
+   "name": "Emília Casimiro do Nascimento",
+   "slug": "emilia-casimiro-do-nascimento-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/emilia-casimiro-do-nascimento-1925/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PZ33-TFS",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-casimiro-de-oliveira-1917/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

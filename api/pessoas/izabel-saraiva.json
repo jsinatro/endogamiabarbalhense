@@ -1,0 +1,29 @@
+{
+ "id": "P6N1-V6T",
+ "slug": "izabel-saraiva",
+ "name": "Izabel Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1885",
+ "birthYear": 1885,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6N1-BZC",
+   "name": "Joaquim Saraiva",
+   "slug": "joaquim-saraiva-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-saraiva-1885/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

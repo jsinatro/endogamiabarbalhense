@@ -1,0 +1,48 @@
+{
+ "id": "EB-1-2-E008",
+ "slug": "jose-correia-filho",
+ "name": "José Correia Filho",
+ "alternateNames": [
+  "José Correia Filho II"
+ ],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21512",
+  "name": "José Maria Corrêa de Queirós",
+  "slug": "jose-maria-correa-de-queiros",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-maria-correa-de-queiros/"
+ },
+ "mother": {
+  "id": "EB-EXT-21513",
+  "name": "Anna Maria do Espírito Santo",
+  "slug": "anna-maria-do-espirito-santo-1855",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-do-espirito-santo-1855/"
+ },
+ "spouses": [
+  {
+   "id": "EB-1-2-E009",
+   "name": "Francisca Fausta do Amor Divino",
+   "slug": "francisca-fausta-do-amor-divino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-fausta-do-amor-divino/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E005",
+   "name": "José Correia Neto",
+   "slug": "jose-correia-neto-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-neto-1919/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-filho/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

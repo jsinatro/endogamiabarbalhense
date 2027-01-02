@@ -1,0 +1,29 @@
+{
+ "id": "GBN3-HFC",
+ "slug": "clovis-vicente-de-sousa",
+ "name": "Clovis Vicente de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1927",
+ "birthYear": 1927,
+ "birthPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G5D5-BMP",
+   "name": "Maria Tereza da Conceição",
+   "slug": "maria-tereza-da-conceicao-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-tereza-da-conceicao-1932/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GBN3-HFC",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/clovis-vicente-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

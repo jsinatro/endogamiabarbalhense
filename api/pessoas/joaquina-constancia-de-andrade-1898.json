@@ -1,0 +1,62 @@
+{
+ "id": "GZCJ-C51",
+ "slug": "joaquina-constancia-de-andrade-1898",
+ "name": "Joaquina Constância de Andrade",
+ "alternateNames": [
+  "Joaquina Constância de Oliveira"
+ ],
+ "sex": "F",
+ "birthDate": "1 de abril de 1898",
+ "birthYear": 1898,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "10 de janeiro de 1987",
+ "deathYear": 1987,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GZCJ-SGN",
+   "name": "Josué Alves Casimiro",
+   "slug": "josue-alves-casimiro-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZ3Q-4W9",
+   "name": "Otoniel Casimiro de Oliveira",
+   "slug": "otoniel-casimiro-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/otoniel-casimiro-de-oliveira/"
+  },
+  {
+   "id": "GL83-YRF",
+   "name": "Manoel Casimiro de Oliveira",
+   "slug": "manoel-casimiro-de-oliveira-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-casimiro-de-oliveira-1929/"
+  },
+  {
+   "id": "P6RH-GMV",
+   "name": "Raimunda Casimiro de Andrade",
+   "slug": "raimunda-casimiro-de-andrade-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-casimiro-de-andrade-1916/"
+  },
+  {
+   "id": "PZ3G-HXK",
+   "name": "Francisco Casimiro de Oliveira",
+   "slug": "francisco-casimiro-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-casimiro-de-oliveira/"
+  },
+  {
+   "id": "GKT9-6DG",
+   "name": "Hermes Casimiro de Oliveira",
+   "slug": "hermes-casimiro-de-oliveira-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-casimiro-de-oliveira-1932/"
+  }
+ ],
+ "familySearchId": "GZCJ-C51",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-constancia-de-andrade-1898/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

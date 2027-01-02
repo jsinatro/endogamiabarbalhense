@@ -1,0 +1,29 @@
+{
+ "id": "GRQZ-12L",
+ "slug": "antonio-francisco-de-magalhaes",
+ "name": "Antonio Francisco de Magalhães",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRQ8-9HB",
+   "name": "Maria Saraiva da Silva",
+   "slug": "maria-saraiva-da-silva-grq8-9hb",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-silva-grq8-9hb/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-francisco-de-magalhaes/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

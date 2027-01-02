@@ -1,0 +1,71 @@
+{
+ "id": "GDWY-KS2",
+ "slug": "raimundo-severino-de-sousa-1935",
+ "name": "Raimundo Severino de Sousa",
+ "alternateNames": [
+  "Abel"
+ ],
+ "sex": "M",
+ "birthDate": "21 de fevereiro de 1935",
+ "birthYear": 1935,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "29 de junho de 2016",
+ "deathYear": 2016,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "EB-13",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914/"
+ },
+ "spouses": [],
+ "children": [
+  {
+   "id": "GDZH-R59",
+   "name": "Maria de Fátima de Sousa",
+   "slug": "maria-de-fatima-de-sousa-1957",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-de-sousa-1957/"
+  },
+  {
+   "id": "GDZH-5W6",
+   "name": "João Batista de Sousa",
+   "slug": "joao-batista-de-sousa-1970",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-de-sousa-1970/"
+  },
+  {
+   "id": "GDZH-P3Q",
+   "name": "José Zilton de Sousa",
+   "slug": "jose-zilton-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-zilton-de-sousa/"
+  },
+  {
+   "id": "GDKT-KDD",
+   "name": "Antônio Milton de Sousa",
+   "slug": "antonio-milton-de-sousa-1965",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-milton-de-sousa-1965/"
+  },
+  {
+   "id": "GDCS-YP1",
+   "name": "José Zilton de Sousa",
+   "slug": "jose-zilton-de-sousa-1964",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-zilton-de-sousa-1964/"
+  },
+  {
+   "id": "EB-6-7-3",
+   "name": "Antônio Severino de Sousa",
+   "slug": "antonio-severino-de-sousa-1965",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-severino-de-sousa-1965/"
+  }
+ ],
+ "familySearchId": "GDWY-KS2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-severino-de-sousa-1935/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

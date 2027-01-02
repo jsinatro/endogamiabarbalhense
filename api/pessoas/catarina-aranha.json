@@ -1,0 +1,36 @@
+{
+ "id": "GDZG-TJ6",
+ "slug": "catarina-aranha",
+ "name": "Catarina Aranha",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1610",
+ "birthYear": 1610,
+ "birthPlace": "São Miguel do Mato, Arouca, Aveiro, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDZP-7DC",
+   "name": "Sebastião de Araújo Pereira",
+   "slug": "sebastiao-de-araujo-pereira-1609",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-de-araujo-pereira-1609/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GWZZ-29P",
+   "name": "Manoel de Araújo Aranha",
+   "slug": "manoel-de-araujo-aranha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-de-araujo-aranha/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/catarina-aranha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

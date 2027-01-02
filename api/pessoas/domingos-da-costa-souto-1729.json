@@ -1,0 +1,54 @@
+{
+ "id": "EB-EXT-21471",
+ "slug": "domingos-da-costa-souto-1729",
+ "name": "Domingos da Costa Souto",
+ "alternateNames": [
+  "Domingos da Costa Soutto"
+ ],
+ "sex": "M",
+ "birthDate": "11 de janeiro de 1729",
+ "birthYear": 1729,
+ "birthPlace": "Portela Susã, Viana do Castelo, Portugal",
+ "deathDate": "junho de 1786",
+ "deathYear": 1786,
+ "deathPlace": "São João do Cariri, Paraíba, Brazil",
+ "father": {
+  "id": "EB-EXT-21476",
+  "name": "Antônio da Costa Souto",
+  "slug": "antonio-da-costa-souto-1696",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-da-costa-souto-1696/"
+ },
+ "mother": {
+  "id": "EB-EXT-21475",
+  "name": "Joanna da Costa",
+  "slug": "joanna-da-costa-1692",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joanna-da-costa-1692/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21472",
+   "name": "Theresa Maria de Jesus",
+   "slug": "theresa-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/theresa-maria-de-jesus/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21468",
+   "name": "Anna José da Soledade",
+   "slug": "anna-jose-da-soledade-1770",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-jose-da-soledade-1770/"
+  },
+  {
+   "id": "EB-EXT-21469",
+   "name": "Maria José da Soledade",
+   "slug": "maria-jose-da-soledade-1781",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-soledade-1781/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-souto-1729/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

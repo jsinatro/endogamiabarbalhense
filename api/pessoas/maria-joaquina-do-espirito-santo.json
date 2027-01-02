@@ -1,0 +1,29 @@
+{
+ "id": "EB-36-F9-C1-D2-C2",
+ "slug": "maria-joaquina-do-espirito-santo",
+ "name": "Maria Joaquina do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "antes de 1861",
+ "deathYear": 1861,
+ "deathPlace": "Exu, Pernambuco, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GGV2-4PY",
+   "name": "Miguel de Freitas Cavalcante",
+   "slug": "miguel-de-freitas-cavalcante",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-de-freitas-cavalcante/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-do-espirito-santo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

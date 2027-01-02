@@ -1,0 +1,27 @@
+{
+ "id": "EB-EXT-21370",
+ "slug": "maria-1907",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1 de março de 1907",
+ "birthYear": 1907,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": {
+  "id": "EB-EXT-21339",
+  "name": "Maria Francisca de Jesus",
+  "slug": "maria-francisca-de-jesus-1881",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1881/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1907/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

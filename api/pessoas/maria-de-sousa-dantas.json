@@ -1,0 +1,29 @@
+{
+ "id": "GDGB-DWL",
+ "slug": "maria-de-sousa-dantas",
+ "name": "Maria de Sousa Dantas",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDGB-SJ6",
+   "name": "José Dantas Casimiro",
+   "slug": "jose-dantas-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-dantas-casimiro/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDGB-DWL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-dantas/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

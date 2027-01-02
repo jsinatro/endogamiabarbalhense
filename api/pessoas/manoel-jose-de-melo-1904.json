@@ -1,0 +1,72 @@
+{
+ "id": "GD2R-NR1",
+ "slug": "manoel-jose-de-melo-1904",
+ "name": "Manoel José de Melo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "17 de julho de 1904",
+ "birthYear": 1904,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "29 de junho de 1947",
+ "deathYear": 1947,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GD2R-CZV",
+   "name": "Maria Glória da Conceição",
+   "slug": "maria-gloria-da-conceicao-1908",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gloria-da-conceicao-1908/"
+  },
+  {
+   "id": "GKFX-8VC",
+   "name": "Maria Antônia da Conceição",
+   "slug": "maria-antonia-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-antonia-da-conceicao/"
+  },
+  {
+   "id": "EB-16-17-1-2-C2-D2",
+   "name": "Antônia Maria da Conceição",
+   "slug": "antonia-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-8-9-2-3",
+   "name": "João Melo",
+   "slug": "joao-melo-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-melo-1941/"
+  },
+  {
+   "id": "G2CK-WRC",
+   "name": "Francisca Melo",
+   "slug": "francisca-melo-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-melo-1938/"
+  },
+  {
+   "id": "GKFX-QNY",
+   "name": "Raimunda Maria da Conceição",
+   "slug": "raimunda-maria-da-conceicao-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-maria-da-conceicao-1939/"
+  },
+  {
+   "id": "PFDK-C63",
+   "name": "Maria",
+   "slug": "maria-1942",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1942/"
+  },
+  {
+   "id": "G2CK-9FB",
+   "name": "Maria Francisca de Jesus",
+   "slug": "maria-francisca-de-jesus-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1943/"
+  }
+ ],
+ "familySearchId": "GD2R-NR1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-jose-de-melo-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

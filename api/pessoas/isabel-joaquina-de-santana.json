@@ -1,0 +1,29 @@
+{
+ "id": "G5L9-MCS",
+ "slug": "isabel-joaquina-de-santana",
+ "name": "Isabel Joaquina de Santana",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G5LM-KHS",
+   "name": "Pedro Francisco Viardo",
+   "slug": "pedro-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-francisco-viardo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-joaquina-de-santana/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

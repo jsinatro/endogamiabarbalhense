@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21478",
+ "slug": "jose-da-costa-romeu",
+ "name": "José da Costa Romeu",
+ "alternateNames": [
+  "Coronel José da Costa Romão"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1710",
+ "birthYear": 1710,
+ "birthPlace": "Cheleiros, Mafra, Lisboa, Portugal",
+ "deathDate": "6 de outubro de 1803",
+ "deathYear": 1803,
+ "deathPlace": "São João do Cariri, State of Paraíba, Brazil",
+ "father": {
+  "id": "EB-EXT-21490",
+  "name": "Domingos da Costa Romeu",
+  "slug": "domingos-da-costa-romeu-1669",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-romeu-1669/"
+ },
+ "mother": {
+  "id": "EB-EXT-21486",
+  "name": "Eulália Ferreira",
+  "slug": "eulalia-ferreira",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/eulalia-ferreira/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21479",
+   "name": "Isabel Rodrigues de Oliveira",
+   "slug": "isabel-rodrigues-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21472",
+   "name": "Theresa Maria de Jesus",
+   "slug": "theresa-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/theresa-maria-de-jesus/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-da-costa-romeu/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

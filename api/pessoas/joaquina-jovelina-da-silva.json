@@ -1,0 +1,93 @@
+{
+ "id": "EB-51",
+ "slug": "joaquina-jovelina-da-silva",
+ "name": "Joaquina Jovelina da Silva",
+ "alternateNames": [
+  "Joaquina Jovelina da Conceição",
+  "Joaquina Jovelina de Lima",
+  "Joaquina Jovelina Saraiva",
+  "Joaquina Maria da Conceição"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1850",
+ "birthYear": 1850,
+ "birthPlace": "Barbalha, Ceara, Brasil",
+ "deathDate": "5 de novembro de 1936",
+ "deathYear": 1936,
+ "deathPlace": "Barbalha, Ceara, Brasil",
+ "father": {
+  "id": "EB-102",
+  "name": "Marcos José da Silva",
+  "slug": "marcos-jose-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/marcos-jose-da-silva/"
+ },
+ "mother": {
+  "id": "EB-103",
+  "name": "Josefa Saraiva de Jesus",
+  "slug": "josefa-saraiva-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-saraiva-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "GLKS-LQ7",
+   "name": "Manoel Lopes Caminha",
+   "slug": "manoel-lopes-caminha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-lopes-caminha/"
+  },
+  {
+   "id": "EB-50",
+   "name": "Joaquim Francisco Viardo",
+   "slug": "joaquim-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KLQW-QQ2",
+   "name": "Raimunda Saraiva da Silva",
+   "slug": "raimunda-saraiva-da-silva-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-saraiva-da-silva-1887/"
+  },
+  {
+   "id": "GLNT-LJN",
+   "name": "Maria Saraiva das Dores",
+   "slug": "maria-saraiva-das-dores-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-das-dores-1892/"
+  },
+  {
+   "id": "GPWW-TYS",
+   "name": "Maria Saraiva da Silva",
+   "slug": "maria-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-silva/"
+  },
+  {
+   "id": "GB1N-331",
+   "name": "Martinho Lopes Caminha",
+   "slug": "martinho-lopes-caminha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/martinho-lopes-caminha/"
+  },
+  {
+   "id": "G1MV-QJS",
+   "name": "Carlota",
+   "slug": "carlota",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlota/"
+  },
+  {
+   "id": "GLK3-VQB",
+   "name": "Josefa Jovelina De Assis",
+   "slug": "josefa-jovelina-de-assis-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-jovelina-de-assis-1873/"
+  },
+  {
+   "id": "GLKS-7YF",
+   "name": "Maria Caminha de Assis",
+   "slug": "maria-caminha-de-assis-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "PM78-L8Z",
+ "slug": "maria-canuto-da-silva-1924",
+ "name": "Maria Canuto da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "19 de dezembro de 1924",
+ "birthYear": 1924,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "20 de dezembro de 1924",
+ "deathYear": 1924,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "LDJ7-P3M",
+  "name": "Antônio Canuto da Silva",
+  "slug": "antonio-canuto-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-canuto-da-silva/"
+ },
+ "mother": {
+  "id": "LDJ7-G56",
+  "name": "Josefa Apolinária de Sousa",
+  "slug": "josefa-apolinaria-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-apolinaria-de-sousa/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PM78-L8Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-canuto-da-silva-1924/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

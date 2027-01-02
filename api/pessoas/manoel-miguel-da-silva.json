@@ -1,0 +1,31 @@
+{
+ "id": "EB-30-31-8-C1",
+ "slug": "manoel-miguel-da-silva",
+ "name": "Manoel Miguel da Silva",
+ "alternateNames": [
+  "Manoel Branco"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1926",
+ "birthYear": 1926,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G13Q-BJT",
+   "name": "Teresinha Sousa da Silva",
+   "slug": "teresinha-sousa-da-silva-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/teresinha-sousa-da-silva-1929/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-miguel-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

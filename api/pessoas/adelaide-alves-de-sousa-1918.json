@@ -1,0 +1,61 @@
+{
+ "id": "EB-EXT-21335",
+ "slug": "adelaide-alves-de-sousa-1918",
+ "name": "Adelaide Alves de Sousa",
+ "alternateNames": [
+  "Maria Adelaide Alves Cordeido",
+  "Adelaide Maria de Jesus"
+ ],
+ "sex": "F",
+ "birthDate": "30 de outubro de 1918",
+ "birthYear": 1918,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "10 de julho de 2000",
+ "deathYear": 2000,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21338",
+  "name": "Manoel Alves De Souza",
+  "slug": "manoel-alves-de-souza-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-souza-1884/"
+ },
+ "mother": {
+  "id": "EB-EXT-21336",
+  "name": "Maria Joaquina De Jesus",
+  "slug": "maria-joaquina-de-jesus-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1893/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21334",
+   "name": "Sebastião Cordeiro das Neves",
+   "slug": "sebastiao-cordeiro-das-neves-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-cordeiro-das-neves-1916/"
+  },
+  {
+   "id": "EB-EXT-21386",
+   "name": "João Pedro Trajano",
+   "slug": "joao-pedro-trajano-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-pedro-trajano-1915/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21332",
+   "name": "Lúcia Daniel dos Santos",
+   "slug": "lucia-daniel-dos-santos-1957",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lucia-daniel-dos-santos-1957/"
+  },
+  {
+   "id": "EB-EXT-21356",
+   "name": "Francisca Alves de Souza",
+   "slug": "francisca-alves-de-souza-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-alves-de-souza-1945/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": "https://endogamiabarbalhense.com.br/galeria/retrato-EB-EXT-21335.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/adelaide-alves-de-sousa-1918/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

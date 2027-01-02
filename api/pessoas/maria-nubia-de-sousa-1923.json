@@ -1,0 +1,42 @@
+{
+ "id": "GPJC-J5Z",
+ "slug": "maria-nubia-de-sousa-1923",
+ "name": "Maria Nubia de Sousa",
+ "alternateNames": [
+  "Maria Nubia Sousa Noronha",
+  "Maria Nubia Sousa Feitosa Noronha"
+ ],
+ "sex": "F",
+ "birthDate": "3 de novembro de 1923",
+ "birthYear": 1923,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "24 de outubro de 2011",
+ "deathYear": 2011,
+ "deathPlace": "Fortaleza, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-Z4Q",
+  "name": "Antônio Reinaldo Alves de Sousa",
+  "slug": "antonio-reinaldo-alves-de-sousa-1891",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-reinaldo-alves-de-sousa-1891/"
+ },
+ "mother": {
+  "id": "KLGC-Z4L",
+  "name": "Olivia Silva de Sousa",
+  "slug": "olivia-silva-de-sousa-1903",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/olivia-silva-de-sousa-1903/"
+ },
+ "spouses": [
+  {
+   "id": "GXNQ-TB3",
+   "name": "Luiz Feitosa Noronha",
+   "slug": "luiz-feitosa-noronha-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luiz-feitosa-noronha-1927/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPJC-J5Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-nubia-de-sousa-1923/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

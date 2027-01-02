@@ -1,0 +1,51 @@
+{
+ "id": "MQRB-PNR",
+ "slug": "joana-maria-lina-da-anunciacao",
+ "name": "Joana Maria Lina da Anunciação",
+ "alternateNames": [
+  "Joana Alves de Sousa",
+  "Joanna Lima da Anunciaçao"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1854",
+ "birthYear": 1854,
+ "birthPlace": "Lavras da Mangabeira, Ceará, Brasil",
+ "deathDate": "25 de janeiro de 1899",
+ "deathYear": 1899,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-36-F10-C2-C1",
+   "name": "Francisco Albino Rocha",
+   "slug": "francisco-albino-rocha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-albino-rocha/"
+  },
+  {
+   "id": "MQRB-PFT",
+   "name": "Dario Alves de Sousa",
+   "slug": "dario-alves-de-sousa-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dario-alves-de-sousa-1862/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PH7N-MFS",
+   "name": "Maria",
+   "slug": "maria-1881",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1881/"
+  },
+  {
+   "id": "EB-36-F10-F2",
+   "name": "Pedro Alves de Sousa",
+   "slug": "pedro-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-de-sousa/"
+  }
+ ],
+ "familySearchId": "MQRB-PNR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joana-maria-lina-da-anunciacao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

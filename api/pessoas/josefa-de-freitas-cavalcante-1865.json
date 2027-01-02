@@ -1,0 +1,32 @@
+{
+ "id": "GTNL-53P",
+ "slug": "josefa-de-freitas-cavalcante-1865",
+ "name": "Josefa de Freitas Cavalcante",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "10 de janeiro de 1865",
+ "birthYear": 1865,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GGV2-4PY",
+  "name": "Miguel de Freitas Cavalcante",
+  "slug": "miguel-de-freitas-cavalcante",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-de-freitas-cavalcante/"
+ },
+ "mother": {
+  "id": "GGVK-P2R",
+  "name": "Cândida Maria da Conceição",
+  "slug": "candida-maria-da-conceicao-1841",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/candida-maria-da-conceicao-1841/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GTNL-53P",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-de-freitas-cavalcante-1865/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

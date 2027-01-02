@@ -1,0 +1,39 @@
+{
+ "id": "KLGC-8W4",
+ "slug": "reinaldo-carleial-1910",
+ "name": "Reinaldo Carleial",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "13 de dezembro de 1910",
+ "birthYear": 1910,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "12 de abril de 1991",
+ "deathYear": 1991,
+ "deathPlace": "Fortaleza, Ceará, Brasil",
+ "father": {
+  "id": "LBQT-LWF",
+  "name": "José Bernardino Carvalho Leite",
+  "slug": "jose-bernardino-carvalho-leite-1871",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/"
+ },
+ "mother": {
+  "id": "LDF2-7DZ",
+  "name": "Antônia Alves de Carvalho Leite",
+  "slug": "antonia-alves-de-carvalho-leite",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+ },
+ "spouses": [
+  {
+   "id": "GC7R-5SS",
+   "name": "Antonieta Neto Carleial",
+   "slug": "antonieta-neto-carleial",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonieta-neto-carleial/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "KLGC-8W4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-carleial-1910/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

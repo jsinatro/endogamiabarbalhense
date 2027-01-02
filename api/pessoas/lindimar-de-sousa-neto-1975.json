@@ -1,0 +1,32 @@
+{
+ "id": "GPG5-237",
+ "slug": "lindimar-de-sousa-neto-1975",
+ "name": "Lindimar de Sousa Neto",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "12 de dezembro de 1975",
+ "birthYear": 1975,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "14 de agosto de 2026",
+ "deathYear": 2026,
+ "deathPlace": "Diadema, São Paulo, Brasil",
+ "father": {
+  "id": "GDCS-JTW",
+  "name": "Gerônimo Severino de Sousa",
+  "slug": "geronimo-severino-de-sousa-1936",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/geronimo-severino-de-sousa-1936/"
+ },
+ "mother": {
+  "id": "GPG5-3TJ",
+  "name": "Maria Jorge da Conceição",
+  "slug": "maria-jorge-da-conceicao-1944",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jorge-da-conceicao-1944/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GPG5-237",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/lindimar-de-sousa-neto-1975/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

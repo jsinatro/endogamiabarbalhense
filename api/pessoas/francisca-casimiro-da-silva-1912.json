@@ -1,0 +1,29 @@
+{
+ "id": "GRBG-N2W",
+ "slug": "francisca-casimiro-da-silva-1912",
+ "name": "Francisca Casimiro da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "27 de agosto de 1912",
+ "birthYear": 1912,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "25 de novembro de 1979",
+ "deathYear": 1979,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRBG-2TW",
+   "name": "Valdemiro Martins Formiga",
+   "slug": "valdemiro-martins-formiga",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/valdemiro-martins-formiga/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GRBG-N2W",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-da-silva-1912/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

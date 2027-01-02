@@ -1,0 +1,38 @@
+{
+ "id": "EB-EXT-21474",
+ "slug": "caitano-correia-de-amorim-1700",
+ "name": "Caitano Correia de Amorim",
+ "alternateNames": [
+  "Caetano Correa de Amorim"
+ ],
+ "sex": "M",
+ "birthDate": "1700",
+ "birthYear": 1700,
+ "birthPlace": "Nossa Senhora da Luz, São Lourenço da Mata, Pernambuco, Brasil",
+ "deathDate": "antes de 20 de abril de 1769",
+ "deathYear": 1769,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21481",
+   "name": "Cosma de Oliveira Queiroz",
+   "slug": "cosma-de-oliveira-queiroz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cosma-de-oliveira-queiroz/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21473",
+   "name": "João Baptista Correia de Queiroz",
+   "slug": "joao-baptista-correia-de-queiroz-1745",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-baptista-correia-de-queiroz-1745/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/caitano-correia-de-amorim-1700/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

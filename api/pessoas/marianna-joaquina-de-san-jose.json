@@ -1,0 +1,29 @@
+{
+ "id": "PCDT-NVB",
+ "slug": "marianna-joaquina-de-san-jose",
+ "name": "Marianna Joaquina de San José",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1810",
+ "birthYear": 1810,
+ "birthPlace": null,
+ "deathDate": "aproximadamente 1847",
+ "deathYear": 1847,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P83H-2XR",
+   "name": "Manoel Saraiva da Silva",
+   "slug": "manoel-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/marianna-joaquina-de-san-jose/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

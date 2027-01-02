@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21452",
+ "slug": "antonio-montoro-1811",
+ "name": "Antonio Montoro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1811",
+ "birthYear": 1811,
+ "birthPlace": "Italia",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21457",
+   "name": "Maria Rosa Zavaglia",
+   "slug": "maria-rosa-zavaglia",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-zavaglia/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21445",
+   "name": "Raffaele Montoro",
+   "slug": "raffaele-montoro-1849",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raffaele-montoro-1849/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-montoro-1811/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

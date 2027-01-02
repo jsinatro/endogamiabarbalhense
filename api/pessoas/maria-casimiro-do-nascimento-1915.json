@@ -1,0 +1,29 @@
+{
+ "id": "PHT5-12K",
+ "slug": "maria-casimiro-do-nascimento-1915",
+ "name": "Maria Casimiro do Nascimento",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1915",
+ "birthYear": 1915,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GL3L-2TZ",
+   "name": "Antônio Apolinário de Sousa",
+   "slug": "antonio-apolinario-de-sousa-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-apolinario-de-sousa-1904/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PHT5-12K",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-casimiro-do-nascimento-1915/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

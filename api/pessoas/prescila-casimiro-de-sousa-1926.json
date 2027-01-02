@@ -1,0 +1,42 @@
+{
+ "id": "GKFJ-V9V",
+ "slug": "prescila-casimiro-de-sousa-1926",
+ "name": "Prescila Casimiro de Sousa",
+ "alternateNames": [
+  "Prescila Cassimiro de Sousa",
+  "Priscila Casimiro de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "6 de novembro de 1926",
+ "birthYear": 1926,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "ML88-SHH",
+  "name": "Anísio Raimundo de Sousa",
+  "slug": "anisio-raimundo-de-sousa-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anisio-raimundo-de-sousa-1880/"
+ },
+ "mother": {
+  "id": "GHXV-FFM",
+  "name": "Francisca Casimiro de Sousa",
+  "slug": "francisca-casimiro-de-sousa-1879",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/"
+ },
+ "spouses": [
+  {
+   "id": "GKFJ-S77",
+   "name": "Manoel Tomé de Sousa",
+   "slug": "manoel-tome-de-sousa-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-tome-de-sousa-1925/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GKFJ-V9V",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/prescila-casimiro-de-sousa-1926/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

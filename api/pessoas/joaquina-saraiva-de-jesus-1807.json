@@ -1,0 +1,36 @@
+{
+ "id": "GRH6-CV6",
+ "slug": "joaquina-saraiva-de-jesus-1807",
+ "name": "Joaquina Saraiva de Jesus",
+ "alternateNames": [
+  "Joaquina Maria de Jesus"
+ ],
+ "sex": "F",
+ "birthDate": "1807",
+ "birthYear": 1807,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "25 de junho de 1867",
+ "deathYear": 1867,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRH6-LQM",
+   "name": "João Lopes Caminha Júnior",
+   "slug": "joao-lopes-caminha-junior",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lopes-caminha-junior/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-saraiva-de-jesus-1807/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "GWHB-LNW",
+ "slug": "maria-da-conceicao-da-silva-1869",
+ "name": "Maria da Conceição da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1869",
+ "birthYear": 1869,
+ "birthPlace": null,
+ "deathDate": "29 de julho de 1958",
+ "deathYear": 1958,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G7JZ-RK8",
+   "name": "João Batista da Silva",
+   "slug": "joao-batista-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GWHB-LNW",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-conceicao-da-silva-1869/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

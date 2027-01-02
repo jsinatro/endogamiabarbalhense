@@ -1,0 +1,34 @@
+{
+ "id": "G635-Y6Z",
+ "slug": "vicente-de-sousa-lima-1935",
+ "name": "Vicente de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "21 de janeiro de 1935",
+ "birthYear": 1935,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "6 de setembro de 2001",
+ "deathYear": 2001,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDLM-86C",
+  "name": "Severo de Sousa Lima",
+  "slug": "severo-de-sousa-lima-1903",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-26-27-1-3-C2",
+   "name": "Maria do Socorro de Sousa",
+   "slug": "maria-do-socorro-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-socorro-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G635-Y6Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-de-sousa-lima-1935/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

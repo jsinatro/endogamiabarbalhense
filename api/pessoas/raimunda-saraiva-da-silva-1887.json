@@ -1,0 +1,71 @@
+{
+ "id": "KLQW-QQ2",
+ "slug": "raimunda-saraiva-da-silva-1887",
+ "name": "Raimunda Saraiva da Silva",
+ "alternateNames": [
+  "Mundinha",
+  "Raimunda Maria de Sousa",
+  "Raimunda Saraiva Pinheiro",
+  "Raimunda Saraiva de Sousa",
+  "Raimunda Saraiva Duarte",
+  "Raimunda Maria de Souza"
+ ],
+ "sex": "F",
+ "birthDate": "30 de julho de 1887",
+ "birthYear": 1887,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "14 de julho de 1955",
+ "deathYear": 1955,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-50",
+  "name": "Joaquim Francisco Viardo",
+  "slug": "joaquim-francisco-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo/"
+ },
+ "mother": {
+  "id": "EB-51",
+  "name": "Joaquina Jovelina da Silva",
+  "slug": "joaquina-jovelina-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/"
+ },
+ "spouses": [
+  {
+   "id": "GDCS-7TJ",
+   "name": "Jerônimo Alves de Sousa",
+   "slug": "jeronimo-alves-de-sousa-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jeronimo-alves-de-sousa-1885/"
+  },
+  {
+   "id": "GLJW-XLF",
+   "name": "Benjamin Duarte Pinheiro",
+   "slug": "benjamin-duarte-pinheiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benjamin-duarte-pinheiro/"
+  },
+  {
+   "id": "EB-25-C1",
+   "name": "Pedro Duarte Pinheiro",
+   "slug": "pedro-duarte-pinheiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-duarte-pinheiro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDCS-81Y",
+   "name": "Venâncio Saraiva de Sousa",
+   "slug": "venancio-saraiva-de-sousa-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/venancio-saraiva-de-sousa-1912/"
+  },
+  {
+   "id": "GDWY-L7B",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+  }
+ ],
+ "familySearchId": "KLQW-QQ2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-saraiva-da-silva-1887/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

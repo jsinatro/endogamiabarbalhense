@@ -1,0 +1,31 @@
+{
+ "id": "GW1K-GGL",
+ "slug": "leonor-ferreira-da-silva",
+ "name": "Leonor Ferreira da Silva",
+ "alternateNames": [
+  "Leonor Ferreira da Silva Saraiva"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1660",
+ "birthYear": 1660,
+ "birthPlace": "Goiana, Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Goiana, Pernambuco, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LTDC-NZ4",
+   "name": "Inácio Saraiva de Araújo",
+   "slug": "inacio-saraiva-de-araujo-1690",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/inacio-saraiva-de-araujo-1690/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/leonor-ferreira-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "GNGJ-1M5",
+ "slug": "raimundo-cassimiro-da-silva-1897",
+ "name": "Raimundo Cassimiro da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "31 de agosto de 1897",
+ "birthYear": 1897,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "7 de janeiro de 1983",
+ "deathYear": 1983,
+ "deathPlace": "Patos, Paraíba, Brasil",
+ "father": {
+  "id": "G7JZ-RK8",
+  "name": "João Batista da Silva",
+  "slug": "joao-batista-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-da-silva/"
+ },
+ "mother": {
+  "id": "MSPF-YDF",
+  "name": "Maria Izabel da Conceição",
+  "slug": "maria-izabel-da-conceicao-1874",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1874/"
+ },
+ "spouses": [
+  {
+   "id": "GXCB-LSS",
+   "name": "Francisca Joaquina da Conceição",
+   "slug": "francisca-joaquina-da-conceicao-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-joaquina-da-conceicao-1900/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GNGJ-1M5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-cassimiro-da-silva-1897/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "PZ3V-63D",
+ "slug": "melquisedeque-casimiro-de-sousa-1935",
+ "name": "Melquisedeque Casimiro de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "18 de novembro de 1935",
+ "birthYear": 1935,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": "24 de agosto de 2007",
+ "deathYear": 2007,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": {
+  "id": "ML88-SHH",
+  "name": "Anísio Raimundo de Sousa",
+  "slug": "anisio-raimundo-de-sousa-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anisio-raimundo-de-sousa-1880/"
+ },
+ "mother": {
+  "id": "GHXV-FFM",
+  "name": "Francisca Casimiro de Sousa",
+  "slug": "francisca-casimiro-de-sousa-1879",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/"
+ },
+ "spouses": [
+  {
+   "id": "PZ3V-NT7",
+   "name": "Ana Silva Figueiredo",
+   "slug": "ana-silva-figueiredo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-silva-figueiredo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PZ3V-63D",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/melquisedeque-casimiro-de-sousa-1935/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

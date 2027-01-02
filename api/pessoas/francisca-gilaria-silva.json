@@ -1,0 +1,29 @@
+{
+ "id": "PC5X-G5Q",
+ "slug": "francisca-gilaria-silva",
+ "name": "Francisca Gilaria Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PC56-GP7",
+   "name": "Antônio Saraiva da Silva",
+   "slug": "antonio-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-gilaria-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

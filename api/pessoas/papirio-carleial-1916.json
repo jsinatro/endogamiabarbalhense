@@ -1,0 +1,32 @@
+{
+ "id": "LBQB-HZK",
+ "slug": "papirio-carleial-1916",
+ "name": "Papírio Carleial",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "6 de agosto de 1916",
+ "birthYear": 1916,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2000",
+ "deathYear": 2000,
+ "deathPlace": null,
+ "father": {
+  "id": "LBQT-LWF",
+  "name": "José Bernardino Carvalho Leite",
+  "slug": "jose-bernardino-carvalho-leite-1871",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/"
+ },
+ "mother": {
+  "id": "LDF2-7DZ",
+  "name": "Antônia Alves de Carvalho Leite",
+  "slug": "antonia-alves-de-carvalho-leite",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "LBQB-HZK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/papirio-carleial-1916/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

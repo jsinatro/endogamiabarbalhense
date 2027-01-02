@@ -69,8 +69,12 @@ MONTH_PT=['','janeiro','fevereiro','março','abril','maio','junho','julho','agos
 def esc(x):return html.escape(str(x or ''),quote=True)
 def norm(s):return ''.join(c for c in unicodedata.normalize('NFD',str(s).lower()) if unicodedata.category(c)!='Mn')
 def eligible(p):return bool(p.get('name') and p.get('name')!='Pessoa protegida' and p.get('isLiving') is False and p.get('deathRecorded') is True)
+def year_of(p,key):
+    if p.get(key+'Year'):return p[key+'Year']
+    m=re.search(r'\b(1\d{3}|20\d{2})\b',str(p.get(key+'Date') or ''))
+    return int(m[1]) if m else None
 def years(p):
-    b=p.get('birthYear');d=p.get('deathYear')
+    b=year_of(p,'birth');d=year_of(p,'death')
     return f'{b}–{d}' if b and d else f'nasc. {b}' if b else f'fal. {d}' if d else ''
 def slugify(name):
     s=re.sub(r'[^a-z0-9]+','-',norm(name)).strip('-')
@@ -237,6 +241,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         if image and not blog:
             s=s.replace('property="og:image" content="https://endogamiabarbalhense.com.br/images/brasao-sousa-transparente.webp"','property="og:image" content="'+esc(ORIGIN+image)+'"')
             s=s.replace('property="og:type" content="website"','property="og:type" content="profile"')
+            s=s.replace('</head>','<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+esc(ORIGIN+image)+'"></head>')
         if jsonld is not None:
             s=s.replace('</head>','<script type="application/ld+json">'+json.dumps(jsonld,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+'</script></head>')
         if '@@' in s:raise ValueError('Marcador de template não resolvido.')
@@ -343,6 +348,20 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         if p.get('familySearchId'):
             ld['sameAs']=['https://www.familysearch.org/tree/person/details/'+quote(str(p['familySearchId']),safe='-')]
         page(url_person(i).lstrip('/'),title,desc,body,jsonld=ld,image=('/galeria/'+quote(portrait_file)) if portrait_file else '')
+        # API estática: só o que já é público nesta página, em JSON.
+        def api_ref(j):
+            return {'id':j,'name':people[j]['name'],'slug':slugs[j],'url':ORIGIN+url_person(j)} if j in people else None
+        api={'id':i,'slug':slugs[i],'name':name,'alternateNames':list(p.get('alternateNames') or []),
+             'sex':p.get('sex') or None,'birthDate':birth_text or None,'birthYear':year_of(p,'birth'),
+             'birthPlace':p.get('birthPlace') or None,'deathDate':death_text or None,
+             'deathYear':year_of(p,'death'),'deathPlace':p.get('deathPlace') or None,
+             'father':api_ref(p.get('fatherId')),'mother':api_ref(p.get('motherId')),
+             'spouses':[api_ref(j) for j in p.get('spouseIds',[]) if j in people],
+             'children':[api_ref(j) for j in p.get('childrenIds',[]) if j in people],
+             'familySearchId':p.get('familySearchId') or None,
+             'photo':(ORIGIN+'/galeria/'+quote(portrait_file)) if portrait_file else None,
+             'url':ORIGIN+url_person(i),'catalogVersion':lastmod,'license':'CC BY 4.0 — cite Endogamia Barbalhense'}
+        files['api/pessoas/'+slugs[i]+'.json']=(json.dumps(api,ensure_ascii=False,indent=1)+'\n').encode()
     # Endereços antigos por ID continuam funcionando, apontando para o slug.
     for i in sorted((set(FEATURED)|set(bios))&set(people)):
         redirect('pessoas/'+quote(i,safe='-')+'/',url_person(i))
@@ -409,6 +428,7 @@ fetch('/data/neste-dia.json').then(r=>r.json()).then(data=>{
     dados_body+='<p><a class="seo-button" href="/data/catalogo-publico.json" download>Baixar o catálogo público (JSON)</a></p>'
     dados_body+='<h2>Licença</h2><p>Você pode usar, copiar e redistribuir estes dados, inclusive em outro site ou pesquisa, desde que cite a fonte: <strong>Endogamia Barbalhense</strong>, com link para <a href="https://endogamiabarbalhense.com.br/">endogamiabarbalhense.com.br</a> e a data da versão que você baixou. É a licença Creative Commons Atribuição (CC BY 4.0) aplicada a este catálogo. Fotografias do acervo têm créditos próprios e não entram nesta licença.</p>'
     dados_body+=f'<h2>Como citar</h2><p>Endogamia Barbalhense. Catálogo público de pessoas falecidas de Barbalha e do Cariri, versão de {lastmod}. Disponível em https://endogamiabarbalhense.com.br/dados-abertos/. Acesso em [data da sua consulta].</p>'
+    dados_body+='<h2>Uma pessoa por vez, em JSON</h2><p>Para quem programa: cada pessoa do catálogo também tem um arquivo JSON próprio, com nome, datas, lugares, pais, cônjuges e filhos já ligados às páginas deles. O endereço segue o mesmo nome da página: <code>/api/pessoas/&lt;nome-da-pessoa&gt;.json</code> — por exemplo, <a href="/api/pessoas/reinaldo-alves-de-sousa-1840.json">/api/pessoas/reinaldo-alves-de-sousa-1840.json</a>. É dado público, na mesma licença acima, refeito a cada atualização do catálogo.</p>'
     dados_body+='<p>Se você encontrar erro nos dados, me avise pela seção <a href="/#colabore">Colabore</a> — correção com fonte melhora o catálogo para todo mundo.</p>'
     page('dados-abertos/','Dados abertos','Baixe o catálogo público do Endogamia Barbalhense em JSON, com licença de uso com atribuição e como citar.',dados_body+note())
     # Sobre o autor: sem foto, só fatos já publicados no site.
@@ -461,7 +481,7 @@ com fonte é o que faz este acervo crescer certo.</p>
     def decade_rows(key):
         counts=Counter()
         for p in people.values():
-            y=p.get(key)
+            y=year_of(p,key.replace('Year',''))
             if y:counts['antes de 1800' if y<1800 else f'{y//10*10}']+=1
         order=['antes de 1800']+[str(d) for d in range(1800,2030,10)]
         return [(f'década de {d}' if d!='antes de 1800' else d,counts[d]) for d in order if counts[d]]
@@ -557,7 +577,7 @@ com fonte é o que faz este acervo crescer certo.</p>
     def decade_rows(key):
         counts=Counter()
         for p in people.values():
-            y=p.get(key)
+            y=year_of(p,key.replace('Year',''))
             if y:counts['antes de 1800' if y<1800 else f'{y//10*10}']+=1
         order=['antes de 1800']+[str(d) for d in range(1800,2030,10)]
         return [(f'década de {d}' if d!='antes de 1800' else d,counts[d]) for d in order if counts[d]]
@@ -632,7 +652,7 @@ def changes(db,bio_text,gallery,base=BASE,post_overrides=None):
         if not path.is_file() or path.read_bytes()!=content:result[path]=content
     # Só apaga HTML gerenciado pelo próprio gerador, identificado no manifesto anterior.
     for rel in set(prior)-set(generated):
-        if re.fullmatch(r'(?:pessoas/[A-Za-z0-9-]+|(?:josefa-alves-de-sousa|reinaldo-severino-de-sousa|severo-de-sousa-lima-mestre-sousa))/index\.html',rel):
+        if re.fullmatch(r'(?:pessoas/[A-Za-z0-9-]+|(?:josefa-alves-de-sousa|reinaldo-severino-de-sousa|severo-de-sousa-lima-mestre-sousa))/index\.html|api/pessoas/[A-Za-z0-9-]+\.json',rel):
             path=base/rel
             if path.is_file():result[path]=None
     return result

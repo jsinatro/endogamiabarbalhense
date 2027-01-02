@@ -1,0 +1,39 @@
+{
+ "id": "G18T-RBY",
+ "slug": "jose-laerreiro-de-sousa-1934",
+ "name": "José Laerreiro de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "31 de dezembro de 1934",
+ "birthYear": 1934,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "13 de março de 1939",
+ "deathYear": 1939,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLQW-SV4",
+  "name": "Vicente Apolinário de Sousa",
+  "slug": "vicente-apolinario-de-sousa-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+ },
+ "mother": {
+  "id": "GG32-BSG",
+  "name": "Maria Raimunda da Conceição",
+  "slug": "maria-raimunda-da-conceicao-1906",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1906/"
+ },
+ "spouses": [
+  {
+   "id": "EB-53-F2-F3-C2",
+   "name": "Júlia Cardoso de Sousa",
+   "slug": "julia-cardoso-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julia-cardoso-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G18T-RBY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-laerreiro-de-sousa-1934/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

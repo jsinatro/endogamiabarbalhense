@@ -1,0 +1,64 @@
+{
+ "id": "GHTP-FZ5",
+ "slug": "manoel-joaquim-de-sousa-1897",
+ "name": "Manoel Joaquim de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1897",
+ "birthYear": 1897,
+ "birthPlace": null,
+ "deathDate": "15 de julho de 1947",
+ "deathYear": 1947,
+ "deathPlace": null,
+ "father": {
+  "id": "PCBG-VMS",
+  "name": "Joaquim Antônio de Sousa",
+  "slug": "joaquim-antonio-de-sousa-1883",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-antonio-de-sousa-1883/"
+ },
+ "mother": {
+  "id": "PCYW-CKZ",
+  "name": "Maria Duarte de Sousa",
+  "slug": "maria-duarte-de-sousa-1896",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-de-sousa-1896/"
+ },
+ "spouses": [
+  {
+   "id": "LCZB-HPX",
+   "name": "Tiberia Tomazia da Silveira",
+   "slug": "tiberia-tomazia-da-silveira-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/tiberia-tomazia-da-silveira-1905/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G5S4-QT2",
+   "name": "Celicina Tiberia de Sousa",
+   "slug": "celicina-tiberia-de-sousa-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/celicina-tiberia-de-sousa-1927/"
+  },
+  {
+   "id": "G5SZ-WPK",
+   "name": "Lizimia Joaquim de Sousa",
+   "slug": "lizimia-joaquim-de-sousa-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lizimia-joaquim-de-sousa-1928/"
+  },
+  {
+   "id": "GDF6-1W8",
+   "name": "Cezaria Joaquim de Sousa",
+   "slug": "cezaria-joaquim-de-sousa-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cezaria-joaquim-de-sousa-1930/"
+  },
+  {
+   "id": "GDFX-7LF",
+   "name": "Verônica Tiberia de Sousa",
+   "slug": "veronica-tiberia-de-sousa-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/veronica-tiberia-de-sousa-1930/"
+  }
+ ],
+ "familySearchId": "GHTP-FZ5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-joaquim-de-sousa-1897/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

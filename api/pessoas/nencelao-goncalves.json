@@ -1,0 +1,29 @@
+{
+ "id": "PJP3-LP1",
+ "slug": "nencelao-goncalves",
+ "name": "Nencelão Gonçalves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "aproximadamente 1868",
+ "deathYear": 1868,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJP3-PD2",
+   "name": "Maria Saraiva",
+   "slug": "maria-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/nencelao-goncalves/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

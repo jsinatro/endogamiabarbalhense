@@ -1,0 +1,29 @@
+{
+ "id": "PZR5-31L",
+ "slug": "anna-maria",
+ "name": "Anna Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1810",
+ "birthYear": 1810,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PZRP-LRY",
+   "name": "Joaquim Saraiva de Araújo",
+   "slug": "joaquim-saraiva-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-saraiva-de-araujo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

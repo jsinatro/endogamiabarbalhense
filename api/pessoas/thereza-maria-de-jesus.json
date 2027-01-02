@@ -1,0 +1,76 @@
+{
+ "id": "EB-EXT-21346",
+ "slug": "thereza-maria-de-jesus",
+ "name": "Thereza Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21353",
+  "name": "João Freire da Silva",
+  "slug": "joao-freire-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-freire-da-silva/"
+ },
+ "mother": {
+  "id": "EB-EXT-21351",
+  "name": "Joaquina Maria de Jesus",
+  "slug": "joaquina-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21349",
+   "name": "João Geraldo de Souza",
+   "slug": "joao-geraldo-de-souza-1817",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-geraldo-de-souza-1817/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21366",
+   "name": "Manoel Geraldo de Souza",
+   "slug": "manoel-geraldo-de-souza",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-geraldo-de-souza/"
+  },
+  {
+   "id": "EB-EXT-21368",
+   "name": "Josefa Maria de Jesus",
+   "slug": "josefa-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-de-jesus/"
+  },
+  {
+   "id": "EB-EXT-21375",
+   "name": "Henriqueta Maria de Jesus",
+   "slug": "henriqueta-maria-de-jesus-1859",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/henriqueta-maria-de-jesus-1859/"
+  },
+  {
+   "id": "EB-EXT-21344",
+   "name": "Alexandrina Maria de Jesus",
+   "slug": "alexandrina-maria-de-jesus-1843",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-de-jesus-1843/"
+  },
+  {
+   "id": "EB-EXT-21378",
+   "name": "João",
+   "slug": "joao-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-1842/"
+  },
+  {
+   "id": "EB-EXT-21391",
+   "name": "Maria Thereza de Jesus",
+   "slug": "maria-thereza-de-jesus-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-thereza-de-jesus-1862/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-maria-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

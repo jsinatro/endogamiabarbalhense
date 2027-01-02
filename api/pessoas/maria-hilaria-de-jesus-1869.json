@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21392",
+ "slug": "maria-hilaria-de-jesus-1869",
+ "name": "Maria Hilaria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1869",
+ "birthYear": 1869,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21341",
+   "name": "Daniel Cordeiro das Neves",
+   "slug": "daniel-cordeiro-das-neves-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hilaria-de-jesus-1869/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

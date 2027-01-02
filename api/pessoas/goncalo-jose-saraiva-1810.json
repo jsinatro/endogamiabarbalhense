@@ -1,0 +1,34 @@
+{
+ "id": "PCDY-M3Z",
+ "slug": "goncalo-jose-saraiva-1810",
+ "name": "Gonçalo José Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1810",
+ "birthYear": 1810,
+ "birthPlace": null,
+ "deathDate": "1855",
+ "deathYear": 1855,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PCDT-BMK",
+   "name": "Luísa Maria da Conceição",
+   "slug": "luisa-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luisa-maria-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/goncalo-jose-saraiva-1810/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

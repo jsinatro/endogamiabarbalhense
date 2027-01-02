@@ -1,0 +1,32 @@
+{
+ "id": "P64R-L7G",
+ "slug": "maria-izabel-da-conceicao-1912",
+ "name": "Maria Izabel da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "13 de novembro de 1912",
+ "birthYear": 1912,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "16 de dezembro de 1942",
+ "deathYear": 1942,
+ "deathPlace": null,
+ "father": {
+  "id": "KGXT-8FN",
+  "name": "Apolinário Xavier de Sousa",
+  "slug": "apolinario-xavier-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/apolinario-xavier-de-sousa/"
+ },
+ "mother": {
+  "id": "KGXT-8FJ",
+  "name": "Raquel da Circuncisão do Senhor",
+  "slug": "raquel-da-circuncisao-do-senhor-1873",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-da-circuncisao-do-senhor-1873/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "P64R-L7G",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1912/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

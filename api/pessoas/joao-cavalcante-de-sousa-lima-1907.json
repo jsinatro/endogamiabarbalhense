@@ -1,0 +1,32 @@
+{
+ "id": "KLGC-CGJ",
+ "slug": "joao-cavalcante-de-sousa-lima-1907",
+ "name": "João Cavalcante de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "29 de março de 1907",
+ "birthYear": 1907,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2007",
+ "deathYear": 2007,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "KLGC-CGJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cavalcante-de-sousa-lima-1907/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

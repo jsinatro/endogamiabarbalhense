@@ -1,0 +1,39 @@
+{
+ "id": "EB-1-2-E009",
+ "slug": "francisca-fausta-do-amor-divino",
+ "name": "Francisca Fausta do Amor Divino",
+ "alternateNames": [
+  "FRANCISCA DE SOUZA",
+  "Francisca Souza de Queiroz"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-1-2-E008",
+   "name": "José Correia Filho",
+   "slug": "jose-correia-filho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-filho/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E005",
+   "name": "José Correia Neto",
+   "slug": "jose-correia-neto-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-neto-1919/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-fausta-do-amor-divino/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

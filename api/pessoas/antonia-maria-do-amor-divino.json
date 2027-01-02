@@ -1,0 +1,29 @@
+{
+ "id": "EB-36-C2",
+ "slug": "antonia-maria-do-amor-divino",
+ "name": "Antônia Maria do Amor Divino",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KDQP-R5F",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-do-amor-divino/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

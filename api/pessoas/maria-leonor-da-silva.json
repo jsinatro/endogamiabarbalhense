@@ -1,0 +1,29 @@
+{
+ "id": "GKFT-P49",
+ "slug": "maria-leonor-da-silva",
+ "name": "Maria Leonor da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GHXV-LL1",
+   "name": "Antônio Casimiro de Sousa",
+   "slug": "antonio-casimiro-de-sousa-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-casimiro-de-sousa-1915/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GKFT-P49",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-leonor-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

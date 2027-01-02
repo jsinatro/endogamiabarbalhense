@@ -1,0 +1,96 @@
+{
+ "id": "KGXT-8FN",
+ "slug": "apolinario-xavier-de-sousa",
+ "name": "Apolinário Xavier de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1868",
+ "birthYear": 1868,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "1937",
+ "deathYear": 1937,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KGXT-8FJ",
+   "name": "Raquel da Circuncisão do Senhor",
+   "slug": "raquel-da-circuncisao-do-senhor-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-da-circuncisao-do-senhor-1873/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GXYS-NCC",
+   "name": "Cândida Rachel da Conceição",
+   "slug": "candida-rachel-da-conceicao-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-rachel-da-conceicao-1899/"
+  },
+  {
+   "id": "KGFN-HFH",
+   "name": "Isabel de Sousa",
+   "slug": "isabel-de-sousa-1896",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-de-sousa-1896/"
+  },
+  {
+   "id": "GL3L-4SB",
+   "name": "Manoel Alves Casimiro",
+   "slug": "manoel-alves-casimiro-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-casimiro-1907/"
+  },
+  {
+   "id": "GL3L-QD4",
+   "name": "Affonso Apolinário de Sousa",
+   "slug": "affonso-apolinario-de-sousa-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/affonso-apolinario-de-sousa-1917/"
+  },
+  {
+   "id": "GFF1-ZHJ",
+   "name": "Regina Izabel da Conceição",
+   "slug": "regina-izabel-da-conceicao-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/regina-izabel-da-conceicao-1909/"
+  },
+  {
+   "id": "GXYS-DHQ",
+   "name": "José Apolinário de Sousa",
+   "slug": "jose-apolinario-de-sousa-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-apolinario-de-sousa-1895/"
+  },
+  {
+   "id": "GRHX-RG9",
+   "name": "Laurindo Apolinário de Sousa",
+   "slug": "laurindo-apolinario-de-sousa-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-apolinario-de-sousa-1914/"
+  },
+  {
+   "id": "P64R-L7G",
+   "name": "Maria Izabel da Conceição",
+   "slug": "maria-izabel-da-conceicao-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1912/"
+  },
+  {
+   "id": "GL3L-2TZ",
+   "name": "Antônio Apolinário de Sousa",
+   "slug": "antonio-apolinario-de-sousa-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-apolinario-de-sousa-1904/"
+  },
+  {
+   "id": "GD8N-5YX",
+   "name": "Pedro Apolinário de Sousa",
+   "slug": "pedro-apolinario-de-sousa-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-apolinario-de-sousa-1905/"
+  },
+  {
+   "id": "GL3L-C3R",
+   "name": "Francisca Rachel do Espirito Santo",
+   "slug": "francisca-rachel-do-espirito-santo-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-rachel-do-espirito-santo-1905/"
+  }
+ ],
+ "familySearchId": "KGXT-8FN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/apolinario-xavier-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

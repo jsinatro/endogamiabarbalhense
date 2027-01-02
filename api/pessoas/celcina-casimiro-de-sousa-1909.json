@@ -1,0 +1,39 @@
+{
+ "id": "GHXV-K96",
+ "slug": "celcina-casimiro-de-sousa-1909",
+ "name": "Celcina Casimiro de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "22 de maio de 1909",
+ "birthYear": 1909,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "6 de junho de 2000",
+ "deathYear": 2000,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "ML88-SHH",
+  "name": "Anísio Raimundo de Sousa",
+  "slug": "anisio-raimundo-de-sousa-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anisio-raimundo-de-sousa-1880/"
+ },
+ "mother": {
+  "id": "GHXV-FFM",
+  "name": "Francisca Casimiro de Sousa",
+  "slug": "francisca-casimiro-de-sousa-1879",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/"
+ },
+ "spouses": [
+  {
+   "id": "MQTN-8DT",
+   "name": "José Antônio de Sousa",
+   "slug": "jose-antonio-de-sousa-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-antonio-de-sousa-1899/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GHXV-K96",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/celcina-casimiro-de-sousa-1909/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

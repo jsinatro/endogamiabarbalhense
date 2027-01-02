@@ -1,0 +1,39 @@
+{
+ "id": "G6CP-SJH",
+ "slug": "francisco-nobrega-de-queiroga",
+ "name": "Francisco Nóbrega de Queiroga",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "2024",
+ "deathYear": 2024,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "GKF1-ZFW",
+  "name": "José Euclides da Nóbrega",
+  "slug": "jose-euclides-da-nobrega",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-euclides-da-nobrega/"
+ },
+ "mother": {
+  "id": "GKF1-HCB",
+  "name": "Carolina Dantas de Queiroga",
+  "slug": "carolina-dantas-de-queiroga",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-dantas-de-queiroga/"
+ },
+ "spouses": [
+  {
+   "id": "EB-36-F5-F1-F1-F1-C2",
+   "name": "Maria Dolores Ds Silva",
+   "slug": "maria-dolores-ds-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dolores-ds-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G6CP-SJH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-nobrega-de-queiroga/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

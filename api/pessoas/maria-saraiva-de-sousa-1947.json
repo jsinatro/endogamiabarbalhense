@@ -1,0 +1,32 @@
+{
+ "id": "EB-12-13-9",
+ "slug": "maria-saraiva-de-sousa-1947",
+ "name": "Maria Saraiva de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "26 de agosto de 1947",
+ "birthYear": 1947,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-F1L",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-de-sousa-1947/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "GD8K-4H7",
+ "slug": "laurindo-lopes-casimiro-1895",
+ "name": "Laurindo Lopes Casimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "25 de março de 1895",
+ "birthYear": 1895,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "2 de junho de 1976",
+ "deathYear": 1976,
+ "deathPlace": "Aiuaba, Ceará, Brasil",
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "GHT3-MYL",
+   "name": "Francisca Lopes Casimiro",
+   "slug": "francisca-lopes-casimiro-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-lopes-casimiro-1892/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PHX7-QNM",
+   "name": "Antônio Lopes Cassimiro",
+   "slug": "antonio-lopes-cassimiro-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-lopes-cassimiro-1921/"
+  }
+ ],
+ "familySearchId": "GD8K-4H7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-lopes-casimiro-1895/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

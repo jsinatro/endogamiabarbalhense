@@ -1,0 +1,29 @@
+{
+ "id": "GRBG-2TW",
+ "slug": "valdemiro-martins-formiga",
+ "name": "Valdemiro Martins Formiga",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRBG-N2W",
+   "name": "Francisca Casimiro da Silva",
+   "slug": "francisca-casimiro-da-silva-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-da-silva-1912/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GRBG-2TW",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/valdemiro-martins-formiga/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

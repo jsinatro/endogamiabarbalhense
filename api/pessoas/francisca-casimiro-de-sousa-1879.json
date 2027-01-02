@@ -1,0 +1,80 @@
+{
+ "id": "GHXV-FFM",
+ "slug": "francisca-casimiro-de-sousa-1879",
+ "name": "Francisca Casimiro de Sousa",
+ "alternateNames": [
+  "Francisca Cassimiro de Sousa",
+  "Francisca Cassimira de Sousa",
+  "Francisca Alves Casimiro"
+ ],
+ "sex": "F",
+ "birthDate": "1879",
+ "birthYear": 1879,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "ML88-SHH",
+   "name": "Anísio Raimundo de Sousa",
+   "slug": "anisio-raimundo-de-sousa-1880",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anisio-raimundo-de-sousa-1880/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GHXV-K96",
+   "name": "Celcina Casimiro de Sousa",
+   "slug": "celcina-casimiro-de-sousa-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/celcina-casimiro-de-sousa-1909/"
+  },
+  {
+   "id": "GHXV-223",
+   "name": "Neniza Casimiro de Sousa",
+   "slug": "neniza-casimiro-de-sousa-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/neniza-casimiro-de-sousa-1913/"
+  },
+  {
+   "id": "GKFJ-V9V",
+   "name": "Prescila Casimiro de Sousa",
+   "slug": "prescila-casimiro-de-sousa-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/prescila-casimiro-de-sousa-1926/"
+  },
+  {
+   "id": "GHXV-LL1",
+   "name": "Antônio Casimiro de Sousa",
+   "slug": "antonio-casimiro-de-sousa-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-casimiro-de-sousa-1915/"
+  },
+  {
+   "id": "GSCL-73L",
+   "name": "Maria Ditosa de Sousa",
+   "slug": "maria-ditosa-de-sousa-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ditosa-de-sousa-1928/"
+  },
+  {
+   "id": "PZ3V-63D",
+   "name": "Melquisedeque Casimiro de Sousa",
+   "slug": "melquisedeque-casimiro-de-sousa-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/melquisedeque-casimiro-de-sousa-1935/"
+  }
+ ],
+ "familySearchId": "GHXV-FFM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

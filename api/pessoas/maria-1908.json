@@ -1,0 +1,32 @@
+{
+ "id": "EB-EXT-21383",
+ "slug": "maria-1908",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "22 de agosto de 1908",
+ "birthYear": 1908,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21337",
+  "name": "Pedro Cordeiro das Neves",
+  "slug": "pedro-cordeiro-das-neves-1873",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-cordeiro-das-neves-1873/"
+ },
+ "mother": {
+  "id": "EB-EXT-21339",
+  "name": "Maria Francisca de Jesus",
+  "slug": "maria-francisca-de-jesus-1881",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1881/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1908/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

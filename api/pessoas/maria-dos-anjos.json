@@ -1,0 +1,32 @@
+{
+ "id": "G5S2-QG7",
+ "slug": "maria-dos-anjos",
+ "name": "Maria dos Anjos",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1923",
+ "birthYear": 1923,
+ "birthPlace": "Cajazeiras, Paraíba, Brasil",
+ "deathDate": "18 de junho de 1960",
+ "deathYear": 1960,
+ "deathPlace": "Cajazeiras, Paraíba, Brasil",
+ "father": {
+  "id": "GK7D-QH6",
+  "name": "Antônio Batista da Silva",
+  "slug": "antonio-batista-da-silva-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-batista-da-silva-1893/"
+ },
+ "mother": {
+  "id": "G5S2-ZVC",
+  "name": "Maria dos Anjos",
+  "slug": "maria-dos-anjos-g5s2-zvc",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dos-anjos-g5s2-zvc/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G5S2-QG7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dos-anjos/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

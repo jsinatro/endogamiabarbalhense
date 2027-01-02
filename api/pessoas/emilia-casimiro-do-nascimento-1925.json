@@ -1,0 +1,39 @@
+{
+ "id": "PZ3Q-8NM",
+ "slug": "emilia-casimiro-do-nascimento-1925",
+ "name": "Emília Casimiro do Nascimento",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "11 de fevereiro de 1925",
+ "birthYear": 1925,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G4V7-VHT",
+  "name": "Manoel Alves Cassimiro",
+  "slug": "manoel-alves-cassimiro-1882",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-cassimiro-1882/"
+ },
+ "mother": {
+  "id": "G7W2-FXV",
+  "name": "Cecília Josina Casimiro",
+  "slug": "cecilia-josina-casimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-josina-casimiro/"
+ },
+ "spouses": [
+  {
+   "id": "PZ33-TFS",
+   "name": "José Casimiro de Oliveira",
+   "slug": "jose-casimiro-de-oliveira-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-casimiro-de-oliveira-1917/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PZ3Q-8NM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/emilia-casimiro-do-nascimento-1925/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

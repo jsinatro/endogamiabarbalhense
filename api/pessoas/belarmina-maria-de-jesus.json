@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21402",
+ "slug": "belarmina-maria-de-jesus",
+ "name": "Belarmina Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Riacho de Santana, Bahia, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21367",
+   "name": "Francisco Freire da Silva",
+   "slug": "francisco-freire-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-freire-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/belarmina-maria-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "GLNR-883",
+ "slug": "carmina-alves-pereira",
+ "name": "Carmina Alves Pereira",
+ "alternateNames": [
+  "Carminda Alves de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1894",
+ "birthYear": 1894,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GLNR-KVN",
+   "name": "André Alves de Sousa",
+   "slug": "andre-alves-de-sousa-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/andre-alves-de-sousa-1883/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G5DG-G98",
+   "name": "Walter Alves de Sousa",
+   "slug": "walter-alves-de-sousa-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/walter-alves-de-sousa-1909/"
+  },
+  {
+   "id": "G5DK-KXM",
+   "name": "Djanira Alves de Sousa",
+   "slug": "djanira-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/djanira-alves-de-sousa/"
+  },
+  {
+   "id": "GT35-X3S",
+   "name": "Eulália Alves de Sousa",
+   "slug": "eulalia-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eulalia-alves-de-sousa/"
+  }
+ ],
+ "familySearchId": "GLNR-883",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/carmina-alves-pereira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

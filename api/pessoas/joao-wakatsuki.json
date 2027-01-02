@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21428",
+ "slug": "joao-wakatsuki",
+ "name": "João Wakatsuki",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1921",
+ "birthYear": 1921,
+ "birthPlace": "Itobi, São Paulo, Brasil",
+ "deathDate": "27 de fevereiro de 2005",
+ "deathYear": 2005,
+ "deathPlace": "Marília, São Paulo, Brasil",
+ "father": {
+  "id": "EB-EXT-21432",
+  "name": "Chiryo Wakatsuki",
+  "slug": "chiryo-wakatsuki",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/chiryo-wakatsuki/"
+ },
+ "mother": {
+  "id": "EB-EXT-21434",
+  "name": "Mumeji Wakatsuki",
+  "slug": "mumeji-wakatsuki",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mumeji-wakatsuki/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21429",
+   "name": "Toshiko Tino",
+   "slug": "toshiko-tino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/toshiko-tino/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-wakatsuki/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

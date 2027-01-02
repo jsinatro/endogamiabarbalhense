@@ -1,0 +1,38 @@
+{
+ "id": "EB-EXT-21432",
+ "slug": "chiryo-wakatsuki",
+ "name": "Chiryo Wakatsuki",
+ "alternateNames": [
+  "智亮 若月"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1896",
+ "birthYear": 1896,
+ "birthPlace": "Nagano-ken, Japão",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21434",
+   "name": "Mumeji Wakatsuki",
+   "slug": "mumeji-wakatsuki",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mumeji-wakatsuki/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21428",
+   "name": "João Wakatsuki",
+   "slug": "joao-wakatsuki",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-wakatsuki/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/chiryo-wakatsuki/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

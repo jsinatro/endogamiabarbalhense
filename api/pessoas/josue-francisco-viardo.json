@@ -1,0 +1,39 @@
+{
+ "id": "GG9X-W3C",
+ "slug": "josue-francisco-viardo",
+ "name": "Josué Francisco Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-100",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo-1834",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+ },
+ "mother": {
+  "id": "EB-101",
+  "name": "Ana Rita Saraiva",
+  "slug": "ana-rita-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "GG9F-XFP",
+   "name": "Belizarina Joaquina de Lima",
+   "slug": "belizarina-joaquina-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/belizarina-joaquina-de-lima/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josue-francisco-viardo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

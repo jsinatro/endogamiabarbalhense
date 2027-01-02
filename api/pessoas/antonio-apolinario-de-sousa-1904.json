@@ -1,0 +1,39 @@
+{
+ "id": "GL3L-2TZ",
+ "slug": "antonio-apolinario-de-sousa-1904",
+ "name": "Antônio Apolinário de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1904",
+ "birthYear": 1904,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "4 de setembro de 1980",
+ "deathYear": 1980,
+ "deathPlace": "Brasil",
+ "father": {
+  "id": "KGXT-8FN",
+  "name": "Apolinário Xavier de Sousa",
+  "slug": "apolinario-xavier-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/apolinario-xavier-de-sousa/"
+ },
+ "mother": {
+  "id": "KGXT-8FJ",
+  "name": "Raquel da Circuncisão do Senhor",
+  "slug": "raquel-da-circuncisao-do-senhor-1873",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-da-circuncisao-do-senhor-1873/"
+ },
+ "spouses": [
+  {
+   "id": "PHT5-12K",
+   "name": "Maria Casimiro do Nascimento",
+   "slug": "maria-casimiro-do-nascimento-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-casimiro-do-nascimento-1915/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GL3L-2TZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-apolinario-de-sousa-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

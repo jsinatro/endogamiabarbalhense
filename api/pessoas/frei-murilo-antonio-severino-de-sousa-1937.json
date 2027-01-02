@@ -1,0 +1,32 @@
+{
+ "id": "EB-12-13-4",
+ "slug": "frei-murilo-antonio-severino-de-sousa-1937",
+ "name": "Frei Murilo Antônio Severino de Sousa",
+ "alternateNames": [],
+ "sex": "U",
+ "birthDate": "10 de maio de 1937",
+ "birthYear": 1937,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "16 de maio de 1983",
+ "deathYear": 1983,
+ "deathPlace": null,
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "EB-13",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": "https://endogamiabarbalhense.com.br/galeria/sem-id--frei-murilo.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/frei-murilo-antonio-severino-de-sousa-1937/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

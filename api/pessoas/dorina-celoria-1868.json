@@ -1,0 +1,49 @@
+{
+ "id": "EB-EXT-21443",
+ "slug": "dorina-celoria-1868",
+ "name": "Dorina Celoria",
+ "alternateNames": [
+  "Adorina Angela Celoria",
+  "Adorina Celoria"
+ ],
+ "sex": "F",
+ "birthDate": "8 de novembro de 1868",
+ "birthYear": 1868,
+ "birthPlace": "Grazzano, Alessandria, Piemonte, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Itália",
+ "father": {
+  "id": "EB-EXT-21451",
+  "name": "Luigi Celoria",
+  "slug": "luigi-celoria",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luigi-celoria/"
+ },
+ "mother": {
+  "id": "EB-EXT-21453",
+  "name": "Luigia Castanzano",
+  "slug": "luigia-castanzano",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luigia-castanzano/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21442",
+   "name": "Gaspare Nazzaro",
+   "slug": "gaspare-nazzaro-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gaspare-nazzaro-1862/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21430",
+   "name": "Angela Nazzaro",
+   "slug": "angela-nazzaro-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/angela-nazzaro-1889/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/dorina-celoria-1868/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

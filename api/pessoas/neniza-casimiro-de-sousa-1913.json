@@ -1,0 +1,32 @@
+{
+ "id": "GHXV-223",
+ "slug": "neniza-casimiro-de-sousa-1913",
+ "name": "Neniza Casimiro de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "15 de março de 1913",
+ "birthYear": 1913,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "ML88-SHH",
+  "name": "Anísio Raimundo de Sousa",
+  "slug": "anisio-raimundo-de-sousa-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anisio-raimundo-de-sousa-1880/"
+ },
+ "mother": {
+  "id": "GHXV-FFM",
+  "name": "Francisca Casimiro de Sousa",
+  "slug": "francisca-casimiro-de-sousa-1879",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GHXV-223",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/neniza-casimiro-de-sousa-1913/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21417",
+ "slug": "maria-rosa-la-torre-1800",
+ "name": "Maria Rosa La Torre",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1800",
+ "birthYear": 1800,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "father": {
+  "id": "EB-EXT-21424",
+  "name": "Domenico La Torre",
+  "slug": "domenico-la-torre",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domenico-la-torre/"
+ },
+ "mother": {
+  "id": "EB-EXT-21422",
+  "name": "Cecilia Centro",
+  "slug": "cecilia-centro-1765",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-centro-1765/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21416",
+   "name": "Francesco Francica",
+   "slug": "francesco-francica-1794",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-francica-1794/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21456",
+   "name": "Felicia Francica",
+   "slug": "felicia-francica-1829",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-francica-1829/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-la-torre-1800/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

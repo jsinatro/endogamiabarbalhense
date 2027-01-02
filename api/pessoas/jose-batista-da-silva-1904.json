@@ -1,0 +1,58 @@
+{
+ "id": "G17Q-8DT",
+ "slug": "jose-batista-da-silva-1904",
+ "name": "José Batista da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1904",
+ "birthYear": 1904,
+ "birthPlace": "Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G7JZ-RK8",
+  "name": "João Batista da Silva",
+  "slug": "joao-batista-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-da-silva/"
+ },
+ "mother": {
+  "id": "MSPF-YDF",
+  "name": "Maria Izabel da Conceição",
+  "slug": "maria-izabel-da-conceicao-1874",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1874/"
+ },
+ "spouses": [
+  {
+   "id": "LDMW-S73",
+   "name": "Maria de Lourdes da Silva",
+   "slug": "maria-de-lourdes-da-silva-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-da-silva-1930/"
+  },
+  {
+   "id": "G173-XC1",
+   "name": "Maria de Lourdes Vieira da Silva",
+   "slug": "maria-de-lourdes-vieira-da-silva-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-vieira-da-silva-1919/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G1WL-16F",
+   "name": "Everaldo Batista da Silva",
+   "slug": "everaldo-batista-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/everaldo-batista-da-silva/"
+  },
+  {
+   "id": "G1WL-NH1",
+   "name": "Arnaldo Batista da Silva",
+   "slug": "arnaldo-batista-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/arnaldo-batista-da-silva/"
+  }
+ ],
+ "familySearchId": "G17Q-8DT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-da-silva-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

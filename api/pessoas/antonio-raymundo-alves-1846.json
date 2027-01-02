@@ -1,0 +1,38 @@
+{
+ "id": "KLGC-8V2",
+ "slug": "antonio-raymundo-alves-1846",
+ "name": "Antônio Raymundo Alves",
+ "alternateNames": [
+  "Antônio Raimundo Alves"
+ ],
+ "sex": "M",
+ "birthDate": "1846",
+ "birthYear": 1846,
+ "birthPlace": "Jardim, Ceará, Brasil",
+ "deathDate": "1950",
+ "deathYear": 1950,
+ "deathPlace": "Jardim, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-ZW9",
+   "name": "Ana Maria da Conceição",
+   "slug": "ana-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "LDF2-94N",
+   "name": "Maria Raymunda da Conceição",
+   "slug": "maria-raymunda-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raymunda-da-conceicao/"
+  }
+ ],
+ "familySearchId": "KLGC-8V2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-raymundo-alves-1846/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

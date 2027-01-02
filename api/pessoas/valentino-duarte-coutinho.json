@@ -1,0 +1,41 @@
+{
+ "id": "P619-KRF",
+ "slug": "valentino-duarte-coutinho",
+ "name": "Valentino Duarte Coutinho",
+ "alternateNames": [
+  "Valentim Duarte Coitinho"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1815",
+ "birthYear": 1815,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GFBH-ZVF",
+  "name": "José Gomes Duarte",
+  "slug": "jose-gomes-duarte",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-gomes-duarte/"
+ },
+ "mother": {
+  "id": "GFBH-7C4",
+  "name": "Maria de Mattos",
+  "slug": "maria-de-mattos",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-mattos/"
+ },
+ "spouses": [
+  {
+   "id": "P61S-9BB",
+   "name": "Maria Theresa de Jesus",
+   "slug": "maria-theresa-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-theresa-de-jesus/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/valentino-duarte-coutinho/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

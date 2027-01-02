@@ -1,0 +1,48 @@
+{
+ "id": "GD2R-R9Y",
+ "slug": "raimundo-de-sousa-lima-1924",
+ "name": "Raimundo de Sousa Lima",
+ "alternateNames": [
+  "Dico"
+ ],
+ "sex": "M",
+ "birthDate": "29 de setembro de 1924",
+ "birthYear": 1924,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "12 de novembro de 1959",
+ "deathYear": 1959,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "EB-26-27-14-C2",
+   "name": "Maria Stela Vieira",
+   "slug": "maria-stela-vieira-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-stela-vieira-1929/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPZ4-GW8",
+   "name": "Ana Helda de Sousa Lima",
+   "slug": "ana-helda-de-sousa-lima-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-helda-de-sousa-lima-1950/"
+  }
+ ],
+ "familySearchId": "GD2R-R9Y",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-de-sousa-lima-1924/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

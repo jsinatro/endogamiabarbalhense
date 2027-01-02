@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21422",
+ "slug": "cecilia-centro-1765",
+ "name": "Cecilia Centro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1765",
+ "birthYear": 1765,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21424",
+   "name": "Domenico La Torre",
+   "slug": "domenico-la-torre",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domenico-la-torre/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21417",
+   "name": "Maria Rosa La Torre",
+   "slug": "maria-rosa-la-torre-1800",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-la-torre-1800/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-centro-1765/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

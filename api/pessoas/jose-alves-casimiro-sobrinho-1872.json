@@ -1,0 +1,43 @@
+{
+ "id": "MKS6-FP2",
+ "slug": "jose-alves-casimiro-sobrinho-1872",
+ "name": "José Alves Casimiro Sobrinho",
+ "alternateNames": [
+  "José Alves Casimiro",
+  "José Alves Cassimiro",
+  "José Casimiro Sobrinho"
+ ],
+ "sex": "M",
+ "birthDate": "1872",
+ "birthYear": 1872,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "31 de dezembro de 1931",
+ "deathYear": 1931,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "MKSP-8FS",
+   "name": "Anna Maria Olímpia da Silva",
+   "slug": "anna-maria-olimpia-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-olimpia-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "MKS6-FP2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-casimiro-sobrinho-1872/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

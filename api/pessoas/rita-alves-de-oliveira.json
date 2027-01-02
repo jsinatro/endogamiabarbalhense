@@ -1,0 +1,42 @@
+{
+ "id": "PZ37-PYZ",
+ "slug": "rita-alves-de-oliveira",
+ "name": "Rita Alves de Oliveira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PZ3Q-4W9",
+   "name": "Otoniel Casimiro de Oliveira",
+   "slug": "otoniel-casimiro-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/otoniel-casimiro-de-oliveira/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZ37-BGF",
+   "name": "Francisco das Chagas Casimiro",
+   "slug": "francisco-das-chagas-casimiro-1955",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-das-chagas-casimiro-1955/"
+  },
+  {
+   "id": "PZ37-ZYT",
+   "name": "Raimundo Nonato Casimiro",
+   "slug": "raimundo-nonato-casimiro-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-nonato-casimiro-1947/"
+  }
+ ],
+ "familySearchId": "PZ37-PYZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rita-alves-de-oliveira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

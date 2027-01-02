@@ -1,0 +1,64 @@
+{
+ "id": "MQRB-PFT",
+ "slug": "dario-alves-de-sousa-1862",
+ "name": "Dario Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1862",
+ "birthYear": 1862,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "1962",
+ "deathYear": 1962,
+ "deathPlace": null,
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [
+  {
+   "id": "MQRB-PNR",
+   "name": "Joana Maria Lina da Anunciação",
+   "slug": "joana-maria-lina-da-anunciacao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joana-maria-lina-da-anunciacao/"
+  },
+  {
+   "id": "PH7N-7HT",
+   "name": "Maria da Conceição de Menezes",
+   "slug": "maria-da-conceicao-de-menezes",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-conceicao-de-menezes/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PX61-T1V",
+   "name": "Maria",
+   "slug": "maria-1901",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1901/"
+  },
+  {
+   "id": "PH7N-MFS",
+   "name": "Maria",
+   "slug": "maria-1881",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1881/"
+  },
+  {
+   "id": "EB-36-F10-F2",
+   "name": "Pedro Alves de Sousa",
+   "slug": "pedro-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-de-sousa/"
+  }
+ ],
+ "familySearchId": "MQRB-PFT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/dario-alves-de-sousa-1862/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

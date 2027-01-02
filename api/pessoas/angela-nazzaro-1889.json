@@ -1,0 +1,50 @@
+{
+ "id": "EB-EXT-21430",
+ "slug": "angela-nazzaro-1889",
+ "name": "Angela Nazzaro",
+ "alternateNames": [
+  "Angelina Nazario Montoro",
+  "Angela Nazari",
+  "Angelina Nazzaro"
+ ],
+ "sex": "F",
+ "birthDate": "8 de outubro de 1889",
+ "birthYear": 1889,
+ "birthPlace": "Torino, Torino, Piemonte, Itália",
+ "deathDate": "14 de junho de 1969",
+ "deathYear": 1969,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "EB-EXT-21442",
+  "name": "Gaspare Nazzaro",
+  "slug": "gaspare-nazzaro-1862",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/gaspare-nazzaro-1862/"
+ },
+ "mother": {
+  "id": "EB-EXT-21443",
+  "name": "Dorina Celoria",
+  "slug": "dorina-celoria-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/dorina-celoria-1868/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21437",
+   "name": "Francesco Montoro",
+   "slug": "francesco-montoro-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-montoro-1883/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21420",
+   "name": "Yole Montoro Machado",
+   "slug": "yole-montoro-machado-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/yole-montoro-machado-1912/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/angela-nazzaro-1889/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

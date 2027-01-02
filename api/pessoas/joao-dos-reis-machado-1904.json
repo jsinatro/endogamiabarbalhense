@@ -1,0 +1,39 @@
+{
+ "id": "EB-1-2-E007",
+ "slug": "joao-dos-reis-machado-1904",
+ "name": "João dos Reis Machado",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "6 de janeiro de 1904",
+ "birthYear": 1904,
+ "birthPlace": "São Paulo, São Paulo, Brasil",
+ "deathDate": "15 de novembro de 1967",
+ "deathYear": 1967,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "EB-EXT-21431",
+  "name": "João de Oliveira Machado",
+  "slug": "joao-de-oliveira-machado-1904",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-oliveira-machado-1904/"
+ },
+ "mother": {
+  "id": "EB-EXT-21433",
+  "name": "Maria Evangelina Camargo",
+  "slug": "maria-evangelina-camargo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-evangelina-camargo/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21420",
+   "name": "Yole Montoro Machado",
+   "slug": "yole-montoro-machado-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/yole-montoro-machado-1912/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-dos-reis-machado-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

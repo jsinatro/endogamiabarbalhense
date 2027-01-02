@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21466",
+ "slug": "caetano-correia-de-queiroz",
+ "name": "Caetano Correia de Queiroz",
+ "alternateNames": [
+  "Caitano Correia de Queiroz"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1770",
+ "birthYear": 1770,
+ "birthPlace": "Cabaceiras, Paraíba, Brasil",
+ "deathDate": "1850",
+ "deathYear": 1850,
+ "deathPlace": "Cabaceiras, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21473",
+  "name": "João Baptista Correia de Queiroz",
+  "slug": "joao-baptista-correia-de-queiroz-1745",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-baptista-correia-de-queiroz-1745/"
+ },
+ "mother": {
+  "id": "EB-EXT-21470",
+  "name": "Joana Batista do Sacramento",
+  "slug": "joana-batista-do-sacramento",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-batista-do-sacramento/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21468",
+   "name": "Anna José da Soledade",
+   "slug": "anna-jose-da-soledade-1770",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-jose-da-soledade-1770/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21464",
+   "name": "Hilário Maria Correia de Queiroz",
+   "slug": "hilario-maria-correia-de-queiroz-1805",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hilario-maria-correia-de-queiroz-1805/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/caetano-correia-de-queiroz/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

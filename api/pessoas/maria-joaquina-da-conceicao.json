@@ -1,0 +1,80 @@
+{
+ "id": "9QR5-PBG",
+ "slug": "maria-joaquina-da-conceicao",
+ "name": "Maria Joaquina da Conceição",
+ "alternateNames": [
+  "Maria Joaquina de Jesus"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1870",
+ "birthYear": 1870,
+ "birthPlace": "Granito, Pernambuco, Brasil",
+ "deathDate": "15 de janeiro de 1910",
+ "deathYear": 1910,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D7W",
+   "name": "Benício Alves de Sousa",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPJC-XFJ",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1906/"
+  },
+  {
+   "id": "PSKT-2WK",
+   "name": "Ana Alves de Sousa",
+   "slug": "ana-alves-de-sousa-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-alves-de-sousa-1910/"
+  },
+  {
+   "id": "GKWF-MWY",
+   "name": "Joaquim Alves de Sousa",
+   "slug": "joaquim-alves-de-sousa-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa-1903/"
+  },
+  {
+   "id": "KLGC-D1C",
+   "name": "José Benício Alves de Sousa",
+   "slug": "jose-benicio-alves-de-sousa-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-benicio-alves-de-sousa-1904/"
+  },
+  {
+   "id": "PSKY-4NS",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1902/"
+  },
+  {
+   "id": "LZFR-HWZ",
+   "name": "Manoel Alves de Sousa",
+   "slug": "manoel-alves-de-sousa-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-sousa-1900/"
+  },
+  {
+   "id": "G69W-M23",
+   "name": "Manoel Benício Alves",
+   "slug": "manoel-benicio-alves-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-benicio-alves-1900/"
+  },
+  {
+   "id": "KLGC-6MN",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1907/"
+  }
+ ],
+ "familySearchId": "9QR5-PBG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "GPB3-YCK",
+ "slug": "raquel-casemiro-da-silveira-1901",
+ "name": "Raquel Casemiro da Silveira",
+ "alternateNames": [
+  "Rachel Maria da Silva",
+  "Raquel Maria da Silva",
+  "Rachel Casimiro da Silveira",
+  "Raquel Casimiro da Silveira",
+  "Rachel Cassimiro da Silveira",
+  "Raquel Cassimiro da Silveira"
+ ],
+ "sex": "F",
+ "birthDate": "13 de outubro de 1901",
+ "birthYear": 1901,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "21 de junho de 1929",
+ "deathYear": 1929,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "27NK-BQQ",
+   "name": "Francisco Antônio da Silveira",
+   "slug": "francisco-antonio-da-silveira-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-antonio-da-silveira-1897/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPB3-YCK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-casemiro-da-silveira-1901/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

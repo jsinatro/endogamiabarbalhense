@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21412",
+ "slug": "joao-de-freitas-da-silva",
+ "name": "João de Freitas da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21369",
+   "name": "Ana Francisca da Conceição",
+   "slug": "ana-francisca-da-conceicao-1819",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-francisca-da-conceicao-1819/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-freitas-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

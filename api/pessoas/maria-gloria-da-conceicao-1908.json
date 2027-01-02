@@ -1,0 +1,72 @@
+{
+ "id": "GD2R-CZV",
+ "slug": "maria-gloria-da-conceicao-1908",
+ "name": "Maria Glória da Conceição",
+ "alternateNames": [
+  "Maria Glória de Jesus"
+ ],
+ "sex": "F",
+ "birthDate": "6 de julho de 1908",
+ "birthYear": 1908,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "29 de outubro de 1949",
+ "deathYear": 1949,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-L4Q",
+  "name": "Firmino Joaquim de Sousa",
+  "slug": "firmino-joaquim-de-sousa-1882",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/firmino-joaquim-de-sousa-1882/"
+ },
+ "mother": {
+  "id": "GDK3-P1D",
+  "name": "Maria da Glória Alves",
+  "slug": "maria-da-gloria-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
+ },
+ "spouses": [
+  {
+   "id": "GD2R-NR1",
+   "name": "Manoel José de Melo",
+   "slug": "manoel-jose-de-melo-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-jose-de-melo-1904/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-8-9-2-3",
+   "name": "João Melo",
+   "slug": "joao-melo-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-melo-1941/"
+  },
+  {
+   "id": "G2CK-WRC",
+   "name": "Francisca Melo",
+   "slug": "francisca-melo-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-melo-1938/"
+  },
+  {
+   "id": "GKFX-QNY",
+   "name": "Raimunda Maria da Conceição",
+   "slug": "raimunda-maria-da-conceicao-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-maria-da-conceicao-1939/"
+  },
+  {
+   "id": "PFDK-C63",
+   "name": "Maria",
+   "slug": "maria-1942",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1942/"
+  },
+  {
+   "id": "G2CK-9FB",
+   "name": "Maria Francisca de Jesus",
+   "slug": "maria-francisca-de-jesus-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1943/"
+  }
+ ],
+ "familySearchId": "GD2R-CZV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gloria-da-conceicao-1908/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "PZR5-TL3",
+ "slug": "maria-das-dores",
+ "name": "Maria das Dores",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1815",
+ "birthYear": 1815,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PZR5-3JD",
+   "name": "Francisco Saraiva das Chagas",
+   "slug": "francisco-saraiva-das-chagas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-das-chagas/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-das-dores/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

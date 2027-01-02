@@ -1,0 +1,39 @@
+{
+ "id": "EB-36-F7-F8-D2",
+ "slug": "maria-alves-de-sousa-1927",
+ "name": "Maria Alves de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1927",
+ "birthYear": 1927,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "EB-16-17-1-2-C2-D2",
+  "name": "Antônia Maria da Conceição",
+  "slug": "antonia-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "PS2X-MV5",
+   "name": "Raimundo Marcionilo de Sousa",
+   "slug": "raimundo-marcionilo-de-sousa-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-marcionilo-de-sousa-1927/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1927/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

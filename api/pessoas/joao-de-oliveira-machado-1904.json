@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21431",
+ "slug": "joao-de-oliveira-machado-1904",
+ "name": "João de Oliveira Machado",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "6 de janeiro de 1904",
+ "birthYear": 1904,
+ "birthPlace": "São Paulo, São Paulo, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21440",
+  "name": "João Oliveira Machado",
+  "slug": "joao-oliveira-machado",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-oliveira-machado/"
+ },
+ "mother": {
+  "id": "EB-EXT-21447",
+  "name": "Maria Evangelina Machado",
+  "slug": "maria-evangelina-machado",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-evangelina-machado/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21433",
+   "name": "Maria Evangelina Camargo",
+   "slug": "maria-evangelina-camargo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-evangelina-camargo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E007",
+   "name": "João dos Reis Machado",
+   "slug": "joao-dos-reis-machado-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-dos-reis-machado-1904/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-oliveira-machado-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "G6ML-4LZ",
+ "slug": "francisco-silvano-de-sousa-1879",
+ "name": "Francisco Silvano de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "8 de abril de 1879",
+ "birthYear": 1879,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "26 de fevereiro de 1968",
+ "deathYear": 1968,
+ "deathPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "G6ML-RJ9",
+  "name": "Silvana Gonçalves de Sousa",
+  "slug": "silvana-goncalves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/silvana-goncalves-de-sousa/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G6ML-4LZ",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/retrato-G6ML-4LZ.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-silvano-de-sousa-1879/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "PX45-GCY",
+ "slug": "raimundo-pereira-luna",
+ "name": "Raimundo Pereira Luna",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1790",
+ "birthYear": 1790,
+ "birthPlace": null,
+ "deathDate": "1826",
+ "deathYear": 1826,
+ "deathPlace": "Missão Velha, Missão Velha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GFBH-37K",
+   "name": "Ana Rita do Espírito Santo",
+   "slug": "ana-rita-do-espirito-santo-1795",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P619-W64",
+   "name": "Noé de Alencar de Luna",
+   "slug": "noe-de-alencar-de-luna",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/noe-de-alencar-de-luna/"
+  },
+  {
+   "id": "PNGM-8Z1",
+   "name": "Abel Pereira Alencar de Luna",
+   "slug": "abel-pereira-alencar-de-luna-1822",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/abel-pereira-alencar-de-luna-1822/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-pereira-luna/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

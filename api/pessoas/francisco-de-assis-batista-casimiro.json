@@ -1,0 +1,32 @@
+{
+ "id": "PJDT-BZ3",
+ "slug": "francisco-de-assis-batista-casimiro",
+ "name": "Francisco de Assis Batista Casimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "17 de setembro de 1985",
+ "deathYear": 1985,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "GF5S-MMJ",
+  "name": "Euclides Batista de Morais",
+  "slug": "euclides-batista-de-morais",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-batista-de-morais/"
+ },
+ "mother": {
+  "id": "PJDT-N5Q",
+  "name": "Francisca Henrrique Neta",
+  "slug": "francisca-henrrique-neta",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-henrrique-neta/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PJDT-BZ3",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-assis-batista-casimiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "GRB2-T9Z",
+ "slug": "jose-casimiro-da-silva-1904",
+ "name": "José Casimiro da Silva",
+ "alternateNames": [
+  "José Cassimiro da Silva",
+  "José Cassimiro de Olivera"
+ ],
+ "sex": "M",
+ "birthDate": "4 de julho de 1904",
+ "birthYear": 1904,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "22 de janeiro de 1993",
+ "deathYear": 1993,
+ "deathPlace": "Campina Grande, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRBG-LG8",
+   "name": "Eliza Ingracia de Jesus",
+   "slug": "eliza-ingracia-de-jesus-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eliza-ingracia-de-jesus-1918/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GRB2-T9Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-casimiro-da-silva-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

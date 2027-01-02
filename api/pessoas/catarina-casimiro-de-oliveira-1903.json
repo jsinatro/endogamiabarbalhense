@@ -1,0 +1,38 @@
+{
+ "id": "G7JZ-KS7",
+ "slug": "catarina-casimiro-de-oliveira-1903",
+ "name": "Catarina Casimiro de Oliveira",
+ "alternateNames": [
+  "Catarina Batista de Oliveira"
+ ],
+ "sex": "F",
+ "birthDate": "15 de maio de 1903",
+ "birthYear": 1903,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LY1K-BPV",
+   "name": "José Batista Casimiro",
+   "slug": "jose-batista-casimiro-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GLF2-8N3",
+   "name": "Raimunda Casimiro de Oliveira",
+   "slug": "raimunda-casimiro-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-casimiro-de-oliveira/"
+  }
+ ],
+ "familySearchId": "G7JZ-KS7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/catarina-casimiro-de-oliveira-1903/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

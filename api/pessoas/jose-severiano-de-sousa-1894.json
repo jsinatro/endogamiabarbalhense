@@ -1,0 +1,32 @@
+{
+ "id": "GRFJ-FLX",
+ "slug": "jose-severiano-de-sousa-1894",
+ "name": "José Severiano de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "4 de setembro de 1894",
+ "birthYear": 1894,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLGC-HYG",
+  "name": "Severo Alves de Sousa",
+  "slug": "severo-alves-de-sousa-1865",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+ },
+ "mother": {
+  "id": "LDF2-94N",
+  "name": "Maria Raymunda da Conceição",
+  "slug": "maria-raymunda-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raymunda-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GRFJ-FLX",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-severiano-de-sousa-1894/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

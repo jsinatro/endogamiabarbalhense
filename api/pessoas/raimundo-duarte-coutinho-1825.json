@@ -1,0 +1,39 @@
+{
+ "id": "P61M-QBB",
+ "slug": "raimundo-duarte-coutinho-1825",
+ "name": "Raimundo Duarte Coutinho",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1825",
+ "birthYear": 1825,
+ "birthPlace": null,
+ "deathDate": "20 de dezembro de 1863",
+ "deathYear": 1863,
+ "deathPlace": null,
+ "father": {
+  "id": "GFBH-ZVF",
+  "name": "José Gomes Duarte",
+  "slug": "jose-gomes-duarte",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-gomes-duarte/"
+ },
+ "mother": {
+  "id": "GFBH-7C4",
+  "name": "Maria de Mattos",
+  "slug": "maria-de-mattos",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-mattos/"
+ },
+ "spouses": [
+  {
+   "id": "P61M-1SG",
+   "name": "Maria Perpétua do Espírito Santo",
+   "slug": "maria-perpetua-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-perpetua-do-espirito-santo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-duarte-coutinho-1825/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

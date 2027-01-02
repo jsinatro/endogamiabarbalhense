@@ -1,0 +1,57 @@
+{
+ "id": "KLGC-HB2",
+ "slug": "maria-vidal-de-lima-1874",
+ "name": "Maria Vidal de Lima",
+ "alternateNames": [
+  "Milica",
+  "Didi"
+ ],
+ "sex": "F",
+ "birthDate": "1874",
+ "birthYear": 1874,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "9 de agosto de 1939",
+ "deathYear": 1939,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-HYG",
+   "name": "Severo Alves de Sousa",
+   "slug": "severo-alves-de-sousa-1865",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GLLS-C97",
+   "name": "Maria de Sousa Rocha",
+   "slug": "maria-de-sousa-rocha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-rocha/"
+  },
+  {
+   "id": "GGW7-V9F",
+   "name": "Sizino de Sousa Lima",
+   "slug": "sizino-de-sousa-lima-1901",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sizino-de-sousa-lima-1901/"
+  },
+  {
+   "id": "G6MX-LVK",
+   "name": "Antônio de Sousa Lima",
+   "slug": "antonio-de-sousa-lima-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1899/"
+  },
+  {
+   "id": "G6MX-Y36",
+   "name": "Napoleão de Sousa Lima",
+   "slug": "napoleao-de-sousa-lima-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/napoleao-de-sousa-lima-1900/"
+  }
+ ],
+ "familySearchId": "KLGC-HB2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vidal-de-lima-1874/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "K2SN-2LV",
+ "slug": "leocadia-pereira-de-castro-1808",
+ "name": "Leocádia Pereira de Castro",
+ "alternateNames": [
+  "Leocádia de Castro Saraiva",
+  "Leocadia Pereira de Castro",
+  "Leocádia de Jesus Filgueira",
+  "Leocardia Monteiro Saraiva"
+ ],
+ "sex": "F",
+ "birthDate": "1808",
+ "birthYear": 1808,
+ "birthPlace": "Brasil",
+ "deathDate": "10 de maio de 1873",
+ "deathYear": 1873,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GCRL-G6X",
+   "name": "Monteiro Saraiva Francisco",
+   "slug": "monteiro-saraiva-francisco-1804",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/monteiro-saraiva-francisco-1804/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/leocadia-pereira-de-castro-1808/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

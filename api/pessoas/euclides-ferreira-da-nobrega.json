@@ -1,0 +1,36 @@
+{
+ "id": "EB-36-F5-F1-C1",
+ "slug": "euclides-ferreira-da-nobrega",
+ "name": "Euclides Ferreira da Nóbrega",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "9SQH-SB5",
+   "name": "Cândida Olindina da Nóbrega",
+   "slug": "candida-olindina-da-nobrega-1880",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-olindina-da-nobrega-1880/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GP4J-VQH",
+   "name": "Maria Olindina da Nóbrega",
+   "slug": "maria-olindina-da-nobrega-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olindina-da-nobrega-1914/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-ferreira-da-nobrega/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

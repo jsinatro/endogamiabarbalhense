@@ -1,0 +1,46 @@
+{
+ "id": "GDDW-6DB",
+ "slug": "ana-de-sousa-lima-1924",
+ "name": "Ana de Sousa Lima",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "24 de setembro de 1924",
+ "birthYear": 1924,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "30 de julho de 2012",
+ "deathYear": 2012,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [
+  {
+   "id": "GDKT-BD8",
+   "name": "Sebastião de Sousa Lima",
+   "slug": "sebastiao-de-sousa-lima-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-de-sousa-lima-1919/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GLPH-39P",
+   "name": "Francisco Elano Caldas",
+   "slug": "francisco-elano-caldas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-elano-caldas/"
+  }
+ ],
+ "familySearchId": "GDDW-6DB",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/GDDW-6DB--ana-de-sousa-lima.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-de-sousa-lima-1924/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

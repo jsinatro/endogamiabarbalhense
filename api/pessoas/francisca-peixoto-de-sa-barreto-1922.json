@@ -1,0 +1,31 @@
+{
+ "id": "GL68-2N4",
+ "slug": "francisca-peixoto-de-sa-barreto-1922",
+ "name": "Francisca Peixoto de Sá Barreto",
+ "alternateNames": [
+  "Francisca Peixoto de Caldas"
+ ],
+ "sex": "F",
+ "birthDate": "17 de maio de 1922",
+ "birthYear": 1922,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-30-31-10",
+   "name": "Severo Alves Caldas",
+   "slug": "severo-alves-caldas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-caldas/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GL68-2N4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-peixoto-de-sa-barreto-1922/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

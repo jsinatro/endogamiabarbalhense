@@ -1,0 +1,29 @@
+{
+ "id": "KLGC-DWK",
+ "slug": "maria-victorina-de-jesus-1843",
+ "name": "Maria Victorina de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1843",
+ "birthYear": 1843,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "16 de janeiro de 1916",
+ "deathYear": 1916,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D7W",
+   "name": "Benício Alves de Sousa",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "KLGC-DWK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-victorina-de-jesus-1843/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

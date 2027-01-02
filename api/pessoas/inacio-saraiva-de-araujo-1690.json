@@ -1,0 +1,41 @@
+{
+ "id": "LTDC-NZ4",
+ "slug": "inacio-saraiva-de-araujo-1690",
+ "name": "Inácio Saraiva de Araújo",
+ "alternateNames": [
+  "Inácio Saraiva da Silva"
+ ],
+ "sex": "M",
+ "birthDate": "1690",
+ "birthYear": 1690,
+ "birthPlace": "Vairão, Vila do Conde, Porto, Portugal",
+ "deathDate": "1760",
+ "deathYear": 1760,
+ "deathPlace": "Paraíba, Brasil",
+ "father": {
+  "id": "PNDZ-KKY",
+  "name": "Manuel Lourenço de Seixas",
+  "slug": "manuel-lourenco-de-seixas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-lourenco-de-seixas/"
+ },
+ "mother": {
+  "id": "LTDC-5FN",
+  "name": "Faustina de Araújo",
+  "slug": "faustina-de-araujo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/faustina-de-araujo/"
+ },
+ "spouses": [
+  {
+   "id": "GW1K-GGL",
+   "name": "Leonor Ferreira da Silva",
+   "slug": "leonor-ferreira-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/leonor-ferreira-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/inacio-saraiva-de-araujo-1690/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

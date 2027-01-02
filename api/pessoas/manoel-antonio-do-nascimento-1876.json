@@ -1,0 +1,31 @@
+{
+ "id": "GJ1Q-11G",
+ "slug": "manoel-antonio-do-nascimento-1876",
+ "name": "Manoel Antônio do Nascimento",
+ "alternateNames": [
+  "Manuel Antonio Bezerra do Nascimento"
+ ],
+ "sex": "M",
+ "birthDate": "2 de setembro de 1876",
+ "birthYear": 1876,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "25 de agosto de 1938",
+ "deathYear": 1938,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GCM8-Q3N",
+   "name": "Antonia Saraiva de Jesus",
+   "slug": "antonia-saraiva-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-de-jesus/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-antonio-do-nascimento-1876/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

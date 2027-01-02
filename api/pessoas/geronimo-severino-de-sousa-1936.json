@@ -1,0 +1,67 @@
+{
+ "id": "GDCS-JTW",
+ "slug": "geronimo-severino-de-sousa-1936",
+ "name": "Gerônimo Severino de Sousa",
+ "alternateNames": [
+  "Geraldo",
+  "Jerônimo Severino de Sousa"
+ ],
+ "sex": "M",
+ "birthDate": "15 de março de 1936",
+ "birthYear": 1936,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de junho de 2014",
+ "deathYear": 2014,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-F1L",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/"
+ },
+ "spouses": [
+  {
+   "id": "GPG5-WJL",
+   "name": "Maria Pereira de Sousa",
+   "slug": "maria-pereira-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pereira-de-sousa/"
+  },
+  {
+   "id": "GDKT-VGB",
+   "name": "Maria das Dores de Sousa",
+   "slug": "maria-das-dores-de-sousa-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-das-dores-de-sousa-1934/"
+  },
+  {
+   "id": "GPG5-3TJ",
+   "name": "Maria Jorge da Conceição",
+   "slug": "maria-jorge-da-conceicao-1944",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jorge-da-conceicao-1944/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPG5-237",
+   "name": "Lindimar de Sousa Neto",
+   "slug": "lindimar-de-sousa-neto-1975",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lindimar-de-sousa-neto-1975/"
+  },
+  {
+   "id": "GP1H-ZK9",
+   "name": "Lidiane de Sousa Neto",
+   "slug": "lidiane-de-sousa-neto",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lidiane-de-sousa-neto/"
+  }
+ ],
+ "familySearchId": "GDCS-JTW",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/geronimo-severino-de-sousa-1936/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

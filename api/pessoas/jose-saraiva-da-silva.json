@@ -1,0 +1,58 @@
+{
+ "id": "G28W-76D",
+ "slug": "jose-saraiva-da-silva",
+ "name": "José Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1860",
+ "birthYear": 1860,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GJ1D-DJX",
+   "name": "Maria Bezerra",
+   "slug": "maria-bezerra",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-bezerra/"
+  },
+  {
+   "id": "G21G-Z2W",
+   "name": "Cecília Maria de Sá",
+   "slug": "cecilia-maria-de-sa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-maria-de-sa/"
+  },
+  {
+   "id": "PS8L-4XV",
+   "name": "Francisca Maria de Jesus",
+   "slug": "francisca-maria-de-jesus-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-maria-de-jesus-1906/"
+  },
+  {
+   "id": "G1NM-Q2K",
+   "name": "Anna Saraiva Landim",
+   "slug": "anna-saraiva-landim",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-saraiva-landim/"
+  },
+  {
+   "id": "PSFT-N46",
+   "name": "Joaquina Saraiva Landim",
+   "slug": "joaquina-saraiva-landim",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-saraiva-landim/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

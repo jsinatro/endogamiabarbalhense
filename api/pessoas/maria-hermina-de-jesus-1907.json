@@ -1,0 +1,34 @@
+{
+ "id": "KLGC-ZQZ",
+ "slug": "maria-hermina-de-jesus-1907",
+ "name": "Maria Hermina de Jesus",
+ "alternateNames": [
+  "Maria Vidal de Lima",
+  "Maria Hermina Vidal de Lima",
+  "Nezinha",
+  "Maria Hermina de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "29 de abril de 1907",
+ "birthYear": 1907,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de agosto de 1970",
+ "deathYear": 1970,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDLM-86C",
+   "name": "Severo de Sousa Lima",
+   "slug": "severo-de-sousa-lima-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "KLGC-ZQZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "GDGB-7CL",
+ "slug": "elisa-dantas-casimiro",
+ "name": "Elisa Dantas Casimiro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "27F2-XW9",
+  "name": "Ildefonso Alves Casimiro",
+  "slug": "ildefonso-alves-casimiro-1888",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ildefonso-alves-casimiro-1888/"
+ },
+ "mother": {
+  "id": "GDGB-6TL",
+  "name": "Maria Cândida de Sá",
+  "slug": "maria-candida-de-sa-1899",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-de-sa-1899/"
+ },
+ "spouses": [
+  {
+   "id": "GDGB-CL3",
+   "name": "Francisco Ferreira Barboza",
+   "slug": "francisco-ferreira-barboza",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-ferreira-barboza/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDGB-7CL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/elisa-dantas-casimiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

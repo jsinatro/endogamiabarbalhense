@@ -1,0 +1,32 @@
+{
+ "id": "KLGC-C58",
+ "slug": "eliza-de-sousa-lima-1909",
+ "name": "Eliza de Sousa Lima",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "15 de novembro de 1909",
+ "birthYear": 1909,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "17 de maio de 1986",
+ "deathYear": 1986,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "KLGC-C58",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eliza-de-sousa-lima-1909/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

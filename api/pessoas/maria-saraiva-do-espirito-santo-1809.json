@@ -1,0 +1,32 @@
+{
+ "id": "PC5X-TGR",
+ "slug": "maria-saraiva-do-espirito-santo-1809",
+ "name": "Maria Saraiva do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1809",
+ "birthYear": 1809,
+ "birthPlace": null,
+ "deathDate": "2 de agosto de 1869",
+ "deathYear": 1869,
+ "deathPlace": "Quixeramobim, Ceará, Brasil",
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "P8GS-SS1",
+  "name": "OUTROS PROVÁVEIS FILHOS DE LOURENÇO QUE AINDA NÃO FORAM CONFIRMADOS",
+  "slug": "outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-do-espirito-santo-1809/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

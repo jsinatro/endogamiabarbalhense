@@ -1,0 +1,29 @@
+{
+ "id": "PJS1-PZX",
+ "slug": "candido-rodrigues-vasques",
+ "name": "Candido Rodrigues Vasques",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJS1-DMH",
+   "name": "Maria Candida do Carmo",
+   "slug": "maria-candida-do-carmo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-do-carmo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/candido-rodrigues-vasques/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

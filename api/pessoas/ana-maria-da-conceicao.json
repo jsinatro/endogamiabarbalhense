@@ -1,0 +1,97 @@
+{
+ "id": "KLGC-ZW9",
+ "slug": "ana-maria-da-conceicao",
+ "name": "Ana Maria da Conceição",
+ "alternateNames": [
+  "Ana Alves de Sousa",
+  "Anna Maria da Conceição Alves"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1855",
+ "birthYear": 1855,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "14 de maio de 1921",
+ "deathYear": 1921,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-98",
+  "name": "José Ribeiro de Castro",
+  "slug": "jose-ribeiro-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-ribeiro-de-castro/"
+ },
+ "mother": {
+  "id": "EB-99",
+  "name": "Úrsula Maria da Conceição",
+  "slug": "ursula-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ursula-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-8V2",
+   "name": "Antônio Raymundo Alves",
+   "slug": "antonio-raymundo-alves-1846",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-raymundo-alves-1846/"
+  },
+  {
+   "id": "0",
+   "name": "Reinaldo Alves de Sousa",
+   "slug": "reinaldo-alves-de-sousa-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+  },
+  {
+   "id": "GLNR-KVN",
+   "name": "André Alves de Sousa",
+   "slug": "andre-alves-de-sousa-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/andre-alves-de-sousa-1883/"
+  }
+ ],
+ "children": [
+  {
+   "id": "LDF2-7DZ",
+   "name": "Antônia Alves de Carvalho Leite",
+   "slug": "antonia-alves-de-carvalho-leite",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+  },
+  {
+   "id": "KLGC-Z4Q",
+   "name": "Antônio Reinaldo Alves de Sousa",
+   "slug": "antonio-reinaldo-alves-de-sousa-1891",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-reinaldo-alves-de-sousa-1891/"
+  },
+  {
+   "id": "G6MD-VQH",
+   "name": "Josefa Alves de Sousa",
+   "slug": "josefa-alves-de-sousa-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-alves-de-sousa-1890/"
+  },
+  {
+   "id": "GDCS-7TJ",
+   "name": "Jerônimo Alves de Sousa",
+   "slug": "jeronimo-alves-de-sousa-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jeronimo-alves-de-sousa-1885/"
+  },
+  {
+   "id": "LDNL-1R8",
+   "name": "Thereza Alves de Sousa",
+   "slug": "thereza-alves-de-sousa-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-alves-de-sousa-1887/"
+  },
+  {
+   "id": "GLNR-KVN",
+   "name": "André Alves de Sousa",
+   "slug": "andre-alves-de-sousa-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/andre-alves-de-sousa-1883/"
+  },
+  {
+   "id": "LDF2-94N",
+   "name": "Maria Raymunda da Conceição",
+   "slug": "maria-raymunda-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raymunda-da-conceicao/"
+  }
+ ],
+ "familySearchId": "KLGC-ZW9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

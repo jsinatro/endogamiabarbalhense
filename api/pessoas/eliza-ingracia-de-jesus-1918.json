@@ -1,0 +1,32 @@
+{
+ "id": "GRBG-LG8",
+ "slug": "eliza-ingracia-de-jesus-1918",
+ "name": "Eliza Ingracia de Jesus",
+ "alternateNames": [
+  "Eliza Cassimiro de Jesus",
+  "Eliza Cassimiro da Silva"
+ ],
+ "sex": "F",
+ "birthDate": "1918",
+ "birthYear": 1918,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "24 de dezembro de 1996",
+ "deathYear": 1996,
+ "deathPlace": "Campina Grande, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRB2-T9Z",
+   "name": "José Casimiro da Silva",
+   "slug": "jose-casimiro-da-silva-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-casimiro-da-silva-1904/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GRBG-LG8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eliza-ingracia-de-jesus-1918/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

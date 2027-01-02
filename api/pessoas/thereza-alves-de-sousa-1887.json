@@ -1,0 +1,34 @@
+{
+ "id": "LDNL-1R8",
+ "slug": "thereza-alves-de-sousa-1887",
+ "name": "Thereza Alves de Sousa",
+ "alternateNames": [
+  "Thereza Alves de Souza"
+ ],
+ "sex": "F",
+ "birthDate": "1887",
+ "birthYear": 1887,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "22 de julho de 1934",
+ "deathYear": 1934,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "KLGC-ZW9",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "LDNL-1R8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-alves-de-sousa-1887/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,102 @@
+{
+ "id": "LDF2-31G",
+ "slug": "maria-moreira-de-castro",
+ "name": "Maria Moreira de Castro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1815",
+ "birthYear": 1815,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "8 de novembro de 1864",
+ "deathYear": 1864,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KDQP-R5F",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+  },
+  {
+   "id": "KJ4Q-CKK",
+   "name": "Nery Antunes Lopes",
+   "slug": "nery-antunes-lopes-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/nery-antunes-lopes-1910/"
+  }
+ ],
+ "children": [
+  {
+   "id": "0",
+   "name": "Reinaldo Alves de Sousa",
+   "slug": "reinaldo-alves-de-sousa-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+  },
+  {
+   "id": "EB-36-F2",
+   "name": "Alexandrina Maria da Conceição",
+   "slug": "alexandrina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-da-conceicao/"
+  },
+  {
+   "id": "PZMB-KYD",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-pzmb-kyd",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-pzmb-kyd/"
+  },
+  {
+   "id": "GKWY-PBW",
+   "name": "Ricardo Alves de Sousa",
+   "slug": "ricardo-alves-de-sousa-1852",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ricardo-alves-de-sousa-1852/"
+  },
+  {
+   "id": "27F2-XW7",
+   "name": "Isabel Maria da Conceição",
+   "slug": "isabel-maria-da-conceicao-1850",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+  },
+  {
+   "id": "GGSH-9XM",
+   "name": "Rita Maria da Conceição",
+   "slug": "rita-maria-da-conceicao-1857",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-da-conceicao-1857/"
+  },
+  {
+   "id": "KLGC-D7W",
+   "name": "Benício Alves de Sousa",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  },
+  {
+   "id": "GGW7-92P",
+   "name": "Patrício Alves de Sousa",
+   "slug": "patricio-alves-de-sousa-1847",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/patricio-alves-de-sousa-1847/"
+  },
+  {
+   "id": "GGVK-P2R",
+   "name": "Cândida Maria da Conceição",
+   "slug": "candida-maria-da-conceicao-1841",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-maria-da-conceicao-1841/"
+  },
+  {
+   "id": "MQRB-PFT",
+   "name": "Dario Alves de Sousa",
+   "slug": "dario-alves-de-sousa-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dario-alves-de-sousa-1862/"
+  },
+  {
+   "id": "EB-18",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1860",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1860/"
+  }
+ ],
+ "familySearchId": "LDF2-31G",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "GPCP-M2B",
+ "slug": "francisco-firmino-de-sousa-1950",
+ "name": "Francisco Firmino de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "17 de dezembro de 1950",
+ "birthYear": 1950,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "30 de março de 1951",
+ "deathYear": 1951,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-1LL",
+  "name": "José Firmino de Sousa",
+  "slug": "jose-firmino-de-sousa-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-firmino-de-sousa-1907/"
+ },
+ "mother": {
+  "id": "EB-8-9-1-C2",
+  "name": "Etelvina Maria da Conceição",
+  "slug": "etelvina-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/etelvina-maria-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GPCP-M2B",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-firmino-de-sousa-1950/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

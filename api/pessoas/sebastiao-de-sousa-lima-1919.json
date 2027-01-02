@@ -1,0 +1,46 @@
+{
+ "id": "GDKT-BD8",
+ "slug": "sebastiao-de-sousa-lima-1919",
+ "name": "Sebastião de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "18 de janeiro de 1919",
+ "birthYear": 1919,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "26 de abril de 1995",
+ "deathYear": 1995,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GDDW-6DB",
+   "name": "Ana de Sousa Lima",
+   "slug": "ana-de-sousa-lima-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-de-sousa-lima-1924/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GLPH-39P",
+   "name": "Francisco Elano Caldas",
+   "slug": "francisco-elano-caldas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-elano-caldas/"
+  }
+ ],
+ "familySearchId": "GDKT-BD8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-de-sousa-lima-1919/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "G335-H6F",
+ "slug": "manuel-rodrigues",
+ "name": "Manuel Rodrigues",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1650",
+ "birthYear": 1650,
+ "birthPlace": "Portugal",
+ "deathDate": "1726",
+ "deathYear": 1726,
+ "deathPlace": "Portugal",
+ "father": {
+  "id": "GG91-Z3X",
+  "name": "Antonio Rodrigues",
+  "slug": "antonio-rodrigues",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-rodrigues/"
+ },
+ "mother": {
+  "id": "GG9B-8HT",
+  "name": "Isabel Rodrigues",
+  "slug": "isabel-rodrigues-gg9b-8ht",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-gg9b-8ht/"
+ },
+ "spouses": [
+  {
+   "id": "G335-4XP",
+   "name": "Escolástica de Araújo",
+   "slug": "escolastica-de-araujo-1659",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/escolastica-de-araujo-1659/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GWZZ-WR6",
+   "name": "Francisco Rodrigues",
+   "slug": "francisco-rodrigues",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-rodrigues/"
+  },
+  {
+   "id": "LTDC-5FN",
+   "name": "Faustina de Araújo",
+   "slug": "faustina-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/faustina-de-araujo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-rodrigues/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "KLGC-Z4Q",
+ "slug": "antonio-reinaldo-alves-de-sousa-1891",
+ "name": "Antônio Reinaldo Alves de Sousa",
+ "alternateNames": [
+  "Antonio Reinaldo Alves de Souza"
+ ],
+ "sex": "M",
+ "birthDate": "21 de setembro de 1891",
+ "birthYear": 1891,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "23 de março de 1970",
+ "deathYear": 1970,
+ "deathPlace": "Fortaleza, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "KLGC-ZW9",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-Z4L",
+   "name": "Olivia Silva de Sousa",
+   "slug": "olivia-silva-de-sousa-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/olivia-silva-de-sousa-1903/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPJC-J5Z",
+   "name": "Maria Nubia de Sousa",
+   "slug": "maria-nubia-de-sousa-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-nubia-de-sousa-1923/"
+  }
+ ],
+ "familySearchId": "KLGC-Z4Q",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/KLGC-Z4Q--antonio-reinaldo.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-reinaldo-alves-de-sousa-1891/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

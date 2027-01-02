@@ -1,0 +1,46 @@
+{
+ "id": "GT35-X3S",
+ "slug": "eulalia-alves-de-sousa",
+ "name": "Eulália Alves de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1912",
+ "birthYear": 1912,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GLNR-KVN",
+  "name": "André Alves de Sousa",
+  "slug": "andre-alves-de-sousa-1883",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/andre-alves-de-sousa-1883/"
+ },
+ "mother": {
+  "id": "GLNR-883",
+  "name": "Carmina Alves Pereira",
+  "slug": "carmina-alves-pereira",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/carmina-alves-pereira/"
+ },
+ "spouses": [
+  {
+   "id": "GT35-GRL",
+   "name": "João Felismino de Sousa",
+   "slug": "joao-felismino-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-felismino-de-sousa-1911/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PFX8-J3K",
+   "name": "Afonso Alves de Sousa",
+   "slug": "afonso-alves-de-sousa-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/afonso-alves-de-sousa-1937/"
+  }
+ ],
+ "familySearchId": "GT35-X3S",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eulalia-alves-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

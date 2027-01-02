@@ -1,0 +1,31 @@
+{
+ "id": "EB-12-13-6-C2",
+ "slug": "alzerina-alves-de-sousa-1937",
+ "name": "Alzerina Alves de Sousa",
+ "alternateNames": [
+  "Mãe Santa"
+ ],
+ "sex": "F",
+ "birthDate": "18 de maio de 1937",
+ "birthYear": 1937,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDCS-6FB",
+   "name": "Miguel Severino de Sousa",
+   "slug": "miguel-severino-de-sousa-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-severino-de-sousa-1939/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/alzerina-alves-de-sousa-1937/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

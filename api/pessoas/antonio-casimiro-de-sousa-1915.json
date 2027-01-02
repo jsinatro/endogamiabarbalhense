@@ -1,0 +1,47 @@
+{
+ "id": "GHXV-LL1",
+ "slug": "antonio-casimiro-de-sousa-1915",
+ "name": "Antônio Casimiro de Sousa",
+ "alternateNames": [
+  "Antônio Anísio de Sousa"
+ ],
+ "sex": "M",
+ "birthDate": "13 de outubro de 1915",
+ "birthYear": 1915,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "17 de junho de 1969",
+ "deathYear": 1969,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "ML88-SHH",
+  "name": "Anísio Raimundo de Sousa",
+  "slug": "anisio-raimundo-de-sousa-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anisio-raimundo-de-sousa-1880/"
+ },
+ "mother": {
+  "id": "GHXV-FFM",
+  "name": "Francisca Casimiro de Sousa",
+  "slug": "francisca-casimiro-de-sousa-1879",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/"
+ },
+ "spouses": [
+  {
+   "id": "GKFY-4H5",
+   "name": "Maria Francisca da Conceição",
+   "slug": "maria-francisca-da-conceicao-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao-1923/"
+  },
+  {
+   "id": "GKFT-P49",
+   "name": "Maria Leonor da Silva",
+   "slug": "maria-leonor-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-leonor-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GHXV-LL1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-casimiro-de-sousa-1915/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

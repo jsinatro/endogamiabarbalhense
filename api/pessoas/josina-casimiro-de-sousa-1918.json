@@ -1,0 +1,39 @@
+{
+ "id": "GD8J-3XL",
+ "slug": "josina-casimiro-de-sousa-1918",
+ "name": "Josina Casimiro de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "9 de julho de 1918",
+ "birthYear": 1918,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "21 de abril de 2003",
+ "deathYear": 2003,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "G4V7-VHT",
+  "name": "Manoel Alves Cassimiro",
+  "slug": "manoel-alves-cassimiro-1882",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-cassimiro-1882/"
+ },
+ "mother": {
+  "id": "G7W2-FXV",
+  "name": "Cecília Josina Casimiro",
+  "slug": "cecilia-josina-casimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-josina-casimiro/"
+ },
+ "spouses": [
+  {
+   "id": "GD8N-5YX",
+   "name": "Pedro Apolinário de Sousa",
+   "slug": "pedro-apolinario-de-sousa-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-apolinario-de-sousa-1905/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GD8J-3XL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josina-casimiro-de-sousa-1918/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

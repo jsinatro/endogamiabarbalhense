@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21397",
+ "slug": "antonia-leite-rodrigues-1878",
+ "name": "Antônia Leite Rodrigues",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1878",
+ "birthYear": 1878,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "3 de abril de 1924",
+ "deathYear": 1924,
+ "deathPlace": "Missão Velha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21355",
+   "name": "João Cordeiro Neves",
+   "slug": "joao-cordeiro-neves-1877",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1877/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-leite-rodrigues-1878/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

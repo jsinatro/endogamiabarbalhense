@@ -1,0 +1,34 @@
+{
+ "id": "KJH8-GZ1",
+ "slug": "egidia-saraiva-da-cruz-1863",
+ "name": "Egidia Saraiva da Cruz",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1 de setembro de 1863",
+ "birthYear": 1863,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "10 de dezembro de 1900",
+ "deathYear": 1900,
+ "deathPlace": "Santo Antonio, Itapiúna, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "K2SN-XLC",
+   "name": "Izidoro Manoel Da Cruz",
+   "slug": "izidoro-manoel-da-cruz-1866",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izidoro-manoel-da-cruz-1866/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/egidia-saraiva-da-cruz-1863/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

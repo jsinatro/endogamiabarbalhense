@@ -1,0 +1,32 @@
+{
+ "id": "9NP7-V8Z",
+ "slug": "maria-apolinario-de-sousa-1896",
+ "name": "Maria Apolinário de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "24 de maio de 1896",
+ "birthYear": 1896,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLGC-8BX",
+  "name": "Raymundo Apolinário de Luna",
+  "slug": "raymundo-apolinario-de-luna-1861",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/"
+ },
+ "mother": {
+  "id": "KLGC-DM9",
+  "name": "Maria Sebastiana da Conceição",
+  "slug": "maria-sebastiana-da-conceicao-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "9NP7-V8Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-apolinario-de-sousa-1896/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

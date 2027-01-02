@@ -1,0 +1,45 @@
+{
+ "id": "EB-EXT-21455",
+ "slug": "delfina-juva",
+ "name": "Delfina Juva",
+ "alternateNames": [
+  "Delfina Iuva",
+  "Delfina Iura",
+  "Delfina Jara"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1835",
+ "birthYear": 1835,
+ "birthPlace": "Piemonte, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21459",
+  "name": "Giovanni Battista Juva",
+  "slug": "giovanni-battista-juva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/giovanni-battista-juva/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21458",
+   "name": "Angelo Nazzaro",
+   "slug": "angelo-nazzaro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/angelo-nazzaro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21442",
+   "name": "Gaspare Nazzaro",
+   "slug": "gaspare-nazzaro-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gaspare-nazzaro-1862/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/delfina-juva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

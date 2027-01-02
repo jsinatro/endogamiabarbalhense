@@ -1,0 +1,32 @@
+{
+ "id": "PMKC-T9B",
+ "slug": "delmira-maria-da-conceicao",
+ "name": "Delmira Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1862",
+ "birthYear": 1862,
+ "birthPlace": "Alagoas, Brasil",
+ "deathDate": "22 de agosto de 1947",
+ "deathYear": 1947,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PMKC-T9B",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/delmira-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

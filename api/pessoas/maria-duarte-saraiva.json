@@ -1,0 +1,53 @@
+{
+ "id": "G2ZX-R3G",
+ "slug": "maria-duarte-saraiva",
+ "name": "Maria Duarte Saraiva",
+ "alternateNames": [
+  "Maria Saraiva da Glória"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1870",
+ "birthYear": 1870,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-100",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo-1834",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+ },
+ "mother": {
+  "id": "EB-101",
+  "name": "Ana Rita Saraiva",
+  "slug": "ana-rita-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "P6BQ-FBH",
+   "name": "José Nogueira de Luna",
+   "slug": "jose-nogueira-de-luna",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-nogueira-de-luna/"
+  },
+  {
+   "id": "GZCK-F5C",
+   "name": "Antonio José de Carvalho",
+   "slug": "antonio-jose-de-carvalho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-jose-de-carvalho/"
+  },
+  {
+   "id": "G2ZF-QVH",
+   "name": "Augusto Cordeiro do Nascimento",
+   "slug": "augusto-cordeiro-do-nascimento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/augusto-cordeiro-do-nascimento/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

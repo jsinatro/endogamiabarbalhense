@@ -1,0 +1,34 @@
+{
+ "id": "P8CH-8T9",
+ "slug": "lorenco-monteiro-saraiva",
+ "name": "Lorenço Monteiro Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1810",
+ "birthYear": 1810,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "PZRP-5KH",
+  "name": "Saraivas do Rio Grande do Norte",
+  "slug": "saraivas-do-rio-grande-do-norte",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-rio-grande-do-norte/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P8CH-782",
+   "name": "Joaquina Maria",
+   "slug": "joaquina-maria",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-maria/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/lorenco-monteiro-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

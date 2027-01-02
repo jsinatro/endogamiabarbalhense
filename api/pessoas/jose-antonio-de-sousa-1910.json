@@ -1,0 +1,29 @@
+{
+ "id": "GXZQ-XLY",
+ "slug": "jose-antonio-de-sousa-1910",
+ "name": "José Antônio de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1910",
+ "birthYear": 1910,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "6 de outubro de 2002",
+ "deathYear": 2002,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GXZQ-ZZV",
+   "name": "Inez Casimiro Dantas",
+   "slug": "inez-casimiro-dantas-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/inez-casimiro-dantas-1913/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GXZQ-XLY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-antonio-de-sousa-1910/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

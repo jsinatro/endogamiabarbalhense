@@ -1,0 +1,42 @@
+{
+ "id": "KZDG-DXH",
+ "slug": "maria-da-penha-dos-anjos-1892",
+ "name": "Maria da Penha dos Anjos",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1892",
+ "birthYear": 1892,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "1944",
+ "deathYear": 1944,
+ "deathPlace": "Recife, Pernambuco, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-36-F10-F2",
+   "name": "Pedro Alves de Sousa",
+   "slug": "pedro-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "MQRB-RQ9",
+   "name": "Luiz Alves de Sousa",
+   "slug": "luiz-alves-de-sousa-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luiz-alves-de-sousa-1913/"
+  },
+  {
+   "id": "MQRB-R3W",
+   "name": "Emygdio Alves de Sousa",
+   "slug": "emygdio-alves-de-sousa-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/emygdio-alves-de-sousa-1912/"
+  }
+ ],
+ "familySearchId": "KZDG-DXH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-penha-dos-anjos-1892/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

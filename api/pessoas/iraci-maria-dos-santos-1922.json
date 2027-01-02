@@ -1,0 +1,31 @@
+{
+ "id": "EB-36-X001",
+ "slug": "iraci-maria-dos-santos-1922",
+ "name": "Irací Maria dos Santos",
+ "alternateNames": [
+  "Iracy dos Santos Martins"
+ ],
+ "sex": "F",
+ "birthDate": "20 de junho de 1922",
+ "birthYear": 1922,
+ "birthPlace": "Enseada do Brito, Palhoça, Santa Catarina, Brasil",
+ "deathDate": "antes de 1951",
+ "deathYear": 1951,
+ "deathPlace": "Santa Catarina, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "9XB4-5CP",
+   "name": "Francisco Estanislau Martins",
+   "slug": "francisco-estanislau-martins-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-estanislau-martins-1917/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/iraci-maria-dos-santos-1922/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

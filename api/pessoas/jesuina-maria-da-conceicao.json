@@ -1,0 +1,31 @@
+{
+ "id": "GBRG-1PQ",
+ "slug": "jesuina-maria-da-conceicao",
+ "name": "Jesuina Maria da Conceição",
+ "alternateNames": [
+  "Jesuina Maria do Nascimento"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1853",
+ "birthYear": 1853,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GBRP-CNB",
+   "name": "Raimundo José da Silva",
+   "slug": "raimundo-jose-da-silva-1855",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-jose-da-silva-1855/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jesuina-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

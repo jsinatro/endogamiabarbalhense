@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21390",
+ "slug": "joaquina-alves-de-souza-1887",
+ "name": "Joaquina Alves De Souza",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1887",
+ "birthYear": 1887,
+ "birthPlace": "Barbalha, CE, Brasil",
+ "deathDate": "1987",
+ "deathYear": 1987,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21340",
+  "name": "Joao Alves De Souza",
+  "slug": "joao-alves-de-souza-1855",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-souza-1855/"
+ },
+ "mother": {
+  "id": "EB-EXT-21345",
+  "name": "Maria Francisca Da Conceicao",
+  "slug": "maria-francisca-da-conceicao-1860",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao-1860/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21396",
+   "name": "Joao Lopes Ribeiro",
+   "slug": "joao-lopes-ribeiro-1870",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lopes-ribeiro-1870/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-alves-de-souza-1887/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

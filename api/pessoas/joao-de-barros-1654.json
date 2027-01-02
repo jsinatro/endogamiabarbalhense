@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21497",
+ "slug": "joao-de-barros-1654",
+ "name": "João de Barros",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1654",
+ "birthYear": 1654,
+ "birthPlace": "Ansião, Leiria, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21502",
+   "name": "Maria Rodrigues",
+   "slug": "maria-rodrigues-1625",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rodrigues-1625/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21488",
+   "name": "João de Barros",
+   "slug": "joao-de-barros",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros-1654/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "EB-30-31-10",
+ "slug": "severo-alves-caldas",
+ "name": "Severo Alves Caldas",
+ "alternateNames": [
+  "Severo Silva de Caldas"
+ ],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [
+  {
+   "id": "GL68-2N4",
+   "name": "Francisca Peixoto de Sá Barreto",
+   "slug": "francisca-peixoto-de-sa-barreto-1922",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-peixoto-de-sa-barreto-1922/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-30-31-10-3",
+   "name": "Vicente Alves Caldas",
+   "slug": "vicente-alves-caldas-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-alves-caldas-1950/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-caldas/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

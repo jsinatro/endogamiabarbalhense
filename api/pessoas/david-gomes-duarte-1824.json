@@ -1,0 +1,39 @@
+{
+ "id": "GXZB-5NC",
+ "slug": "david-gomes-duarte-1824",
+ "name": "David Gomes Duarte",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1824",
+ "birthYear": 1824,
+ "birthPlace": null,
+ "deathDate": "16 de dezembro de 1853",
+ "deathYear": 1853,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "G6F3-CVK",
+  "name": "Saturnino Gomes Duarte",
+  "slug": "saturnino-gomes-duarte-1802",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+ },
+ "mother": {
+  "id": "GFBH-37K",
+  "name": "Ana Rita do Espírito Santo",
+  "slug": "ana-rita-do-espirito-santo-1795",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+ },
+ "spouses": [
+  {
+   "id": "GXZB-K7Y",
+   "name": "Rosa de Castro Monteiro Saraiva",
+   "slug": "rosa-de-castro-monteiro-saraiva-1828",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-de-castro-monteiro-saraiva-1828/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/david-gomes-duarte-1824/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

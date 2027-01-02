@@ -1,0 +1,39 @@
+{
+ "id": "LY12-328",
+ "slug": "antonio-batista-casimiro-1932",
+ "name": "Antônio Batista Casimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "2 de fevereiro de 1932",
+ "birthYear": 1932,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "19 de janeiro de 2001",
+ "deathYear": 2001,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "LY1K-BPV",
+  "name": "José Batista Casimiro",
+  "slug": "jose-batista-casimiro-1895",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/"
+ },
+ "mother": {
+  "id": "GKCR-1TZ",
+  "name": "Carolina Lopes Casimiro",
+  "slug": "carolina-lopes-casimiro-1902",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-lopes-casimiro-1902/"
+ },
+ "spouses": [
+  {
+   "id": "GWLX-GB7",
+   "name": "Eulina Almeida Casimiro",
+   "slug": "eulina-almeida-casimiro-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eulina-almeida-casimiro-1937/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "LY12-328",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-batista-casimiro-1932/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

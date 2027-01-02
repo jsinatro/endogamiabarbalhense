@@ -1,0 +1,57 @@
+{
+ "id": "EB-EXT-21472",
+ "slug": "theresa-maria-de-jesus",
+ "name": "Theresa Maria de Jesus",
+ "alternateNames": [
+  "Tereza Maria da Fé",
+  "Thereza Maria de Jesus",
+  "Thereza de Jesus Maria",
+  "Tereza Maria De Jesus"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1746",
+ "birthYear": 1746,
+ "birthPlace": "Paraíba, Brazil",
+ "deathDate": "8 de maio de 1794",
+ "deathYear": 1794,
+ "deathPlace": "Fazenda Craibeira, São João do Cariri, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21478",
+  "name": "José da Costa Romeu",
+  "slug": "jose-da-costa-romeu",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-da-costa-romeu/"
+ },
+ "mother": {
+  "id": "EB-EXT-21479",
+  "name": "Isabel Rodrigues de Oliveira",
+  "slug": "isabel-rodrigues-de-oliveira",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21471",
+   "name": "Domingos da Costa Souto",
+   "slug": "domingos-da-costa-souto-1729",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-souto-1729/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21468",
+   "name": "Anna José da Soledade",
+   "slug": "anna-jose-da-soledade-1770",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-jose-da-soledade-1770/"
+  },
+  {
+   "id": "EB-EXT-21469",
+   "name": "Maria José da Soledade",
+   "slug": "maria-jose-da-soledade-1781",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-soledade-1781/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/theresa-maria-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

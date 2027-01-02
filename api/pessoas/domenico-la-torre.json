@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21424",
+ "slug": "domenico-la-torre",
+ "name": "Domenico La Torre",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1765",
+ "birthYear": 1765,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "deathDate": "16 de janeiro de 1809",
+ "deathYear": 1809,
+ "deathPlace": "Briatico, Catanzaro, Calabria, Itália",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21422",
+   "name": "Cecilia Centro",
+   "slug": "cecilia-centro-1765",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-centro-1765/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21417",
+   "name": "Maria Rosa La Torre",
+   "slug": "maria-rosa-la-torre-1800",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-la-torre-1800/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/domenico-la-torre/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

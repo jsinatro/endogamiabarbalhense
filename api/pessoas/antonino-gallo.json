@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21450",
+ "slug": "antonino-gallo",
+ "name": "Antonino Gallo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21421",
+  "name": "Francesco Gallo",
+  "slug": "francesco-gallo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-gallo/"
+ },
+ "mother": {
+  "id": "EB-EXT-21418",
+  "name": "Francesca Callipo",
+  "slug": "francesca-callipo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francesca-callipo/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21456",
+   "name": "Felicia Francica",
+   "slug": "felicia-francica-1829",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-francica-1829/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21448",
+   "name": "Filomena Gallo",
+   "slug": "filomena-gallo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/filomena-gallo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonino-gallo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
