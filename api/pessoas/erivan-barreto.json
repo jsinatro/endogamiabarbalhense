@@ -12,11 +12,16 @@
  "deathPlace": "Barbalha, Ceará, Brasil",
  "father": {
   "id": "GD1M-BD1",
-  "name": "Antônio de Sousa Lima",
+  "name": "Antonio de Sousa Lima",
   "slug": "antonio-de-sousa-lima-1945",
   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1945/"
  },
- "mother": null,
+ "mother": {
+  "id": "GD1M-P3M",
+  "name": "Maria de Fátima de Sá Barreto",
+  "slug": "maria-de-fatima-de-sa-barreto-1953",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-de-sa-barreto-1953/"
+ },
  "spouses": [],
  "children": [],
  "familySearchId": "PWL9-P54",

@@ -10,7 +10,12 @@
  "deathDate": null,
  "deathYear": null,
  "deathPlace": null,
- "father": null,
+ "father": {
+  "id": "GTCB-QTT",
+  "name": "José Viardo",
+  "slug": "jose-viardo-1777",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-1777/"
+ },
  "mother": null,
  "spouses": [
   {
@@ -62,6 +67,12 @@
    "name": "João Francisco Viardo",
    "slug": "joao-francisco-viardo-1873",
    "url": "https://endogamiabarbalhense.com.br/pessoas/joao-francisco-viardo-1873/"
+  },
+  {
+   "id": "GH94-1YG",
+   "name": "Aureliano Francisco Viardo",
+   "slug": "aureliano-francisco-viardo-1834-gh94-1yg",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834-gh94-1yg/"
   }
  ],
  "familySearchId": null,

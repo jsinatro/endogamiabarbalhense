@@ -1,0 +1,54 @@
+{
+ "id": "G32G-NPK",
+ "slug": "maria-leite-saraiva-1909",
+ "name": "Maria Leite Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1909",
+ "birthYear": 1909,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G32L-SP9",
+   "name": "José Saraiva de Figueiredo",
+   "slug": "jose-saraiva-de-figueiredo-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-figueiredo-1893/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GGCQ-85F",
+   "name": "Maria Geni Leite Saraiva",
+   "slug": "maria-geni-leite-saraiva-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-geni-leite-saraiva-1926/"
+  },
+  {
+   "id": "GGC3-XBQ",
+   "name": "José Leite Saraiva",
+   "slug": "jose-leite-saraiva-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-leite-saraiva-1927/"
+  },
+  {
+   "id": "GGC3-1WD",
+   "name": "João Leite Saraiva",
+   "slug": "joao-leite-saraiva-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-leite-saraiva-1930/"
+  },
+  {
+   "id": "G2GM-J28",
+   "name": "Francisco Leite Saraiva",
+   "slug": "francisco-leite-saraiva-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-leite-saraiva-1934/"
+  }
+ ],
+ "familySearchId": "G32G-NPK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-leite-saraiva-1909/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

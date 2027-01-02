@@ -1,0 +1,76 @@
+{
+ "id": "GW9J-RXR",
+ "slug": "elisa-saraiva-bezerra-1920",
+ "name": "Elisa Saraiva Bezerra",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1920",
+ "birthYear": 1920,
+ "birthPlace": null,
+ "deathDate": "2015",
+ "deathYear": 2015,
+ "deathPlace": null,
+ "father": {
+  "id": "GJ1Q-11G",
+  "name": "Manoel Antônio do Nascimento",
+  "slug": "manoel-antonio-do-nascimento-1876",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-antonio-do-nascimento-1876/"
+ },
+ "mother": {
+  "id": "GCM8-Q3N",
+  "name": "Antonia Saraiva de Jesus",
+  "slug": "antonia-saraiva-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "LJNP-7GL",
+   "name": "Cícero Bezerra do Nascimento",
+   "slug": "cicero-bezerra-do-nascimento-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-bezerra-do-nascimento-1913/"
+  }
+ ],
+ "children": [
+  {
+   "id": "LCQ2-MMZ",
+   "name": "Jose Orley Bezerra do Nascimento",
+   "slug": "jose-orley-bezerra-do-nascimento-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-orley-bezerra-do-nascimento-1941/"
+  },
+  {
+   "id": "G22N-8K4",
+   "name": "Maria Orlania Bezerra do Nascimento",
+   "slug": "maria-orlania-bezerra-do-nascimento-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-orlania-bezerra-do-nascimento-1943/"
+  },
+  {
+   "id": "GWZZ-LZ7",
+   "name": "José Orlando Bezerra do Nascimento",
+   "slug": "jose-orlando-bezerra-do-nascimento-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-orlando-bezerra-do-nascimento-1945/"
+  },
+  {
+   "id": "GWZ8-SCK",
+   "name": "José Orleans Bezerra do Nascimento",
+   "slug": "jose-orleans-bezerra-do-nascimento-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-orleans-bezerra-do-nascimento-1945/"
+  },
+  {
+   "id": "GWZ8-956",
+   "name": "Maria de Fátima Bezerra do Nascimento",
+   "slug": "maria-de-fatima-bezerra-do-nascimento-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-bezerra-do-nascimento-1947/"
+  },
+  {
+   "id": "GWZZ-RGM",
+   "name": "Orlenne Bezerra do Nascimento",
+   "slug": "orlenne-bezerra-do-nascimento-1949",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/orlenne-bezerra-do-nascimento-1949/"
+  }
+ ],
+ "familySearchId": "GW9J-RXR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/elisa-saraiva-bezerra-1920/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

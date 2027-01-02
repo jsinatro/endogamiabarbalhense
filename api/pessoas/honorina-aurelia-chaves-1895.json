@@ -1,0 +1,100 @@
+{
+ "id": "G8MJ-9T7",
+ "slug": "honorina-aurelia-chaves-1895",
+ "name": "Honorina Aurélia Chaves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1895",
+ "birthYear": 1895,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G5G8-PTH",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo/"
+ },
+ "mother": {
+  "id": "G5GD-7W4",
+  "name": "Rita Maria de Jesus",
+  "slug": "rita-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "G41M-XL5",
+   "name": "José Henrique Soares",
+   "slug": "jose-henrique-soares-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-henrique-soares-1889/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GNRY-PRS",
+   "name": "Eligio Aurélio Soares",
+   "slug": "eligio-aurelio-soares-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eligio-aurelio-soares-1917/"
+  },
+  {
+   "id": "G6G2-M45",
+   "name": "Pedro Esmeraldo Soares",
+   "slug": "pedro-esmeraldo-soares-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-esmeraldo-soares-1919/"
+  },
+  {
+   "id": "PMWM-98T",
+   "name": "Francisco Soares de Figueiredo",
+   "slug": "francisco-soares-de-figueiredo-1922",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-soares-de-figueiredo-1922/"
+  },
+  {
+   "id": "G41M-FC4",
+   "name": "Maria de Lourdes Soares",
+   "slug": "maria-de-lourdes-soares-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-soares-1924/"
+  },
+  {
+   "id": "GPZH-QVH",
+   "name": "Raymundo Aurélio Soares",
+   "slug": "raymundo-aurelio-soares-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-aurelio-soares-1926/"
+  },
+  {
+   "id": "P3YS-65X",
+   "name": "Antonio Aurélio Soares",
+   "slug": "antonio-aurelio-soares-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-aurelio-soares-1930/"
+  },
+  {
+   "id": "GNRY-KDP",
+   "name": "Maria Aurélia Soares",
+   "slug": "maria-aurelia-soares-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-aurelia-soares-1931/"
+  },
+  {
+   "id": "GNRB-7Q6",
+   "name": "José Aurélio Soares",
+   "slug": "jose-aurelio-soares-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-aurelio-soares-1932/"
+  },
+  {
+   "id": "GNRB-DF6",
+   "name": "João Aurélio Soares",
+   "slug": "joao-aurelio-soares-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-aurelio-soares-1934/"
+  },
+  {
+   "id": "GNRY-LVX",
+   "name": "Raimunda Aurélia Soares",
+   "slug": "raimunda-aurelia-soares-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-aurelia-soares-1940/"
+  }
+ ],
+ "familySearchId": "G8MJ-9T7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/honorina-aurelia-chaves-1895/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -14,13 +14,13 @@
  "deathPlace": "Barbalha, Ceará, Brasil",
  "father": {
   "id": "KLGC-CJR",
-  "name": "Joaquim Alves de Sousa",
+  "name": "Joaquim Alves de Souza",
   "slug": "joaquim-alves-de-sousa",
   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
  },
  "mother": {
   "id": "KLGC-CVL",
-  "name": "Antônia Vidal de Lima",
+  "name": "Antonia Vidal de Lima",
   "slug": "antonia-vidal-de-lima",
   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
  },
@@ -50,6 +50,24 @@
    "name": "Francisco de Sousa Lima",
    "slug": "francisco-de-sousa-lima-1939",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-sousa-lima-1939/"
+  },
+  {
+   "id": "G567-9RZ",
+   "name": "José de Sousa Lima",
+   "slug": "jose-de-sousa-lima-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-lima-1920/"
+  },
+  {
+   "id": "GKFT-WTF",
+   "name": "Severo de Sousa Lima",
+   "slug": "severo-de-sousa-lima-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1935/"
+  },
+  {
+   "id": "GPCP-9Z6",
+   "name": "Joaquim de Sousa Lima",
+   "slug": "joaquim-de-sousa-lima-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-de-sousa-lima-1945/"
   }
  ],
  "familySearchId": "KLGC-C2F",

@@ -1,0 +1,29 @@
+{
+ "id": "GTQP-L49",
+ "slug": "pedro-saraiva-da-silva-gtqp-l49",
+ "name": "Pedro Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLQW-QQ2",
+   "name": "Raimunda Saraiva da Silva",
+   "slug": "raimunda-saraiva-da-silva-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-saraiva-da-silva-1887/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GTQP-L49",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-saraiva-da-silva-gtqp-l49/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "G2CS-5B9",
+ "slug": "maria-sousa-1918",
+ "name": "Maria Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1918",
+ "birthYear": 1918,
+ "birthPlace": null,
+ "deathDate": "2009",
+ "deathYear": 2009,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LB6Q-4PL",
+   "name": "Clóvis de Sousa Lima",
+   "slug": "clovis-de-sousa-lima-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/clovis-de-sousa-lima-1915/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G2CS-5B9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sousa-1918/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "G32L-SP9",
+ "slug": "jose-saraiva-de-figueiredo-1893",
+ "name": "José Saraiva de Figueiredo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1893",
+ "birthYear": 1893,
+ "birthPlace": null,
+ "deathDate": "1979",
+ "deathYear": 1979,
+ "deathPlace": null,
+ "father": {
+  "id": "G5G8-PTH",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo/"
+ },
+ "mother": {
+  "id": "G5GD-7W4",
+  "name": "Rita Maria de Jesus",
+  "slug": "rita-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "G32G-NPK",
+   "name": "Maria Leite Saraiva",
+   "slug": "maria-leite-saraiva-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-leite-saraiva-1909/"
+  },
+  {
+   "id": "G322-1DP",
+   "name": "Hosmina Saraiva de Figueiredo",
+   "slug": "hosmina-saraiva-de-figueiredo-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hosmina-saraiva-de-figueiredo-1916/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GGCQ-85F",
+   "name": "Maria Geni Leite Saraiva",
+   "slug": "maria-geni-leite-saraiva-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-geni-leite-saraiva-1926/"
+  },
+  {
+   "id": "GGC3-XBQ",
+   "name": "José Leite Saraiva",
+   "slug": "jose-leite-saraiva-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-leite-saraiva-1927/"
+  },
+  {
+   "id": "GGC3-1WD",
+   "name": "João Leite Saraiva",
+   "slug": "joao-leite-saraiva-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-leite-saraiva-1930/"
+  },
+  {
+   "id": "G2GM-J28",
+   "name": "Francisco Leite Saraiva",
+   "slug": "francisco-leite-saraiva-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-leite-saraiva-1934/"
+  },
+  {
+   "id": "GH6R-FG8",
+   "name": "Dorgival Saraiva de Figueiredo",
+   "slug": "dorgival-saraiva-de-figueiredo-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dorgival-saraiva-de-figueiredo-1929/"
+  },
+  {
+   "id": "G32G-RM7",
+   "name": "Francisco Saraiva de Figueiredo",
+   "slug": "francisco-saraiva-de-figueiredo-1942",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-figueiredo-1942/"
+  }
+ ],
+ "familySearchId": "G32L-SP9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-figueiredo-1893/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

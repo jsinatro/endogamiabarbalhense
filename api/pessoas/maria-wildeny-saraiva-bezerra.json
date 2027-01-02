@@ -1,0 +1,46 @@
+{
+ "id": "L12L-HQ7",
+ "slug": "maria-wildeny-saraiva-bezerra",
+ "name": "Maria Wildeny Saraiva Bezerra",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G2JB-TGV",
+  "name": "Otoni Saraiva Bezerra",
+  "slug": "otoni-saraiva-bezerra",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/otoni-saraiva-bezerra/"
+ },
+ "mother": {
+  "id": "G2JB-S2N",
+  "name": "Maria Saraiva Bezerra",
+  "slug": "maria-saraiva-bezerra",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-bezerra/"
+ },
+ "spouses": [
+  {
+   "id": "L12L-HK7",
+   "name": "Jose Leite Bezerra",
+   "slug": "jose-leite-bezerra-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-leite-bezerra-1931/"
+  }
+ ],
+ "children": [
+  {
+   "id": "L12L-WBV",
+   "name": "Paulo Sérgio Bezerra Leite",
+   "slug": "paulo-sergio-bezerra-leite-1957",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/paulo-sergio-bezerra-leite-1957/"
+  }
+ ],
+ "familySearchId": "L12L-HQ7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-wildeny-saraiva-bezerra/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,7 +1,7 @@
 {
  "id": "MKS6-FP2",
  "slug": "jose-alves-casimiro-sobrinho-1872",
- "name": "José Alves Casimiro Sobrinho",
+ "name": "José Sobrinho",
  "alternateNames": [
   "José Alves Casimiro",
   "José Alves Cassimiro",
@@ -11,7 +11,7 @@
  "birthDate": "1872",
  "birthYear": 1872,
  "birthPlace": "Sousa, Paraíba, Brasil",
- "deathDate": "31 de dezembro de 1931",
+ "deathDate": "1931",
  "deathYear": 1931,
  "deathPlace": "Sousa, Paraíba, Brasil",
  "father": {
@@ -34,7 +34,44 @@
    "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-olimpia-da-silva/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "PX5F-KZG",
+   "name": "Maria Olimpia Casimiro Silveira",
+   "slug": "maria-olimpia-da-silveira-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olimpia-da-silveira-1900/"
+  },
+  {
+   "id": "GPB3-YCK",
+   "name": "Raquel Casimiro Silveira",
+   "slug": "raquel-casemiro-da-silveira-1901",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-casemiro-da-silveira-1901/"
+  },
+  {
+   "id": "GRB2-JGN",
+   "name": "Ignez Casimiro da Silva",
+   "slug": "ignez-casimiro-da-silva-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ignez-casimiro-da-silva-1903/"
+  },
+  {
+   "id": "GRB2-T9Z",
+   "name": "José Casimiro da Silva",
+   "slug": "jose-casimiro-da-silva-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-casimiro-da-silva-1904/"
+  },
+  {
+   "id": "P7FD-DD3",
+   "name": "Izabel Casimiro da Silva",
+   "slug": "izabel-maria-da-silva-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-maria-da-silva-1906/"
+  },
+  {
+   "id": "GRBG-N2W",
+   "name": "Francisca Casimiro da Silva",
+   "slug": "francisca-casimiro-da-silva-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-da-silva-1912/"
+  }
+ ],
  "familySearchId": "MKS6-FP2",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-casimiro-sobrinho-1872/",

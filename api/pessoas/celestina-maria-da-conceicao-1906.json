@@ -1,0 +1,29 @@
+{
+ "id": "GRPR-XBD",
+ "slug": "celestina-maria-da-conceicao-1906",
+ "name": "Celestina Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "19 de maio de 1906",
+ "birthYear": 1906,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRPR-L58",
+   "name": "Rosendo Gonçalves dos Santos",
+   "slug": "rosendo-goncalves-dos-santos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosendo-goncalves-dos-santos/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GRPR-XBD",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/celestina-maria-da-conceicao-1906/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

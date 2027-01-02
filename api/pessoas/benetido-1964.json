@@ -1,0 +1,34 @@
+{
+ "id": "PWH2-1NQ",
+ "slug": "benetido-1964",
+ "name": "Benetido",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1964",
+ "birthYear": 1964,
+ "birthPlace": null,
+ "deathDate": "2018",
+ "deathYear": 2018,
+ "deathPlace": null,
+ "father": null,
+ "mother": {
+  "id": "G2Q9-6ZC",
+  "name": "Jandira Francisca Viardo",
+  "slug": "jandira-francisca-viardo-1938",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jandira-francisca-viardo-1938/"
+ },
+ "spouses": [],
+ "children": [
+  {
+   "id": "PWH2-6V7",
+   "name": "Leandro",
+   "slug": "leandro-1976",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/leandro-1976/"
+  }
+ ],
+ "familySearchId": "PWH2-1NQ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/benetido-1964/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

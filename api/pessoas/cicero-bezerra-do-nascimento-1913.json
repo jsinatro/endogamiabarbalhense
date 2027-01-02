@@ -1,0 +1,66 @@
+{
+ "id": "LJNP-7GL",
+ "slug": "cicero-bezerra-do-nascimento-1913",
+ "name": "Cícero Bezerra do Nascimento",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1913",
+ "birthYear": 1913,
+ "birthPlace": null,
+ "deathDate": "2010",
+ "deathYear": 2010,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GW9J-RXR",
+   "name": "Elisa Saraiva Bezerra",
+   "slug": "elisa-saraiva-bezerra-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/elisa-saraiva-bezerra-1920/"
+  }
+ ],
+ "children": [
+  {
+   "id": "LCQ2-MMZ",
+   "name": "Jose Orley Bezerra do Nascimento",
+   "slug": "jose-orley-bezerra-do-nascimento-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-orley-bezerra-do-nascimento-1941/"
+  },
+  {
+   "id": "G22N-8K4",
+   "name": "Maria Orlania Bezerra do Nascimento",
+   "slug": "maria-orlania-bezerra-do-nascimento-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-orlania-bezerra-do-nascimento-1943/"
+  },
+  {
+   "id": "GWZZ-LZ7",
+   "name": "José Orlando Bezerra do Nascimento",
+   "slug": "jose-orlando-bezerra-do-nascimento-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-orlando-bezerra-do-nascimento-1945/"
+  },
+  {
+   "id": "GWZ8-SCK",
+   "name": "José Orleans Bezerra do Nascimento",
+   "slug": "jose-orleans-bezerra-do-nascimento-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-orleans-bezerra-do-nascimento-1945/"
+  },
+  {
+   "id": "GWZ8-956",
+   "name": "Maria de Fátima Bezerra do Nascimento",
+   "slug": "maria-de-fatima-bezerra-do-nascimento-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-bezerra-do-nascimento-1947/"
+  },
+  {
+   "id": "GWZZ-RGM",
+   "name": "Orlenne Bezerra do Nascimento",
+   "slug": "orlenne-bezerra-do-nascimento-1949",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/orlenne-bezerra-do-nascimento-1949/"
+  }
+ ],
+ "familySearchId": "LJNP-7GL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-bezerra-do-nascimento-1913/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

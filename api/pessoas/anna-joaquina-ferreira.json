@@ -1,0 +1,32 @@
+{
+ "id": "PJS1-L53",
+ "slug": "anna-joaquina-ferreira",
+ "name": "Anna Joaquina Ferreira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "PJS1-D5B",
+  "name": "Jose Alves Ferreira",
+  "slug": "jose-alves-ferreira",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-ferreira/"
+ },
+ "mother": {
+  "id": "PJS1-DMH",
+  "name": "Maria Candida do Carmo",
+  "slug": "maria-candida-do-carmo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-do-carmo/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PJS1-L53",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-joaquina-ferreira/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

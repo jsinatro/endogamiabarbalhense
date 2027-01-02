@@ -1,0 +1,76 @@
+{
+ "id": "GDK3-J9W",
+ "slug": "joao-manoel-alves",
+ "name": "João Manoel Alves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1855",
+ "birthYear": 1855,
+ "birthPlace": "Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": {
+  "id": "GL4T-JP5",
+  "name": "Manoel Belarmino Alves",
+  "slug": "manoel-belarmino-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-belarmino-alves/"
+ },
+ "mother": {
+  "id": "GL4T-NPJ",
+  "name": "Belarina Maria da Conceição",
+  "slug": "belarina-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/belarina-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "GDK3-XY7",
+   "name": "Ana Maria da Conceição",
+   "slug": "ana-maria-da-conceicao-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PWTZ-34W",
+   "name": "Raimundo",
+   "slug": "raimundo-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-1919/"
+  },
+  {
+   "id": "GDWY-DGN",
+   "name": "Maria Ana de Jesus",
+   "slug": "maria-ana-de-jesus-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ana-de-jesus-1921/"
+  },
+  {
+   "id": "GV47-XBN",
+   "name": "Francisca Ana de Jesus",
+   "slug": "francisca-ana-de-jesus-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-ana-de-jesus-1923/"
+  },
+  {
+   "id": "P3DX-HH6",
+   "name": "Jovelina Ana De Jesus",
+   "slug": "jovelina-ana-de-jesus-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jovelina-ana-de-jesus-1926/"
+  },
+  {
+   "id": "GLTG-3XF",
+   "name": "José Belo Alves",
+   "slug": "jose-belo-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-belo-alves/"
+  },
+  {
+   "id": "GDLM-YYZ",
+   "name": "Joana Alves de Sousa",
+   "slug": "joana-alves-de-sousa-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joana-alves-de-sousa-1933/"
+  }
+ ],
+ "familySearchId": "GDK3-J9W",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "G9VS-Q9J",
+ "slug": "angelica-aurelia-chaves-1891",
+ "name": "Angélica Aurélia Chaves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1891",
+ "birthYear": 1891,
+ "birthPlace": null,
+ "deathDate": "1960",
+ "deathYear": 1960,
+ "deathPlace": null,
+ "father": {
+  "id": "G5G8-PTH",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo/"
+ },
+ "mother": {
+  "id": "G5GD-7W4",
+  "name": "Rita Maria de Jesus",
+  "slug": "rita-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "G9VS-Q9N",
+   "name": "João Soares do Nascimento",
+   "slug": "joao-soares-do-nascimento-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-do-nascimento-1889/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G41T-BQN",
+   "name": "Rosita Aurélia Soares",
+   "slug": "rosita-aurelia-soares-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosita-aurelia-soares-1914/"
+  },
+  {
+   "id": "G9V9-JL1",
+   "name": "Julieta Aurélia Chaves",
+   "slug": "julieta-aurelia-chaves-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julieta-aurelia-chaves-1917/"
+  },
+  {
+   "id": "GNRB-HHV",
+   "name": "Raimunda Aurélia Chaves",
+   "slug": "raimunda-aurelia-chaves-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-aurelia-chaves-1919/"
+  },
+  {
+   "id": "G41R-GB5",
+   "name": "Raimundo Aurélio Chaves",
+   "slug": "raimundo-aurelio-chaves-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-aurelio-chaves-1923/"
+  },
+  {
+   "id": "G41B-DXX",
+   "name": "Antônio Aurélio Chaves",
+   "slug": "antonio-aurelio-chaves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-aurelio-chaves/"
+  },
+  {
+   "id": "GHM7-1H6",
+   "name": "Eulina Aurélia Chaves",
+   "slug": "eulina-aurelia-chaves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eulina-aurelia-chaves/"
+  },
+  {
+   "id": "G411-Q9H",
+   "name": "Helena Aurélia Chaves",
+   "slug": "helena-aurelia-chaves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/helena-aurelia-chaves/"
+  },
+  {
+   "id": "G41B-5R8",
+   "name": "Joselita Aurélia Chaves",
+   "slug": "joselita-aurelia-chaves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joselita-aurelia-chaves/"
+  }
+ ],
+ "familySearchId": "G9VS-Q9J",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/angelica-aurelia-chaves-1891/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

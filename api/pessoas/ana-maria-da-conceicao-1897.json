@@ -1,0 +1,76 @@
+{
+ "id": "GDK3-XY7",
+ "slug": "ana-maria-da-conceicao-1897",
+ "name": "Ana Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1897",
+ "birthYear": 1897,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "1965",
+ "deathYear": 1965,
+ "deathPlace": null,
+ "father": {
+  "id": "GL4T-F7D",
+  "name": "Antônio Gonçalves dos Santos",
+  "slug": "antonio-goncalves-dos-santos",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-goncalves-dos-santos/"
+ },
+ "mother": {
+  "id": "GL4T-8XS",
+  "name": "Maria Reinalda de Sousa",
+  "slug": "maria-reinalda-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-reinalda-de-sousa/"
+ },
+ "spouses": [
+  {
+   "id": "GDK3-J9W",
+   "name": "João Manoel Alves",
+   "slug": "joao-manoel-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PWTZ-34W",
+   "name": "Raimundo",
+   "slug": "raimundo-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-1919/"
+  },
+  {
+   "id": "GDWY-DGN",
+   "name": "Maria Ana de Jesus",
+   "slug": "maria-ana-de-jesus-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ana-de-jesus-1921/"
+  },
+  {
+   "id": "GV47-XBN",
+   "name": "Francisca Ana de Jesus",
+   "slug": "francisca-ana-de-jesus-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-ana-de-jesus-1923/"
+  },
+  {
+   "id": "P3DX-HH6",
+   "name": "Jovelina Ana De Jesus",
+   "slug": "jovelina-ana-de-jesus-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jovelina-ana-de-jesus-1926/"
+  },
+  {
+   "id": "GLTG-3XF",
+   "name": "José Belo Alves",
+   "slug": "jose-belo-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-belo-alves/"
+  },
+  {
+   "id": "GDLM-YYZ",
+   "name": "Joana Alves de Sousa",
+   "slug": "joana-alves-de-sousa-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joana-alves-de-sousa-1933/"
+  }
+ ],
+ "familySearchId": "GDK3-XY7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

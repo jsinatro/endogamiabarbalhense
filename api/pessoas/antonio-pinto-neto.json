@@ -1,0 +1,42 @@
+{
+ "id": "G9VS-3XZ",
+ "slug": "antonio-pinto-neto",
+ "name": "Antonio Pinto Neto",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G9V9-JL1",
+   "name": "Julieta Aurélia Chaves",
+   "slug": "julieta-aurelia-chaves-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julieta-aurelia-chaves-1917/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GHM4-ZN9",
+   "name": "Paulo Aurélio Pinto",
+   "slug": "paulo-aurelio-pinto-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/paulo-aurelio-pinto-1940/"
+  },
+  {
+   "id": "PQDW-XJB",
+   "name": "José Ari de Figueiredo Pinto",
+   "slug": "jose-ari-de-figueiredo-pinto-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-ari-de-figueiredo-pinto-1950/"
+  }
+ ],
+ "familySearchId": "G9VS-3XZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-pinto-neto/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

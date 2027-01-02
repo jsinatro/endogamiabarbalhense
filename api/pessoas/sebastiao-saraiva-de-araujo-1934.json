@@ -1,0 +1,58 @@
+{
+ "id": "GPNR-W9X",
+ "slug": "sebastiao-saraiva-de-araujo-1934",
+ "name": "Sebastião Saraiva de Araújo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1934",
+ "birthYear": 1934,
+ "birthPlace": null,
+ "deathDate": "2024",
+ "deathYear": 2024,
+ "deathPlace": null,
+ "father": {
+  "id": "GPVH-2HR",
+  "name": "Antônio Saraiva de Araújo",
+  "slug": "antonio-saraiva-de-araujo-1888",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-araujo-1888/"
+ },
+ "mother": {
+  "id": "PXGD-ZYJ",
+  "name": "Olindina Saraiva de Araújo",
+  "slug": "olindina-saraiva-de-araujo-1902",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/olindina-saraiva-de-araujo-1902/"
+ },
+ "spouses": [
+  {
+   "id": "GPNT-Z11",
+   "name": "Emilia",
+   "slug": "emilia",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/emilia/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PSNZ-P7B",
+   "name": "Calros Saraiva de Alencar",
+   "slug": "calros-saraiva-de-alencar",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/calros-saraiva-de-alencar/"
+  },
+  {
+   "id": "G1JL-7DR",
+   "name": "Roberto Saraiva de Alencar",
+   "slug": "roberto-saraiva-de-alencar",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/roberto-saraiva-de-alencar/"
+  },
+  {
+   "id": "G1JL-2G4",
+   "name": "Romulo Saraiva de Alencar",
+   "slug": "romulo-saraiva-de-alencar",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/romulo-saraiva-de-alencar/"
+  }
+ ],
+ "familySearchId": "GPNR-W9X",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-saraiva-de-araujo-1934/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "GZCK-24G",
+ "slug": "ideval-saraiva-de-carvalho-1930",
+ "name": "Ideval Saraiva de Carvalho",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1930",
+ "birthYear": 1930,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GZCF-2HR",
+  "name": "José Antonio de Carvalho",
+  "slug": "jose-antonio-de-carvalho-1900",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-antonio-de-carvalho-1900/"
+ },
+ "mother": {
+  "id": "GZCF-XHL",
+  "name": "Josefa Saraiva",
+  "slug": "josefa-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-saraiva/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GZCK-24G",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ideval-saraiva-de-carvalho-1930/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

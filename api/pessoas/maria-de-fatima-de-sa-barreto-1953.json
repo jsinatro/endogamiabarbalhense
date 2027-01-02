@@ -1,0 +1,36 @@
+{
+ "id": "GD1M-P3M",
+ "slug": "maria-de-fatima-de-sa-barreto-1953",
+ "name": "Maria de Fátima de Sá Barreto",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "13 de agosto de 1953",
+ "birthYear": 1953,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "18 de dezembro de 2026",
+ "deathYear": 2026,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GD1M-BD1",
+   "name": "Antonio de Sousa Lima",
+   "slug": "antonio-de-sousa-lima-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1945/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PWL9-P54",
+   "name": "Erivan Barreto",
+   "slug": "erivan-barreto",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/erivan-barreto/"
+  }
+ ],
+ "familySearchId": "GD1M-P3M",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-de-sa-barreto-1953/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

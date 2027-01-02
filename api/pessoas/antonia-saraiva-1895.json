@@ -1,0 +1,32 @@
+{
+ "id": "PCWC-GFJ",
+ "slug": "antonia-saraiva-1895",
+ "name": "Antônia Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1895",
+ "birthYear": 1895,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "PCWC-W61",
+  "name": "Joaquim Ferreira de Sá Barreto",
+  "slug": "joaquim-ferreira-de-sa-barreto",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-ferreira-de-sa-barreto/"
+ },
+ "mother": {
+  "id": "GPVH-NBX",
+  "name": "Brazilina Maria de Jesus",
+  "slug": "brazilina-maria-de-jesus-1863",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/brazilina-maria-de-jesus-1863/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PCWC-GFJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-1895/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "PM78-3TK",
+ "slug": "raimundo-canuto-da-silva",
+ "name": "Raimundo Canuto da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1919",
+ "birthYear": 1919,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "LDJ7-P3M",
+  "name": "Antônio Canuto da Silva",
+  "slug": "antonio-canuto-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-canuto-da-silva/"
+ },
+ "mother": {
+  "id": "LDJ7-G56",
+  "name": "Josefa Apolinária de Sousa",
+  "slug": "josefa-apolinaria-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-apolinaria-de-sousa/"
+ },
+ "spouses": [
+  {
+   "id": "PC6Z-641",
+   "name": "Maria Joana da Silva",
+   "slug": "maria-joana-da-silva-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joana-da-silva-1920/"
+  },
+  {
+   "id": "PM78-YRL",
+   "name": "Maria Francisca Luna Filha",
+   "slug": "maria-francisca-luna-filha-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-luna-filha-1924/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PM78-3TK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-canuto-da-silva/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

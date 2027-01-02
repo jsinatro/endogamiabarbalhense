@@ -13,8 +13,18 @@
  "deathDate": null,
  "deathYear": null,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GD2N-Z7P",
+  "name": "Manoel da Silva Caldas",
+  "slug": "manoel-da-silva-caldas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-da-silva-caldas/"
+ },
+ "mother": {
+  "id": "GD2N-Z5J",
+  "name": "Josefa Maria de Jesus",
+  "slug": "josefa-maria-de-jesus-gd2n-z5j",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-de-jesus-gd2n-z5j/"
+ },
  "spouses": [
   {
    "id": "GDH4-9C8",
@@ -56,7 +66,7 @@
   },
   {
    "id": "G13Q-BJT",
-   "name": "Teresinha Sousa da Silva",
+   "name": "Teresinha Souza da Silva",
    "slug": "teresinha-sousa-da-silva-1929",
    "url": "https://endogamiabarbalhense.com.br/pessoas/teresinha-sousa-da-silva-1929/"
   },
@@ -77,6 +87,36 @@
    "name": "Juvenila de Sousa Lima",
    "slug": "juvenila-de-sousa-lima-1918",
    "url": "https://endogamiabarbalhense.com.br/pessoas/juvenila-de-sousa-lima-1918/"
+  },
+  {
+   "id": "GKSJ-F2L",
+   "name": "Juventino de Sousa Lima",
+   "slug": "juventino-de-sousa-lima-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juventino-de-sousa-lima-1910/"
+  },
+  {
+   "id": "G6MX-TF3",
+   "name": "Juvenilla de Sousa Lima",
+   "slug": "juvenilla-de-sousa-lima-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juvenilla-de-sousa-lima-1918/"
+  },
+  {
+   "id": "G6MF-SJL",
+   "name": "Manoel de Sousa Lima",
+   "slug": "manoel-de-sousa-lima-1920-g6mf-sjl",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-de-sousa-lima-1920-g6mf-sjl/"
+  },
+  {
+   "id": "G24Z-RF7",
+   "name": "Severo Alves Caldas",
+   "slug": "severo-alves-caldas-g24z-rf7",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-caldas-g24z-rf7/"
+  },
+  {
+   "id": "EB-NOVO-839227873C",
+   "name": "Juvenila de Sousa Lima",
+   "slug": "juvenila-de-sousa-lima-1918-eb-novo-839227873c",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juvenila-de-sousa-lima-1918-eb-novo-839227873c/"
   }
  ],
  "familySearchId": "GDH4-WLF",

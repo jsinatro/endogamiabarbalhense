@@ -1,0 +1,46 @@
+{
+ "id": "G26X-Z6M",
+ "slug": "eunice-maria-viardo",
+ "name": "Eunice Maria Viardo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G2Q9-7WF",
+  "name": "Antônio Francisco Viardo",
+  "slug": "antonio-francisco-viardo-1920",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-francisco-viardo-1920/"
+ },
+ "mother": {
+  "id": "G2CS-8TV",
+  "name": "Olinda Maria Viardo",
+  "slug": "olinda-maria-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/olinda-maria-viardo/"
+ },
+ "spouses": [
+  {
+   "id": "G26X-KLB",
+   "name": "Antonio Brito",
+   "slug": "antonio-brito",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-brito/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G26X-KWM",
+   "name": "Eloides",
+   "slug": "eloides-1971",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eloides-1971/"
+  }
+ ],
+ "familySearchId": "G26X-Z6M",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eunice-maria-viardo/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

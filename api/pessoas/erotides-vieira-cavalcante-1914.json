@@ -12,8 +12,18 @@
  "deathDate": "28 de junho de 1990",
  "deathYear": 1990,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "KLGC-CMF",
+  "name": "Francisco Vidal de Lima",
+  "slug": "francisco-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-vidal-de-lima/"
+ },
+ "mother": {
+  "id": "KLGC-CSD",
+  "name": "Maria Vieira Cavalcante",
+  "slug": "maria-vieira-cavalcante-1885",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vieira-cavalcante-1885/"
+ },
  "spouses": [
   {
    "id": "GTQH-NJH",

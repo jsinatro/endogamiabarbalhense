@@ -1,0 +1,36 @@
+{
+ "id": "GL4T-JP5",
+ "slug": "manoel-belarmino-alves",
+ "name": "Manoel Belarmino Alves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Moreilândia, Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GL4T-NPJ",
+   "name": "Belarina Maria da Conceição",
+   "slug": "belarina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/belarina-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDK3-J9W",
+   "name": "João Manoel Alves",
+   "slug": "joao-manoel-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+  }
+ ],
+ "familySearchId": "GL4T-JP5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-belarmino-alves/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

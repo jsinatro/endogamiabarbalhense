@@ -1,0 +1,48 @@
+{
+ "id": "G235-HL6",
+ "slug": "antonia-maria-de-jesus-g235-hl6",
+ "name": "Antonia Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GV95-HKR",
+   "name": "Cícero Francisco Viardo",
+   "slug": "cicero-francisco-viardo-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-francisco-viardo-1890/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GK6Q-JBC",
+   "name": "Jacinta Viardo",
+   "slug": "jacinta-viardo-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jacinta-viardo-1917/"
+  },
+  {
+   "id": "G2Q9-7WF",
+   "name": "Antônio Francisco Viardo",
+   "slug": "antonio-francisco-viardo-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-francisco-viardo-1920/"
+  },
+  {
+   "id": "G86F-DWZ",
+   "name": "Izabel Antônia Veardo",
+   "slug": "izabel-antonia-veardo-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-antonia-veardo-1924/"
+  }
+ ],
+ "familySearchId": "G235-HL6",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-de-jesus-g235-hl6/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

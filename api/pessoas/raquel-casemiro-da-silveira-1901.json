@@ -1,7 +1,7 @@
 {
  "id": "GPB3-YCK",
  "slug": "raquel-casemiro-da-silveira-1901",
- "name": "Raquel Casemiro da Silveira",
+ "name": "Raquel Casimiro Silveira",
  "alternateNames": [
   "Rachel Maria da Silva",
   "Raquel Maria da Silva",
@@ -11,13 +11,18 @@
   "Raquel Cassimiro da Silveira"
  ],
  "sex": "F",
- "birthDate": "13 de outubro de 1901",
+ "birthDate": "1901",
  "birthYear": 1901,
  "birthPlace": "Sousa, Paraíba, Brasil",
- "deathDate": "21 de junho de 1929",
+ "deathDate": "1929",
  "deathYear": 1929,
  "deathPlace": "Sousa, Paraíba, Brasil",
- "father": null,
+ "father": {
+  "id": "MKS6-FP2",
+  "name": "José Sobrinho",
+  "slug": "jose-alves-casimiro-sobrinho-1872",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-casimiro-sobrinho-1872/"
+ },
  "mother": null,
  "spouses": [
   {

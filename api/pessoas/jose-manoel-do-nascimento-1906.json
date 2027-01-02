@@ -1,0 +1,32 @@
+{
+ "id": "PWV3-SRT",
+ "slug": "jose-manoel-do-nascimento-1906",
+ "name": "José Manoel do Nascimento",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1906",
+ "birthYear": 1906,
+ "birthPlace": null,
+ "deathDate": "1991",
+ "deathYear": 1991,
+ "deathPlace": null,
+ "father": {
+  "id": "GJ1Q-11G",
+  "name": "Manoel Antônio do Nascimento",
+  "slug": "manoel-antonio-do-nascimento-1876",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-antonio-do-nascimento-1876/"
+ },
+ "mother": {
+  "id": "GCM8-Q3N",
+  "name": "Antonia Saraiva de Jesus",
+  "slug": "antonia-saraiva-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-de-jesus/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PWV3-SRT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-manoel-do-nascimento-1906/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

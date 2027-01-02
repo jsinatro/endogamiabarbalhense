@@ -1,7 +1,7 @@
 {
  "id": "GPFQ-NCV",
  "slug": "miguel-david-de-sant-ana-1926",
- "name": "Miguel David de Sant'Ana",
+ "name": "Miguel David de Sant'ana",
  "alternateNames": [
   "Miguel David de Santana"
  ],
@@ -22,7 +22,20 @@
    "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-de-sousa-lima-1920/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "GB8M-98Y",
+   "name": "Francisca de Sousa Lima",
+   "slug": "francisca-de-sousa-lima-1948",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-de-sousa-lima-1948/"
+  },
+  {
+   "id": "PCKF-JZP",
+   "name": "Francisca do Socorro Santana",
+   "slug": "francisca-do-socorro-santana",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-do-socorro-santana/"
+  }
+ ],
  "familySearchId": "GPFQ-NCV",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-david-de-sant-ana-1926/",

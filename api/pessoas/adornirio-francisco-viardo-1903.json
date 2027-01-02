@@ -1,0 +1,48 @@
+{
+ "id": "GK63-1VK",
+ "slug": "adornirio-francisco-viardo-1903",
+ "name": "Adornirio Francisco Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1903",
+ "birthYear": 1903,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GK6Q-JBC",
+   "name": "Jacinta Viardo",
+   "slug": "jacinta-viardo-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jacinta-viardo-1917/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G2Q9-6ZC",
+   "name": "Jandira Francisca Viardo",
+   "slug": "jandira-francisca-viardo-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jandira-francisca-viardo-1938/"
+  },
+  {
+   "id": "G2QM-L9C",
+   "name": "José Francisco Viardo",
+   "slug": "jose-francisco-viardo-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-francisco-viardo-1943/"
+  },
+  {
+   "id": "GK6Q-NHC",
+   "name": "João Francisco Viardo",
+   "slug": "joao-francisco-viardo-1944",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-francisco-viardo-1944/"
+  }
+ ],
+ "familySearchId": "GK63-1VK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/adornirio-francisco-viardo-1903/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

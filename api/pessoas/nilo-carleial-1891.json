@@ -6,7 +6,7 @@
  "sex": "M",
  "birthDate": "12 de fevereiro de 1891",
  "birthYear": 1891,
- "birthPlace": "Sítio Chapada, Barbalha, Ceará, Brasil",
+ "birthPlace": "Barbalha, Ceará, Brasil",
  "deathDate": null,
  "deathYear": null,
  "deathPlace": "Barbalha, Ceará, Brasil",
@@ -18,7 +18,7 @@
  },
  "mother": {
   "id": "LDF2-7DZ",
-  "name": "Antônia Alves de Carvalho Leite",
+  "name": "Antonia Alves de Sousa",
   "slug": "antonia-alves-de-carvalho-leite",
   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
  },
@@ -66,6 +66,42 @@
    "name": "Ferdinando Mendonça Carleial",
    "slug": "ferdinando-mendonca-carleial",
    "url": "https://endogamiabarbalhense.com.br/pessoas/ferdinando-mendonca-carleial/"
+  },
+  {
+   "id": "GC7R-FBG",
+   "name": "Bernardino Mendonça Carleial",
+   "slug": "bernardino-mendonca-carleial-gc7r-fbg",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/bernardino-mendonca-carleial-gc7r-fbg/"
+  },
+  {
+   "id": "GC7R-FYY",
+   "name": "Ferdinando Mendonça Carleial",
+   "slug": "ferdinando-mendonca-carleial-gc7r-fyy",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ferdinando-mendonca-carleial-gc7r-fyy/"
+  },
+  {
+   "id": "GVPW-RXT",
+   "name": "Mauricio Juliano Mendonça Carleial",
+   "slug": "mauricio-juliano-mendonca-carleial-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mauricio-juliano-mendonca-carleial-1933/"
+  },
+  {
+   "id": "GC7R-2W2",
+   "name": "Francisco Mendonça Carleial",
+   "slug": "francisco-mendonca-carleial",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-mendonca-carleial/"
+  },
+  {
+   "id": "GC7R-FB9",
+   "name": "Marcelo Mendonça Carleial",
+   "slug": "marcelo-mendonca-carleial",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/marcelo-mendonca-carleial/"
+  },
+  {
+   "id": "GC7R-5J8",
+   "name": "Maria Eymard de Mendonça Carleial",
+   "slug": "maria-eymard-de-mendonca-carleial",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-eymard-de-mendonca-carleial/"
   }
  ],
  "familySearchId": "KLGC-ZB1",

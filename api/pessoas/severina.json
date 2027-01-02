@@ -1,0 +1,32 @@
+{
+ "id": "G1GG-JGQ",
+ "slug": "severina",
+ "name": "Severina",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G13Q-DKB",
+  "name": "Manoel Miguel da Silva",
+  "slug": "manoel-miguel-da-silva-g13q-dkb",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-miguel-da-silva-g13q-dkb/"
+ },
+ "mother": {
+  "id": "G13Q-BJT",
+  "name": "Teresinha Souza da Silva",
+  "slug": "teresinha-sousa-da-silva-1929",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/teresinha-sousa-da-silva-1929/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G1GG-JGQ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/severina/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

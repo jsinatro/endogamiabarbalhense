@@ -10,8 +10,18 @@
  "deathDate": "20 de novembro de 2023",
  "deathYear": 2023,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GV4Y-3HV",
+  "name": "João Luiz",
+  "slug": "joao-luiz-1902",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-luiz-1902/"
+ },
+ "mother": {
+  "id": "GV4Y-J8K",
+  "name": "Raimunda",
+  "slug": "raimunda-1901",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1901/"
+ },
  "spouses": [
   {
    "id": "GDPY-YH7",

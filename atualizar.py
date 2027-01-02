@@ -8,7 +8,7 @@ import re
 import subprocess
 import unicodedata
 from pathlib import Path
-from gerar_catalogo import build, PublicIdentityError, records, shared_notes, note_value, ROOT_FS, FS_ID, ATLAS_ID
+from gerar_catalogo import build, build_merged, PublicIdentityError, records, shared_notes, note_value, ROOT_FS, FS_ID, ATLAS_ID
 from gerar_seo import changes as seo_changes
 from validar_publicacao import PublicationIntegrityError
 from editor_blog import open_editor
@@ -188,11 +188,11 @@ def prepare_photo(photo, ids, title, caption="", credit="", group=False, gallery
     return filename,buf.getvalue(),item
 
 
-def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,caption='',credit='',group=False,existing=None):
+def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,caption='',credit='',group=False,existing=None,blog_post=None):
     """Prepare public outputs in memory only; no worktree mutations."""
     previous=read_json(DATA,{})
     source=Path(gedcom).read_text(encoding='utf-8-sig') if gedcom else None
-    db=build(source,previous) if gedcom else previous
+    db=build_merged(source,previous) if gedcom else previous
     people=db.get('individuals',{})
     if not people or '0' not in people: raise ValueError('Catálogo inválido ou sem Capitão Reinaldo.')
     changes={}
@@ -219,9 +219,18 @@ def prepare(gedcom=None,bio_id=None,bio_text=None,photo=None,photo_id=None,capti
             if credit.strip():item['credit']=credit.strip()
             if group:item['portrait']=False
         changes[INDEX]=json.dumps(gallery,ensure_ascii=False,indent=2).encode()
-    if not changes: raise ValueError('Escolha pelo menos um GEDCOM, uma biografia ou uma foto.')
+    if blog_post:
+        post=Path(blog_post)
+        if post.suffix!='.md' or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',post.stem):
+            raise ValueError('Postagem do blog: arquivo .md com nome em letras minúsculas e hífens.')
+        changes[BASE/'blog/posts'/post.name]=post.read_bytes()
+    if not changes: raise ValueError('Escolha pelo menos um GEDCOM, uma biografia, uma foto ou uma postagem.')
     # Gere as páginas públicas antes de gravar, usando as alterações em memória.
-    seo=seo_changes(db,changes.get(BIO,BIO.read_bytes()).decode("utf-8"),gallery,BASE)
+    overrides=None
+    if blog_post:
+        post=Path(blog_post)
+        overrides={post.name:post.read_text(encoding='utf-8-sig')}
+    seo=seo_changes(db,changes.get(BIO,BIO.read_bytes()).decode("utf-8"),gallery,BASE,post_overrides=overrides)
     changes.update(seo)
     return changes,db
 
@@ -261,7 +270,7 @@ def gui():
         path=filedialog.askopenfilename(title='Selecionar GEDCOM mestre',filetypes=[('GEDCOM','*.ged *.gedcom'),('Todos','*')])
         if not path:return
         try:
-            db=build(Path(path).read_text(encoding='utf-8-sig'),read_json(DATA,{}));ged.set(path);set_choices(db)
+            db=build_merged(Path(path).read_text(encoding='utf-8-sig'),read_json(DATA,{}));ged.set(path);set_choices(db)
         except (PublicIdentityError,PublicationIntegrityError) as e:show_identity_report(e)
         except Exception as e:messagebox.showerror('GEDCOM não aceito',str(e))
     def pick_photo():
@@ -386,7 +395,7 @@ def gui():
             cex['values']=['']+[x['file'] for x in read_json(INDEX,[])]
             status.set('Validando GEDCOM localmente…');root.update_idletasks()
             source=Path(path).read_text(encoding='utf-8-sig')
-            db=build(source,previous)
+            db=build_merged(source,previous)
             summary=guard_catalog_references(previous,db,source)
             if previous.get('individuals')==db.get('individuals') and previous.get('legacyIds',{})==db.get('legacyIds',{}) and summary['families_old']==summary['families_new']:
                 status.set('GEDCOM já sincronizado. Nenhuma mudança no catálogo público.')
@@ -438,5 +447,65 @@ def gui():
     except Exception as e:messagebox.showerror('Revisar rascunho local',git_error(e))
     root.mainloop()
 
+
+def cli(argv):
+    """Um comando só. Sem argumentos abre a janela; com argumentos atualiza direto.
+
+    python3 atualizar.py ~/mestre.ged
+    python3 atualizar.py ~/mestre.ged --biografia ID texto.md
+    python3 atualizar.py --foto-perfil ID foto.jpg --legenda "..." --credito "..."
+    python3 atualizar.py --foto-galeria ID foto.jpg --legenda "..." --credito "..."
+    python3 atualizar.py --blog minha-postagem.md
+    Acrescente --publicar para enviar ao GitHub no mesmo comando.
+    """
+    import argparse
+    ap=argparse.ArgumentParser(description='Atualiza o Endogamia Barbalhense num comando só. O GEDCOM mestre fica no seu computador; vivos não entram no site.')
+    ap.add_argument('gedcom',nargs='?',help='GEDCOM mestre privado (pessoa e relacionamentos)')
+    ap.add_argument('--biografia',nargs=2,metavar=('ID','ARQUIVO'),help='biografia da pessoa, texto em arquivo')
+    ap.add_argument('--foto-perfil',nargs=2,metavar=('ID','ARQUIVO'),help='foto de perfil da pessoa')
+    ap.add_argument('--foto-galeria',nargs=2,metavar=('ID','ARQUIVO'),help='foto da galeria ligada à pessoa')
+    ap.add_argument('--legenda',default='')
+    ap.add_argument('--credito',default='')
+    ap.add_argument('--publicar',action='store_true',help='commit e envio ao GitHub ao final')
+    ap.add_argument('--blog',metavar='ARQUIVO',help='postagem do blog em Markdown (blog/posts/)')
+    args=ap.parse_args(argv)
+    if args.foto_perfil and args.foto_galeria:
+        ap.error('Use --foto-perfil ou --foto-galeria, um de cada vez.')
+    photo=args.foto_perfil or args.foto_galeria
+    try:
+        changes,db=prepare(
+            gedcom=args.gedcom,
+            bio_id=args.biografia[0] if args.biografia else None,
+            bio_text=Path(args.biografia[1]).read_text(encoding='utf-8') if args.biografia else None,
+            photo=photo[1] if photo else None,
+            photo_id=photo[0] if photo else None,
+            caption=args.legenda,credit=args.credito,
+            group=bool(args.foto_galeria),
+            blog_post=args.blog)
+    except (PublicIdentityError,PublicationIntegrityError) as exc:
+        raise SystemExit(f'{exc}\n{exc.report()}')
+    except Exception as exc:
+        raise SystemExit(f'Não atualizei nada: {git_error(exc)}')
+    for path,content in changes.items():
+        if content is None:
+            Path(path).unlink(missing_ok=True)
+        else:
+            Path(path).parent.mkdir(parents=True,exist_ok=True)
+            tmp=Path(str(path)+'.tmp');tmp.write_bytes(content);tmp.replace(path)
+    meta=db.get('meta',{})
+    print(f"Atualizado: {meta.get('totalIndividuals')} pessoas, {meta.get('totalFamilies')} famílias, {len(changes)} arquivo(s).")
+    if args.publicar:
+        git('add','-A')
+        if git('status','--porcelain'):
+            git('commit','-m','Atualiza o acervo pelo atualizador')
+            git('push','origin','HEAD')
+            print('Publicado no GitHub. Aguarde cerca de 1 minuto e recarregue o site.')
+        else:
+            print('Nada novo para publicar.')
+
 if __name__=='__main__':
-    gui()
+    import sys
+    if len(sys.argv)>1:
+        cli(sys.argv[1:])
+    else:
+        gui()

@@ -1,0 +1,32 @@
+{
+ "id": "PNJC-LC9",
+ "slug": "maria-1936",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1936",
+ "birthYear": 1936,
+ "birthPlace": null,
+ "deathDate": "1936",
+ "deathYear": 1936,
+ "deathPlace": null,
+ "father": {
+  "id": "GRHC-26H",
+  "name": "João Alves de Sousa",
+  "slug": "joao-alves-de-sousa-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1907/"
+ },
+ "mother": {
+  "id": "GRHC-TXV",
+  "name": "Santina Vidal de Lima",
+  "slug": "santina-vidal-de-lima-1908",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/santina-vidal-de-lima-1908/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PNJC-LC9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1936/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

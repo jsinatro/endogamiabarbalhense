@@ -1,0 +1,29 @@
+{
+ "id": "GLJ7-SF4",
+ "slug": "raimunda-maria-duarte-1906",
+ "name": "Raimunda Maria Duarte",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "9 de junho de 1906",
+ "birthYear": 1906,
+ "birthPlace": "Lavras da Mangabeira, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-ZS7",
+   "name": "José Vidal de Lima",
+   "slug": "jose-vidal-de-lima-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vidal-de-lima-1883/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GLJ7-SF4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-maria-duarte-1906/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

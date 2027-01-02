@@ -1,0 +1,39 @@
+{
+ "id": "LCQ2-MMZ",
+ "slug": "jose-orley-bezerra-do-nascimento-1941",
+ "name": "Jose Orley Bezerra do Nascimento",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1941",
+ "birthYear": 1941,
+ "birthPlace": null,
+ "deathDate": "2009",
+ "deathYear": 2009,
+ "deathPlace": null,
+ "father": {
+  "id": "LJNP-7GL",
+  "name": "Cícero Bezerra do Nascimento",
+  "slug": "cicero-bezerra-do-nascimento-1913",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-bezerra-do-nascimento-1913/"
+ },
+ "mother": {
+  "id": "GW9J-RXR",
+  "name": "Elisa Saraiva Bezerra",
+  "slug": "elisa-saraiva-bezerra-1920",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/elisa-saraiva-bezerra-1920/"
+ },
+ "spouses": [],
+ "children": [
+  {
+   "id": "MFSD-1PP",
+   "name": "Cacia Moura Bezerra",
+   "slug": "cacia-moura-bezerra-1965",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cacia-moura-bezerra-1965/"
+  }
+ ],
+ "familySearchId": "LCQ2-MMZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-orley-bezerra-do-nascimento-1941/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

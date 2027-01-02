@@ -1,0 +1,39 @@
+{
+ "id": "GPS6-B2T",
+ "slug": "antonio-joaquim-de-sousa",
+ "name": "Antônio Joaquim de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1867",
+ "birthYear": 1867,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "Dep 1910",
+ "deathYear": 1910,
+ "deathPlace": "Ceará, Brasil",
+ "father": {
+  "id": "GLV8-6RM",
+  "name": "Joaquim Gonçalves de Sousa",
+  "slug": "joaquim-goncalves-de-sousa-glv8-6rm",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-goncalves-de-sousa-glv8-6rm/"
+ },
+ "mother": {
+  "id": "GLV8-L9D",
+  "name": "Maria Francisca do Espírito Santo",
+  "slug": "maria-francisca-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-do-espirito-santo/"
+ },
+ "spouses": [
+  {
+   "id": "GT3G-Q83",
+   "name": "Maria Gertrudes da Conceição",
+   "slug": "maria-gertrudes-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gertrudes-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPS6-B2T",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-joaquim-de-sousa/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

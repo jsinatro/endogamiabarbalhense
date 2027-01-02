@@ -1,0 +1,36 @@
+{
+ "id": "G26X-KLB",
+ "slug": "antonio-brito",
+ "name": "Antonio Brito",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G26X-Z6M",
+   "name": "Eunice Maria Viardo",
+   "slug": "eunice-maria-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eunice-maria-viardo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G26X-KWM",
+   "name": "Eloides",
+   "slug": "eloides-1971",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eloides-1971/"
+  }
+ ],
+ "familySearchId": "G26X-KLB",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-brito/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

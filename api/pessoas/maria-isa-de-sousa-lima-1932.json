@@ -16,13 +16,24 @@
   "slug": "severo-de-sousa-lima-1903",
   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
  },
- "mother": null,
+ "mother": {
+  "id": "KLGC-ZQZ",
+  "name": "Maria Hermina de Jesus",
+  "slug": "maria-hermina-de-jesus-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/"
+ },
  "spouses": [
   {
    "id": "EB-26-27-1-2-C1",
    "name": "Francisco Celestino",
    "slug": "francisco-celestino",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-celestino/"
+  },
+  {
+   "id": "GKFT-Z3W",
+   "name": "Francisco Celestino",
+   "slug": "francisco-celestino-gkft-z3w",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-celestino-gkft-z3w/"
   }
  ],
  "children": [],

@@ -15,8 +15,18 @@
  "deathDate": "27 de agosto de 1970",
  "deathYear": 1970,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "KLGC-ZS7",
+  "name": "José Vidal de Lima",
+  "slug": "jose-vidal-de-lima-1883",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vidal-de-lima-1883/"
+ },
+ "mother": {
+  "id": "KLGC-Z3C",
+  "name": "Thereza Maria de Jesus",
+  "slug": "thereza-maria-de-jesus-klgc-z3c",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-maria-de-jesus-klgc-z3c/"
+ },
  "spouses": [
   {
    "id": "GDLM-86C",
@@ -25,7 +35,44 @@
    "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "G63R-MG1",
+   "name": "José de Sousa Lima",
+   "slug": "jose-de-sousa-lima-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-lima-1931/"
+  },
+  {
+   "id": "G635-BKQ",
+   "name": "Maria Isa de Sousa Lima",
+   "slug": "maria-isa-de-sousa-lima-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-isa-de-sousa-lima-1932/"
+  },
+  {
+   "id": "GG3Y-HZ6",
+   "name": "Manoel Sisino de Sousa Lima",
+   "slug": "manoel-sisino-de-sousa-lima-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-sisino-de-sousa-lima-1933/"
+  },
+  {
+   "id": "G635-Y6Z",
+   "name": "Vicente de Sousa Lima",
+   "slug": "vicente-de-sousa-lima-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-de-sousa-lima-1935/"
+  },
+  {
+   "id": "G63R-MGW",
+   "name": "José Homero de Souza Lima",
+   "slug": "jose-homero-de-souza-lima-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-homero-de-souza-lima-1937/"
+  },
+  {
+   "id": "GB8L-ML8",
+   "name": "Maria de Souza Lima",
+   "slug": "maria-de-sousa-lima-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1940/"
+  }
+ ],
  "familySearchId": "KLGC-ZQZ",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/",

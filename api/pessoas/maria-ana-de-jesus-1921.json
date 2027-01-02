@@ -12,8 +12,18 @@
  "deathDate": "11 de fevereiro de 2011",
  "deathYear": 2011,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GDK3-J9W",
+  "name": "João Manoel Alves",
+  "slug": "joao-manoel-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+ },
+ "mother": {
+  "id": "GDK3-XY7",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+ },
  "spouses": [
   {
    "id": "GDWY-K2Q",
@@ -40,6 +50,12 @@
    "name": "José Alves de Sousa",
    "slug": "jose-alves-de-sousa-1942",
    "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1942/"
+  },
+  {
+   "id": "G2CC-9BK",
+   "name": "Pedro Firmino de Sousa",
+   "slug": "pedro-firmino-de-sousa-1949-g2cc-9bk",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-firmino-de-sousa-1949-g2cc-9bk/"
   }
  ],
  "familySearchId": "GDWY-DGN",

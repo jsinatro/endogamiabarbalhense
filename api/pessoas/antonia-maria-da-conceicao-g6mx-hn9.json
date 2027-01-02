@@ -1,0 +1,42 @@
+{
+ "id": "G6MX-HN9",
+ "slug": "antonia-maria-da-conceicao-g6mx-hn9",
+ "name": "Antônia Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D7W",
+   "name": "Benicio Alves de Souza",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P3ZN-HQ1",
+   "name": "Bruno",
+   "slug": "bruno-benicio-de-sousa-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/bruno-benicio-de-sousa-1924/"
+  },
+  {
+   "id": "G5JG-PSD",
+   "name": "Maria",
+   "slug": "maria-alves-de-sousa-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1934/"
+  }
+ ],
+ "familySearchId": "G6MX-HN9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-da-conceicao-g6mx-hn9/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

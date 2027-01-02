@@ -1,0 +1,66 @@
+{
+ "id": "P64R-W1R",
+ "slug": "antonio-alves-cassimiro-p64r-w1r",
+ "name": "Antonio Alves Cassimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "27F2-XW7",
+   "name": "Isabel Maria da Conceição",
+   "slug": "isabel-maria-da-conceicao-1850",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+  }
+ ],
+ "children": [
+  {
+   "id": "MKS6-FP2",
+   "name": "José Sobrinho",
+   "slug": "jose-alves-casimiro-sobrinho-1872",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-casimiro-sobrinho-1872/"
+  },
+  {
+   "id": "KGXT-8FJ",
+   "name": "Raquel",
+   "slug": "raquel-da-circuncisao-do-senhor-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-da-circuncisao-do-senhor-1873/"
+  },
+  {
+   "id": "27FB-JG1",
+   "name": "Joaquim Lopes",
+   "slug": "joaquim-lopes-casimiro-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-lopes-casimiro-1887/"
+  },
+  {
+   "id": "GZCJ-SGN",
+   "name": "Josué",
+   "slug": "josue-alves-casimiro-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/"
+  },
+  {
+   "id": "G8B7-14Y",
+   "name": "Pedro Lopes",
+   "slug": "pedro-lopes-casimiro-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+  },
+  {
+   "id": "GD8K-4H7",
+   "name": "Laurindo",
+   "slug": "laurindo-lopes-casimiro-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-lopes-casimiro-1895/"
+  }
+ ],
+ "familySearchId": "P64R-W1R",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro-p64r-w1r/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

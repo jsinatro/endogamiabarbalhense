@@ -1,0 +1,39 @@
+{
+ "id": "PVHJ-ZZT",
+ "slug": "raymunda-saraiva-de-jesus-1889",
+ "name": "Raymunda Saraiva de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1889",
+ "birthYear": 1889,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GPVH-WM6",
+  "name": "Sabino Dourado de Araújo",
+  "slug": "sabino-dourado-de-araujo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sabino-dourado-de-araujo/"
+ },
+ "mother": {
+  "id": "GPVH-NBX",
+  "name": "Brazilina Maria de Jesus",
+  "slug": "brazilina-maria-de-jesus-1863",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/brazilina-maria-de-jesus-1863/"
+ },
+ "spouses": [
+  {
+   "id": "PVHV-S57",
+   "name": "José Gonçalves Pita",
+   "slug": "jose-goncalves-pita-1880",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-goncalves-pita-1880/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PVHJ-ZZT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raymunda-saraiva-de-jesus-1889/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

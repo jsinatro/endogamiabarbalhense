@@ -28,9 +28,40 @@
    "name": "Candido Rodrigues Vasques",
    "slug": "candido-rodrigues-vasques",
    "url": "https://endogamiabarbalhense.com.br/pessoas/candido-rodrigues-vasques/"
+  },
+  {
+   "id": "PJS1-D5B",
+   "name": "Jose Alves Ferreira",
+   "slug": "jose-alves-ferreira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-ferreira/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "PJS1-L53",
+   "name": "Anna Joaquina Ferreira",
+   "slug": "anna-joaquina-ferreira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-joaquina-ferreira/"
+  },
+  {
+   "id": "PJS1-5FK",
+   "name": "Raquel Maria Ferreira",
+   "slug": "raquel-maria-ferreira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-maria-ferreira/"
+  },
+  {
+   "id": "PJS1-L5D",
+   "name": "Maria",
+   "slug": "maria-pjs1-l5d",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pjs1-l5d/"
+  },
+  {
+   "id": "PJS1-P7S",
+   "name": "Rita",
+   "slug": "rita",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita/"
+  }
+ ],
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-do-carmo/",

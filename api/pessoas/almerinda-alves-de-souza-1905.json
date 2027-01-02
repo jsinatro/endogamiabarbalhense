@@ -1,0 +1,48 @@
+{
+ "id": "G64Z-BXY",
+ "slug": "almerinda-alves-de-souza-1905",
+ "name": "Almerinda Alves de Souza",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1905",
+ "birthYear": 1905,
+ "birthPlace": null,
+ "deathDate": "1980",
+ "deathYear": 1980,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G64K-6DV",
+   "name": "Aflaudizio Saraiva Viardo",
+   "slug": "aflaudizio-saraiva-viardo-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aflaudizio-saraiva-viardo-1898/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G6WG-YVJ",
+   "name": "José Saraiva Viardo",
+   "slug": "jose-saraiva-viardo-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-viardo-1927/"
+  },
+  {
+   "id": "GP92-Z22",
+   "name": "Antônio Alves de Sousa",
+   "slug": "antonio-alves-de-sousa-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1929/"
+  },
+  {
+   "id": "G6CX-1N9",
+   "name": "Maria Alves de Souza",
+   "slug": "maria-alves-de-souza-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-souza-1939/"
+  }
+ ],
+ "familySearchId": "G64Z-BXY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/almerinda-alves-de-souza-1905/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

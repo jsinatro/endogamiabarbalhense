@@ -1,0 +1,76 @@
+{
+ "id": "KLQW-QVT",
+ "slug": "joaquina-maria-da-conceicao",
+ "name": "Joaquina Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1850",
+ "birthYear": 1850,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "5 de novembro de 1936",
+ "deathYear": 1936,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GRH6-8WM",
+  "name": "Marcos José da Silva",
+  "slug": "marcos-jose-da-silva-grh6-8wm",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/marcos-jose-da-silva-grh6-8wm/"
+ },
+ "mother": {
+  "id": "GRH6-FV5",
+  "name": "Josefa Saraiva de Jesus",
+  "slug": "josefa-saraiva-de-jesus-grh6-fv5",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-saraiva-de-jesus-grh6-fv5/"
+ },
+ "spouses": [
+  {
+   "id": "KLQW-QX5",
+   "name": "Joaquim Francisco Viardo",
+   "slug": "joaquim-francisco-viardo-klqw-qx5",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo-klqw-qx5/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KLQW-QQ2",
+   "name": "Raimunda Saraiva da Silva",
+   "slug": "raimunda-saraiva-da-silva-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-saraiva-da-silva-1887/"
+  },
+  {
+   "id": "GLNT-LJN",
+   "name": "Maria Saraiva das Dores",
+   "slug": "maria-saraiva-das-dores-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-das-dores-1892/"
+  },
+  {
+   "id": "GPWW-TYS",
+   "name": "Maria Saraiva da Silva",
+   "slug": "maria-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-silva/"
+  },
+  {
+   "id": "GLKS-7YF",
+   "name": "Maria Caminha de Assis",
+   "slug": "maria-caminha-de-assis-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/"
+  },
+  {
+   "id": "GB1N-331",
+   "name": "Martinho Lopes Caminha",
+   "slug": "martinho-lopes-caminha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/martinho-lopes-caminha/"
+  },
+  {
+   "id": "G1MV-QJS",
+   "name": "Carlota",
+   "slug": "carlota",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlota/"
+  }
+ ],
+ "familySearchId": "KLQW-QVT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-maria-da-conceicao/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

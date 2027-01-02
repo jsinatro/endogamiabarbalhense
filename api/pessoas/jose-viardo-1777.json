@@ -6,7 +6,7 @@
  "sex": "M",
  "birthDate": "26 de março de 1777",
  "birthYear": 1777,
- "birthPlace": "São Sebastião da Pedreira, Lisboa, Lisboa, Portugal",
+ "birthPlace": "São Sebastião da Pedreira, Lisbon, Lisbon, Portugal",
  "deathDate": null,
  "deathYear": null,
  "deathPlace": null,
@@ -35,6 +35,12 @@
    "name": "Lauriano José Viardo",
    "slug": "lauriano-jose-viardo",
    "url": "https://endogamiabarbalhense.com.br/pessoas/lauriano-jose-viardo/"
+  },
+  {
+   "id": "GP62-ZTK",
+   "name": "João José Viardo",
+   "slug": "joao-jose-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-jose-viardo/"
   }
  ],
  "familySearchId": null,

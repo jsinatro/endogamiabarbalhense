@@ -1,0 +1,76 @@
+{
+ "id": "GJSX-WB3",
+ "slug": "maria-saraiva-carvalho",
+ "name": "Maria Saraiva Carvalho",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GZCK-F5C",
+  "name": "Antonio José de Carvalho",
+  "slug": "antonio-jose-de-carvalho",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-jose-de-carvalho/"
+ },
+ "mother": {
+  "id": "G2ZX-R3G",
+  "name": "Maria Duarte Saraiva",
+  "slug": "maria-duarte-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "GHLQ-JRW",
+   "name": "Vicente Lopes Machado",
+   "slug": "vicente-lopes-machado-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lopes-machado-1904/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZBC-2Y2",
+   "name": "Luis Lopes Neto",
+   "slug": "luis-lopes-neto-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luis-lopes-neto-1924/"
+  },
+  {
+   "id": "GPRW-XX1",
+   "name": "Vicente Lopes Filho",
+   "slug": "vicente-lopes-filho-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lopes-filho-1926/"
+  },
+  {
+   "id": "GJSF-MKN",
+   "name": "Quintinho Lopes Saraiva",
+   "slug": "quintinho-lopes-saraiva-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/quintinho-lopes-saraiva-1931/"
+  },
+  {
+   "id": "GJSX-DST",
+   "name": "Terezinha Lopes Saraiva",
+   "slug": "terezinha-lopes-saraiva-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/terezinha-lopes-saraiva-1935/"
+  },
+  {
+   "id": "GJSX-GY4",
+   "name": "Antonio Lopes Saraiva",
+   "slug": "antonio-lopes-saraiva-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-lopes-saraiva-1943/"
+  },
+  {
+   "id": "GJSX-2R8",
+   "name": "Francisco Lopes Saraiva",
+   "slug": "francisco-lopes-saraiva-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-lopes-saraiva-1947/"
+  }
+ ],
+ "familySearchId": "GJSX-WB3",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-carvalho/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

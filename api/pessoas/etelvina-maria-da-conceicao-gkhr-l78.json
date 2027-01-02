@@ -1,0 +1,64 @@
+{
+ "id": "GKHR-L78",
+ "slug": "etelvina-maria-da-conceicao-gkhr-l78",
+ "name": "Etelvina Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GG8M-BJV",
+  "name": "José Domingos de Mello",
+  "slug": "jose-domingos-de-mello",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-domingos-de-mello/"
+ },
+ "mother": {
+  "id": "GG89-451",
+  "name": "Avelina Maria da Conceição",
+  "slug": "avelina-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/avelina-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "GDK3-1LL",
+   "name": "José Firmino de Sousa",
+   "slug": "jose-firmino-de-sousa-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-firmino-de-sousa-1907/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPCG-1DC",
+   "name": "Maria",
+   "slug": "maria-de-sousa-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-1945/"
+  },
+  {
+   "id": "GPCP-4H7",
+   "name": "Francisca",
+   "slug": "francisca-firmina-de-sousa-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-firmina-de-sousa-1947/"
+  },
+  {
+   "id": "GPCP-M2B",
+   "name": "Francisco",
+   "slug": "francisco-firmino-de-sousa-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-firmino-de-sousa-1950/"
+  },
+  {
+   "id": "PFDK-TRM",
+   "name": "Maria de Fatima",
+   "slug": "maria-de-fatima-1953",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-1953/"
+  }
+ ],
+ "familySearchId": "GKHR-L78",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/etelvina-maria-da-conceicao-gkhr-l78/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "GL4T-F7D",
+ "slug": "antonio-goncalves-dos-santos",
+ "name": "Antônio Gonçalves dos Santos",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1875",
+ "birthYear": 1875,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GL4T-8XS",
+   "name": "Maria Reinalda de Sousa",
+   "slug": "maria-reinalda-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-reinalda-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDK3-XY7",
+   "name": "Ana Maria da Conceição",
+   "slug": "ana-maria-da-conceicao-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+  },
+  {
+   "id": "GRPR-L58",
+   "name": "Rosendo Gonçalves dos Santos",
+   "slug": "rosendo-goncalves-dos-santos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosendo-goncalves-dos-santos/"
+  }
+ ],
+ "familySearchId": "GL4T-F7D",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-goncalves-dos-santos/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

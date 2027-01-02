@@ -1,0 +1,58 @@
+{
+ "id": "G41T-BQN",
+ "slug": "rosita-aurelia-soares-1914",
+ "name": "Rosita Aurélia Soares",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1914",
+ "birthYear": 1914,
+ "birthPlace": null,
+ "deathDate": "1941",
+ "deathYear": 1941,
+ "deathPlace": null,
+ "father": {
+  "id": "G9VS-Q9N",
+  "name": "João Soares do Nascimento",
+  "slug": "joao-soares-do-nascimento-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-do-nascimento-1889/"
+ },
+ "mother": {
+  "id": "G9VS-Q9J",
+  "name": "Angélica Aurélia Chaves",
+  "slug": "angelica-aurelia-chaves-1891",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/angelica-aurelia-chaves-1891/"
+ },
+ "spouses": [
+  {
+   "id": "GH9H-W5T",
+   "name": "Raimundo de Figueirêdo Fonsêca",
+   "slug": "raimundo-de-figueiredo-fonseca",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-de-figueiredo-fonseca/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GH9H-4FS",
+   "name": "Pericles Aurélio de Figueirêdo Fonsêca",
+   "slug": "pericles-aurelio-de-figueiredo-fonseca-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pericles-aurelio-de-figueiredo-fonseca-1931/"
+  },
+  {
+   "id": "GH9R-FK4",
+   "name": "Maria Aurélia de Figueirêdo Fonsêca",
+   "slug": "maria-aurelia-de-figueiredo-fonseca-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-aurelia-de-figueiredo-fonseca-1932/"
+  },
+  {
+   "id": "GH9R-W8K",
+   "name": "Maria Carmelita de Figueirêdo Fonsêca",
+   "slug": "maria-carmelita-de-figueiredo-fonseca-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-carmelita-de-figueiredo-fonseca-1941/"
+  }
+ ],
+ "familySearchId": "G41T-BQN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosita-aurelia-soares-1914/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

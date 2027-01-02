@@ -1,0 +1,41 @@
+{
+ "id": "GKJN-ZS6",
+ "slug": "aurora-duarte-saraiva-1900",
+ "name": "Aurora Duarte Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1900",
+ "birthYear": 1900,
+ "birthPlace": null,
+ "deathDate": "1982",
+ "deathYear": 1982,
+ "deathPlace": null,
+ "father": null,
+ "mother": {
+  "id": "G2ZX-R3G",
+  "name": "Maria Duarte Saraiva",
+  "slug": "maria-duarte-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "P37X-YCM",
+   "name": "Felismino José do Nascimento",
+   "slug": "felismino-jose-do-nascimento-1894",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/felismino-jose-do-nascimento-1894/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GKJN-DZM",
+   "name": "Damasio Saraiva Nascimento",
+   "slug": "damasio-saraiva-nascimento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/damasio-saraiva-nascimento/"
+  }
+ ],
+ "familySearchId": "GKJN-ZS6",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/aurora-duarte-saraiva-1900/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

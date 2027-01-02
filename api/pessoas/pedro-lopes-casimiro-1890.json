@@ -1,13 +1,13 @@
 {
  "id": "G8B7-14Y",
  "slug": "pedro-lopes-casimiro-1890",
- "name": "Pedro Lopes Casimiro",
+ "name": "Pedro Lopes",
  "alternateNames": [],
  "sex": "M",
  "birthDate": "1890",
  "birthYear": 1890,
  "birthPlace": "Sousa, Paraíba, Brasil",
- "deathDate": "15 de agosto de 1962",
+ "deathDate": "1962",
  "deathYear": 1962,
  "deathPlace": "Sousa, Paraíba, Brasil",
  "father": {
@@ -25,7 +25,7 @@
  "spouses": [
   {
    "id": "G8BW-9TR",
-   "name": "Raimunda Idalina Dantas",
+   "name": "Raimunda",
    "slug": "raimunda-idalina-dantas",
    "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/"
   }
@@ -45,7 +45,7 @@
   },
   {
    "id": "P6H8-HLD",
-   "name": "Amancio Casimiro Dantas",
+   "name": "Amancio",
    "slug": "amancio-casimiro-dantas",
    "url": "https://endogamiabarbalhense.com.br/pessoas/amancio-casimiro-dantas/"
   },
@@ -54,6 +54,18 @@
    "name": "Inez Casimiro Dantas",
    "slug": "inez-casimiro-dantas-1913",
    "url": "https://endogamiabarbalhense.com.br/pessoas/inez-casimiro-dantas-1913/"
+  },
+  {
+   "id": "GXZQ-6KR",
+   "name": "José",
+   "slug": "jose-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-1918/"
+  },
+  {
+   "id": "PVMX-4RP",
+   "name": "Francisca",
+   "slug": "francisca-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-1921/"
   }
  ],
  "familySearchId": "G8B7-14Y",

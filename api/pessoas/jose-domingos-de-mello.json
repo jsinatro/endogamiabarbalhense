@@ -1,0 +1,90 @@
+{
+ "id": "GG8M-BJV",
+ "slug": "jose-domingos-de-mello",
+ "name": "José Domingos de Mello",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1876",
+ "birthYear": 1876,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de junho de 1918",
+ "deathYear": 1918,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG89-451",
+   "name": "Avelina Maria da Conceição",
+   "slug": "avelina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/avelina-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPCG-P3J",
+   "name": "Rosa",
+   "slug": "rosa-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-1900/"
+  },
+  {
+   "id": "GV4Y-3HV",
+   "name": "João Luiz",
+   "slug": "joao-luiz-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-luiz-1902/"
+  },
+  {
+   "id": "P7LV-YKB",
+   "name": "Maria",
+   "slug": "maria-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1903/"
+  },
+  {
+   "id": "GD2R-NR1",
+   "name": "Manoel José de Melo",
+   "slug": "manoel-jose-de-melo-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-jose-de-melo-1904/"
+  },
+  {
+   "id": "G5CM-M3F",
+   "name": "Manoel José",
+   "slug": "manoel-jose-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-jose-1904/"
+  },
+  {
+   "id": "PHCS-7ND",
+   "name": "Bernardino",
+   "slug": "bernardino-1908",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/bernardino-1908/"
+  },
+  {
+   "id": "PHC3-S1M",
+   "name": "Julião",
+   "slug": "juliao-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juliao-1911/"
+  },
+  {
+   "id": "PXNH-QSL",
+   "name": "Julio",
+   "slug": "julio-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julio-1914/"
+  },
+  {
+   "id": "PXX8-R4T",
+   "name": "Joaquim",
+   "slug": "joaquim-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-1917/"
+  },
+  {
+   "id": "GKHR-L78",
+   "name": "Etelvina Maria da Conceição",
+   "slug": "etelvina-maria-da-conceicao-gkhr-l78",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/etelvina-maria-da-conceicao-gkhr-l78/"
+  }
+ ],
+ "familySearchId": "GG8M-BJV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-domingos-de-mello/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

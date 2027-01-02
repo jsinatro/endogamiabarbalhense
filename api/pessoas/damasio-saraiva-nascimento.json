@@ -1,0 +1,32 @@
+{
+ "id": "GKJN-DZM",
+ "slug": "damasio-saraiva-nascimento",
+ "name": "Damasio Saraiva Nascimento",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P37X-YCM",
+  "name": "Felismino José do Nascimento",
+  "slug": "felismino-jose-do-nascimento-1894",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/felismino-jose-do-nascimento-1894/"
+ },
+ "mother": {
+  "id": "GKJN-ZS6",
+  "name": "Aurora Duarte Saraiva",
+  "slug": "aurora-duarte-saraiva-1900",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aurora-duarte-saraiva-1900/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GKJN-DZM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/damasio-saraiva-nascimento/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

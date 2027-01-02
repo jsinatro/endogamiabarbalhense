@@ -1,21 +1,21 @@
 {
  "id": "KGXT-8FN",
  "slug": "apolinario-xavier-de-sousa",
- "name": "Apolinário Xavier de Sousa",
+ "name": "Apolinario",
  "alternateNames": [],
  "sex": "M",
- "birthDate": "aproximadamente 1868",
- "birthYear": 1868,
+ "birthDate": "1869",
+ "birthYear": 1869,
  "birthPlace": "Sousa, Paraíba, Brasil",
- "deathDate": "1937",
- "deathYear": 1937,
+ "deathDate": "1936",
+ "deathYear": 1936,
  "deathPlace": "Sousa, Paraíba, Brasil",
  "father": null,
  "mother": null,
  "spouses": [
   {
    "id": "KGXT-8FJ",
-   "name": "Raquel da Circuncisão do Senhor",
+   "name": "Raquel",
    "slug": "raquel-da-circuncisao-do-senhor-1873",
    "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-da-circuncisao-do-senhor-1873/"
   }
@@ -41,25 +41,25 @@
   },
   {
    "id": "GL3L-QD4",
-   "name": "Affonso Apolinário de Sousa",
+   "name": "Affonso Apolinario De Souza",
    "slug": "affonso-apolinario-de-sousa-1917",
    "url": "https://endogamiabarbalhense.com.br/pessoas/affonso-apolinario-de-sousa-1917/"
   },
   {
    "id": "GFF1-ZHJ",
-   "name": "Regina Izabel da Conceição",
+   "name": "Regina Izabel Da Conceição",
    "slug": "regina-izabel-da-conceicao-1909",
    "url": "https://endogamiabarbalhense.com.br/pessoas/regina-izabel-da-conceicao-1909/"
   },
   {
    "id": "GXYS-DHQ",
-   "name": "José Apolinário de Sousa",
+   "name": "José Apolinario de Souza",
    "slug": "jose-apolinario-de-sousa-1895",
    "url": "https://endogamiabarbalhense.com.br/pessoas/jose-apolinario-de-sousa-1895/"
   },
   {
    "id": "GRHX-RG9",
-   "name": "Laurindo Apolinário de Sousa",
+   "name": "Laurindo Apolinario De Souza",
    "slug": "laurindo-apolinario-de-sousa-1914",
    "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-apolinario-de-sousa-1914/"
   },
@@ -71,13 +71,13 @@
   },
   {
    "id": "GL3L-2TZ",
-   "name": "Antônio Apolinário de Sousa",
+   "name": "Antonio Apolinario De Sousa",
    "slug": "antonio-apolinario-de-sousa-1904",
    "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-apolinario-de-sousa-1904/"
   },
   {
    "id": "GD8N-5YX",
-   "name": "Pedro Apolinário de Sousa",
+   "name": "Pedro Apolinario de Sousa",
    "slug": "pedro-apolinario-de-sousa-1905",
    "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-apolinario-de-sousa-1905/"
   },
@@ -86,6 +86,12 @@
    "name": "Francisca Rachel do Espirito Santo",
    "slug": "francisca-rachel-do-espirito-santo-1905",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-rachel-do-espirito-santo-1905/"
+  },
+  {
+   "id": "GXYS-G4P",
+   "name": "Francisco Apolinario de Souza",
+   "slug": "francisco-apolinario-de-souza-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-apolinario-de-souza-1897/"
   }
  ],
  "familySearchId": "KGXT-8FN",

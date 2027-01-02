@@ -1,0 +1,48 @@
+{
+ "id": "GV4Y-J8K",
+ "slug": "raimunda-1901",
+ "name": "Raimunda",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1901",
+ "birthYear": 1901,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GV4Y-3HV",
+   "name": "João Luiz",
+   "slug": "joao-luiz-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-luiz-1902/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PXNW-XJN",
+   "name": "Maria de Lourdes",
+   "slug": "maria-de-lourdes-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-1927/"
+  },
+  {
+   "id": "GV4Y-J8S",
+   "name": "Raimundo Luiz de Mello",
+   "slug": "raimundo-luiz-de-mello-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-luiz-de-mello-1931/"
+  },
+  {
+   "id": "GLJ7-N2G",
+   "name": "Elvira",
+   "slug": "elvira-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/elvira-1934/"
+  }
+ ],
+ "familySearchId": "GV4Y-J8K",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1901/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

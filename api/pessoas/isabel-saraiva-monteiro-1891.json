@@ -1,0 +1,54 @@
+{
+ "id": "GM86-N6G",
+ "slug": "isabel-saraiva-monteiro-1891",
+ "name": "Isabel Saraiva Monteiro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1891",
+ "birthYear": 1891,
+ "birthPlace": null,
+ "deathDate": "1966",
+ "deathYear": 1966,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GM86-JN5",
+   "name": "Raimundo Monteiro Saraiva",
+   "slug": "raimundo-monteiro-saraiva-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-monteiro-saraiva-1892/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G9QS-9XP",
+   "name": "Geraldo Saraiva Monteiro",
+   "slug": "geraldo-saraiva-monteiro-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-saraiva-monteiro-1925/"
+  },
+  {
+   "id": "GM86-KV2",
+   "name": "Rosa Saraiva Monteiro",
+   "slug": "rosa-saraiva-monteiro-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-saraiva-monteiro-1927/"
+  },
+  {
+   "id": "G9QS-DFB",
+   "name": "Maria Saraiva Monteiro",
+   "slug": "maria-saraiva-monteiro-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-monteiro-1929/"
+  },
+  {
+   "id": "G9QS-S9K",
+   "name": "Adauta Saraiva Monteiro",
+   "slug": "adauta-saraiva-monteiro-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/adauta-saraiva-monteiro-1932/"
+  }
+ ],
+ "familySearchId": "GM86-N6G",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-saraiva-monteiro-1891/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

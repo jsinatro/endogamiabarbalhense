@@ -18,7 +18,7 @@
  },
  "mother": {
   "id": "GDK3-P1D",
-  "name": "Maria da Glória Alves",
+  "name": "Maria da Gloria Alves",
   "slug": "maria-da-gloria-alves",
   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
  },
@@ -28,6 +28,12 @@
    "name": "Francilina Júlia de Jesus",
    "slug": "francilina-julia-de-jesus-1927",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francilina-julia-de-jesus-1927/"
+  },
+  {
+   "id": "GDR5-7MJ",
+   "name": "Francilina Júlia de Jesus",
+   "slug": "francilina-julia-de-jesus-1927-gdr5-7mj",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francilina-julia-de-jesus-1927-gdr5-7mj/"
   }
  ],
  "children": [],

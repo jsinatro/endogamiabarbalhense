@@ -1,0 +1,29 @@
+{
+ "id": "PM78-YRL",
+ "slug": "maria-francisca-luna-filha-1924",
+ "name": "Maria Francisca Luna Filha",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1924",
+ "birthYear": 1924,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PM78-3TK",
+   "name": "Raimundo Canuto da Silva",
+   "slug": "raimundo-canuto-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-canuto-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PM78-YRL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-luna-filha-1924/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

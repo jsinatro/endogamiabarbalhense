@@ -1,0 +1,32 @@
+{
+ "id": "PCKF-JZP",
+ "slug": "francisca-do-socorro-santana",
+ "name": "Francisca do Socorro Santana",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "2014",
+ "deathYear": 2014,
+ "deathPlace": null,
+ "father": {
+  "id": "GPFQ-NCV",
+  "name": "Miguel David de Sant'ana",
+  "slug": "miguel-david-de-sant-ana-1926",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-david-de-sant-ana-1926/"
+ },
+ "mother": {
+  "id": "G6MF-Q7K",
+  "name": "Sebastiana de Sousa Lima",
+  "slug": "sebastiana-de-sousa-lima-1920",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-de-sousa-lima-1920/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PCKF-JZP",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-do-socorro-santana/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

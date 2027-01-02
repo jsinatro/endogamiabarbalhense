@@ -1,0 +1,46 @@
+{
+ "id": "GPCG-P3J",
+ "slug": "rosa-1900",
+ "name": "Rosa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1900",
+ "birthYear": 1900,
+ "birthPlace": null,
+ "deathDate": "1987",
+ "deathYear": 1987,
+ "deathPlace": null,
+ "father": {
+  "id": "GG8M-BJV",
+  "name": "José Domingos de Mello",
+  "slug": "jose-domingos-de-mello",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-domingos-de-mello/"
+ },
+ "mother": {
+  "id": "GG89-451",
+  "name": "Avelina Maria da Conceição",
+  "slug": "avelina-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/avelina-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "GY7P-QQY",
+   "name": "Mariano",
+   "slug": "mariano-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mariano-1897/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GBTG-TJB",
+   "name": "José Mariano",
+   "slug": "jose-mariano-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-mariano-1920/"
+  }
+ ],
+ "familySearchId": "GPCG-P3J",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-1900/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

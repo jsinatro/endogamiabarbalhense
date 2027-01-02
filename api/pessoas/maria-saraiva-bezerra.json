@@ -1,0 +1,82 @@
+{
+ "id": "G2JB-S2N",
+ "slug": "maria-saraiva-bezerra",
+ "name": "Maria Saraiva Bezerra",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GJ1Q-11G",
+  "name": "Manoel Antônio do Nascimento",
+  "slug": "manoel-antonio-do-nascimento-1876",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-antonio-do-nascimento-1876/"
+ },
+ "mother": {
+  "id": "GCM8-Q3N",
+  "name": "Antonia Saraiva de Jesus",
+  "slug": "antonia-saraiva-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "G2JB-TGV",
+   "name": "Otoni Saraiva Bezerra",
+   "slug": "otoni-saraiva-bezerra",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/otoni-saraiva-bezerra/"
+  },
+  {
+   "id": "GVPC-XP2",
+   "name": "Aderson Saraiva Bezerra",
+   "slug": "aderson-saraiva-bezerra-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aderson-saraiva-bezerra-1927/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G2JB-R3D",
+   "name": "José Willis Saraiva Bezerra",
+   "slug": "jose-willis-saraiva-bezerra-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-willis-saraiva-bezerra-1934/"
+  },
+  {
+   "id": "GWCG-SS8",
+   "name": "José Weyne Saraiva Bezerra",
+   "slug": "jose-weyne-saraiva-bezerra-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-weyne-saraiva-bezerra-1935/"
+  },
+  {
+   "id": "GLQK-DFL",
+   "name": "Maria Wildenir Saraiva Bezerra",
+   "slug": "maria-wildenir-saraiva-bezerra-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-wildenir-saraiva-bezerra-1938/"
+  },
+  {
+   "id": "G2JB-DF5",
+   "name": "Wildeval Saraiva Bezerra",
+   "slug": "wildeval-saraiva-bezerra-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/wildeval-saraiva-bezerra-1939/"
+  },
+  {
+   "id": "L12L-HQ7",
+   "name": "Maria Wildeny Saraiva Bezerra",
+   "slug": "maria-wildeny-saraiva-bezerra",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-wildeny-saraiva-bezerra/"
+  },
+  {
+   "id": "GLD8-W48",
+   "name": "Everardo Saraiva Bezerra",
+   "slug": "everardo-saraiva-bezerra",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/everardo-saraiva-bezerra/"
+  }
+ ],
+ "familySearchId": "G2JB-S2N",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-bezerra/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

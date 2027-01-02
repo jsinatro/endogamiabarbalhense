@@ -1,0 +1,52 @@
+{
+ "id": "G41M-FC4",
+ "slug": "maria-de-lourdes-soares-1924",
+ "name": "Maria de Lourdes Soares",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1924",
+ "birthYear": 1924,
+ "birthPlace": null,
+ "deathDate": "2019",
+ "deathYear": 2019,
+ "deathPlace": null,
+ "father": {
+  "id": "G41M-XL5",
+  "name": "José Henrique Soares",
+  "slug": "jose-henrique-soares-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-henrique-soares-1889/"
+ },
+ "mother": {
+  "id": "G8MJ-9T7",
+  "name": "Honorina Aurélia Chaves",
+  "slug": "honorina-aurelia-chaves-1895",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/honorina-aurelia-chaves-1895/"
+ },
+ "spouses": [
+  {
+   "id": "G41M-KNJ",
+   "name": "Eliezer Antonio da Silva",
+   "slug": "eliezer-antonio-da-silva-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eliezer-antonio-da-silva-1919/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GX5Q-ZGL",
+   "name": "Augusto Elima de Figueiredo",
+   "slug": "augusto-elima-de-figueiredo-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/augusto-elima-de-figueiredo-1950/"
+  },
+  {
+   "id": "GB19-XRH",
+   "name": "Augusto de Figueiredo",
+   "slug": "augusto-de-figueiredo-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/augusto-de-figueiredo-1952/"
+  }
+ ],
+ "familySearchId": "G41M-FC4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-soares-1924/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "P37X-YCM",
+ "slug": "felismino-jose-do-nascimento-1894",
+ "name": "Felismino José do Nascimento",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1894",
+ "birthYear": 1894,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GKJN-ZS6",
+   "name": "Aurora Duarte Saraiva",
+   "slug": "aurora-duarte-saraiva-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aurora-duarte-saraiva-1900/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GKJN-DZM",
+   "name": "Damasio Saraiva Nascimento",
+   "slug": "damasio-saraiva-nascimento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/damasio-saraiva-nascimento/"
+  }
+ ],
+ "familySearchId": "P37X-YCM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/felismino-jose-do-nascimento-1894/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

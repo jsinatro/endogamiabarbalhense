@@ -1,0 +1,32 @@
+{
+ "id": "G32G-RM7",
+ "slug": "francisco-saraiva-de-figueiredo-1942",
+ "name": "Francisco Saraiva de Figueiredo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1942",
+ "birthYear": 1942,
+ "birthPlace": null,
+ "deathDate": "1942",
+ "deathYear": 1942,
+ "deathPlace": null,
+ "father": {
+  "id": "G32L-SP9",
+  "name": "José Saraiva de Figueiredo",
+  "slug": "jose-saraiva-de-figueiredo-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-figueiredo-1893/"
+ },
+ "mother": {
+  "id": "G322-1DP",
+  "name": "Hosmina Saraiva de Figueiredo",
+  "slug": "hosmina-saraiva-de-figueiredo-1916",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/hosmina-saraiva-de-figueiredo-1916/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G32G-RM7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-figueiredo-1942/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -18,12 +18,19 @@
  },
  "mother": {
   "id": "LDF2-7DZ",
-  "name": "Antônia Alves de Carvalho Leite",
+  "name": "Antonia Alves de Sousa",
   "slug": "antonia-alves-de-carvalho-leite",
   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
  },
  "spouses": [],
- "children": [],
+ "children": [
+  {
+   "id": "GVNT-XMN",
+   "name": "Papirio Carleial Júnior",
+   "slug": "papirio-carleial-junior-1960",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/papirio-carleial-junior-1960/"
+  }
+ ],
  "familySearchId": "LBQB-HZK",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/papirio-carleial-1916/",

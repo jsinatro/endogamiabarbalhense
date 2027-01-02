@@ -30,12 +30,43 @@
  "spouses": [
   {
    "id": "GV5V-WTC",
-   "name": "Raimundo Francisco Viardo",
+   "name": "Raymundo Francisco Viardo",
    "slug": "raimundo-francisco-viardo-1862",
    "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "GV95-HKR",
+   "name": "Cícero Francisco Viardo",
+   "slug": "cicero-francisco-viardo-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-francisco-viardo-1890/"
+  },
+  {
+   "id": "G6PB-YFZ",
+   "name": "José Viardo Saraiva",
+   "slug": "jose-viardo-saraiva-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-saraiva-1893/"
+  },
+  {
+   "id": "PZGZ-RJB",
+   "name": "Raimunda Viardo",
+   "slug": "raimunda-viardo-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-viardo-1897/"
+  },
+  {
+   "id": "G64K-6DV",
+   "name": "Aflaudizio Saraiva Viardo",
+   "slug": "aflaudizio-saraiva-viardo-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aflaudizio-saraiva-viardo-1898/"
+  },
+  {
+   "id": "GV95-Q8V",
+   "name": "Antônio Saraiva de Jesus",
+   "slug": "antonio-saraiva-de-jesus-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-jesus-1902/"
+  }
+ ],
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/",

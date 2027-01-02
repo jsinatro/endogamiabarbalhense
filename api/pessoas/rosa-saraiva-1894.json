@@ -1,0 +1,32 @@
+{
+ "id": "PCWH-Y7L",
+ "slug": "rosa-saraiva-1894",
+ "name": "Rosa Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1894",
+ "birthYear": 1894,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "PCWC-W61",
+  "name": "Joaquim Ferreira de Sá Barreto",
+  "slug": "joaquim-ferreira-de-sa-barreto",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-ferreira-de-sa-barreto/"
+ },
+ "mother": {
+  "id": "GPVH-NBX",
+  "name": "Brazilina Maria de Jesus",
+  "slug": "brazilina-maria-de-jesus-1863",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/brazilina-maria-de-jesus-1863/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PCWH-Y7L",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-saraiva-1894/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

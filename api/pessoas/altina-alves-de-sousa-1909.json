@@ -20,7 +20,7 @@
  },
  "mother": {
   "id": "GDK3-P1D",
-  "name": "Maria da Glória Alves",
+  "name": "Maria da Gloria Alves",
   "slug": "maria-da-gloria-alves",
   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
  },
@@ -30,6 +30,12 @@
    "name": "José Joaquim dos Santos",
    "slug": "jose-joaquim-dos-santos-1928",
    "url": "https://endogamiabarbalhense.com.br/pessoas/jose-joaquim-dos-santos-1928/"
+  },
+  {
+   "id": "GKHP-RXS",
+   "name": "José Joaquim dos Santos",
+   "slug": "jose-joaquim-dos-santos-1928-gkhp-rxs",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-joaquim-dos-santos-1928-gkhp-rxs/"
   }
  ],
  "children": [],

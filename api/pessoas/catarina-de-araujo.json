@@ -1,0 +1,42 @@
+{
+ "id": "GDJL-GT4",
+ "slug": "catarina-de-araujo",
+ "name": "Catarina De Araujo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1588",
+ "birthYear": 1588,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDJL-8DF",
+   "name": "Domingos Pereira",
+   "slug": "domingos-pereira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-pereira/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDZP-7DC",
+   "name": "Sebastião de Araújo Pereira",
+   "slug": "sebastiao-de-araujo-pereira-1609",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-de-araujo-pereira-1609/"
+  },
+  {
+   "id": "GDV7-D3T",
+   "name": "Maria de Araujo Pereira",
+   "slug": "maria-de-araujo-pereira-1612",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-araujo-pereira-1612/"
+  }
+ ],
+ "familySearchId": "GDJL-GT4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/catarina-de-araujo/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "G5LM-J9P",
+ "slug": "antonia-da-conceicao",
+ "name": "Antonia da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G5LM-KHS",
+   "name": "Pedro Francisco Viardo",
+   "slug": "pedro-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-francisco-viardo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G5LM-J9P",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-da-conceicao/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

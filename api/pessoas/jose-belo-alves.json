@@ -1,0 +1,45 @@
+{
+ "id": "GLTG-3XF",
+ "slug": "jose-belo-alves",
+ "name": "José Belo Alves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1930",
+ "birthYear": 1930,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "26 de fevereiro de 1982",
+ "deathYear": 1982,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-J9W",
+  "name": "João Manoel Alves",
+  "slug": "joao-manoel-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+ },
+ "mother": {
+  "id": "GDK3-XY7",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+ },
+ "spouses": [
+  {
+   "id": "PXLC-P4V",
+   "name": "Ana Victorino de Sousa",
+   "slug": "ana-victorino-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-victorino-de-sousa/"
+  },
+  {
+   "id": "PXLZ-7SG",
+   "name": "Amelia",
+   "slug": "amelia",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/amelia/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GLTG-3XF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-belo-alves/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

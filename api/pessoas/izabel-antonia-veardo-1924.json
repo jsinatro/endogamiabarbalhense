@@ -1,0 +1,46 @@
+{
+ "id": "G86F-DWZ",
+ "slug": "izabel-antonia-veardo-1924",
+ "name": "Izabel Antônia Veardo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1924",
+ "birthYear": 1924,
+ "birthPlace": null,
+ "deathDate": "2008",
+ "deathYear": 2008,
+ "deathPlace": null,
+ "father": {
+  "id": "GV95-HKR",
+  "name": "Cícero Francisco Viardo",
+  "slug": "cicero-francisco-viardo-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-francisco-viardo-1890/"
+ },
+ "mother": {
+  "id": "G235-HL6",
+  "name": "Antonia Maria de Jesus",
+  "slug": "antonia-maria-de-jesus-g235-hl6",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-de-jesus-g235-hl6/"
+ },
+ "spouses": [
+  {
+   "id": "G86D-BQ1",
+   "name": "Durvalino Francisco Viardo",
+   "slug": "durvalino-francisco-viardo-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/durvalino-francisco-viardo-1910/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G2CS-M1J",
+   "name": "Carlinda Francisca Viardo",
+   "slug": "carlinda-francisca-viardo-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlinda-francisca-viardo-1947/"
+  }
+ ],
+ "familySearchId": "G86F-DWZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-antonia-veardo-1924/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

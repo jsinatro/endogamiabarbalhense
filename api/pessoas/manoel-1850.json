@@ -1,0 +1,32 @@
+{
+ "id": "GG1T-KSZ",
+ "slug": "manoel-1850",
+ "name": "Manoel",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1850",
+ "birthYear": 1850,
+ "birthPlace": null,
+ "deathDate": "1856",
+ "deathYear": 1856,
+ "deathPlace": null,
+ "father": {
+  "id": "GG1T-7F6",
+  "name": "Saturnino José de Mello",
+  "slug": "saturnino-jose-de-mello",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-jose-de-mello/"
+ },
+ "mother": {
+  "id": "GG1T-PD4",
+  "name": "Joana Bezerra de Mello",
+  "slug": "joana-bezerra-de-mello-1821",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-bezerra-de-mello-1821/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GG1T-KSZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-1850/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

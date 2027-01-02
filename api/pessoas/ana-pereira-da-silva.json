@@ -1,0 +1,29 @@
+{
+ "id": "GKFT-3GB",
+ "slug": "ana-pereira-da-silva",
+ "name": "Ana Pereira da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G63R-MGW",
+   "name": "José Homero de Souza Lima",
+   "slug": "jose-homero-de-souza-lima-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-homero-de-souza-lima-1937/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GKFT-3GB",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-pereira-da-silva/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

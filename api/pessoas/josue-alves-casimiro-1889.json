@@ -1,13 +1,13 @@
 {
  "id": "GZCJ-SGN",
  "slug": "josue-alves-casimiro-1889",
- "name": "Josué Alves Casimiro",
+ "name": "Josué",
  "alternateNames": [],
  "sex": "M",
- "birthDate": "27 de julho de 1889",
+ "birthDate": "1889",
  "birthYear": 1889,
  "birthPlace": "Sousa, Paraíba, Brasil",
- "deathDate": "29 de março de 1966",
+ "deathDate": "1966",
  "deathYear": 1966,
  "deathPlace": "Sousa, Paraíba, Brasil",
  "father": {
@@ -39,7 +39,7 @@
   },
   {
    "id": "GL83-YRF",
-   "name": "Manoel Casimiro de Oliveira",
+   "name": "Manoel Casimiro de Andrade",
    "slug": "manoel-casimiro-de-oliveira-1929",
    "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-casimiro-de-oliveira-1929/"
   },
@@ -57,9 +57,15 @@
   },
   {
    "id": "GKT9-6DG",
-   "name": "Hermes Casimiro de Oliveira",
+   "name": "Hermes Casimiro de Andrade",
    "slug": "hermes-casimiro-de-oliveira-1932",
    "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-casimiro-de-oliveira-1932/"
+  },
+  {
+   "id": "PZ33-TFS",
+   "name": "José Casimiro de Andrade",
+   "slug": "jose-casimiro-de-oliveira-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-casimiro-de-oliveira-1917/"
   }
  ],
  "familySearchId": "GZCJ-SGN",

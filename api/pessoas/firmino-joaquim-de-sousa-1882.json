@@ -16,11 +16,16 @@
   "slug": "joaquim-goncalves-de-sousa",
   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-goncalves-de-sousa/"
  },
- "mother": null,
+ "mother": {
+  "id": "GLV8-L9D",
+  "name": "Maria Francisca do Espírito Santo",
+  "slug": "maria-francisca-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-do-espirito-santo/"
+ },
  "spouses": [
   {
    "id": "GDK3-P1D",
-   "name": "Maria da Glória Alves",
+   "name": "Maria da Gloria Alves",
    "slug": "maria-da-gloria-alves",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
   }

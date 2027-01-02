@@ -1,0 +1,39 @@
+{
+ "id": "GRPR-L58",
+ "slug": "rosendo-goncalves-dos-santos",
+ "name": "Rosendo Gonçalves dos Santos",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1910",
+ "birthYear": 1910,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GL4T-F7D",
+  "name": "Antônio Gonçalves dos Santos",
+  "slug": "antonio-goncalves-dos-santos",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-goncalves-dos-santos/"
+ },
+ "mother": {
+  "id": "GL4T-8XS",
+  "name": "Maria Reinalda de Sousa",
+  "slug": "maria-reinalda-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-reinalda-de-sousa/"
+ },
+ "spouses": [
+  {
+   "id": "GRPR-XBD",
+   "name": "Celestina Maria da Conceição",
+   "slug": "celestina-maria-da-conceicao-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/celestina-maria-da-conceicao-1906/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GRPR-L58",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosendo-goncalves-dos-santos/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

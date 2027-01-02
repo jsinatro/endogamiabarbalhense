@@ -1,0 +1,52 @@
+{
+ "id": "GM86-KV2",
+ "slug": "rosa-saraiva-monteiro-1927",
+ "name": "Rosa Saraiva Monteiro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1927",
+ "birthYear": 1927,
+ "birthPlace": null,
+ "deathDate": "2018",
+ "deathYear": 2018,
+ "deathPlace": null,
+ "father": {
+  "id": "GM86-JN5",
+  "name": "Raimundo Monteiro Saraiva",
+  "slug": "raimundo-monteiro-saraiva-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-monteiro-saraiva-1892/"
+ },
+ "mother": {
+  "id": "GM86-N6G",
+  "name": "Isabel Saraiva Monteiro",
+  "slug": "isabel-saraiva-monteiro-1891",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-saraiva-monteiro-1891/"
+ },
+ "spouses": [
+  {
+   "id": "P895-81F",
+   "name": "Antonio Saraiva Monteiro Oliveira",
+   "slug": "antonio-saraiva-monteiro-oliveira-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-monteiro-oliveira-1914/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G1W5-H7W",
+   "name": "Maria Tercy Saraiva Monteiro",
+   "slug": "maria-tercy-saraiva-monteiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-tercy-saraiva-monteiro/"
+  },
+  {
+   "id": "GTNS-PVM",
+   "name": "José Saraiva Monteiro",
+   "slug": "jose-saraiva-monteiro-gtns-pvm",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-monteiro-gtns-pvm/"
+  }
+ ],
+ "familySearchId": "GM86-KV2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-saraiva-monteiro-1927/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "GTT3-BH4",
+ "slug": "francisco-jose-de-lima",
+ "name": "Francisco José de Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1850",
+ "birthYear": 1850,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "27 de maio de 1887",
+ "deathYear": 1887,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6YD-R58",
+   "name": "Mariana Vieira Cavalcante",
+   "slug": "mariana-vieira-cavalcante-1853",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KLGC-HB2",
+   "name": "Maria Vidal de Lima",
+   "slug": "maria-vidal-de-lima-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vidal-de-lima-1874/"
+  },
+  {
+   "id": "KLGC-CVL",
+   "name": "Antonia Vidal de Lima",
+   "slug": "antonia-vidal-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+  },
+  {
+   "id": "PFH2-YYK",
+   "name": "Francisco",
+   "slug": "francisco-1879",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-1879/"
+  },
+  {
+   "id": "KLGC-CMF",
+   "name": "Francisco Vidal de Lima",
+   "slug": "francisco-vidal-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-vidal-de-lima/"
+  },
+  {
+   "id": "KLGC-ZS7",
+   "name": "José Vidal de Lima",
+   "slug": "jose-vidal-de-lima-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vidal-de-lima-1883/"
+  },
+  {
+   "id": "GGW2-2VC",
+   "name": "Sebastião Vidal de Lima",
+   "slug": "sebastiao-vidal-de-lima-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-vidal-de-lima-1885/"
+  },
+  {
+   "id": "GD22-7NT",
+   "name": "Ana Vidal de Lima",
+   "slug": "ana-vidal-de-lima-1886",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+  }
+ ],
+ "familySearchId": "GTT3-BH4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

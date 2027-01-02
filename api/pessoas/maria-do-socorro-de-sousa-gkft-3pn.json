@@ -1,0 +1,29 @@
+{
+ "id": "GKFT-3PN",
+ "slug": "maria-do-socorro-de-sousa-gkft-3pn",
+ "name": "Maria do Socorro de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G635-Y6Z",
+   "name": "Vicente de Sousa Lima",
+   "slug": "vicente-de-sousa-lima-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-de-sousa-lima-1935/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GKFT-3PN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-socorro-de-sousa-gkft-3pn/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

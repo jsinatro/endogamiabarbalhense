@@ -30,9 +30,34 @@
    "name": "Justina Maria de Jesus",
    "slug": "justina-maria-de-jesus",
    "url": "https://endogamiabarbalhense.com.br/pessoas/justina-maria-de-jesus/"
+  },
+  {
+   "id": "GLVH-GJ3",
+   "name": "Justina Maria do Espírito Santo",
+   "slug": "justina-maria-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/justina-maria-do-espirito-santo/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "GLVH-GJF",
+   "name": "Manuel Francisco Viardo",
+   "slug": "manuel-francisco-viardo-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-francisco-viardo-1868/"
+  },
+  {
+   "id": "GLVH-GQ7",
+   "name": "Maria",
+   "slug": "maria-glvh-gq7",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-glvh-gq7/"
+  },
+  {
+   "id": "GLVH-G9K",
+   "name": "Antônio",
+   "slug": "antonio-glvh-g9k",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-glvh-g9k/"
+  }
+ ],
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo-gp62-ztz/",

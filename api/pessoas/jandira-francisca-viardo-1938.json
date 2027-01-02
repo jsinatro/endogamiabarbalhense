@@ -1,0 +1,39 @@
+{
+ "id": "G2Q9-6ZC",
+ "slug": "jandira-francisca-viardo-1938",
+ "name": "Jandira Francisca Viardo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1938",
+ "birthYear": 1938,
+ "birthPlace": null,
+ "deathDate": "2011",
+ "deathYear": 2011,
+ "deathPlace": null,
+ "father": {
+  "id": "GK63-1VK",
+  "name": "Adornirio Francisco Viardo",
+  "slug": "adornirio-francisco-viardo-1903",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/adornirio-francisco-viardo-1903/"
+ },
+ "mother": {
+  "id": "GK6Q-JBC",
+  "name": "Jacinta Viardo",
+  "slug": "jacinta-viardo-1917",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jacinta-viardo-1917/"
+ },
+ "spouses": [],
+ "children": [
+  {
+   "id": "PWH2-1NQ",
+   "name": "Benetido",
+   "slug": "benetido-1964",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benetido-1964/"
+  }
+ ],
+ "familySearchId": "G2Q9-6ZC",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jandira-francisca-viardo-1938/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

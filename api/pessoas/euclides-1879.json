@@ -1,0 +1,47 @@
+{
+ "id": "PMW8-485",
+ "slug": "euclides-1879",
+ "name": "Euclides",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1879",
+ "birthYear": 1879,
+ "birthPlace": null,
+ "deathDate": "1927",
+ "deathYear": 1927,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [],
+ "children": [
+  {
+   "id": "GKF1-PBK",
+   "name": "Pedro Bezerra da Nóbrega",
+   "slug": "pedro-alves-da-nobrega-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-da-nobrega-1911/"
+  },
+  {
+   "id": "GKF1-ZFW",
+   "name": "José Euclides Bezerra da Nóbrega",
+   "slug": "jose-euclides-da-nobrega",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-euclides-da-nobrega/"
+  },
+  {
+   "id": "GP4J-VQH",
+   "name": "Maria Olindina Bezerra da Nóbrega",
+   "slug": "maria-olindina-da-nobrega-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olindina-da-nobrega-1914/"
+  },
+  {
+   "id": "GKNM-45B",
+   "name": "Joaquim Euclides Bezerra da Nóbrega",
+   "slug": "joaquim-euclides-bezerra-da-nobrega-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-euclides-bezerra-da-nobrega-1916/"
+  }
+ ],
+ "familySearchId": "PMW8-485",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-1879/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

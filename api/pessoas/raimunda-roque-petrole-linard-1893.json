@@ -1,0 +1,42 @@
+{
+ "id": "GMBT-3YH",
+ "slug": "raimunda-roque-petrole-linard-1893",
+ "name": "Raimunda Roque Petrole Linard",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1893",
+ "birthYear": 1893,
+ "birthPlace": null,
+ "deathDate": "2017",
+ "deathYear": 2017,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G6PB-YFZ",
+   "name": "José Viardo Saraiva",
+   "slug": "jose-viardo-saraiva-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-saraiva-1893/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GMZ4-STQ",
+   "name": "José Linard Saraiva",
+   "slug": "jose-linard-saraiva-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-linard-saraiva-1926/"
+  },
+  {
+   "id": "G6PB-BV2",
+   "name": "Irene Linard",
+   "slug": "irene-linard",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/irene-linard/"
+  }
+ ],
+ "familySearchId": "GMBT-3YH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-roque-petrole-linard-1893/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

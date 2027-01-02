@@ -12,13 +12,13 @@
  "deathPlace": "Barbalha, Ceará, Brasil",
  "father": {
   "id": "KLGC-CJR",
-  "name": "Joaquim Alves de Sousa",
+  "name": "Joaquim Alves de Souza",
   "slug": "joaquim-alves-de-sousa",
   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
  },
  "mother": {
   "id": "KLGC-CVL",
-  "name": "Antônia Vidal de Lima",
+  "name": "Antonia Vidal de Lima",
   "slug": "antonia-vidal-de-lima",
   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
  },
@@ -28,6 +28,12 @@
    "name": "Maria Eliza de Sousa Malaquias",
    "slug": "maria-eliza-de-sousa-malaquias-1921",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-eliza-de-sousa-malaquias-1921/"
+  },
+  {
+   "id": "GDHQ-NT3",
+   "name": "Maria do Carmo de Sousa",
+   "slug": "maria-do-carmo-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
   }
  ],
  "children": [],

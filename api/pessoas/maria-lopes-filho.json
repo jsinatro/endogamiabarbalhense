@@ -1,0 +1,36 @@
+{
+ "id": "GPRW-XP4",
+ "slug": "maria-lopes-filho",
+ "name": "Maria Lopes Filho",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPRW-XX1",
+   "name": "Vicente Lopes Filho",
+   "slug": "vicente-lopes-filho-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lopes-filho-1926/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPRW-MX7",
+   "name": "Carlos Edilton Lopes",
+   "slug": "carlos-edilton-lopes-1963",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlos-edilton-lopes-1963/"
+  }
+ ],
+ "familySearchId": "GPRW-XP4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-filho/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

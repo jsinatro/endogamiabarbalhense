@@ -1,0 +1,46 @@
+{
+ "id": "G41R-GB5",
+ "slug": "raimundo-aurelio-chaves-1923",
+ "name": "Raimundo Aurélio Chaves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1923",
+ "birthYear": 1923,
+ "birthPlace": null,
+ "deathDate": "2000",
+ "deathYear": 2000,
+ "deathPlace": null,
+ "father": {
+  "id": "G9VS-Q9N",
+  "name": "João Soares do Nascimento",
+  "slug": "joao-soares-do-nascimento-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-do-nascimento-1889/"
+ },
+ "mother": {
+  "id": "G9VS-Q9J",
+  "name": "Angélica Aurélia Chaves",
+  "slug": "angelica-aurelia-chaves-1891",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/angelica-aurelia-chaves-1891/"
+ },
+ "spouses": [
+  {
+   "id": "GHMW-Q32",
+   "name": "Eugênia Maria de Jesus",
+   "slug": "eugenia-maria-de-jesus-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eugenia-maria-de-jesus-1933/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G41B-F86",
+   "name": "José Ibirai de Figueiredo",
+   "slug": "jose-ibirai-de-figueiredo-1953",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-ibirai-de-figueiredo-1953/"
+  }
+ ],
+ "familySearchId": "G41R-GB5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-aurelio-chaves-1923/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

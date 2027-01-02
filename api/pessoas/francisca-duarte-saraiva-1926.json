@@ -1,0 +1,32 @@
+{
+ "id": "PCRV-HGG",
+ "slug": "francisca-duarte-saraiva-1926",
+ "name": "Francisca Duarte Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1926",
+ "birthYear": 1926,
+ "birthPlace": null,
+ "deathDate": "1990",
+ "deathYear": 1990,
+ "deathPlace": null,
+ "father": {
+  "id": "KHCB-BND",
+  "name": "Manoel Duarte Saraiva",
+  "slug": "manoel-duarte-saraiva-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-duarte-saraiva-1890/"
+ },
+ "mother": {
+  "id": "GG36-J2H",
+  "name": "Raimunda Duarte Saraiva",
+  "slug": "raimunda-duarte-saraiva-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-duarte-saraiva-1897/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PCRV-HGG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-duarte-saraiva-1926/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "PH6M-M6K",
+ "slug": "maria-jose-de-jesus",
+ "name": "Maria José de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1852",
+ "birthYear": 1852,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "11 de setembro de 1871",
+ "deathYear": 1871,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GTT3-BR4",
+   "name": "José Vieira Cavalcante",
+   "slug": "jose-vieira-cavalcante",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vieira-cavalcante/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PH6M-M6K",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-de-jesus/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

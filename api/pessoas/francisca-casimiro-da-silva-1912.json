@@ -4,13 +4,18 @@
  "name": "Francisca Casimiro da Silva",
  "alternateNames": [],
  "sex": "F",
- "birthDate": "27 de agosto de 1912",
+ "birthDate": "1912",
  "birthYear": 1912,
  "birthPlace": "Sousa, Paraíba, Brasil",
- "deathDate": "25 de novembro de 1979",
+ "deathDate": "1979",
  "deathYear": 1979,
  "deathPlace": "Sousa, Paraíba, Brasil",
- "father": null,
+ "father": {
+  "id": "MKS6-FP2",
+  "name": "José Sobrinho",
+  "slug": "jose-alves-casimiro-sobrinho-1872",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-casimiro-sobrinho-1872/"
+ },
  "mother": null,
  "spouses": [
   {

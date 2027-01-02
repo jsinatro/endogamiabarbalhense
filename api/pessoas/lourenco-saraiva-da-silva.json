@@ -10,7 +10,12 @@
  "deathDate": "antes de 1845",
  "deathYear": 1845,
  "deathPlace": "Crato, Ceará, Brasil",
- "father": null,
+ "father": {
+  "id": "PNG9-C8Q",
+  "name": "Alferes Lourenço Saraiva da Silva",
+  "slug": "alferes-lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/alferes-lourenco-saraiva-da-silva/"
+ },
  "mother": null,
  "spouses": [
   {

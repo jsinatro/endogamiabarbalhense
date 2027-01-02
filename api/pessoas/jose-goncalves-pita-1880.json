@@ -1,0 +1,29 @@
+{
+ "id": "PVHV-S57",
+ "slug": "jose-goncalves-pita-1880",
+ "name": "José Gonçalves Pita",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1880",
+ "birthYear": 1880,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PVHJ-ZZT",
+   "name": "Raymunda Saraiva de Jesus",
+   "slug": "raymunda-saraiva-de-jesus-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymunda-saraiva-de-jesus-1889/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PVHV-S57",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-goncalves-pita-1880/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

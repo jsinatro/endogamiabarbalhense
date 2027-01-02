@@ -28,12 +28,25 @@
  "spouses": [
   {
    "id": "GPFQ-NCV",
-   "name": "Miguel David de Sant'Ana",
+   "name": "Miguel David de Sant'ana",
    "slug": "miguel-david-de-sant-ana-1926",
    "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-david-de-sant-ana-1926/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "GB8M-98Y",
+   "name": "Francisca de Sousa Lima",
+   "slug": "francisca-de-sousa-lima-1948",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-de-sousa-lima-1948/"
+  },
+  {
+   "id": "PCKF-JZP",
+   "name": "Francisca do Socorro Santana",
+   "slug": "francisca-do-socorro-santana",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-do-socorro-santana/"
+  }
+ ],
  "familySearchId": "G6MF-Q7K",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-de-sousa-lima-1920/",

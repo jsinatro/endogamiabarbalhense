@@ -1,0 +1,29 @@
+{
+ "id": "PXLC-P4V",
+ "slug": "ana-victorino-de-sousa",
+ "name": "Ana Victorino de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GLTG-3XF",
+   "name": "José Belo Alves",
+   "slug": "jose-belo-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-belo-alves/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PXLC-P4V",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-victorino-de-sousa/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
