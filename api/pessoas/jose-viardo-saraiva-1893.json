@@ -1,0 +1,52 @@
+{
+ "id": "G6PB-YFZ",
+ "slug": "jose-viardo-saraiva-1893",
+ "name": "José Viardo Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1893",
+ "birthYear": 1893,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GV5V-WTC",
+  "name": "Raymundo Francisco Viardo",
+  "slug": "raimundo-francisco-viardo-1862",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
+ },
+ "mother": {
+  "id": "GLKS-7YF",
+  "name": "Maria Caminha de Assis",
+  "slug": "maria-caminha-de-assis-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/"
+ },
+ "spouses": [
+  {
+   "id": "GMBT-3YH",
+   "name": "Raimunda Roque Petrole Linard",
+   "slug": "raimunda-roque-petrole-linard-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-roque-petrole-linard-1893/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GMZ4-STQ",
+   "name": "José Linard Saraiva",
+   "slug": "jose-linard-saraiva-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-linard-saraiva-1926/"
+  },
+  {
+   "id": "G6PB-BV2",
+   "name": "Irene Linard",
+   "slug": "irene-linard",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/irene-linard/"
+  }
+ ],
+ "familySearchId": "G6PB-YFZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-saraiva-1893/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

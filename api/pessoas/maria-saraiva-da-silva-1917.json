@@ -1,0 +1,48 @@
+{
+ "id": "P3BC-2QG",
+ "slug": "maria-saraiva-da-silva-1917",
+ "name": "Maria Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1917",
+ "birthYear": 1917,
+ "birthPlace": null,
+ "deathDate": "2011",
+ "deathYear": 2011,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P3BC-BD6",
+   "name": "José Saraiva Duarte de Freitas",
+   "slug": "jose-saraiva-duarte-de-freitas-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-duarte-de-freitas-1914/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PWC3-2C9",
+   "name": "Maria Gizelva Saraiva Duarte",
+   "slug": "maria-gizelva-saraiva-duarte-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gizelva-saraiva-duarte-1937/"
+  },
+  {
+   "id": "PMFK-5VX",
+   "name": "Geraldo Saraiva Duarte",
+   "slug": "geraldo-saraiva-duarte-1942",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-saraiva-duarte-1942/"
+  },
+  {
+   "id": "PXGD-7F6",
+   "name": "Nicomedio Saraiva Duarte",
+   "slug": "nicomedio-saraiva-duarte-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/nicomedio-saraiva-duarte-1952/"
+  }
+ ],
+ "familySearchId": "P3BC-2QG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-silva-1917/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

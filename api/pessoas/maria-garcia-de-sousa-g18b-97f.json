@@ -1,0 +1,36 @@
+{
+ "id": "G18B-97F",
+ "slug": "maria-garcia-de-sousa-g18b-97f",
+ "name": "Maria Garcia de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLQW-SV4",
+   "name": "Vicente Apolinário de Sousa",
+   "slug": "vicente-apolinario-de-sousa-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G18Y-XG8",
+   "name": "José de Sousa",
+   "slug": "jose-de-sousa-1948",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-1948/"
+  }
+ ],
+ "familySearchId": "G18B-97F",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-garcia-de-sousa-g18b-97f/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

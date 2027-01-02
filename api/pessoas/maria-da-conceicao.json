@@ -1,0 +1,42 @@
+{
+ "id": "G5LM-J93",
+ "slug": "maria-da-conceicao",
+ "name": "Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G5LM-KHS",
+   "name": "Pedro Francisco Viardo",
+   "slug": "pedro-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-francisco-viardo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G5LM-1N9",
+   "name": "Maria",
+   "slug": "maria-g5lm-1n9",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-g5lm-1n9/"
+  },
+  {
+   "id": "G5LM-KM7",
+   "name": "Anna",
+   "slug": "anna",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna/"
+  }
+ ],
+ "familySearchId": "G5LM-J93",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-conceicao/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

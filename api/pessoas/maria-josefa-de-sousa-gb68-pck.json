@@ -1,0 +1,32 @@
+{
+ "id": "GB68-PCK",
+ "slug": "maria-josefa-de-sousa-gb68-pck",
+ "name": "Maria Josefa de Sousa",
+ "alternateNames": [
+  "Maria Josefa de Oliveira",
+  "Maria Zenida de Oliveira"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG3Y-HZ6",
+   "name": "Manoel Sisino de Sousa Lima",
+   "slug": "manoel-sisino-de-sousa-lima-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-sisino-de-sousa-lima-1933/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GB68-PCK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-josefa-de-sousa-gb68-pck/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

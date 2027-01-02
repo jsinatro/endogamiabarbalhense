@@ -1,0 +1,29 @@
+{
+ "id": "GPX3-HTK",
+ "slug": "jose-soares-da-costa-1895",
+ "name": "José Soares da Costa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "8 de outubro de 1895",
+ "birthYear": 1895,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "10 de abril de 1977",
+ "deathYear": 1977,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GV47-XBN",
+   "name": "Francisca Ana de Jesus",
+   "slug": "francisca-ana-de-jesus-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-ana-de-jesus-1923/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPX3-HTK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-soares-da-costa-1895/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

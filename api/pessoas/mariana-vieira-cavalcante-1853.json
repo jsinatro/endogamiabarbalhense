@@ -1,0 +1,77 @@
+{
+ "id": "P6YD-R58",
+ "slug": "mariana-vieira-cavalcante-1853",
+ "name": "Mariana Vieira Cavalcante",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1853",
+ "birthYear": 1853,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "Dep 1918",
+ "deathYear": 1918,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "PXPL-G8Z",
+  "name": "Vieira Cavalcante",
+  "slug": "vieira-cavalcante",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vieira-cavalcante/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GTT3-BH4",
+   "name": "Francisco José de Lima",
+   "slug": "francisco-jose-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KLGC-HB2",
+   "name": "Maria Vidal de Lima",
+   "slug": "maria-vidal-de-lima-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vidal-de-lima-1874/"
+  },
+  {
+   "id": "KLGC-CVL",
+   "name": "Antonia Vidal de Lima",
+   "slug": "antonia-vidal-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+  },
+  {
+   "id": "PFH2-YYK",
+   "name": "Francisco",
+   "slug": "francisco-1879",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-1879/"
+  },
+  {
+   "id": "KLGC-CMF",
+   "name": "Francisco Vidal de Lima",
+   "slug": "francisco-vidal-de-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-vidal-de-lima/"
+  },
+  {
+   "id": "KLGC-ZS7",
+   "name": "José Vidal de Lima",
+   "slug": "jose-vidal-de-lima-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vidal-de-lima-1883/"
+  },
+  {
+   "id": "GGW2-2VC",
+   "name": "Sebastião Vidal de Lima",
+   "slug": "sebastiao-vidal-de-lima-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-vidal-de-lima-1885/"
+  },
+  {
+   "id": "GD22-7NT",
+   "name": "Ana Vidal de Lima",
+   "slug": "ana-vidal-de-lima-1886",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+  }
+ ],
+ "familySearchId": "P6YD-R58",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

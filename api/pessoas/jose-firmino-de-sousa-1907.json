@@ -18,7 +18,7 @@
  },
  "mother": {
   "id": "GDK3-P1D",
-  "name": "Maria da Glória Alves",
+  "name": "Maria da Gloria Alves",
   "slug": "maria-da-gloria-alves",
   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
  },
@@ -28,30 +28,36 @@
    "name": "Etelvina Maria da Conceição",
    "slug": "etelvina-maria-da-conceicao",
    "url": "https://endogamiabarbalhense.com.br/pessoas/etelvina-maria-da-conceicao/"
+  },
+  {
+   "id": "GKHR-L78",
+   "name": "Etelvina Maria da Conceição",
+   "slug": "etelvina-maria-da-conceicao-gkhr-l78",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/etelvina-maria-da-conceicao-gkhr-l78/"
   }
  ],
  "children": [
   {
    "id": "PFDK-TRM",
-   "name": "Maria de Fátima",
+   "name": "Maria de Fatima",
    "slug": "maria-de-fatima-1953",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-1953/"
   },
   {
    "id": "GPCP-M2B",
-   "name": "Francisco Firmino de Sousa",
+   "name": "Francisco",
    "slug": "francisco-firmino-de-sousa-1950",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-firmino-de-sousa-1950/"
   },
   {
    "id": "GPCG-1DC",
-   "name": "Maria de Sousa",
+   "name": "Maria",
    "slug": "maria-de-sousa-1945",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-1945/"
   },
   {
    "id": "GPCP-4H7",
-   "name": "Francisca Firmina de Sousa",
+   "name": "Francisca",
    "slug": "francisca-firmina-de-sousa-1947",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-firmina-de-sousa-1947/"
   }

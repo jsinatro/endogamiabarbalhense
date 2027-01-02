@@ -1,0 +1,32 @@
+{
+ "id": "P3DF-WPG",
+ "slug": "maria-marlene",
+ "name": "Maria Marlene",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "2024",
+ "deathYear": 2024,
+ "deathPlace": null,
+ "father": {
+  "id": "GRLQ-9GY",
+  "name": "João Cornélio da Silva",
+  "slug": "joao-cornelio-da-silva-1924",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cornelio-da-silva-1924/"
+ },
+ "mother": {
+  "id": "P3DX-HH6",
+  "name": "Jovelina Ana De Jesus",
+  "slug": "jovelina-ana-de-jesus-1926",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jovelina-ana-de-jesus-1926/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "P3DF-WPG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-marlene/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

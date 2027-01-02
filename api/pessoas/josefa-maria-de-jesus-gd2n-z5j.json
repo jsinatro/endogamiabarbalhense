@@ -1,0 +1,36 @@
+{
+ "id": "GD2N-Z5J",
+ "slug": "josefa-maria-de-jesus-gd2n-z5j",
+ "name": "Josefa Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GD2N-Z7P",
+   "name": "Manoel da Silva Caldas",
+   "slug": "manoel-da-silva-caldas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-da-silva-caldas/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDH4-WLF",
+   "name": "João da Silva Caldas",
+   "slug": "joao-da-silva-caldas-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+  }
+ ],
+ "familySearchId": "GD2N-Z5J",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-de-jesus-gd2n-z5j/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

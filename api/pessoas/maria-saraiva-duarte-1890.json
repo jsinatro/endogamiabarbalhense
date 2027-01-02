@@ -1,0 +1,36 @@
+{
+ "id": "P87Q-G6Z",
+ "slug": "maria-saraiva-duarte-1890",
+ "name": "Maria Saraiva Duarte",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1890",
+ "birthYear": 1890,
+ "birthPlace": null,
+ "deathDate": "1915",
+ "deathYear": 1915,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPVH-2HR",
+   "name": "Antônio Saraiva de Araújo",
+   "slug": "antonio-saraiva-de-araujo-1888",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-araujo-1888/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P3BC-BD6",
+   "name": "José Saraiva Duarte de Freitas",
+   "slug": "jose-saraiva-duarte-de-freitas-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-duarte-de-freitas-1914/"
+  }
+ ],
+ "familySearchId": "P87Q-G6Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-duarte-1890/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

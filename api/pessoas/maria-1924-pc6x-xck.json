@@ -1,0 +1,32 @@
+{
+ "id": "PC6X-XCK",
+ "slug": "maria-1924-pc6x-xck",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "30 de março de 1924",
+ "birthYear": 1924,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "MQC4-NYD",
+  "name": "Juvelino Furtado de Medeiros",
+  "slug": "juvelino-furtado-de-medeiros-1885",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/juvelino-furtado-de-medeiros-1885/"
+ },
+ "mother": {
+  "id": "KCLG-P1G",
+  "name": "Ana Apolinário de Sousa",
+  "slug": "ana-apolinario-de-sousa-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-apolinario-de-sousa-1890/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PC6X-XCK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1924-pc6x-xck/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

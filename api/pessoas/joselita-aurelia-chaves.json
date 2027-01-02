@@ -1,0 +1,58 @@
+{
+ "id": "G41B-5R8",
+ "slug": "joselita-aurelia-chaves",
+ "name": "Joselita Aurélia Chaves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G9VS-Q9N",
+  "name": "João Soares do Nascimento",
+  "slug": "joao-soares-do-nascimento-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-do-nascimento-1889/"
+ },
+ "mother": {
+  "id": "G9VS-Q9J",
+  "name": "Angélica Aurélia Chaves",
+  "slug": "angelica-aurelia-chaves-1891",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/angelica-aurelia-chaves-1891/"
+ },
+ "spouses": [
+  {
+   "id": "G41B-K6C",
+   "name": "Sebastião de Figueiredo Soares",
+   "slug": "sebastiao-de-figueiredo-soares",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-de-figueiredo-soares/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G41B-YMM",
+   "name": "Maria do Socorro de Figueiredo Soares",
+   "slug": "maria-do-socorro-de-figueiredo-soares-1955",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-socorro-de-figueiredo-soares-1955/"
+  },
+  {
+   "id": "G411-QVK",
+   "name": "Acurcio de Figueiredo Soares",
+   "slug": "acurcio-de-figueiredo-soares-1961",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/acurcio-de-figueiredo-soares-1961/"
+  },
+  {
+   "id": "G41B-K1J",
+   "name": "Zuila de Figueiredo Soares",
+   "slug": "zuila-de-figueiredo-soares-1964",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/zuila-de-figueiredo-soares-1964/"
+  }
+ ],
+ "familySearchId": "G41B-5R8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joselita-aurelia-chaves/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

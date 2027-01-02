@@ -1,0 +1,40 @@
+{
+ "id": "GTT3-BR4",
+ "slug": "jose-vieira-cavalcante",
+ "name": "José Vieira Cavalcante",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "PXPL-G8Z",
+  "name": "Vieira Cavalcante",
+  "slug": "vieira-cavalcante",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vieira-cavalcante/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PH6M-M6K",
+   "name": "Maria José de Jesus",
+   "slug": "maria-jose-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-de-jesus/"
+  },
+  {
+   "id": "GTTQ-4NV",
+   "name": "Antônia Francisca do Amor Divino",
+   "slug": "antonia-francisca-do-amor-divino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-francisca-do-amor-divino/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GTT3-BR4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vieira-cavalcante/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

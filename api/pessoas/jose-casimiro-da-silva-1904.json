@@ -7,13 +7,18 @@
   "José Cassimiro de Olivera"
  ],
  "sex": "M",
- "birthDate": "4 de julho de 1904",
+ "birthDate": "1904",
  "birthYear": 1904,
  "birthPlace": "Sousa, Paraíba, Brasil",
- "deathDate": "22 de janeiro de 1993",
+ "deathDate": "1993",
  "deathYear": 1993,
  "deathPlace": "Campina Grande, Paraíba, Brasil",
- "father": null,
+ "father": {
+  "id": "MKS6-FP2",
+  "name": "José Sobrinho",
+  "slug": "jose-alves-casimiro-sobrinho-1872",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-casimiro-sobrinho-1872/"
+ },
  "mother": null,
  "spouses": [
   {

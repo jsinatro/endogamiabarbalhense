@@ -1,0 +1,36 @@
+{
+ "id": "GKDW-VMV",
+ "slug": "maria-santos-saraiva-1898",
+ "name": "Maria Santos Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1898",
+ "birthYear": 1898,
+ "birthPlace": null,
+ "deathDate": "1924",
+ "deathYear": 1924,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GM86-JN5",
+   "name": "Raimundo Monteiro Saraiva",
+   "slug": "raimundo-monteiro-saraiva-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-monteiro-saraiva-1892/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GKDW-1FV",
+   "name": "Maria Saraiva Monteiro",
+   "slug": "maria-saraiva-monteiro-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-monteiro-1924/"
+  }
+ ],
+ "familySearchId": "GKDW-VMV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-santos-saraiva-1898/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

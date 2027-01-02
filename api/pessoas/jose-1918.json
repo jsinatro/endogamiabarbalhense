@@ -1,0 +1,32 @@
+{
+ "id": "GXZQ-6KR",
+ "slug": "jose-1918",
+ "name": "José",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1918",
+ "birthYear": 1918,
+ "birthPlace": null,
+ "deathDate": "1971",
+ "deathYear": 1971,
+ "deathPlace": null,
+ "father": {
+  "id": "G8B7-14Y",
+  "name": "Pedro Lopes",
+  "slug": "pedro-lopes-casimiro-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+ },
+ "mother": {
+  "id": "G8BW-9TR",
+  "name": "Raimunda",
+  "slug": "raimunda-idalina-dantas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GXZQ-6KR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-1918/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

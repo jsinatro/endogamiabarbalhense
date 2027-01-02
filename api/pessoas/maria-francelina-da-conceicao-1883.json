@@ -1,0 +1,42 @@
+{
+ "id": "GTGF-HD1",
+ "slug": "maria-francelina-da-conceicao-1883",
+ "name": "Maria Francelina da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1883",
+ "birthYear": 1883,
+ "birthPlace": null,
+ "deathDate": "1914",
+ "deathYear": 1914,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPVH-2HR",
+   "name": "Antônio Saraiva de Araújo",
+   "slug": "antonio-saraiva-de-araujo-1888",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-araujo-1888/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PFKJ-6JN",
+   "name": "José Saraiva de Araújo",
+   "slug": "jose-saraiva-de-araujo-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-araujo-1910/"
+  },
+  {
+   "id": "P3BC-BD6",
+   "name": "José Saraiva Duarte de Freitas",
+   "slug": "jose-saraiva-duarte-de-freitas-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-duarte-de-freitas-1914/"
+  }
+ ],
+ "familySearchId": "GTGF-HD1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francelina-da-conceicao-1883/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -16,7 +16,12 @@
   "slug": "severo-de-sousa-lima-1903",
   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
  },
- "mother": null,
+ "mother": {
+  "id": "KLGC-ZQZ",
+  "name": "Maria Hermina de Jesus",
+  "slug": "maria-hermina-de-jesus-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/"
+ },
  "spouses": [],
  "children": [],
  "familySearchId": "G63R-MG1",

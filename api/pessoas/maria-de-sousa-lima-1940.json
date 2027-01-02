@@ -1,17 +1,27 @@
 {
  "id": "GB8L-ML8",
  "slug": "maria-de-sousa-lima-1940",
- "name": "Maria de Sousa Lima",
+ "name": "Maria de Souza Lima",
  "alternateNames": [],
- "sex": "M",
- "birthDate": "1 de maio de 1940",
+ "sex": "F",
+ "birthDate": "1940",
  "birthYear": 1940,
  "birthPlace": "Barbalha, Ceará, Brasil",
- "deathDate": "7 de fevereiro de 1941",
+ "deathDate": "1941",
  "deathYear": 1941,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GDLM-86C",
+  "name": "Severo de Sousa Lima",
+  "slug": "severo-de-sousa-lima-1903",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+ },
+ "mother": {
+  "id": "KLGC-ZQZ",
+  "name": "Maria Hermina de Jesus",
+  "slug": "maria-hermina-de-jesus-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/"
+ },
  "spouses": [],
  "children": [],
  "familySearchId": "GB8L-ML8",

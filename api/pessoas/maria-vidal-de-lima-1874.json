@@ -13,12 +13,22 @@
  "deathDate": "9 de agosto de 1939",
  "deathYear": 1939,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GTT3-BH4",
+  "name": "Francisco José de Lima",
+  "slug": "francisco-jose-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/"
+ },
+ "mother": {
+  "id": "P6YD-R58",
+  "name": "Mariana Vieira Cavalcante",
+  "slug": "mariana-vieira-cavalcante-1853",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+ },
  "spouses": [
   {
    "id": "KLGC-HYG",
-   "name": "Severo Alves de Sousa",
+   "name": "Severo Alves de Souza",
    "slug": "severo-alves-de-sousa-1865",
    "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
   }

@@ -1,0 +1,39 @@
+{
+ "id": "PXNH-QSL",
+ "slug": "julio-1914",
+ "name": "Julio",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1914",
+ "birthYear": 1914,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GG8M-BJV",
+  "name": "José Domingos de Mello",
+  "slug": "jose-domingos-de-mello",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-domingos-de-mello/"
+ },
+ "mother": {
+  "id": "GG89-451",
+  "name": "Avelina Maria da Conceição",
+  "slug": "avelina-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/avelina-maria-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [
+  {
+   "id": "PXNC-MSV",
+   "name": "Serafina",
+   "slug": "serafina",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/serafina/"
+  }
+ ],
+ "familySearchId": "PXNH-QSL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/julio-1914/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

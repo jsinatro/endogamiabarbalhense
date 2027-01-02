@@ -1,0 +1,29 @@
+{
+ "id": "GT3G-Q83",
+ "slug": "maria-gertrudes-da-conceicao",
+ "name": "Maria Gertrudes da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPS6-B2T",
+   "name": "Antônio Joaquim de Sousa",
+   "slug": "antonio-joaquim-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-joaquim-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GT3G-Q83",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gertrudes-da-conceicao/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "GZCF-2HR",
+ "slug": "jose-antonio-de-carvalho-1900",
+ "name": "José Antonio de Carvalho",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1900",
+ "birthYear": 1900,
+ "birthPlace": null,
+ "deathDate": "1975",
+ "deathYear": 1975,
+ "deathPlace": null,
+ "father": {
+  "id": "GZCK-F5C",
+  "name": "Antonio José de Carvalho",
+  "slug": "antonio-jose-de-carvalho",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-jose-de-carvalho/"
+ },
+ "mother": {
+  "id": "G2ZX-R3G",
+  "name": "Maria Duarte Saraiva",
+  "slug": "maria-duarte-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "GZCF-XHL",
+   "name": "Josefa Saraiva",
+   "slug": "josefa-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-saraiva/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GZ4N-TQ6",
+   "name": "Francisca Saraiva de Carvalho",
+   "slug": "francisca-saraiva-de-carvalho-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-saraiva-de-carvalho-1924/"
+  },
+  {
+   "id": "G6JG-VXX",
+   "name": "Djanira Saraiva de Carvalho",
+   "slug": "djanira-saraiva-de-carvalho-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/djanira-saraiva-de-carvalho-1926/"
+  },
+  {
+   "id": "GZCK-24G",
+   "name": "Ideval Saraiva de Carvalho",
+   "slug": "ideval-saraiva-de-carvalho-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ideval-saraiva-de-carvalho-1930/"
+  },
+  {
+   "id": "GD1F-N9V",
+   "name": "Edvaldo Saraiva De Carvalho",
+   "slug": "edvaldo-saraiva-de-carvalho-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/edvaldo-saraiva-de-carvalho-1943/"
+  }
+ ],
+ "familySearchId": "GZCF-2HR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-antonio-de-carvalho-1900/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

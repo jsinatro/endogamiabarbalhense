@@ -1,0 +1,29 @@
+{
+ "id": "GDRT-MVN",
+ "slug": "maria-teresinha-silva-gdrt-mvn",
+ "name": "Maria Teresinha Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1933",
+ "birthYear": 1933,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDRT-M96",
+   "name": "Francisco de Assis de Sousa",
+   "slug": "francisco-de-assis-de-sousa-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-assis-de-sousa-1932/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDRT-MVN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-teresinha-silva-gdrt-mvn/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

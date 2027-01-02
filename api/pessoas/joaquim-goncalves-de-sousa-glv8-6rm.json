@@ -1,0 +1,60 @@
+{
+ "id": "GLV8-6RM",
+ "slug": "joaquim-goncalves-de-sousa-glv8-6rm",
+ "name": "Joaquim Gonçalves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1850",
+ "birthYear": 1850,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "antes de 1899",
+ "deathYear": 1899,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GLV8-L9D",
+   "name": "Maria Francisca do Espírito Santo",
+   "slug": "maria-francisca-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-do-espirito-santo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPS6-B2T",
+   "name": "Antônio Joaquim de Sousa",
+   "slug": "antonio-joaquim-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-joaquim-de-sousa/"
+  },
+  {
+   "id": "GG89-451",
+   "name": "Avelina Maria da Conceição",
+   "slug": "avelina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/avelina-maria-da-conceicao/"
+  },
+  {
+   "id": "GDK3-L4Q",
+   "name": "Firmino Joaquim de Sousa",
+   "slug": "firmino-joaquim-de-sousa-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/firmino-joaquim-de-sousa-1882/"
+  },
+  {
+   "id": "GLKQ-D7X",
+   "name": "Genoveva Maria de Jesus",
+   "slug": "genoveva-maria-de-jesus-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/genoveva-maria-de-jesus-1885/"
+  },
+  {
+   "id": "G5CM-HJX",
+   "name": "Felismino Joaquim de Sousa",
+   "slug": "felismino-joaquim-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/felismino-joaquim-de-sousa/"
+  }
+ ],
+ "familySearchId": "GLV8-6RM",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-goncalves-de-sousa-glv8-6rm/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

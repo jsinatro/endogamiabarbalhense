@@ -1,0 +1,42 @@
+{
+ "id": "GL4T-8XS",
+ "slug": "maria-reinalda-de-sousa",
+ "name": "Maria Reinalda de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "Dep 1920",
+ "deathYear": 1920,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GL4T-F7D",
+   "name": "Antônio Gonçalves dos Santos",
+   "slug": "antonio-goncalves-dos-santos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-goncalves-dos-santos/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDK3-XY7",
+   "name": "Ana Maria da Conceição",
+   "slug": "ana-maria-da-conceicao-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+  },
+  {
+   "id": "GRPR-L58",
+   "name": "Rosendo Gonçalves dos Santos",
+   "slug": "rosendo-goncalves-dos-santos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosendo-goncalves-dos-santos/"
+  }
+ ],
+ "familySearchId": "GL4T-8XS",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-reinalda-de-sousa/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "GG8M-5KP",
+ "slug": "jose-alves-camelo",
+ "name": "José Alves Camelo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Bom Jardim, Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GLKQ-D7X",
+   "name": "Genoveva Maria de Jesus",
+   "slug": "genoveva-maria-de-jesus-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/genoveva-maria-de-jesus-1885/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GRLN-KPP",
+   "name": "Thereza",
+   "slug": "thereza-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-1910/"
+  }
+ ],
+ "familySearchId": "GG8M-5KP",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-camelo/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

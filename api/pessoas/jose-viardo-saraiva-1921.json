@@ -1,0 +1,64 @@
+{
+ "id": "GVRF-4S8",
+ "slug": "jose-viardo-saraiva-1921",
+ "name": "José Viardo Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1921",
+ "birthYear": 1921,
+ "birthPlace": null,
+ "deathDate": "2002",
+ "deathYear": 2002,
+ "deathPlace": null,
+ "father": {
+  "id": "GV5V-WTC",
+  "name": "Raymundo Francisco Viardo",
+  "slug": "raimundo-francisco-viardo-1862",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
+ },
+ "mother": {
+  "id": "GPW4-QWQ",
+  "name": "Maria Ferreira Viardo",
+  "slug": "maria-ferreira-viardo-1885",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ferreira-viardo-1885/"
+ },
+ "spouses": [
+  {
+   "id": "GDG5-9N2",
+   "name": "Enÿ Kalaf",
+   "slug": "eny-kalaf-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eny-kalaf-1928/"
+  },
+  {
+   "id": "GGWF-QNK",
+   "name": "Elza Santiago",
+   "slug": "elza-santiago",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/elza-santiago/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GNH1-GMY",
+   "name": "Carlos Alberto Santiago Saraiva",
+   "slug": "carlos-alberto-santiago-saraiva-1951",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlos-alberto-santiago-saraiva-1951/"
+  },
+  {
+   "id": "GYRJ-MZH",
+   "name": "Wagner Santiago Saraiva",
+   "slug": "wagner-santiago-saraiva-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/wagner-santiago-saraiva-1952/"
+  },
+  {
+   "id": "PJWV-MDT",
+   "name": "Jose Pascoal Santiago Saraiva",
+   "slug": "jose-pascoal-santiago-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-pascoal-santiago-saraiva/"
+  }
+ ],
+ "familySearchId": "GVRF-4S8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-saraiva-1921/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

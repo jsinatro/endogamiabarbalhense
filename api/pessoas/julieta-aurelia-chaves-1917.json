@@ -1,0 +1,52 @@
+{
+ "id": "G9V9-JL1",
+ "slug": "julieta-aurelia-chaves-1917",
+ "name": "Julieta Aurélia Chaves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1917",
+ "birthYear": 1917,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G9VS-Q9N",
+  "name": "João Soares do Nascimento",
+  "slug": "joao-soares-do-nascimento-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-do-nascimento-1889/"
+ },
+ "mother": {
+  "id": "G9VS-Q9J",
+  "name": "Angélica Aurélia Chaves",
+  "slug": "angelica-aurelia-chaves-1891",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/angelica-aurelia-chaves-1891/"
+ },
+ "spouses": [
+  {
+   "id": "G9VS-3XZ",
+   "name": "Antonio Pinto Neto",
+   "slug": "antonio-pinto-neto",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-pinto-neto/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GHM4-ZN9",
+   "name": "Paulo Aurélio Pinto",
+   "slug": "paulo-aurelio-pinto-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/paulo-aurelio-pinto-1940/"
+  },
+  {
+   "id": "PQDW-XJB",
+   "name": "José Ari de Figueiredo Pinto",
+   "slug": "jose-ari-de-figueiredo-pinto-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-ari-de-figueiredo-pinto-1950/"
+  }
+ ],
+ "familySearchId": "G9V9-JL1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/julieta-aurelia-chaves-1917/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

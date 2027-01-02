@@ -1,0 +1,36 @@
+{
+ "id": "L12L-HK7",
+ "slug": "jose-leite-bezerra-1931",
+ "name": "Jose Leite Bezerra",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1931",
+ "birthYear": 1931,
+ "birthPlace": null,
+ "deathDate": "2009",
+ "deathYear": 2009,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "L12L-HQ7",
+   "name": "Maria Wildeny Saraiva Bezerra",
+   "slug": "maria-wildeny-saraiva-bezerra",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-wildeny-saraiva-bezerra/"
+  }
+ ],
+ "children": [
+  {
+   "id": "L12L-WBV",
+   "name": "Paulo Sérgio Bezerra Leite",
+   "slug": "paulo-sergio-bezerra-leite-1957",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/paulo-sergio-bezerra-leite-1957/"
+  }
+ ],
+ "familySearchId": "L12L-HK7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-leite-bezerra-1931/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

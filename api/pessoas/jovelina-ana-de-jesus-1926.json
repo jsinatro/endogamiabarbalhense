@@ -1,0 +1,52 @@
+{
+ "id": "P3DX-HH6",
+ "slug": "jovelina-ana-de-jesus-1926",
+ "name": "Jovelina Ana De Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "27 de março de 1926",
+ "birthYear": 1926,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "30 de dezembro de 1974",
+ "deathYear": 1974,
+ "deathPlace": "Jacarepaguá, Rio de Janeiro, Rio de Janeiro, Brasil",
+ "father": {
+  "id": "GDK3-J9W",
+  "name": "João Manoel Alves",
+  "slug": "joao-manoel-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+ },
+ "mother": {
+  "id": "GDK3-XY7",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+ },
+ "spouses": [
+  {
+   "id": "GRLQ-9GY",
+   "name": "João Cornélio da Silva",
+   "slug": "joao-cornelio-da-silva-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cornelio-da-silva-1924/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P3DF-DRQ",
+   "name": "Maria Francisca",
+   "slug": "maria-francisca-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-1952/"
+  },
+  {
+   "id": "P3DF-WPG",
+   "name": "Maria Marlene",
+   "slug": "maria-marlene",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-marlene/"
+  }
+ ],
+ "familySearchId": "P3DX-HH6",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jovelina-ana-de-jesus-1926/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

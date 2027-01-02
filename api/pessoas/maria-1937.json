@@ -1,0 +1,32 @@
+{
+ "id": "GPN4-PN3",
+ "slug": "maria-1937",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1937",
+ "birthYear": 1937,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GPX3-QPJ",
+  "name": "João Soares da Costa",
+  "slug": "joao-soares-da-costa-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-da-costa-1914/"
+ },
+ "mother": {
+  "id": "GPX3-XNP",
+  "name": "Francisca Firmino de Sousa",
+  "slug": "francisca-firmino-de-sousa-1915",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-firmino-de-sousa-1915/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GPN4-PN3",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1937/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

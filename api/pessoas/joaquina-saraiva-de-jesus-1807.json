@@ -12,8 +12,18 @@
  "deathDate": "25 de junho de 1867",
  "deathYear": 1867,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "K23Z-RRH",
+  "name": "Rosa Francisca do Espírito Santo",
+  "slug": "rosa-francisca-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-francisca-do-espirito-santo/"
+ },
  "spouses": [
   {
    "id": "GRH6-LQM",

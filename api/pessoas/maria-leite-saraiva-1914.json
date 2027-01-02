@@ -1,0 +1,66 @@
+{
+ "id": "LXS4-NZ6",
+ "slug": "maria-leite-saraiva-1914",
+ "name": "Maria Leite Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1914",
+ "birthYear": 1914,
+ "birthPlace": null,
+ "deathDate": "2007",
+ "deathYear": 2007,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "M5PM-7QD",
+   "name": "Antonio Duarte Saraiva",
+   "slug": "antonio-duarte-saraiva-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-duarte-saraiva-1917/"
+  }
+ ],
+ "children": [
+  {
+   "id": "M5PM-7SJ",
+   "name": "Agamenon",
+   "slug": "agamenon-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/agamenon-1939/"
+  },
+  {
+   "id": "GHZW-HB4",
+   "name": "hagadêncio",
+   "slug": "hagadencio-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hagadencio-1940/"
+  },
+  {
+   "id": "M5PM-737",
+   "name": "Francisco Sousa neto",
+   "slug": "francisco-sousa-neto-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-sousa-neto-1941/"
+  },
+  {
+   "id": "LXS4-XBB",
+   "name": "Raimundo",
+   "slug": "raimundo-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-1947/"
+  },
+  {
+   "id": "M5PM-73P",
+   "name": "Antonio",
+   "slug": "antonio-1956",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-1956/"
+  },
+  {
+   "id": "LXS4-XKM",
+   "name": "Antônio",
+   "slug": "antonio-1957",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-1957/"
+  }
+ ],
+ "familySearchId": "LXS4-NZ6",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-leite-saraiva-1914/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

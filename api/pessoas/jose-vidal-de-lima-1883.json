@@ -1,0 +1,58 @@
+{
+ "id": "KLGC-ZS7",
+ "slug": "jose-vidal-de-lima-1883",
+ "name": "José Vidal de Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "10 de julho de 1883",
+ "birthYear": 1883,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2 de fevereiro de 1941",
+ "deathYear": 1941,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GTT3-BH4",
+  "name": "Francisco José de Lima",
+  "slug": "francisco-jose-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/"
+ },
+ "mother": {
+  "id": "P6YD-R58",
+  "name": "Mariana Vieira Cavalcante",
+  "slug": "mariana-vieira-cavalcante-1853",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+ },
+ "spouses": [
+  {
+   "id": "GLJ7-SF4",
+   "name": "Raimunda Maria Duarte",
+   "slug": "raimunda-maria-duarte-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-maria-duarte-1906/"
+  },
+  {
+   "id": "KLGC-Z3C",
+   "name": "Thereza Maria de Jesus",
+   "slug": "thereza-maria-de-jesus-klgc-z3c",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-maria-de-jesus-klgc-z3c/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GK1M-C8Q",
+   "name": "Júlio Vidal de Lima",
+   "slug": "julio-vidal-de-lima-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julio-vidal-de-lima-1906/"
+  },
+  {
+   "id": "KLGC-ZQZ",
+   "name": "Maria Hermina de Jesus",
+   "slug": "maria-hermina-de-jesus-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/"
+  }
+ ],
+ "familySearchId": "KLGC-ZS7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vidal-de-lima-1883/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

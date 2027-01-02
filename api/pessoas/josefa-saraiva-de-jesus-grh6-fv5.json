@@ -1,0 +1,42 @@
+{
+ "id": "GRH6-FV5",
+ "slug": "josefa-saraiva-de-jesus-grh6-fv5",
+ "name": "Josefa Saraiva de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1832",
+ "birthYear": 1832,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "aproximadamente 1856",
+ "deathYear": 1856,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRH6-8WM",
+   "name": "Marcos José da Silva",
+   "slug": "marcos-jose-da-silva-grh6-8wm",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/marcos-jose-da-silva-grh6-8wm/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KLQW-QVT",
+   "name": "Joaquina Maria da Conceição",
+   "slug": "joaquina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-maria-da-conceicao/"
+  },
+  {
+   "id": "GBRP-CNB",
+   "name": "Raimundo José da Silva",
+   "slug": "raimundo-jose-da-silva-1855",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-jose-da-silva-1855/"
+  }
+ ],
+ "familySearchId": "GRH6-FV5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-saraiva-de-jesus-grh6-fv5/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

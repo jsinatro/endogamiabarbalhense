@@ -1,0 +1,29 @@
+{
+ "id": "GB6R-LX2",
+ "slug": "maria-raimunda-da-conceicao-1909",
+ "name": "Maria Raimunda da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1909",
+ "birthYear": 1909,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GV95-Q8V",
+   "name": "Antônio Saraiva de Jesus",
+   "slug": "antonio-saraiva-de-jesus-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-jesus-1902/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GB6R-LX2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1909/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

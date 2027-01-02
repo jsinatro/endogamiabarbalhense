@@ -1,0 +1,42 @@
+{
+ "id": "GLVH-GJ3",
+ "slug": "justina-maria-do-espirito-santo",
+ "name": "Justina Maria do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GP62-ZTZ",
+   "name": "Joaquim Francisco Viardo",
+   "slug": "joaquim-francisco-viardo-gp62-ztz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo-gp62-ztz/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GLVH-GQ7",
+   "name": "Maria",
+   "slug": "maria-glvh-gq7",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-glvh-gq7/"
+  },
+  {
+   "id": "GLVH-G9K",
+   "name": "Antônio",
+   "slug": "antonio-glvh-g9k",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-glvh-g9k/"
+  }
+ ],
+ "familySearchId": "GLVH-GJ3",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/justina-maria-do-espirito-santo/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -10,8 +10,18 @@
  "deathDate": "29 de junho de 1947",
  "deathYear": 1947,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GG8M-BJV",
+  "name": "José Domingos de Mello",
+  "slug": "jose-domingos-de-mello",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-domingos-de-mello/"
+ },
+ "mother": {
+  "id": "GG89-451",
+  "name": "Avelina Maria da Conceição",
+  "slug": "avelina-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/avelina-maria-da-conceicao/"
+ },
  "spouses": [
   {
    "id": "GD2R-CZV",
@@ -21,7 +31,7 @@
   },
   {
    "id": "GKFX-8VC",
-   "name": "Maria Antônia da Conceição",
+   "name": "Maria Antônia",
    "slug": "maria-antonia-da-conceicao",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-antonia-da-conceicao/"
   },
@@ -41,13 +51,13 @@
   },
   {
    "id": "G2CK-WRC",
-   "name": "Francisca Melo",
+   "name": "Francisca",
    "slug": "francisca-melo-1938",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-melo-1938/"
   },
   {
    "id": "GKFX-QNY",
-   "name": "Raimunda Maria da Conceição",
+   "name": "Raimunda",
    "slug": "raimunda-maria-da-conceicao-1939",
    "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-maria-da-conceicao-1939/"
   },
@@ -59,9 +69,21 @@
   },
   {
    "id": "G2CK-9FB",
-   "name": "Maria Francisca de Jesus",
+   "name": "Maria Francisca",
    "slug": "maria-francisca-de-jesus-1943",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1943/"
+  },
+  {
+   "id": "GKFX-89W",
+   "name": "José",
+   "slug": "jose-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-1931/"
+  },
+  {
+   "id": "GKFX-H8R",
+   "name": "João",
+   "slug": "joao-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-1941/"
   }
  ],
  "familySearchId": "GD2R-NR1",

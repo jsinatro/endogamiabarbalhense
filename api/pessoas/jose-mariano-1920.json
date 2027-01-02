@@ -1,0 +1,32 @@
+{
+ "id": "GBTG-TJB",
+ "slug": "jose-mariano-1920",
+ "name": "José Mariano",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1920",
+ "birthYear": 1920,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GY7P-QQY",
+  "name": "Mariano",
+  "slug": "mariano-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mariano-1897/"
+ },
+ "mother": {
+  "id": "GPCG-P3J",
+  "name": "Rosa",
+  "slug": "rosa-1900",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-1900/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GBTG-TJB",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-mariano-1920/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
