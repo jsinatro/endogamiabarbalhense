@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21500",
+ "slug": "barnabe-da-costa",
+ "name": "Barnabé da Costa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1639",
+ "birthYear": 1639,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21496",
+   "name": "Maria Martins",
+   "slug": "maria-martins",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-martins/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21482",
+   "name": "João da Costa",
+   "slug": "joao-da-costa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-costa/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/barnabe-da-costa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

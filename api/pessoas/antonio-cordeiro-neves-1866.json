@@ -1,0 +1,32 @@
+{
+ "id": "EB-EXT-21362",
+ "slug": "antonio-cordeiro-neves-1866",
+ "name": "Antônio Cordeiro Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1866",
+ "birthYear": 1866,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21341",
+  "name": "Daniel Cordeiro das Neves",
+  "slug": "daniel-cordeiro-das-neves-1842",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/"
+ },
+ "mother": {
+  "id": "EB-EXT-21344",
+  "name": "Alexandrina Maria de Jesus",
+  "slug": "alexandrina-maria-de-jesus-1843",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-de-jesus-1843/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-neves-1866/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

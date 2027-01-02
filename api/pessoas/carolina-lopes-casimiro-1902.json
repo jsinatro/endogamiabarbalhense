@@ -1,0 +1,60 @@
+{
+ "id": "GKCR-1TZ",
+ "slug": "carolina-lopes-casimiro-1902",
+ "name": "Carolina Lopes Casimiro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1902",
+ "birthYear": 1902,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": "16 de outubro de 1936",
+ "deathYear": 1936,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LY1K-BPV",
+   "name": "José Batista Casimiro",
+   "slug": "jose-batista-casimiro-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/"
+  }
+ ],
+ "children": [
+  {
+   "id": "LY12-328",
+   "name": "Antônio Batista Casimiro",
+   "slug": "antonio-batista-casimiro-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-batista-casimiro-1932/"
+  },
+  {
+   "id": "GF5Q-GYF",
+   "name": "Batista Casimiro",
+   "slug": "batista-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/batista-casimiro/"
+  },
+  {
+   "id": "GF5S-MMJ",
+   "name": "Euclides Batista de Morais",
+   "slug": "euclides-batista-de-morais",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-batista-de-morais/"
+  },
+  {
+   "id": "GWLX-KN2",
+   "name": "Eladio Batista Casimiro",
+   "slug": "eladio-batista-casimiro-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eladio-batista-casimiro-1928/"
+  },
+  {
+   "id": "GWLX-MN7",
+   "name": "Analia Gomes dos Santos",
+   "slug": "analia-gomes-dos-santos-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/analia-gomes-dos-santos-1921/"
+  }
+ ],
+ "familySearchId": "GKCR-1TZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-lopes-casimiro-1902/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

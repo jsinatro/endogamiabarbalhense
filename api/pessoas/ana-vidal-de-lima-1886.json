@@ -1,0 +1,123 @@
+{
+ "id": "GD22-7NT",
+ "slug": "ana-vidal-de-lima-1886",
+ "name": "Ana Vidal de Lima",
+ "alternateNames": [
+  "Anna Vidal de Lima",
+  "Naninha"
+ ],
+ "sex": "F",
+ "birthDate": "31 de dezembro de 1886",
+ "birthYear": 1886,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "15 de agosto de 1938",
+ "deathYear": 1938,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GD2K-BY5",
+   "name": "Raymundo Alves de Sousa",
+   "slug": "raymundo-alves-de-sousa-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDWY-F1L",
+   "name": "Maria de Sousa Lima",
+   "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/"
+  },
+  {
+   "id": "EB-26-27-10",
+   "name": "Reinaldo de Sousa Lima",
+   "slug": "reinaldo-de-sousa-lima-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-de-sousa-lima-1917/"
+  },
+  {
+   "id": "G6MD-4ZV",
+   "name": "Antônio de Sousa Lima",
+   "slug": "antonio-de-sousa-lima-1922",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1922/"
+  },
+  {
+   "id": "GTQH-NJH",
+   "name": "José de Sousa Lima",
+   "slug": "jose-de-sousa-lima",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-lima/"
+  },
+  {
+   "id": "GD2R-R9Y",
+   "name": "Raimundo de Sousa Lima",
+   "slug": "raimundo-de-sousa-lima-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-de-sousa-lima-1924/"
+  },
+  {
+   "id": "G635-47L",
+   "name": "Sizino de Sousa Lima",
+   "slug": "sizino-de-sousa-lima-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sizino-de-sousa-lima-1911/"
+  },
+  {
+   "id": "GD2J-TCT",
+   "name": "Francisco de Sousa Lima",
+   "slug": "francisco-de-sousa-lima-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-sousa-lima-1909/"
+  },
+  {
+   "id": "GPCD-RV5",
+   "name": "Lídio de Sousa Lima",
+   "slug": "lidio-de-sousa-lima-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lidio-de-sousa-lima-1912/"
+  },
+  {
+   "id": "GDHQ-X5H",
+   "name": "João de Sousa Lima",
+   "slug": "joao-de-sousa-lima-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1907/"
+  },
+  {
+   "id": "GDKT-BD8",
+   "name": "Sebastião de Sousa Lima",
+   "slug": "sebastiao-de-sousa-lima-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-de-sousa-lima-1919/"
+  },
+  {
+   "id": "G6MF-Q7K",
+   "name": "Sebastiana de Sousa Lima",
+   "slug": "sebastiana-de-sousa-lima-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-de-sousa-lima-1920/"
+  },
+  {
+   "id": "G6ML-JYV",
+   "name": "João de Sousa Lima",
+   "slug": "joao-de-sousa-lima-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1906/"
+  },
+  {
+   "id": "GDRR-6L9",
+   "name": "Antônia de Sousa Lima",
+   "slug": "antonia-de-sousa-lima-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-de-sousa-lima-1904/"
+  },
+  {
+   "id": "GDLM-86C",
+   "name": "Severo de Sousa Lima",
+   "slug": "severo-de-sousa-lima-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+  },
+  {
+   "id": "EB-13",
+   "name": "Maria de Sousa Lima",
+   "slug": "maria-de-sousa-lima-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914/"
+  }
+ ],
+ "familySearchId": "GD22-7NT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

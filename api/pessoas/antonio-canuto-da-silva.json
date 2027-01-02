@@ -1,0 +1,50 @@
+{
+ "id": "LDJ7-P3M",
+ "slug": "antonio-canuto-da-silva",
+ "name": "Antônio Canuto da Silva",
+ "alternateNames": [
+  "Antônio Calisto da Silva"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1880",
+ "birthYear": 1880,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LDJ7-G56",
+   "name": "Josefa Apolinária de Sousa",
+   "slug": "josefa-apolinaria-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-apolinaria-de-sousa/"
+  },
+  {
+   "id": "GYKB-8ZR",
+   "name": "Maria Saraiva da Cruz",
+   "slug": "maria-saraiva-da-cruz-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-cruz-1918/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GYKB-44Z",
+   "name": "Maria Canuto da Silva",
+   "slug": "maria-canuto-da-silva-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-canuto-da-silva-1910/"
+  },
+  {
+   "id": "PM78-L8Z",
+   "name": "Maria Canuto da Silva",
+   "slug": "maria-canuto-da-silva-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-canuto-da-silva-1924/"
+  }
+ ],
+ "familySearchId": "LDJ7-P3M",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-canuto-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

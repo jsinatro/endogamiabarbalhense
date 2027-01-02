@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21369",
+ "slug": "ana-francisca-da-conceicao-1819",
+ "name": "Ana Francisca da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1819",
+ "birthYear": 1819,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21352",
+  "name": "Geraldo Gomes de Souza",
+  "slug": "geraldo-gomes-de-souza-1785",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-gomes-de-souza-1785/"
+ },
+ "mother": {
+  "id": "EB-EXT-21350",
+  "name": "Cosma Maria da Conceição",
+  "slug": "cosma-maria-da-conceicao-1785",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cosma-maria-da-conceicao-1785/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21412",
+   "name": "João de Freitas da Silva",
+   "slug": "joao-de-freitas-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-freitas-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-francisca-da-conceicao-1819/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

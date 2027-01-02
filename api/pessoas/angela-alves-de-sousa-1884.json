@@ -1,0 +1,32 @@
+{
+ "id": "GRNP-JNQ",
+ "slug": "angela-alves-de-sousa-1884",
+ "name": "Angela Alves de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "21 de julho de 1884",
+ "birthYear": 1884,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "GLVK-M68",
+  "name": "Ana Maria de Jesus",
+  "slug": "ana-maria-de-jesus-1853",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-de-jesus-1853/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GRNP-JNQ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/angela-alves-de-sousa-1884/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

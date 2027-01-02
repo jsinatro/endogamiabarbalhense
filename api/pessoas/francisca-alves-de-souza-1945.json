@@ -1,0 +1,32 @@
+{
+ "id": "EB-EXT-21356",
+ "slug": "francisca-alves-de-souza-1945",
+ "name": "Francisca Alves de Souza",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "22 de abril de 1945",
+ "birthYear": 1945,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21386",
+  "name": "João Pedro Trajano",
+  "slug": "joao-pedro-trajano-1915",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-pedro-trajano-1915/"
+ },
+ "mother": {
+  "id": "EB-EXT-21335",
+  "name": "Adelaide Alves de Sousa",
+  "slug": "adelaide-alves-de-sousa-1918",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/adelaide-alves-de-sousa-1918/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-alves-de-souza-1945/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

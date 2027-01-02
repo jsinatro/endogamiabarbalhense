@@ -1,0 +1,41 @@
+{
+ "id": "GDK3-5CY",
+ "slug": "altina-alves-de-sousa-1909",
+ "name": "Altina Alves de Sousa",
+ "alternateNames": [
+  "Altina Glória de Jesus"
+ ],
+ "sex": "F",
+ "birthDate": "17 de dezembro de 1909",
+ "birthYear": 1909,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-L4Q",
+  "name": "Firmino Joaquim de Sousa",
+  "slug": "firmino-joaquim-de-sousa-1882",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/firmino-joaquim-de-sousa-1882/"
+ },
+ "mother": {
+  "id": "GDK3-P1D",
+  "name": "Maria da Glória Alves",
+  "slug": "maria-da-gloria-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
+ },
+ "spouses": [
+  {
+   "id": "EB-8-9-3-C1",
+   "name": "José Joaquim dos Santos",
+   "slug": "jose-joaquim-dos-santos-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-joaquim-dos-santos-1928/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDK3-5CY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/altina-alves-de-sousa-1909/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

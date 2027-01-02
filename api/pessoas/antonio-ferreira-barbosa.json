@@ -1,0 +1,29 @@
+{
+ "id": "GDGB-DHJ",
+ "slug": "antonio-ferreira-barbosa",
+ "name": "Antônio Ferreira Barbosa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDGB-7RP",
+   "name": "Maria Dantas Casimiro",
+   "slug": "maria-dantas-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dantas-casimiro/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDGB-DHJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-ferreira-barbosa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

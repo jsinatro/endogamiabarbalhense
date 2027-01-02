@@ -1,0 +1,32 @@
+{
+ "id": "GKDY-CTL",
+ "slug": "antonio-alves-de-sousa-1891",
+ "name": "Antônio Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "30 de maio de 1891",
+ "birthYear": 1891,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-HYG",
+  "name": "Severo Alves de Sousa",
+  "slug": "severo-alves-de-sousa-1865",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+ },
+ "mother": {
+  "id": "LDF2-94N",
+  "name": "Maria Raymunda da Conceição",
+  "slug": "maria-raymunda-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raymunda-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GKDY-CTL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1891/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

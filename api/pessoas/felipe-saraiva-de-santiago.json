@@ -1,0 +1,34 @@
+{
+ "id": "PZR5-QN2",
+ "slug": "felipe-saraiva-de-santiago",
+ "name": "Felipe Saraiva de Santiago",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1780",
+ "birthYear": 1780,
+ "birthPlace": "Pau dos Ferros, Rio Grande do Norte, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "PZRP-5KH",
+  "name": "Saraivas do Rio Grande do Norte",
+  "slug": "saraivas-do-rio-grande-do-norte",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-rio-grande-do-norte/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PZRG-16M",
+   "name": "Maria José",
+   "slug": "maria-jose",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/felipe-saraiva-de-santiago/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

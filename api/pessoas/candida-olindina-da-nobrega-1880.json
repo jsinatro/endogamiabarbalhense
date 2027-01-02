@@ -1,0 +1,69 @@
+{
+ "id": "9SQH-SB5",
+ "slug": "candida-olindina-da-nobrega-1880",
+ "name": "Cândida Olindina da Nóbrega",
+ "alternateNames": [
+  "Cândida Casimira da Nóbriga",
+  "Cândida Olindina Nobre",
+  "Cândida Olindina da Nóbriga",
+  "Cândida Olímpia da Nóbrega"
+ ],
+ "sex": "F",
+ "birthDate": "1880",
+ "birthYear": 1880,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "EB-36-F5-F1-C1",
+   "name": "Euclides Ferreira da Nóbrega",
+   "slug": "euclides-ferreira-da-nobrega",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-ferreira-da-nobrega/"
+  },
+  {
+   "id": "KNTS-F7H",
+   "name": "Euclides Ferreira de Sousa Nóbrega",
+   "slug": "euclides-ferreira-de-sousa-nobrega-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-ferreira-de-sousa-nobrega-1884/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GKF1-ZFW",
+   "name": "José Euclides da Nóbrega",
+   "slug": "jose-euclides-da-nobrega",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-euclides-da-nobrega/"
+  },
+  {
+   "id": "GP4J-VQH",
+   "name": "Maria Olindina da Nóbrega",
+   "slug": "maria-olindina-da-nobrega-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olindina-da-nobrega-1914/"
+  },
+  {
+   "id": "GKF1-PBK",
+   "name": "Pedro Alves da Nóbrega",
+   "slug": "pedro-alves-da-nobrega-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-da-nobrega-1911/"
+  }
+ ],
+ "familySearchId": "9SQH-SB5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/candida-olindina-da-nobrega-1880/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "GC7R-5SS",
+ "slug": "antonieta-neto-carleial",
+ "name": "Antonieta Neto Carleial",
+ "alternateNames": [
+  "Antonieta Neto Peixoto"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-8W4",
+   "name": "Reinaldo Carleial",
+   "slug": "reinaldo-carleial-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-carleial-1910/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GC7R-5SS",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonieta-neto-carleial/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

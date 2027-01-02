@@ -1,0 +1,29 @@
+{
+ "id": "PFT7-1BN",
+ "slug": "cecilia-maria-de-jesus-1883",
+ "name": "Cecília Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1883",
+ "birthYear": 1883,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PFT7-1DV",
+   "name": "Henrique Saraiva dos Santos",
+   "slug": "henrique-saraiva-dos-santos-1879",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/henrique-saraiva-dos-santos-1879/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-maria-de-jesus-1883/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

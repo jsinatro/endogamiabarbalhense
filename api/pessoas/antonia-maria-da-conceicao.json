@@ -1,0 +1,78 @@
+{
+ "id": "EB-16-17-1-2-C2-D2",
+ "slug": "antonia-maria-da-conceicao",
+ "name": "Antônia Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D7W",
+   "name": "Benício Alves de Sousa",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  },
+  {
+   "id": "GD2R-NR1",
+   "name": "Manoel José de Melo",
+   "slug": "manoel-jose-de-melo-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-jose-de-melo-1904/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G5MP-GBX",
+   "name": "Maria Irine da Conceição",
+   "slug": "maria-irine-da-conceicao-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-irine-da-conceicao-1928/"
+  },
+  {
+   "id": "PS28-SCG",
+   "name": "Joaquim Benício de Sousa",
+   "slug": "joaquim-benicio-de-sousa-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-benicio-de-sousa-1924/"
+  },
+  {
+   "id": "G5D5-BMP",
+   "name": "Maria Tereza da Conceição",
+   "slug": "maria-tereza-da-conceicao-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-tereza-da-conceicao-1932/"
+  },
+  {
+   "id": "P3ZN-HQ1",
+   "name": "Bruno Benício de Sousa",
+   "slug": "bruno-benicio-de-sousa-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/bruno-benicio-de-sousa-1924/"
+  },
+  {
+   "id": "P894-66S",
+   "name": "Antônio Benício de Sousa",
+   "slug": "antonio-benicio-de-sousa-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-benicio-de-sousa-1889/"
+  },
+  {
+   "id": "G5JG-PSD",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1934/"
+  },
+  {
+   "id": "EB-36-F7-F8-D2",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1927/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

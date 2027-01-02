@@ -1,0 +1,29 @@
+{
+ "id": "P8G3-J5S",
+ "slug": "felesmina-anna-de-jesus",
+ "name": "Felesmina Anna de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P8GS-9KC",
+   "name": "José Saraiva da Silva",
+   "slug": "jose-saraiva-da-silva-p8gs-9kc",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva-p8gs-9kc/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/felesmina-anna-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

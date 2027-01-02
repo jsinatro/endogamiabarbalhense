@@ -1,0 +1,34 @@
+{
+ "id": "EB-EXT-21365",
+ "slug": "david-cordeiro-das-neves-1886",
+ "name": "David Cordeiro das Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1886",
+ "birthYear": 1886,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Caririmirim, Sitio dos Moreiras, Pernambuco, Brasil",
+ "father": {
+  "id": "EB-EXT-21341",
+  "name": "Daniel Cordeiro das Neves",
+  "slug": "daniel-cordeiro-das-neves-1842",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21405",
+   "name": "Regina de Souza Leite REGINA LEITE DE ARAUJO",
+   "slug": "regina-de-souza-leite-regina-leite-de-araujo-1888",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/regina-de-souza-leite-regina-leite-de-araujo-1888/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/david-cordeiro-das-neves-1886/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

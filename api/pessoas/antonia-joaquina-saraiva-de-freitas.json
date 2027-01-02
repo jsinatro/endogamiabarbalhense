@@ -1,0 +1,34 @@
+{
+ "id": "PXKB-XPW",
+ "slug": "antonia-joaquina-saraiva-de-freitas",
+ "name": "Antônia Joaquina Saraiva de Freitas",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1820",
+ "birthYear": 1820,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJGT-GYJ",
+   "name": "Raymundo Dias Maia",
+   "slug": "raymundo-dias-maia",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-dias-maia/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-joaquina-saraiva-de-freitas/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

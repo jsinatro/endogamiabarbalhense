@@ -1,0 +1,31 @@
+{
+ "id": "EB-EXT-21414",
+ "slug": "antonio-ribeiro-da-cruz-1865",
+ "name": "Antônio Ribeiro da Cruz",
+ "alternateNames": [
+  "Antonio Ribeiro da Cruz"
+ ],
+ "sex": "M",
+ "birthDate": "1865",
+ "birthYear": 1865,
+ "birthPlace": "Jamacaru, Missão Velha, Ceará, Brasil",
+ "deathDate": "5 de janeiro de 1928",
+ "deathYear": 1928,
+ "deathPlace": "Jamacaru, Missão Velha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21380",
+   "name": "Antônia Maria das Neves",
+   "slug": "antonia-maria-das-neves-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-das-neves-1862/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-ribeiro-da-cruz-1865/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

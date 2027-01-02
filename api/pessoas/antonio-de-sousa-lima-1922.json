@@ -1,0 +1,32 @@
+{
+ "id": "G6MD-4ZV",
+ "slug": "antonio-de-sousa-lima-1922",
+ "name": "Antônio de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "22 de junho de 1922",
+ "birthYear": 1922,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "18 de fevereiro de 2000",
+ "deathYear": 2000,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G6MD-4ZV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1922/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

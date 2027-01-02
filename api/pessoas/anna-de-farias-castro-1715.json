@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21477",
+ "slug": "anna-de-farias-castro-1715",
+ "name": "Anna de Farias Castro",
+ "alternateNames": [
+  "Anna Barros Leira"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1715",
+ "birthYear": 1715,
+ "birthPlace": "Cabaceiras, Paraíba, Brasil",
+ "deathDate": "8 de janeiro de 1783",
+ "deathYear": 1783,
+ "deathPlace": "Fazenda Cruz das Almas, Cabaceiras, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21484",
+  "name": "Domingos de Farias Castro",
+  "slug": "domingos-de-farias-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-de-farias-castro/"
+ },
+ "mother": {
+  "id": "EB-EXT-21485",
+  "name": "Isabel Rodrigues de Oliveira",
+  "slug": "isabel-rodrigues-de-oliveira-eb-ext-21485",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira-eb-ext-21485/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21480",
+   "name": "Antônio de Barros Leira",
+   "slug": "antonio-de-barros-leira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-barros-leira/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21470",
+   "name": "Joana Batista do Sacramento",
+   "slug": "joana-batista-do-sacramento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joana-batista-do-sacramento/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-farias-castro-1715/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

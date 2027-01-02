@@ -1,0 +1,39 @@
+{
+ "id": "GWLX-MN7",
+ "slug": "analia-gomes-dos-santos-1921",
+ "name": "Analia Gomes dos Santos",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1921",
+ "birthYear": 1921,
+ "birthPlace": null,
+ "deathDate": "14 de dezembro de 2001",
+ "deathYear": 2001,
+ "deathPlace": "Brasil",
+ "father": {
+  "id": "LY1K-BPV",
+  "name": "José Batista Casimiro",
+  "slug": "jose-batista-casimiro-1895",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/"
+ },
+ "mother": {
+  "id": "GKCR-1TZ",
+  "name": "Carolina Lopes Casimiro",
+  "slug": "carolina-lopes-casimiro-1902",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/carolina-lopes-casimiro-1902/"
+ },
+ "spouses": [
+  {
+   "id": "GX8X-93X",
+   "name": "João Gomes de Matos",
+   "slug": "joao-gomes-de-matos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-gomes-de-matos/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GWLX-MN7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/analia-gomes-dos-santos-1921/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "EB-53-F4-F2",
+ "slug": "ana-furtado-de-sousa-1921",
+ "name": "Ana Furtado de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "11 de janeiro de 1921",
+ "birthYear": 1921,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "MQC4-NYD",
+  "name": "Juvelino Furtado de Medeiros",
+  "slug": "juvelino-furtado-de-medeiros-1885",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/juvelino-furtado-de-medeiros-1885/"
+ },
+ "mother": {
+  "id": "KCLG-P1G",
+  "name": "Ana Apolinário de Sousa",
+  "slug": "ana-apolinario-de-sousa-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-apolinario-de-sousa-1890/"
+ },
+ "spouses": [
+  {
+   "id": "PC6F-83J",
+   "name": "Vicente Lustosa de Figueiredo Grangeiro",
+   "slug": "vicente-lustosa-de-figueiredo-grangeiro-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lustosa-de-figueiredo-grangeiro-1890/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-furtado-de-sousa-1921/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

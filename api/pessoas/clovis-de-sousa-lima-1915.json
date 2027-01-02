@@ -1,0 +1,48 @@
+{
+ "id": "LB6Q-4PL",
+ "slug": "clovis-de-sousa-lima-1915",
+ "name": "Clóvis de Sousa Lima",
+ "alternateNames": [
+  "Clovis Alves de Sousa"
+ ],
+ "sex": "M",
+ "birthDate": "18 de junho de 1915",
+ "birthYear": 1915,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "14 de agosto de 1994",
+ "deathYear": 1994,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "GPPZ-BYJ",
+   "name": "Maria Vitorino de Sousa",
+   "slug": "maria-vitorino-de-sousa-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vitorino-de-sousa-1923/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P978-MJH",
+   "name": "Delano de Sousa Lima",
+   "slug": "delano-de-sousa-lima-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/delano-de-sousa-lima-1945/"
+  }
+ ],
+ "familySearchId": "LB6Q-4PL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/clovis-de-sousa-lima-1915/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

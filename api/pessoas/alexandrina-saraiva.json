@@ -1,0 +1,34 @@
+{
+ "id": "PJPS-XZM",
+ "slug": "alexandrina-saraiva",
+ "name": "Alexandrina Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1870",
+ "birthYear": 1870,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJPS-3HH",
+   "name": "José Leandro dos Santos",
+   "slug": "jose-leandro-dos-santos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-leandro-dos-santos/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

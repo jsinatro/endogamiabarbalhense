@@ -1,0 +1,184 @@
+{
+ "id": "KLGC-D7W",
+ "slug": "benicio-alves-de-sousa",
+ "name": "Benício Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1856",
+ "birthYear": 1856,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "25 de janeiro de 1944",
+ "deathYear": 1944,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-DWK",
+   "name": "Maria Victorina de Jesus",
+   "slug": "maria-victorina-de-jesus-1843",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-victorina-de-jesus-1843/"
+  },
+  {
+   "id": "9QR5-PBG",
+   "name": "Maria Joaquina da Conceição",
+   "slug": "maria-joaquina-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-da-conceicao/"
+  },
+  {
+   "id": "EB-16-17-1-2-C2-D2",
+   "name": "Antônia Maria da Conceição",
+   "slug": "antonia-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-da-conceicao/"
+  },
+  {
+   "id": "KLGC-DN4",
+   "name": "Antônia Maria do Espirito Santo",
+   "slug": "antonia-maria-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-do-espirito-santo/"
+  },
+  {
+   "id": "GLVK-M68",
+   "name": "Ana Maria de Jesus",
+   "slug": "ana-maria-de-jesus-1853",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-de-jesus-1853/"
+  },
+  {
+   "id": "EB-36-F7-C2-D4",
+   "name": "Antônia Aguida da Conceição",
+   "slug": "antonia-aguida-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-aguida-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPJC-XFJ",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1906/"
+  },
+  {
+   "id": "PSKT-2WK",
+   "name": "Ana Alves de Sousa",
+   "slug": "ana-alves-de-sousa-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-alves-de-sousa-1910/"
+  },
+  {
+   "id": "GKWF-MWY",
+   "name": "Joaquim Alves de Sousa",
+   "slug": "joaquim-alves-de-sousa-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa-1903/"
+  },
+  {
+   "id": "KLGC-D1C",
+   "name": "José Benício Alves de Sousa",
+   "slug": "jose-benicio-alves-de-sousa-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-benicio-alves-de-sousa-1904/"
+  },
+  {
+   "id": "PSKY-4NS",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1902/"
+  },
+  {
+   "id": "LZFR-HWZ",
+   "name": "Manoel Alves de Sousa",
+   "slug": "manoel-alves-de-sousa-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-sousa-1900/"
+  },
+  {
+   "id": "G69W-M23",
+   "name": "Manoel Benício Alves",
+   "slug": "manoel-benicio-alves-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-benicio-alves-1900/"
+  },
+  {
+   "id": "KLGC-6MN",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1907/"
+  },
+  {
+   "id": "G5MP-GBX",
+   "name": "Maria Irine da Conceição",
+   "slug": "maria-irine-da-conceicao-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-irine-da-conceicao-1928/"
+  },
+  {
+   "id": "PS28-SCG",
+   "name": "Joaquim Benício de Sousa",
+   "slug": "joaquim-benicio-de-sousa-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-benicio-de-sousa-1924/"
+  },
+  {
+   "id": "G5D5-BMP",
+   "name": "Maria Tereza da Conceição",
+   "slug": "maria-tereza-da-conceicao-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-tereza-da-conceicao-1932/"
+  },
+  {
+   "id": "P3ZN-HQ1",
+   "name": "Bruno Benício de Sousa",
+   "slug": "bruno-benicio-de-sousa-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/bruno-benicio-de-sousa-1924/"
+  },
+  {
+   "id": "P894-66S",
+   "name": "Antônio Benício de Sousa",
+   "slug": "antonio-benicio-de-sousa-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-benicio-de-sousa-1889/"
+  },
+  {
+   "id": "G5JG-PSD",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1934/"
+  },
+  {
+   "id": "EB-36-F7-F8-D2",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1927/"
+  },
+  {
+   "id": "G1RJ-61Y",
+   "name": "Maria Antônia do Espírito Santo",
+   "slug": "maria-antonia-do-espirito-santo-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-antonia-do-espirito-santo-1911/"
+  },
+  {
+   "id": "G6MX-G8Y",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1913/"
+  },
+  {
+   "id": "GRNP-JNQ",
+   "name": "Angela Alves de Sousa",
+   "slug": "angela-alves-de-sousa-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/angela-alves-de-sousa-1884/"
+  },
+  {
+   "id": "GLVV-JG2",
+   "name": "Antônio Alves de Sousa",
+   "slug": "antonio-alves-de-sousa-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1882/"
+  }
+ ],
+ "familySearchId": "KLGC-D7W",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

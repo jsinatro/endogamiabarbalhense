@@ -1,0 +1,65 @@
+{
+ "id": "GDK3-L4Q",
+ "slug": "firmino-joaquim-de-sousa-1882",
+ "name": "Firmino Joaquim de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "25 de setembro de 1882",
+ "birthYear": 1882,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-16",
+  "name": "Joaquim Gonçalves de Sousa",
+  "slug": "joaquim-goncalves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-goncalves-de-sousa/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDK3-P1D",
+   "name": "Maria da Glória Alves",
+   "slug": "maria-da-gloria-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDWY-K2Q",
+   "name": "Sabino Firmino de Sousa",
+   "slug": "sabino-firmino-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sabino-firmino-de-sousa-1911/"
+  },
+  {
+   "id": "GDK3-5YS",
+   "name": "Antônio Firmino de Sousa",
+   "slug": "antonio-firmino-de-sousa-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-firmino-de-sousa-1921/"
+  },
+  {
+   "id": "GDK3-1LL",
+   "name": "José Firmino de Sousa",
+   "slug": "jose-firmino-de-sousa-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-firmino-de-sousa-1907/"
+  },
+  {
+   "id": "GDK3-5CY",
+   "name": "Altina Alves de Sousa",
+   "slug": "altina-alves-de-sousa-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/altina-alves-de-sousa-1909/"
+  },
+  {
+   "id": "GD2R-CZV",
+   "name": "Maria Glória da Conceição",
+   "slug": "maria-gloria-da-conceicao-1908",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gloria-da-conceicao-1908/"
+  }
+ ],
+ "familySearchId": "GDK3-L4Q",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/firmino-joaquim-de-sousa-1882/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

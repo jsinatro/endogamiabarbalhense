@@ -1,0 +1,44 @@
+{
+ "id": "GLVK-M68",
+ "slug": "ana-maria-de-jesus-1853",
+ "name": "Ana Maria de Jesus",
+ "alternateNames": [
+  "Ana Carrola dos Santos"
+ ],
+ "sex": "F",
+ "birthDate": "1853",
+ "birthYear": 1853,
+ "birthPlace": null,
+ "deathDate": "13 de maio de 1899",
+ "deathYear": 1899,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D7W",
+   "name": "Benício Alves de Sousa",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GRNP-JNQ",
+   "name": "Angela Alves de Sousa",
+   "slug": "angela-alves-de-sousa-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/angela-alves-de-sousa-1884/"
+  },
+  {
+   "id": "GLVV-JG2",
+   "name": "Antônio Alves de Sousa",
+   "slug": "antonio-alves-de-sousa-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1882/"
+  }
+ ],
+ "familySearchId": "GLVK-M68",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-de-jesus-1853/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

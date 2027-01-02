@@ -1,0 +1,46 @@
+{
+ "id": "KLGC-CPG",
+ "slug": "anna-de-sousa-lima-1908",
+ "name": "Anna de Sousa Lima",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "30 de julho de 1908",
+ "birthYear": 1908,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2008",
+ "deathYear": 2008,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "GPCD-RV5",
+   "name": "Lídio de Sousa Lima",
+   "slug": "lidio-de-sousa-lima-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lidio-de-sousa-lima-1912/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPZ4-P39",
+   "name": "Maria de Sousa Lima",
+   "slug": "maria-de-sousa-lima-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1945/"
+  }
+ ],
+ "familySearchId": "KLGC-CPG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-sousa-lima-1908/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

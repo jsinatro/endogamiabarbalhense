@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21467",
+ "slug": "estevao-correia-de-queiroz-1780",
+ "name": "Estevão Correia de Queiroz",
+ "alternateNames": [
+  "Estêvão Maria Correia de Queiroz"
+ ],
+ "sex": "M",
+ "birthDate": "3 de agosto de 1780",
+ "birthYear": 1780,
+ "birthPlace": "São João do Cariri, Paraíba, Brasil",
+ "deathDate": "13 de fevereiro de 1877",
+ "deathYear": 1877,
+ "deathPlace": "Cabaceiras, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21473",
+  "name": "João Baptista Correia de Queiroz",
+  "slug": "joao-baptista-correia-de-queiroz-1745",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-baptista-correia-de-queiroz-1745/"
+ },
+ "mother": {
+  "id": "EB-EXT-21470",
+  "name": "Joana Batista do Sacramento",
+  "slug": "joana-batista-do-sacramento",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-batista-do-sacramento/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21469",
+   "name": "Maria José da Soledade",
+   "slug": "maria-jose-da-soledade-1781",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-soledade-1781/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21465",
+   "name": "Manuela Maria de Queiroz",
+   "slug": "manuela-maria-de-queiroz-1814",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuela-maria-de-queiroz-1814/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/estevao-correia-de-queiroz-1780/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

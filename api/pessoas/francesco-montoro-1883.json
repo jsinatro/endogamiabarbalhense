@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21437",
+ "slug": "francesco-montoro-1883",
+ "name": "Francesco Montoro",
+ "alternateNames": [
+  "Francisco Montoro"
+ ],
+ "sex": "M",
+ "birthDate": "12 de agosto de 1883",
+ "birthYear": 1883,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Itália",
+ "deathDate": "30 de setembro de 1973",
+ "deathYear": 1973,
+ "deathPlace": "Perdizes, São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "EB-EXT-21445",
+  "name": "Raffaele Montoro",
+  "slug": "raffaele-montoro-1849",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raffaele-montoro-1849/"
+ },
+ "mother": {
+  "id": "EB-EXT-21448",
+  "name": "Filomena Gallo",
+  "slug": "filomena-gallo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/filomena-gallo/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21430",
+   "name": "Angela Nazzaro",
+   "slug": "angela-nazzaro-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/angela-nazzaro-1889/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21420",
+   "name": "Yole Montoro Machado",
+   "slug": "yole-montoro-machado-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/yole-montoro-machado-1912/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-montoro-1883/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

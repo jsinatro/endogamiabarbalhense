@@ -1,0 +1,29 @@
+{
+ "id": "G2ZF-QVH",
+ "slug": "augusto-cordeiro-do-nascimento",
+ "name": "Augusto Cordeiro do Nascimento",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1887",
+ "birthYear": 1887,
+ "birthPlace": null,
+ "deathDate": "11 de novembro de 1946",
+ "deathYear": 1946,
+ "deathPlace": "Serrita, Pernambuco, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G2ZX-R3G",
+   "name": "Maria Duarte Saraiva",
+   "slug": "maria-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/augusto-cordeiro-do-nascimento/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

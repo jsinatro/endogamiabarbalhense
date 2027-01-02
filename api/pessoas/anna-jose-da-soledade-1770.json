@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21468",
+ "slug": "anna-jose-da-soledade-1770",
+ "name": "Anna José da Soledade",
+ "alternateNames": [
+  "Ana José da Soledade"
+ ],
+ "sex": "F",
+ "birthDate": "1770",
+ "birthYear": 1770,
+ "birthPlace": "São João do Cariri,PB,Brasil",
+ "deathDate": "20 de outubro de 1866",
+ "deathYear": 1866,
+ "deathPlace": "São João do Cariri, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21471",
+  "name": "Domingos da Costa Souto",
+  "slug": "domingos-da-costa-souto-1729",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-souto-1729/"
+ },
+ "mother": {
+  "id": "EB-EXT-21472",
+  "name": "Theresa Maria de Jesus",
+  "slug": "theresa-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/theresa-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21466",
+   "name": "Caetano Correia de Queiroz",
+   "slug": "caetano-correia-de-queiroz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/caetano-correia-de-queiroz/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21464",
+   "name": "Hilário Maria Correia de Queiroz",
+   "slug": "hilario-maria-correia-de-queiroz-1805",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hilario-maria-correia-de-queiroz-1805/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-jose-da-soledade-1770/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

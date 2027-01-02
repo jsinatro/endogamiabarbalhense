@@ -1,0 +1,34 @@
+{
+ "id": "PF9Q-6XX",
+ "slug": "agostinho-saraiva-de-moura",
+ "name": "Agostinho Saraiva de Moura",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1865",
+ "birthYear": 1865,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PF93-RT4",
+   "name": "Maria Mathilde da Conceição",
+   "slug": "maria-mathilde-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mathilde-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/agostinho-saraiva-de-moura/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

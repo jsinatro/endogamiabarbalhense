@@ -1,0 +1,29 @@
+{
+ "id": "GG89-QHW",
+ "slug": "alecrides-maria-da-conceicao",
+ "name": "Alecrides Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1860",
+ "birthYear": 1860,
+ "birthPlace": null,
+ "deathDate": "antes de 1925",
+ "deathYear": 1925,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG8M-Y2B",
+   "name": "Diolino Saraiva da Silva",
+   "slug": "diolino-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/diolino-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/alecrides-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

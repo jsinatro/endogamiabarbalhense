@@ -1,0 +1,57 @@
+{
+ "id": "G7W2-FXV",
+ "slug": "cecilia-josina-casimiro",
+ "name": "Cecília Josina Casimiro",
+ "alternateNames": [
+  "Cecília Maria da Conceição",
+  "Cecilia Alves Casimiro"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1888",
+ "birthYear": 1888,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G4V7-VHT",
+   "name": "Manoel Alves Cassimiro",
+   "slug": "manoel-alves-cassimiro-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-cassimiro-1882/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDV7-DFH",
+   "name": "Joaquim Casimiro do Nascimento",
+   "slug": "joaquim-casimiro-do-nascimento-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-casimiro-do-nascimento-1929/"
+  },
+  {
+   "id": "PZ3Q-8NM",
+   "name": "Emília Casimiro do Nascimento",
+   "slug": "emilia-casimiro-do-nascimento-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/emilia-casimiro-do-nascimento-1925/"
+  },
+  {
+   "id": "GD8J-3XL",
+   "name": "Josina Casimiro de Sousa",
+   "slug": "josina-casimiro-de-sousa-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josina-casimiro-de-sousa-1918/"
+  },
+  {
+   "id": "GGSD-N8C",
+   "name": "Antônio Cassimiro do Nascimento",
+   "slug": "antonio-cassimiro-do-nascimento-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cassimiro-do-nascimento-1914/"
+  }
+ ],
+ "familySearchId": "G7W2-FXV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-josina-casimiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

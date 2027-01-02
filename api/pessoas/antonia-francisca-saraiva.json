@@ -1,0 +1,34 @@
+{
+ "id": "PXL2-ZNB",
+ "slug": "antonia-francisca-saraiva",
+ "name": "Antônia Francisca Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1840",
+ "birthYear": 1840,
+ "birthPlace": null,
+ "deathDate": "aproximadamente 1868",
+ "deathYear": 1868,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PX27-3C3",
+   "name": "Deodato Saraiva da Silva",
+   "slug": "deodato-saraiva-da-silva-1839",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/deodato-saraiva-da-silva-1839/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-francisca-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

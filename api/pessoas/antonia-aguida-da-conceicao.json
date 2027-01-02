@@ -1,0 +1,29 @@
+{
+ "id": "EB-36-F7-C2-D4",
+ "slug": "antonia-aguida-da-conceicao",
+ "name": "Antônia Aguida da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-D7W",
+   "name": "Benício Alves de Sousa",
+   "slug": "benicio-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-aguida-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

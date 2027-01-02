@@ -1,0 +1,32 @@
+{
+ "id": "PSKT-2WK",
+ "slug": "ana-alves-de-sousa-1910",
+ "name": "Ana Alves de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "6 de janeiro de 1910",
+ "birthYear": 1910,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de janeiro de 1910",
+ "deathYear": 1910,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "9QR5-PBG",
+  "name": "Maria Joaquina da Conceição",
+  "slug": "maria-joaquina-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PSKT-2WK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-alves-de-sousa-1910/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

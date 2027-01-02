@@ -1,0 +1,42 @@
+{
+ "id": "G5G8-PTH",
+ "slug": "aureliano-francisco-viardo",
+ "name": "Aureliano Francisco Viardo",
+ "alternateNames": [
+  "Aureliano Saraiva de Figueiredo",
+  "Maroto"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1869",
+ "birthYear": 1869,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "7 de junho de 1902",
+ "deathYear": 1902,
+ "deathPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "father": {
+  "id": "EB-100",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo-1834",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+ },
+ "mother": {
+  "id": "EB-101",
+  "name": "Ana Rita Saraiva",
+  "slug": "ana-rita-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "G5GD-7W4",
+   "name": "Rita Maria de Jesus",
+   "slug": "rita-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-de-jesus/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

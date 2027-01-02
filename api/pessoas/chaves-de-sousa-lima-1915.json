@@ -1,0 +1,32 @@
+{
+ "id": "KLGC-CYV",
+ "slug": "chaves-de-sousa-lima-1915",
+ "name": "Chaves de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "15 de junho de 1915",
+ "birthYear": 1915,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2006",
+ "deathYear": 2006,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "KLGC-CYV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/chaves-de-sousa-lima-1915/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

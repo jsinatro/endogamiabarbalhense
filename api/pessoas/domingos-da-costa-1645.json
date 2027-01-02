@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21494",
+ "slug": "domingos-da-costa-1645",
+ "name": "Domingos da Costa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1645",
+ "birthYear": 1645,
+ "birthPlace": "Santa Maria, Penha Feia, Guarda, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21505",
+  "name": "Domingos Da Costa",
+  "slug": "domingos-da-costa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa/"
+ },
+ "mother": {
+  "id": "EB-EXT-21509",
+  "name": "Ana Maria Da Costa",
+  "slug": "ana-maria-da-costa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-costa/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21501",
+   "name": "Maria Gonçalves",
+   "slug": "maria-goncalves-1645",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-goncalves-1645/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21483",
+   "name": "João da Costa",
+   "slug": "joao-da-costa-eb-ext-21483",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-costa-eb-ext-21483/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-1645/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

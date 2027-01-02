@@ -1,0 +1,58 @@
+{
+ "id": "KNTS-F7H",
+ "slug": "euclides-ferreira-de-sousa-nobrega-1884",
+ "name": "Euclides Ferreira de Sousa Nóbrega",
+ "alternateNames": [
+  "Euclides Ferreira da Nóbriga",
+  "Euclides Ferreira da Nóbrega",
+  "Euclides de Sousa Ferreira Nobre"
+ ],
+ "sex": "M",
+ "birthDate": "11 de março de 1884",
+ "birthYear": 1884,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": "17 de novembro de 1974",
+ "deathYear": 1974,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "9SQH-SB5",
+   "name": "Cândida Olindina da Nóbrega",
+   "slug": "candida-olindina-da-nobrega-1880",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-olindina-da-nobrega-1880/"
+  },
+  {
+   "id": "GL2S-9ZY",
+   "name": "Anna Maria Casimiro",
+   "slug": "anna-maria-casimiro-1886",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-casimiro-1886/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GKF1-ZFW",
+   "name": "José Euclides da Nóbrega",
+   "slug": "jose-euclides-da-nobrega",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-euclides-da-nobrega/"
+  },
+  {
+   "id": "GP4J-VQH",
+   "name": "Maria Olindina da Nóbrega",
+   "slug": "maria-olindina-da-nobrega-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olindina-da-nobrega-1914/"
+  },
+  {
+   "id": "GKF1-PBK",
+   "name": "Pedro Alves da Nóbrega",
+   "slug": "pedro-alves-da-nobrega-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-alves-da-nobrega-1911/"
+  }
+ ],
+ "familySearchId": "KNTS-F7H",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-ferreira-de-sousa-nobrega-1884/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

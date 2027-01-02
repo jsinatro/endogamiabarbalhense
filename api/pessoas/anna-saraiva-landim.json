@@ -1,0 +1,31 @@
+{
+ "id": "G1NM-Q2K",
+ "slug": "anna-saraiva-landim",
+ "name": "Anna Saraiva Landim",
+ "alternateNames": [
+  "Anna Saraiva de Jesus"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G28W-76D",
+   "name": "José Saraiva da Silva",
+   "slug": "jose-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-saraiva-landim/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

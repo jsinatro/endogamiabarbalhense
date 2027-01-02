@@ -1,0 +1,34 @@
+{
+ "id": "PJPS-NKS",
+ "slug": "anna-saraiva-de-jesus",
+ "name": "Anna Saraiva de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1860",
+ "birthYear": 1860,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJP3-6B5",
+   "name": "Miguel Bezerra de Salles Landim",
+   "slug": "miguel-bezerra-de-salles-landim",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-bezerra-de-salles-landim/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/anna-saraiva-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

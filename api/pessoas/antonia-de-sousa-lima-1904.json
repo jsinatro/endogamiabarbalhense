@@ -1,0 +1,41 @@
+{
+ "id": "GDRR-6L9",
+ "slug": "antonia-de-sousa-lima-1904",
+ "name": "Antônia de Sousa Lima",
+ "alternateNames": [
+  "Antônia Vidal de Lima"
+ ],
+ "sex": "F",
+ "birthDate": "3 de junho de 1904",
+ "birthYear": 1904,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "18 de outubro de 1930",
+ "deathYear": 1930,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GTQC-HP1",
+   "name": "Juvencio Vieira Cavalcante",
+   "slug": "juvencio-vieira-cavalcante",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juvencio-vieira-cavalcante/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDRR-6L9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-de-sousa-lima-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

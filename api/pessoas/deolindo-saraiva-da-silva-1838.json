@@ -1,0 +1,45 @@
+{
+ "id": "P8KX-PJK",
+ "slug": "deolindo-saraiva-da-silva-1838",
+ "name": "Deolindo Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "30 de setembro de 1838",
+ "birthYear": 1838,
+ "birthPlace": null,
+ "deathDate": "13 de julho de 1880",
+ "deathYear": 1880,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "G6F3-CVK",
+  "name": "Saturnino Gomes Duarte",
+  "slug": "saturnino-gomes-duarte-1802",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+ },
+ "mother": {
+  "id": "GFBH-37K",
+  "name": "Ana Rita do Espírito Santo",
+  "slug": "ana-rita-do-espirito-santo-1795",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+ },
+ "spouses": [
+  {
+   "id": "G119-3HQ",
+   "name": "Lixandrina Saraiva da Silva",
+   "slug": "lixandrina-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lixandrina-saraiva-da-silva/"
+  },
+  {
+   "id": "GZDF-KRM",
+   "name": "Maria Duarte Saraiva",
+   "slug": "maria-duarte-saraiva-1858",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva-1858/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/deolindo-saraiva-da-silva-1838/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

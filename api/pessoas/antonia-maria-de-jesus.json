@@ -1,0 +1,29 @@
+{
+ "id": "G82Z-7Q5",
+ "slug": "antonia-maria-de-jesus",
+ "name": "Antonia Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1833",
+ "birthYear": 1833,
+ "birthPlace": "Porto Alegre, Rio Grande do Norte, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G82Z-82Z",
+   "name": "Manoel Francisco Saraiva",
+   "slug": "manoel-francisco-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-francisco-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

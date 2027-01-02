@@ -1,0 +1,31 @@
+{
+ "id": "PWZY-P9X",
+ "slug": "brites-maria-de-mello-1750",
+ "name": "Brites Maria de Mello",
+ "alternateNames": [
+  "Beatriz Maria de Mello"
+ ],
+ "sex": "F",
+ "birthDate": "1750",
+ "birthYear": 1750,
+ "birthPlace": "Goiana, Pernambuco, Brasil",
+ "deathDate": "1809",
+ "deathYear": 1809,
+ "deathPlace": "Rio Grande do Norte, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LBDL-8B1",
+   "name": "João Ferreira da Silva",
+   "slug": "joao-ferreira-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-ferreira-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/brites-maria-de-mello-1750/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

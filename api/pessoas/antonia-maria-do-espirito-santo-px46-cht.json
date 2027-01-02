@@ -1,0 +1,39 @@
+{
+ "id": "PX46-CHT",
+ "slug": "antonia-maria-do-espirito-santo-px46-cht",
+ "name": "Antônia Maria do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": "Missão Velha, Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "P8GS-SS1",
+  "name": "OUTROS PROVÁVEIS FILHOS DE LOURENÇO QUE AINDA NÃO FORAM CONFIRMADOS",
+  "slug": "outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados/"
+ },
+ "spouses": [
+  {
+   "id": "PX4X-3BY",
+   "name": "Francisco Bernardino do Amaral",
+   "slug": "francisco-bernardino-do-amaral",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-bernardino-do-amaral/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-do-espirito-santo-px46-cht/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

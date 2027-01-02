@@ -1,0 +1,29 @@
+{
+ "id": "PZDH-K4T",
+ "slug": "amelia-camilo-pires",
+ "name": "Amelia Camilo Pires",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PZDH-M14",
+   "name": "Oldyr Benício Alves",
+   "slug": "oldyr-benicio-alves-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/oldyr-benicio-alves-1933/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PZDH-K4T",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/amelia-camilo-pires/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

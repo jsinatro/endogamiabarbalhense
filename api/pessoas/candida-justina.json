@@ -1,0 +1,29 @@
+{
+ "id": "PX36-NPM",
+ "slug": "candida-justina",
+ "name": "Candida Justina",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PX3D-BK7",
+   "name": "Francisco Saraiva Grangueiro",
+   "slug": "francisco-saraiva-grangueiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-grangueiro/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/candida-justina/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "GLNR-KVN",
+ "slug": "andre-alves-de-sousa-1883",
+ "name": "André Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "4 de fevereiro de 1883",
+ "birthYear": 1883,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "30 de agosto de 1915",
+ "deathYear": 1915,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "KLGC-ZW9",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "GLNR-883",
+   "name": "Carmina Alves Pereira",
+   "slug": "carmina-alves-pereira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carmina-alves-pereira/"
+  },
+  {
+   "id": "KLGC-ZW9",
+   "name": "Ana Maria da Conceição",
+   "slug": "ana-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G5DG-G98",
+   "name": "Walter Alves de Sousa",
+   "slug": "walter-alves-de-sousa-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/walter-alves-de-sousa-1909/"
+  },
+  {
+   "id": "G5DK-KXM",
+   "name": "Djanira Alves de Sousa",
+   "slug": "djanira-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/djanira-alves-de-sousa/"
+  },
+  {
+   "id": "GT35-X3S",
+   "name": "Eulália Alves de Sousa",
+   "slug": "eulalia-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eulalia-alves-de-sousa/"
+  }
+ ],
+ "familySearchId": "GLNR-KVN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/andre-alves-de-sousa-1883/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

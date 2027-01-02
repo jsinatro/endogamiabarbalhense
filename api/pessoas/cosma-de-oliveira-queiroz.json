@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21481",
+ "slug": "cosma-de-oliveira-queiroz",
+ "name": "Cosma de Oliveira Queiroz",
+ "alternateNames": [
+  "Cosma do livramento Queiroz",
+  "Cosma do Livramento de Queyros"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1710",
+ "birthYear": 1710,
+ "birthPlace": "Nossa Senhora da Luz, São Lourenço da Mata, Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21474",
+   "name": "Caitano Correia de Amorim",
+   "slug": "caitano-correia-de-amorim-1700",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/caitano-correia-de-amorim-1700/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21473",
+   "name": "João Baptista Correia de Queiroz",
+   "slug": "joao-baptista-correia-de-queiroz-1745",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-baptista-correia-de-queiroz-1745/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/cosma-de-oliveira-queiroz/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

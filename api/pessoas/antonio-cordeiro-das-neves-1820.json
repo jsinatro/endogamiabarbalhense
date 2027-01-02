@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21348",
+ "slug": "antonio-cordeiro-das-neves-1820",
+ "name": "Antônio Cordeiro Das Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1820",
+ "birthYear": 1820,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21347",
+   "name": "Luíza Maria de França",
+   "slug": "luiza-maria-de-franca-1822",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luiza-maria-de-franca-1822/"
+  },
+  {
+   "id": "EB-EXT-21410",
+   "name": "Ana Maria de Jesus",
+   "slug": "ana-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-de-jesus/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21341",
+   "name": "Daniel Cordeiro das Neves",
+   "slug": "daniel-cordeiro-das-neves-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/"
+  },
+  {
+   "id": "EB-EXT-21361",
+   "name": "João Cordeiro Neves",
+   "slug": "joao-cordeiro-neves-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1840/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-das-neves-1820/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

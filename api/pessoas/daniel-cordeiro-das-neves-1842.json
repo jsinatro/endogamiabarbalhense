@@ -1,0 +1,115 @@
+{
+ "id": "EB-EXT-21341",
+ "slug": "daniel-cordeiro-das-neves-1842",
+ "name": "Daniel Cordeiro das Neves",
+ "alternateNames": [
+  "Daniel Correia Neves",
+  "DANIEL CORDEIRO NEVES"
+ ],
+ "sex": "M",
+ "birthDate": "1842",
+ "birthYear": 1842,
+ "birthPlace": "Brasil",
+ "deathDate": "5 de agosto de 1918",
+ "deathYear": 1918,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21348",
+  "name": "Antônio Cordeiro Das Neves",
+  "slug": "antonio-cordeiro-das-neves-1820",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-das-neves-1820/"
+ },
+ "mother": {
+  "id": "EB-EXT-21347",
+  "name": "Luíza Maria de França",
+  "slug": "luiza-maria-de-franca-1822",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luiza-maria-de-franca-1822/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21354",
+   "name": "Clara Furtado Leite",
+   "slug": "clara-furtado-leite-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/clara-furtado-leite-1883/"
+  },
+  {
+   "id": "EB-EXT-21392",
+   "name": "Maria Hilaria de Jesus",
+   "slug": "maria-hilaria-de-jesus-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hilaria-de-jesus-1869/"
+  },
+  {
+   "id": "EB-EXT-21344",
+   "name": "Alexandrina Maria de Jesus",
+   "slug": "alexandrina-maria-de-jesus-1843",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-de-jesus-1843/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21362",
+   "name": "Antônio Cordeiro Neves",
+   "slug": "antonio-cordeiro-neves-1866",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-neves-1866/"
+  },
+  {
+   "id": "EB-EXT-21363",
+   "name": "José",
+   "slug": "jose-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-1868/"
+  },
+  {
+   "id": "EB-EXT-21337",
+   "name": "Pedro Cordeiro das Neves",
+   "slug": "pedro-cordeiro-das-neves-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-cordeiro-das-neves-1873/"
+  },
+  {
+   "id": "EB-EXT-21380",
+   "name": "Antônia Maria das Neves",
+   "slug": "antonia-maria-das-neves-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-das-neves-1862/"
+  },
+  {
+   "id": "EB-EXT-21382",
+   "name": "José Cordeiro Neves",
+   "slug": "jose-cordeiro-neves-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-cordeiro-neves-1889/"
+  },
+  {
+   "id": "EB-EXT-21385",
+   "name": "Joaquim Cordeiro Neves",
+   "slug": "joaquim-cordeiro-neves-1875",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-cordeiro-neves-1875/"
+  },
+  {
+   "id": "EB-EXT-21355",
+   "name": "João Cordeiro Neves",
+   "slug": "joao-cordeiro-neves-1877",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1877/"
+  },
+  {
+   "id": "EB-EXT-21387",
+   "name": "Manuel Cordeiro Neves",
+   "slug": "manuel-cordeiro-neves-1864",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-cordeiro-neves-1864/"
+  },
+  {
+   "id": "EB-EXT-21389",
+   "name": "Antônio Cordeiro Leite Antõe Donara",
+   "slug": "antonio-cordeiro-leite-antoe-donara",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-leite-antoe-donara/"
+  },
+  {
+   "id": "EB-EXT-21365",
+   "name": "David Cordeiro das Neves",
+   "slug": "david-cordeiro-das-neves-1886",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/david-cordeiro-das-neves-1886/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-das-neves-1842/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

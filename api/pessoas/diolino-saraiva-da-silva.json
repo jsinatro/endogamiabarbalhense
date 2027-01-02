@@ -1,0 +1,40 @@
+{
+ "id": "GG8M-Y2B",
+ "slug": "diolino-saraiva-da-silva",
+ "name": "Diolino Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1855",
+ "birthYear": 1855,
+ "birthPlace": null,
+ "deathDate": "aproximadamente 1887",
+ "deathYear": 1887,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6NH-JRQ",
+   "name": "Manoela Maria",
+   "slug": "manoela-maria-1857",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoela-maria-1857/"
+  },
+  {
+   "id": "GG89-QHW",
+   "name": "Alecrides Maria da Conceição",
+   "slug": "alecrides-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alecrides-maria-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/diolino-saraiva-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

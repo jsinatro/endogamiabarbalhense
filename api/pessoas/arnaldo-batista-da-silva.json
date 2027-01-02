@@ -1,0 +1,32 @@
+{
+ "id": "G1WL-NH1",
+ "slug": "arnaldo-batista-da-silva",
+ "name": "Arnaldo Batista da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Pesqueira, Pernambuco, Brasil",
+ "deathDate": "2020",
+ "deathYear": 2020,
+ "deathPlace": "São Paulo, Brasil",
+ "father": {
+  "id": "G17Q-8DT",
+  "name": "José Batista da Silva",
+  "slug": "jose-batista-da-silva-1904",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-da-silva-1904/"
+ },
+ "mother": {
+  "id": "G173-XC1",
+  "name": "Maria de Lourdes Vieira da Silva",
+  "slug": "maria-de-lourdes-vieira-da-silva-1919",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-vieira-da-silva-1919/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G1WL-NH1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/arnaldo-batista-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

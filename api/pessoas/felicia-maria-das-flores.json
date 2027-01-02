@@ -1,0 +1,29 @@
+{
+ "id": "GJPW-MX6",
+ "slug": "felicia-maria-das-flores",
+ "name": "Felícia Maria das Flores",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GJP7-1ZQ",
+   "name": "Francisco Saraiva da Silva",
+   "slug": "francisco-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-maria-das-flores/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

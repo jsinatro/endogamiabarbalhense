@@ -1,0 +1,36 @@
+{
+ "id": "GHT3-MT5",
+ "slug": "alzira-lopes-casimiro-1919",
+ "name": "Alzira Lopes Casimiro",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "18 de novembro de 1919",
+ "birthYear": 1919,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "24 de abril de 1993",
+ "deathYear": 1993,
+ "deathPlace": "São Bernardo, São Paulo, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PHX7-QNM",
+   "name": "Antônio Lopes Cassimiro",
+   "slug": "antonio-lopes-cassimiro-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-lopes-cassimiro-1921/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PHX7-8G1",
+   "name": "Maria Lopes da Silveira",
+   "slug": "maria-lopes-da-silveira-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-da-silveira-1947/"
+  }
+ ],
+ "familySearchId": "GHT3-MT5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/alzira-lopes-casimiro-1919/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

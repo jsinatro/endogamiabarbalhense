@@ -1,0 +1,54 @@
+{
+ "id": "LDNL-1BF",
+ "slug": "claudio-alves-couto-filho-1893",
+ "name": "Claudio Alves Couto Filho",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1893",
+ "birthYear": 1893,
+ "birthPlace": "Jardim, Crateús, Ceará, Brasil",
+ "deathDate": "antes de 1989",
+ "deathYear": 1989,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G6MD-VQH",
+   "name": "Josefa Alves de Sousa",
+   "slug": "josefa-alves-de-sousa-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-alves-de-sousa-1890/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GFTZ-TJ4",
+   "name": "Maria Zuila Couto Gondim",
+   "slug": "maria-zuila-couto-gondim-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-zuila-couto-gondim-1917/"
+  },
+  {
+   "id": "GSTY-QFD",
+   "name": "Maria Zaíra Couto",
+   "slug": "maria-zaira-couto-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-zaira-couto-1920/"
+  },
+  {
+   "id": "PHWZ-7F7",
+   "name": "Silvano",
+   "slug": "silvano",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/silvano/"
+  },
+  {
+   "id": "EB-48-F3-F4",
+   "name": "Teresinha de Jesus Couto",
+   "slug": "teresinha-de-jesus-couto-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/teresinha-de-jesus-couto-1928/"
+  }
+ ],
+ "familySearchId": "LDNL-1BF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/claudio-alves-couto-filho-1893/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

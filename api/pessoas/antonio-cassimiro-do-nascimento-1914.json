@@ -1,0 +1,58 @@
+{
+ "id": "GGSD-N8C",
+ "slug": "antonio-cassimiro-do-nascimento-1914",
+ "name": "Antônio Cassimiro do Nascimento",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "13 de junho de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "3 de junho de 1972",
+ "deathYear": 1972,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": {
+  "id": "G4V7-VHT",
+  "name": "Manoel Alves Cassimiro",
+  "slug": "manoel-alves-cassimiro-1882",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-cassimiro-1882/"
+ },
+ "mother": {
+  "id": "G7W2-FXV",
+  "name": "Cecília Josina Casimiro",
+  "slug": "cecilia-josina-casimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cecilia-josina-casimiro/"
+ },
+ "spouses": [
+  {
+   "id": "GRBV-P6Z",
+   "name": "Josina Casimiro Lopes",
+   "slug": "josina-casimiro-lopes-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josina-casimiro-lopes-1909/"
+  },
+  {
+   "id": "GTSQ-QJD",
+   "name": "Maria Carlinia Ramos",
+   "slug": "maria-carlinia-ramos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-carlinia-ramos/"
+  },
+  {
+   "id": "GGY3-RF6",
+   "name": "Maria Carluce de Sousa Ramos",
+   "slug": "maria-carluce-de-sousa-ramos-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-carluce-de-sousa-ramos-1926/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GRBV-LNS",
+   "name": "Evandro Lopes Casimiro",
+   "slug": "evandro-lopes-casimiro-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/evandro-lopes-casimiro-1940/"
+  }
+ ],
+ "familySearchId": "GGSD-N8C",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cassimiro-do-nascimento-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

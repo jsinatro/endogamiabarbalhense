@@ -1,0 +1,58 @@
+{
+ "id": "KCLG-P1G",
+ "slug": "ana-apolinario-de-sousa-1890",
+ "name": "Ana Apolinário de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "30 de outubro de 1890",
+ "birthYear": 1890,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Sítio Cabiceira, Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-8BX",
+  "name": "Raymundo Apolinário de Luna",
+  "slug": "raymundo-apolinario-de-luna-1861",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/"
+ },
+ "mother": {
+  "id": "KLGC-DM9",
+  "name": "Maria Sebastiana da Conceição",
+  "slug": "maria-sebastiana-da-conceicao-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+ },
+ "spouses": [
+  {
+   "id": "MQC4-NYD",
+   "name": "Juvelino Furtado de Medeiros",
+   "slug": "juvelino-furtado-de-medeiros-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juvelino-furtado-de-medeiros-1885/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-53-F4-F2",
+   "name": "Ana Furtado de Sousa",
+   "slug": "ana-furtado-de-sousa-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-furtado-de-sousa-1921/"
+  },
+  {
+   "id": "EB-53-F4-F3",
+   "name": "Francisco Furtado de Sousa",
+   "slug": "francisco-furtado-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-furtado-de-sousa/"
+  },
+  {
+   "id": "EB-53-F4-F4",
+   "name": "Maria",
+   "slug": "maria-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1924/"
+  }
+ ],
+ "familySearchId": "KCLG-P1G",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ana-apolinario-de-sousa-1890/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

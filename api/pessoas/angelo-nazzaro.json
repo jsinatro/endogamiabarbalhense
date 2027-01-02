@@ -1,0 +1,41 @@
+{
+ "id": "EB-EXT-21458",
+ "slug": "angelo-nazzaro",
+ "name": "Angelo Nazzaro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": "Piemonte, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21419",
+  "name": "Giuseppe Nazzaro",
+  "slug": "giuseppe-nazzaro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/giuseppe-nazzaro/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21455",
+   "name": "Delfina Juva",
+   "slug": "delfina-juva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/delfina-juva/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21442",
+   "name": "Gaspare Nazzaro",
+   "slug": "gaspare-nazzaro-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gaspare-nazzaro-1862/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/angelo-nazzaro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

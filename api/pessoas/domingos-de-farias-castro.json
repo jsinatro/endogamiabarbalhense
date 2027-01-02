@@ -1,0 +1,44 @@
+{
+ "id": "EB-EXT-21484",
+ "slug": "domingos-de-farias-castro",
+ "name": "Domingos de Farias Castro",
+ "alternateNames": [
+  "Domingos de Faria"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1680",
+ "birthYear": 1680,
+ "birthPlace": "Cheleiros, Mafra, Lisboa, Portugal",
+ "deathDate": "1750",
+ "deathYear": 1750,
+ "deathPlace": "Cabaceiras, Paraiba, Brazil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21485",
+   "name": "Isabel Rodrigues de Oliveira",
+   "slug": "isabel-rodrigues-de-oliveira-eb-ext-21485",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira-eb-ext-21485/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21479",
+   "name": "Isabel Rodrigues de Oliveira",
+   "slug": "isabel-rodrigues-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira/"
+  },
+  {
+   "id": "EB-EXT-21477",
+   "name": "Anna de Farias Castro",
+   "slug": "anna-de-farias-castro-1715",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-farias-castro-1715/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-de-farias-castro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

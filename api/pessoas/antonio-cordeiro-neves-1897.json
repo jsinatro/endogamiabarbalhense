@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21377",
+ "slug": "antonio-cordeiro-neves-1897",
+ "name": "Antônio Cordeiro Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "29 de outubro de 1897",
+ "birthYear": 1897,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "13 de setembro de 1979",
+ "deathYear": 1979,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21337",
+  "name": "Pedro Cordeiro das Neves",
+  "slug": "pedro-cordeiro-das-neves-1873",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-cordeiro-das-neves-1873/"
+ },
+ "mother": {
+  "id": "EB-EXT-21339",
+  "name": "Maria Francisca de Jesus",
+  "slug": "maria-francisca-de-jesus-1881",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1881/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21413",
+   "name": "Maria Ana das Neves",
+   "slug": "maria-ana-das-neves-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ana-das-neves-1899/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-neves-1897/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

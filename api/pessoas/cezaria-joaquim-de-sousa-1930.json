@@ -1,0 +1,32 @@
+{
+ "id": "GDF6-1W8",
+ "slug": "cezaria-joaquim-de-sousa-1930",
+ "name": "Cezaria Joaquim de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1930",
+ "birthYear": 1930,
+ "birthPlace": null,
+ "deathDate": "6 de abril de 1931",
+ "deathYear": 1931,
+ "deathPlace": null,
+ "father": {
+  "id": "GHTP-FZ5",
+  "name": "Manoel Joaquim de Sousa",
+  "slug": "manoel-joaquim-de-sousa-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-joaquim-de-sousa-1897/"
+ },
+ "mother": {
+  "id": "LCZB-HPX",
+  "name": "Tiberia Tomazia da Silveira",
+  "slug": "tiberia-tomazia-da-silveira-1905",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/tiberia-tomazia-da-silveira-1905/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GDF6-1W8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/cezaria-joaquim-de-sousa-1930/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

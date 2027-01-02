@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21448",
+ "slug": "filomena-gallo",
+ "name": "Filomena Gallo",
+ "alternateNames": [
+  "Philomena Gallo"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1860",
+ "birthYear": 1860,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Itália",
+ "deathDate": "15 de abril de 1940",
+ "deathYear": 1940,
+ "deathPlace": "Araraquara, São Paulo, Brazil",
+ "father": {
+  "id": "EB-EXT-21450",
+  "name": "Antonino Gallo",
+  "slug": "antonino-gallo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonino-gallo/"
+ },
+ "mother": {
+  "id": "EB-EXT-21456",
+  "name": "Felicia Francica",
+  "slug": "felicia-francica-1829",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-francica-1829/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21445",
+   "name": "Raffaele Montoro",
+   "slug": "raffaele-montoro-1849",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raffaele-montoro-1849/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21437",
+   "name": "Francesco Montoro",
+   "slug": "francesco-montoro-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-montoro-1883/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/filomena-gallo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

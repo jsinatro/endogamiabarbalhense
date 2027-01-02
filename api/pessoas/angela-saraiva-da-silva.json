@@ -1,0 +1,32 @@
+{
+ "id": "PZTH-Z8F",
+ "slug": "angela-saraiva-da-silva",
+ "name": "Ângela Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1810",
+ "birthYear": 1810,
+ "birthPlace": null,
+ "deathDate": "23 de agosto de 1909",
+ "deathYear": 1909,
+ "deathPlace": "Piripiri, Piauí, Brasil",
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "P8GS-SS1",
+  "name": "OUTROS PROVÁVEIS FILHOS DE LOURENÇO QUE AINDA NÃO FORAM CONFIRMADOS",
+  "slug": "outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/angela-saraiva-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

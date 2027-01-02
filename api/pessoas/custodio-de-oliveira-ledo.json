@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21504",
+ "slug": "custodio-de-oliveira-ledo",
+ "name": "Custódio de Oliveira Lêdo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1620",
+ "birthYear": 1620,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21511",
+  "name": "Lêdo",
+  "slug": "ledo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ledo/"
+ },
+ "mother": {
+  "id": "EB-EXT-21510",
+  "name": "Sra. Lêdo",
+  "slug": "sra-ledo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sra-ledo/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21507",
+   "name": "Maria dos Anjos Sacramento",
+   "slug": "maria-dos-anjos-sacramento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dos-anjos-sacramento/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21495",
+   "name": "Pascácio de Oliveira Lêdo",
+   "slug": "pascacio-de-oliveira-ledo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pascacio-de-oliveira-ledo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/custodio-de-oliveira-ledo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

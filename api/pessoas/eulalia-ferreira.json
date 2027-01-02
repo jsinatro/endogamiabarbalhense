@@ -1,0 +1,38 @@
+{
+ "id": "EB-EXT-21486",
+ "slug": "eulalia-ferreira",
+ "name": "Eulália Ferreira",
+ "alternateNames": [
+  "Eulália Romeu"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Cheleiros, Mafra, Lisboa, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21490",
+   "name": "Domingos da Costa Romeu",
+   "slug": "domingos-da-costa-romeu-1669",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-romeu-1669/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21478",
+   "name": "José da Costa Romeu",
+   "slug": "jose-da-costa-romeu",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-da-costa-romeu/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eulalia-ferreira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

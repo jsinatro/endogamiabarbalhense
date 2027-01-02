@@ -1,0 +1,29 @@
+{
+ "id": "GG9F-XFP",
+ "slug": "belizarina-joaquina-de-lima",
+ "name": "Belizarina Joaquina de Lima",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Assaré, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG9X-W3C",
+   "name": "Josué Francisco Viardo",
+   "slug": "josue-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josue-francisco-viardo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/belizarina-joaquina-de-lima/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

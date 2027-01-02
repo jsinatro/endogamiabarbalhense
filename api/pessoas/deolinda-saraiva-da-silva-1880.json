@@ -1,0 +1,36 @@
+{
+ "id": "P6FB-CFT",
+ "slug": "deolinda-saraiva-da-silva-1880",
+ "name": "Deolinda Saraiva da Silva",
+ "alternateNames": [
+  "OLINDA SARAIVA SOBREIRA"
+ ],
+ "sex": "F",
+ "birthDate": "1880",
+ "birthYear": 1880,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "1906",
+ "deathYear": 1906,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G1KG-PZL",
+   "name": "João Gonçalves Vilanova",
+   "slug": "joao-goncalves-vilanova-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-goncalves-vilanova-1884/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/deolinda-saraiva-da-silva-1880/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
