@@ -7,8 +7,8 @@
  "birthDate": "23 de janeiro de 1909",
  "birthYear": 1909,
  "birthPlace": "Sítio Chapada, Barbalha, Ceará, Brasil",
- "deathDate": "2007",
- "deathYear": 2007,
+ "deathDate": null,
+ "deathYear": null,
  "deathPlace": "Barbalha, Ceará, Brasil",
  "father": {
   "id": "LBQT-LWF",
@@ -27,6 +27,6 @@
  "familySearchId": "KLGC-87G",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/beathiz-carleal-segunda-1909/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

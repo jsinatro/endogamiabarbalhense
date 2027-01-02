@@ -15,12 +15,7 @@
  "deathDate": "7 de outubro de 1664",
  "deathYear": 1664,
  "deathPlace": "Holland, Reusel-de Mierden, Noord-Brabant, Netherlands",
- "father": {
-  "id": "PW84-17Z",
-  "name": "Saraivas da Silva no Nordeste",
-  "slug": "saraivas-da-silva-no-nordeste",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-da-silva-no-nordeste/"
- },
+ "father": null,
  "mother": null,
  "spouses": [
   {
@@ -34,6 +29,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/isaac-duarte-senior-sarayva-1602/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

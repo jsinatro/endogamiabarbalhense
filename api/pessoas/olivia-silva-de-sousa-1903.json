@@ -9,8 +9,8 @@
  "birthDate": "14 de junho de 1903",
  "birthYear": 1903,
  "birthPlace": "Barbalha, Ceará, Brasil",
- "deathDate": "2007",
- "deathYear": 2007,
+ "deathDate": null,
+ "deathYear": null,
  "deathPlace": "Barbalha, Ceará, Brasil",
  "father": null,
  "mother": null,
@@ -33,6 +33,6 @@
  "familySearchId": "KLGC-Z4L",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/olivia-silva-de-sousa-1903/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

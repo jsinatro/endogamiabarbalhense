@@ -10,22 +10,11 @@
  "deathDate": "aproximadamente 1854",
  "deathYear": 1854,
  "deathPlace": null,
- "father": {
-  "id": "P83Z-QX1",
-  "name": "Saraivas do Crato",
-  "slug": "saraivas-do-crato",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
- },
+ "father": null,
  "mother": null,
  "spouses": [
   {
    "id": "PXVG-46R",
-   "name": "Ignácia Francisca Saraiva",
-   "slug": "ignacia-francisca-saraiva-pxvg-46r",
-   "url": "https://endogamiabarbalhense.com.br/pessoas/ignacia-francisca-saraiva-pxvg-46r/"
-  },
-  {
-   "id": "PX2Q-174",
    "name": "Ignácia Francisca Saraiva",
    "slug": "ignacia-francisca-saraiva",
    "url": "https://endogamiabarbalhense.com.br/pessoas/ignacia-francisca-saraiva/"
@@ -35,6 +24,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-souza/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

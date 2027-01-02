@@ -6,7 +6,7 @@
  "sex": "F",
  "birthDate": "aproximadamente 1830",
  "birthYear": 1830,
- "birthPlace": "Missão Velha, Missão Velha, Ceará, Brasil",
+ "birthPlace": "Missão Velha, Ceará, Brasil",
  "deathDate": null,
  "deathYear": null,
  "deathPlace": null,
@@ -16,12 +16,7 @@
   "slug": "lourenco-saraiva-da-silva",
   "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
  },
- "mother": {
-  "id": "P8GS-SS1",
-  "name": "OUTROS PROVÁVEIS FILHOS DE LOURENÇO QUE AINDA NÃO FORAM CONFIRMADOS",
-  "slug": "outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados/"
- },
+ "mother": null,
  "spouses": [
   {
    "id": "PX4X-3BY",
@@ -34,6 +29,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-do-espirito-santo-px46-cht/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

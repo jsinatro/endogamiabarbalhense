@@ -6,10 +6,10 @@
  "sex": "F",
  "birthDate": "1800",
  "birthYear": 1800,
- "birthPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "birthPlace": "Briatico, Catanzaro, Calabria, Itália",
  "deathDate": null,
  "deathYear": null,
- "deathPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "deathPlace": "Briatico, Catanzaro, Calabria, Itália",
  "father": {
   "id": "EB-EXT-21424",
   "name": "Domenico La Torre",
@@ -41,6 +41,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-la-torre-1800/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

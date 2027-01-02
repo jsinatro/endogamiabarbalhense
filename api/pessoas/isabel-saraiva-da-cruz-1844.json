@@ -1,0 +1,43 @@
+{
+ "id": "KJVC-BRZ",
+ "slug": "isabel-saraiva-da-cruz-1844",
+ "name": "Isabel Saraiva da Cruz",
+ "alternateNames": [
+  "Izabel Saraiva",
+  "Isabel Saraiva da Cruz",
+  "Izabel Saraiva da Silva"
+ ],
+ "sex": "F",
+ "birthDate": "1844",
+ "birthYear": 1844,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "11 de março de 1927",
+ "deathYear": 1927,
+ "deathPlace": "Exu, Pernambuco, Brasil",
+ "father": {
+  "id": "P88D-JVQ",
+  "name": "José Saraiva da Silva",
+  "slug": "jose-saraiva-da-silva-p88d-jvq",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva-p88d-jvq/"
+ },
+ "mother": {
+  "id": "P886-568",
+  "name": "Joaquina Florentina do Amor Divino",
+  "slug": "joaquina-florentina-do-amor-divino-1807",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-florentina-do-amor-divino-1807/"
+ },
+ "spouses": [
+  {
+   "id": "9VLL-1RD",
+   "name": "Joaquim Manuel da Cruz",
+   "slug": "joaquim-manuel-da-cruz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-manuel-da-cruz/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "KJVC-BRZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-saraiva-da-cruz-1844/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

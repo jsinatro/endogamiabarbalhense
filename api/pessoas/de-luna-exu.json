@@ -10,18 +10,13 @@
  "deathDate": null,
  "deathYear": null,
  "deathPlace": null,
- "father": {
-  "id": "PW84-17Z",
-  "name": "Saraivas da Silva no Nordeste",
-  "slug": "saraivas-da-silva-no-nordeste",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-da-silva-no-nordeste/"
- },
+ "father": null,
  "mother": null,
  "spouses": [],
  "children": [],
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/de-luna-exu/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }
