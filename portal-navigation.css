@@ -13,7 +13,7 @@ body .eb-header .eb-nav a[aria-current]{color:var(--nav-active);border-bottom-co
 body .eb-header .eb-nav a:hover{background:var(--nav-light)}
 body .eb-mobile-nav{display:none}
 body.eb-nav-hidden .eb-header{transform:translateY(-105%);pointer-events:none}
-.eb-nav-reveal{display:none;position:fixed;z-index:31;top:8px;right:10px;padding:7px 12px;min-height:36px;border:1px solid #D1CFC5;border-radius:5px;background:#FFFEF9;color:#28536B;font:600 13px/1.2 Inter,system-ui,sans-serif;box-shadow:0 2px 8px #23384415;cursor:pointer}
+.eb-nav-reveal{display:none;position:fixed;z-index:31;top:8px;right:10px;padding:7px 12px;min-height:44px;border:1px solid #D1CFC5;border-radius:5px;background:#FFFEF9;color:#28536B;font:600 13px/1.2 Inter,system-ui,sans-serif;box-shadow:0 2px 8px #23384415;cursor:pointer}
 body.eb-nav-hidden .eb-nav-reveal{display:block}
 body.memorial-home main#inicio>section[hidden]{display:none!important}
 body.memorial-home.eb-route-active main#inicio>section{min-height:calc(100svh - 102px);scroll-margin:0}
@@ -76,7 +76,7 @@ body.memorial-home .collab-note{margin-top:12px;padding:12px}
  body.memorial-home.eb-route-active .editorial-hero{padding:17px 0 14px}
  body.memorial-home .editorial-hero .hero-grid{gap:15px}
  body.memorial-home .hero h1{font-size:clamp(39px,10.8vw,57px);margin:5px 0 9px}
- body.memorial-home .hero .eyebrow{font-size:10px;margin-bottom:4px}
+ body.memorial-home .hero .eyebrow{font-size:11px;margin-bottom:4px}
  body.memorial-home .hero .family-welcome{font-size:20px;line-height:1.2;margin-bottom:8px}
  body.memorial-home .hero .lede{font-size:14px;line-height:1.45;margin-bottom:8px}
  body.memorial-home .hero .search{margin:10px 0 5px}
@@ -330,7 +330,7 @@ body{
 }
 body .eb-header,body .eb-mobile-nav,body .eb-nav-reveal,body footer.eb-site-footer{font-family:var(--eb-ui)}
 body .eb-header .eb-brand b{font-family:var(--eb-book);font-size:25px;font-weight:400;letter-spacing:-.035em;line-height:1.15}
-body .eb-header .eb-brand small{font-family:var(--eb-ui);font-size:10px;font-weight:600;letter-spacing:.08em}
+body .eb-header .eb-brand small{font-family:var(--eb-ui);font-size:11px;font-weight:600;letter-spacing:.08em}
 body .eb-header .eb-nav a,body .eb-header .eb-nav a.eb-priority{font-family:var(--eb-ui);font-size:13px;font-weight:550}
 body .eb-mobile-nav>a,body .eb-mobile-nav .eb-more>summary{font-family:var(--eb-ui)}
 body .eb-mobile-nav .eb-more-sheet>strong,body .eb-site-footer h2,body .eb-site-footer h3{font-family:var(--eb-book);font-weight:400;letter-spacing:-.02em}
@@ -415,7 +415,7 @@ body.memorial-acervo .profile .kinbox h4{font-size:12px;letter-spacing:.04em}
 body.memorial-acervo .profile .kinbox .link-person{font-size:14px;line-height:1.4}
 @media(max-width:760px){
  body .eb-header .eb-brand b{font-size:clamp(17px,5.1vw,23px)}
- body .eb-header .eb-brand small{font-size:10px}
+ body .eb-header .eb-brand small{font-size:11px}
  body.memorial-home .hero h1{font-size:clamp(36px,10.5vw,52px);margin:7px 0 10px}
  body.memorial-home .hero .family-welcome{font-size:21px;line-height:1.3}
  body.memorial-home .hero .lede{font-size:15px;line-height:1.5}
