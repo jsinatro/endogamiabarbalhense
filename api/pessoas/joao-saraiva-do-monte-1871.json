@@ -10,7 +10,12 @@
  "deathDate": "novembro de 1899",
  "deathYear": 1899,
  "deathPlace": "Crato, Ceará, Brasil",
- "father": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
  "mother": null,
  "spouses": [
   {

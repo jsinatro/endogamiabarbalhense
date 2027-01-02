@@ -638,6 +638,9 @@ com fonte é o que faz este acervo crescer certo.</p>
         if i in people:redirect(slug+'/',url_person(i))
     # Maria de Sousa Lima: fichas EB-13 e GDWY-F1L fundidas em GDWY-F1L.
     if 'GDWY-F1L' in people:redirect('pessoas/maria-de-sousa-lima-1914-gdwy-f1l/',url_person('GDWY-F1L'))
+    # Duplicatas fundidas na auditoria de 2027-01-01: endereço antigo -> ficha principal.
+    for slug,i in [('manoel-severino-de-sousa-1949','GDCS-N72'),('maria-de-lourdes-de-sousa-1937','GDPY-YH7'),('maria-alves-de-sousa-1885-glv4-ylq','GLV4-G7F'),('joao-saraiva-do-monte-1871-pf18-n8k','P6FT-1D7'),('maria-alves-de-sousa-1924','EB-EXT-21379')]:
+        if i in people:redirect('pessoas/'+slug+'/',url_person(i))
     redirect('tag/sosa-stradonitz/','/numeracao-de-sosa-stradonitz/')
     redirect('tag/viardo/','/familias/viardo/')
     for slug,target in [('atlas','/arvore.html'),('ferramentas','/nta/'),('parentesco','/#parentesco'),('sobre','/#sobre'),('contato','/#contato'),('apoie','/#apoio-projeto'),('colabore','/#colabore'),('meu-ramo','/#meu-ramo'),('encontre-seu-ramo','/#meu-ramo')]:

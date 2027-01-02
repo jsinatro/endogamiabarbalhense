@@ -2,7 +2,9 @@
  "id": "EB-EXT-21379",
  "slug": "maria-alves-de-souza-1924",
  "name": "Maria Alves de Souza",
- "alternateNames": [],
+ "alternateNames": [
+  "Maria Alves de Sousa"
+ ],
  "sex": "F",
  "birthDate": "17 de novembro de 1924",
  "birthYear": 1924,
@@ -22,7 +24,14 @@
   "slug": "maria-francisca-da-conceicao-1860",
   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao-1860/"
  },
- "spouses": [],
+ "spouses": [
+  {
+   "id": "EB-EXT-21360",
+   "name": "João Alves de Sousa",
+   "slug": "joao-alves-de-sousa-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1925/"
+  }
+ ],
  "children": [],
  "familySearchId": null,
  "photo": null,
