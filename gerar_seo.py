@@ -636,6 +636,8 @@ com fonte é o que faz este acervo crescer certo.</p>
         redirect(slug+'/','/galeria.html')
     for slug,i in [('josefa-alves-de-sousa','G6MD-VQH'),('reinaldo-severino-de-sousa','GDCS-D1D'),('severo-de-sousa-lima-mestre-sousa','GDLM-86C')]:
         if i in people:redirect(slug+'/',url_person(i))
+    # Maria de Sousa Lima: fichas EB-13 e GDWY-F1L fundidas em GDWY-F1L.
+    if 'GDWY-F1L' in people:redirect('pessoas/maria-de-sousa-lima-1914-gdwy-f1l/',url_person('GDWY-F1L'))
     redirect('tag/sosa-stradonitz/','/numeracao-de-sosa-stradonitz/')
     redirect('tag/viardo/','/familias/viardo/')
     for slug,target in [('atlas','/arvore.html'),('ferramentas','/nta/'),('parentesco','/#parentesco'),('sobre','/#sobre'),('contato','/#contato'),('apoie','/#apoio-projeto'),('colabore','/#colabore'),('meu-ramo','/#meu-ramo'),('encontre-seu-ramo','/#meu-ramo')]:

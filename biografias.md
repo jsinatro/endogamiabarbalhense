@@ -363,9 +363,9 @@ Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximada
 
 **Maria de Sousa Lima** nasceu em 2 de maio de 1914, em Barbalha, Ceará, filha de Raymundo Alves de Sousa e Ana Vidal de Lima. É neta do Capitão Reinaldo Alves de Sousa por Raymundo Alves de Sousa.
 
-Também aparece no catálogo como Maria e Maria Saraiva de Sousa.
+Também aparece no catálogo como Maria, Maria Saraiva de Sousa e Mãe Maria.
 
-No meu catálogo, Maria casou-se com Severino Saraiva de Sousa. São 7 filhos registrados no catálogo público: Maria Saraiva de Sousa, José Severino de Sousa, Reinaldo Severino de Sousa, Francisco Severino de Sousa, Miguel Severino de Sousa, Gerônimo Severino de Sousa e Manuel Severino de Sousa.
+No meu catálogo, Maria casou-se com Severino Saraiva de Sousa. São 11 filhos registrados no catálogo público: José Severino de Sousa, Raimundo Severino de Sousa, Gerônimo Severino de Sousa, Frei Murilo Antônio Severino de Sousa, João Severino de Sousa, Miguel Severino de Sousa, Francisco Severino de Sousa, Reinaldo Severino de Sousa, Maria Saraiva de Sousa, Manuel Severino de Sousa e Manoel Severino de Sousa.
 
 Faleceu em 8 de agosto de 1996, em Barbalha, Ceará.
 
@@ -530,5 +530,193 @@ Também aparece no catálogo como Santa e Maria Amélia de Sousa Rocha.
 No meu catálogo, Maria casou-se com João Rocha Saraiva. Não tenho filhos registrados para essa união no catálogo público.
 
 Faleceu em 5 de dezembro de 1949, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDHQ-NT3
+
+**Maria do Carmo de Sousa** nasceu em 29 de outubro de 1911, em Barbalha, Ceará, filha de João da Silva Caldas e Maria Mimosa de Sousa. É bisneta do Capitão Reinaldo Alves de Sousa por Maria Mimosa de Sousa.
+
+No meu catálogo, Maria casou-se com João de Sousa Lima. São 10 filhos registrados no catálogo público: José de Sousa Lima, Mariana de Sousa Lima, Francisco de Assis de Sousa, Pedro de Sousa Lima, Antônio de Sousa Lima, José de Sousa Lima Sobrinho, Raimundo Apolinário de Sousa, Maria Lourdes de Sousa, Maria das Dores de Sousa, Maria de Lourdes de Sousa.
+
+Faleceu em 28 de dezembro de 1996, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDDW-6DB
+
+**Ana de Sousa Lima** nasceu em 24 de setembro de 1924, em Barbalha, Ceará, filha de João da Silva Caldas e Maria Mimosa de Sousa. É bisneta do Capitão Reinaldo Alves de Sousa por Maria Mimosa de Sousa.
+
+No meu catálogo, Ana casou-se com Sebastião de Sousa Lima. É 1 filho registrado no catálogo público: Francisco Elano Caldas.
+
+Aparece na galeria do acervo: Ana de Sousa Lima.
+
+Faleceu em 30 de julho de 2012, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: G13Q-BJT
+
+**Teresinha Sousa da Silva** nasceu em 6 de junho de 1929, em Barbalha, Ceará, filha de João da Silva Caldas e Maria Mimosa de Sousa. É bisneta do Capitão Reinaldo Alves de Sousa por Maria Mimosa de Sousa.
+
+Também aparece no catálogo como Tereza.
+
+No meu catálogo, Teresinha casou-se com Manoel Miguel da Silva. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 28 de novembro de 1992, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDRT-M96
+
+**Francisco de Assis de Sousa** nasceu em 23 de abril de 1932, em Barbalha, Ceará, filho de João de Sousa Lima e Maria do Carmo de Sousa. É bisneto do Capitão Reinaldo Alves de Sousa por João de Sousa Lima.
+
+No meu catálogo, Francisco casou-se com Maria Teresinha Silva. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 16 de abril de 1963, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: G18Y-T4T
+
+**Raimundo Vicente de Sousa** nasceu em 13 de novembro de 1932, em Barbalha, Ceará, filho de Vicente Apolinário de Sousa e Maria Raimunda da Conceição. É bisneto do Capitão Reinaldo Alves de Sousa por Vicente Apolinário de Sousa.
+
+No meu catálogo, Raimundo casou-se com Maria Sousa Elias. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 25 de janeiro de 2018, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDKP-JJC
+
+**José Severino de Sousa** nasceu em 17 de janeiro de 1933, em Barbalha, Ceará, filho de Severino Saraiva de Sousa e Maria de Sousa Lima. É bisneto do Capitão Reinaldo Alves de Sousa por Severino Saraiva de Sousa.
+
+No meu catálogo, José casou-se com Maria Saraiva dos Santos. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 15 de janeiro de 1982, em Serrita, Pernambuco.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: G18T-RBY
+
+**José Laerreiro de Sousa** nasceu em 31 de dezembro de 1934, em Barbalha, Ceará, filho de Vicente Apolinário de Sousa e Maria Raimunda da Conceição. É bisneto do Capitão Reinaldo Alves de Sousa por Vicente Apolinário de Sousa.
+
+No meu catálogo, José casou-se com Júlia Cardoso de Sousa. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 13 de março de 1939, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDKT-VGB
+
+**Maria das Dores de Sousa** nasceu em 26 de julho de 1934, em Barbalha, Ceará, filha de João de Sousa Lima e Maria do Carmo de Sousa. É bisneta do Capitão Reinaldo Alves de Sousa por João de Sousa Lima.
+
+Também aparece no catálogo como Bil.
+
+No meu catálogo, Maria casou-se com Gerônimo Severino de Sousa. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 9 de julho de 2014, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDWY-KS2
+
+**Raimundo Severino de Sousa** nasceu em 21 de fevereiro de 1935, em Barbalha, Ceará, filho de Severino Saraiva de Sousa e Maria de Sousa Lima. É bisneto do Capitão Reinaldo Alves de Sousa por Severino Saraiva de Sousa.
+
+Também aparece no catálogo como Abel.
+
+Não tenho casamento registrado para Raimundo no catálogo público. São 6 filhos registrados no catálogo público: Maria de Fátima de Sousa, João Batista de Sousa, José Zilton de Sousa, Antônio Milton de Sousa, José Zilton de Sousa, Antônio Severino de Sousa.
+
+Faleceu em 29 de junho de 2016, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDCS-JTW
+
+**Gerônimo Severino de Sousa** nasceu em 15 de março de 1936, em Barbalha, Ceará, filho de Severino Saraiva de Sousa e Maria de Sousa Lima. É bisneto do Capitão Reinaldo Alves de Sousa por Severino Saraiva de Sousa.
+
+Também aparece no catálogo como Geraldo e Jerônimo Severino de Sousa.
+
+No meu catálogo, Gerônimo casou-se com Maria Pereira de Sousa e Maria das Dores de Sousa e Maria Jorge da Conceição. São 2 filhos registrados no catálogo público: Lindimar de Sousa Neto, Lidiane de Sousa Neto.
+
+Faleceu em 27 de junho de 2014, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GJ7T-Q32
+
+**Vicente Saraiva de Sousa** nasceu em 6 de julho de 1936, em Barbalha, Ceará, filho de Venâncio Saraiva de Sousa e Edith de Sousa Lima. É bisneto do Capitão Reinaldo Alves de Sousa por Venâncio Saraiva de Sousa.
+
+Não tenho casamento registrado para Vicente no catálogo público. É 1 filho registrado no catálogo público: Reginaldo Aparecido de Sousa.
+
+Faleceu em 12 de dezembro de 1992, em Indaiatuba, São Paulo.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDPY-YH7
+
+**Maria Lourdes de Sousa** nasceu em 28 de abril de 1937, em Barbalha, Ceará, filha de João de Sousa Lima e Maria do Carmo de Sousa. É bisneta do Capitão Reinaldo Alves de Sousa por João de Sousa Lima.
+
+Também aparece no catálogo como Maria Lourdes de Sousa Melo.
+
+No meu catálogo, Maria casou-se com Raimundo Luiz de Mello. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 29 de março de 2023, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GDCS-6FB
+
+**Miguel Severino de Sousa** nasceu em 30 de setembro de 1939, em Barbalha, Ceará, filho de Severino Saraiva de Sousa e Maria de Sousa Lima. É bisneto do Capitão Reinaldo Alves de Sousa por Severino Saraiva de Sousa.
+
+Também aparece no catálogo como Louro.
+
+No meu catálogo, Miguel casou-se com Alzerina Alves de Sousa. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 4 de junho de 2001, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GK65-KZL
+
+**Francisco Saraiva de Sousa** nasceu em 1 de junho de 1940, em Barbalha, Ceará, filho de Venâncio Saraiva de Sousa e Edith de Sousa Lima. É bisneto do Capitão Reinaldo Alves de Sousa por Venâncio Saraiva de Sousa.
+
+Também aparece no catálogo como Assis.
+
+No meu catálogo, Francisco casou-se com Maria Dolores Cavalcante. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 13 de abril de 2022, em Juazeiro do Norte, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GKMP-KJY
+
+**José de Sousa Lima Sobrinho** nasceu em 29 de março de 1941, em Barbalha, Ceará, filho de João de Sousa Lima e Maria do Carmo de Sousa. É bisneto do Capitão Reinaldo Alves de Sousa por João de Sousa Lima.
+
+Não tenho casamento registrado para José no catálogo público. É 1 filho registrado no catálogo público: Fabriano Saraiva de Lima.
+
+Faleceu em 6 de julho de 2025, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GD1M-BD1
+
+**Antônio de Sousa Lima** nasceu em 10 de fevereiro de 1945, em Barbalha, Ceará, filho de João de Sousa Lima e Maria do Carmo de Sousa. É bisneto do Capitão Reinaldo Alves de Sousa por João de Sousa Lima.
+
+Não tenho casamento registrado para Antônio no catálogo público. É 1 filho registrado no catálogo público: Erivan Barreto.
+
+Faleceu em 21 de março de 2021, em Barbalha, Ceará.
+
+Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
+
+## ID: GK9Z-QPT
+
+**Mariana de Sousa Lima** nasceu em 1 de março de 1948, em Barbalha, Ceará, filha de João de Sousa Lima e Maria do Carmo de Sousa. É bisneta do Capitão Reinaldo Alves de Sousa por João de Sousa Lima.
+
+Também aparece no catálogo como Mariana de Sousa dos Santos.
+
+No meu catálogo, Mariana casou-se com Raimundo Pereira dos Santos. Não tenho filhos registrados para essa união no catálogo público.
+
+Faleceu em 20 de julho de 2016, em Barbalha, Ceará.
 
 Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximadas estão ditas como aproximadas, e o que falta — o documento de cada fato e os detalhes da vida — continua em pesquisa.
