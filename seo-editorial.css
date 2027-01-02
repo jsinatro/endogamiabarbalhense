@@ -20,3 +20,10 @@
 .seo-main article{max-width:78ch}
 .seo-main .seo-photo{max-width:240px;width:100%;height:auto;border-radius:8px}
 @media(max-width:760px){.memorial-editorial .seo-main{padding-bottom:92px}.seo-crumb{font-size:13px}}
+
+.seo-bars{display:grid;gap:8px;margin:16px 0 24px;max-width:640px}
+.seo-bar-row{display:grid;grid-template-columns:minmax(110px,180px) 1fr 44px;align-items:center;gap:12px}
+.seo-bar-row span:first-child{overflow-wrap:anywhere}
+.seo-bar{display:block;height:14px;background:#e3ece8;border-radius:7px;overflow:hidden}
+.seo-bar i{display:block;height:100%;background:#2d645c;border-radius:7px}
+.seo-bar-row b{text-align:right;color:#2d645c}
