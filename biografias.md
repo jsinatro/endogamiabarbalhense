@@ -625,7 +625,7 @@ Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximada
 
 Também aparece no catálogo como Abel.
 
-Não tenho casamento registrado para Raimundo no catálogo público. São 6 filhos registrados no catálogo público: Maria de Fátima de Sousa, João Batista de Sousa, José Zilton de Sousa, Antônio Milton de Sousa, José Zilton de Sousa, Antônio Severino de Sousa.
+Não tenho casamento registrado para Raimundo no catálogo público. São 5 filhos registrados no catálogo público: Maria de Fátima de Sousa, João Batista de Sousa, José Zilton de Sousa, Antônio Milton de Sousa e José Zilton de Sousa.
 
 Faleceu em 29 de junho de 2016, em Barbalha, Ceará.
 

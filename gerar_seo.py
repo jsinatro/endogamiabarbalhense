@@ -638,8 +638,9 @@ com fonte é o que faz este acervo crescer certo.</p>
         if i in people:redirect(slug+'/',url_person(i))
     # Maria de Sousa Lima: fichas EB-13 e GDWY-F1L fundidas em GDWY-F1L.
     if 'GDWY-F1L' in people:redirect('pessoas/maria-de-sousa-lima-1914-gdwy-f1l/',url_person('GDWY-F1L'))
-    # Duplicatas fundidas na auditoria de 2027-01-01: endereço antigo -> ficha principal.
-    for slug,i in [('manoel-severino-de-sousa-1949','GDCS-N72'),('maria-de-lourdes-de-sousa-1937','GDPY-YH7'),('maria-alves-de-sousa-1885-glv4-ylq','GLV4-G7F'),('joao-saraiva-do-monte-1871-pf18-n8k','P6FT-1D7'),('maria-alves-de-sousa-1924','EB-EXT-21379')]:
+    # Duplicatas fundidas (auditoria e decisões de 2027-01-01): endereço antigo -> ficha principal.
+    # Maria Alves de Sousa (1885) GLV4-YLQ e GLV4-G7F são gêmeas: sem redirecionamento, cada uma com sua página.
+    for slug,i in [('manoel-severino-de-sousa-1949','GDCS-N72'),('maria-de-lourdes-de-sousa-1937','GDPY-YH7'),('joao-saraiva-do-monte-1871-pf18-n8k','P6FT-1D7'),('maria-alves-de-sousa-1924','EB-EXT-21379'),('jose-alves-de-sousa-1860','PZMB-KYD'),('antonio-severino-de-sousa-1965','GDKT-KDD'),('manoel-alves-de-sousa-1900','G69W-M23')]:
         if i in people:redirect('pessoas/'+slug+'/',url_person(i))
     redirect('tag/sosa-stradonitz/','/numeracao-de-sosa-stradonitz/')
     redirect('tag/viardo/','/familias/viardo/')

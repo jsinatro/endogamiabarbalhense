@@ -47,8 +47,8 @@ endereço antigo redirecionando para a principal:
   a principal tem cônjuge, local do falecimento e ID do FamilySearch.
 - `GLV4-YLQ` Maria Alves de Sousa → `GLV4-G7F` Maria Alves de Sousa: fichas
   idênticas (mesmos pais, nascimento em 9 jan 1885 em Barbalha, sem
-  cônjuge nem filhos); cada uma tem um ID do FamilySearch, então conferir
-  no mestre qual ID fica.
+  cônjuge nem filhos); cada uma tem um ID do FamilySearch. **Desfeito no mesmo dia: são gêmeas, não duplicata — ver decisões
+  abaixo.**
 - `PF18-N8K` João Saraiva do Monte → `P6FT-1D7` João Saraiva do Monte:
   mesmo nascimento (1871), mesma esposa e falecimento em 1899 no Crato; a
   principal tem mês do falecimento e local de nascimento, e o pai da outra
@@ -61,8 +61,8 @@ Com isso o catálogo público foi de 1.121 para 1.116 pessoas e de 436 para
 435 famílias.
 
 **Para acertar no mestre:** fundir cada par acima num registro só antes da
-próxima exportação, conferindo em especial o ID do FamilySearch que fica
-para Maria Alves de Sousa (1885).
+próxima exportação, menos o par das gêmeas Maria Alves de Sousa (1885),
+que fica separado.
 
 ### Possíveis duplicatas — não fundi
 
@@ -83,3 +83,57 @@ para Maria Alves de Sousa (1885).
 Homônima que deixei como está: as duas "Maria" nascidas em 1930 em Sousa
 (`PH58-DZR` e `P6HD-WHX`) têm pais diferentes, e só uma tem falecimento
 registrado — são pessoas distintas até prova em contrário.
+
+## Decisões sobre as duplicatas (2027-01-01)
+
+Revisei par a par e decidi:
+
+- **Confirmadas as fusões já feitas:** Manoel Severino → Manuel Severino
+  (`GDCS-N72`), Maria de Lourdes → Maria Lourdes (`GDPY-YH7`), João
+  Saraiva do Monte (`P6FT-1D7`) e Maria Alves de Sousa → Maria Alves de
+  Souza (`EB-EXT-21379`). Fundir também no mestre.
+- **Maria Alves de Sousa `GLV4-YLQ` × `GLV4-G7F` (1885): são gêmeas.**
+  Desfiz a fusão no catálogo público: as duas fichas voltaram a existir
+  separadas, cada uma com seu ID do FamilySearch, mesmos pais (José Alves
+  de Sousa e Damiana Maria da Conceição) e mesmo nascimento (9 jan 1885,
+  Barbalha), cada uma com seu endereço. No mestre, manter as duas como
+  gêmeas — não fundir.
+- **José Alves de Sousa `EB-18` (1860) × `PZMB-KYD` (c.1846): fundi.**
+  Mesmos pais e mesmo falecimento (10 fev 1905). Ficou `PZMB-KYD` como
+  principal, por ser a ficha mais completa (ID do FamilySearch, local do
+  falecimento, mais filhos), reunindo as famílias das duas: cônjuges
+  Damiana Maria da Conceição, Anna Izabel da Conceição e a Damiana da
+  outra ficha (`EB-19`), e os filhos das duas. O nascimento que ficou é
+  c.1846, o da ficha principal; o ano de 1860 da outra ficha fica anotado
+  aqui para conferir no documento. Observação: com a fusão, a esposa
+  Damiana (`EB-19` × `LDNG-S3D`, mesmo falecimento em 19 mar 1922) e a
+  filha Maria da Glória Alves (`EB-18-19-5` × `GDK3-P1D`) também parecem
+  duplicadas — não fundi, fica para conferir.
+- **Antônio Severino de Sousa `EB-6-7-3` × Antônio Milton de Sousa
+  `GDKT-KDD`: fundi, e o nome correto é Antônio Milton de Sousa.** Ficou
+  esse como nome principal, com "Antônio Severino de Sousa" como nome
+  alternativo. Mesmo pai, nascimento (15 set 1965) e falecimento (1985).
+- **Manoel Alves de Sousa `LZFR-HWZ` × Manoel Benício Alves `G69W-M23`:
+  fundi, e o nome correto é Manoel Benício Alves.** Ficou esse como nome
+  principal, com "Manoel Alves de Sousa" como nome alternativo, reunindo
+  cônjuge e filhos. O falecimento que ficou é 1 ago 1970, em Barra do
+  Piraí, o registro mais completo; a outra ficha tinha local de
+  falecimento em Barbalha, sem data — divergência para conferir no
+  documento.
+- **Cândida Olindina da Nóbrega `9SQH-SB5` × Anna Maria Casimiro
+  `GL2S-9ZY`: manter assim por enquanto.** Não fundi; podem ser irmãs
+  casadas em sequência com o mesmo homem. Conferir os casamentos antes de
+  qualquer fusão.
+
+Com o desfazer das gêmeas e as três fusões, o catálogo público foi de
+1.116 para 1.114 pessoas; as famílias seguem 435.
+
+**Para acertar no mestre:** manter as gêmeas Maria Alves de Sousa
+separadas; fundir José Alves de Sousa conferindo o ano de nascimento
+(1860 × c.1846) e as possíveis duplicatas de Damiana e Maria da Glória;
+fundir Antônio Milton de Sousa e Manoel Benício Alves com esses nomes,
+conferindo o local de falecimento do Manoel (Barbalha × Barra do Piraí);
+e deixar Cândida e Anna como estão até conferir os casamentos. De quebra,
+notei outra possível duplicata que não decidi: José Zilton de Sousa
+aparece duas vezes como filho de Raimundo Severino de Sousa
+(`GDZH-P3Q` e `GDCS-YP1`).
