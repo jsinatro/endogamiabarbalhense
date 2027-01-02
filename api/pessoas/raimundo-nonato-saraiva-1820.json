@@ -8,16 +8,11 @@
  "sex": "M",
  "birthDate": "aproximadamente 1820",
  "birthYear": 1820,
- "birthPlace": "Missao Velha, Ceara, Brasil",
+ "birthPlace": "Missão Velha, Ceará, Brasil",
  "deathDate": "1930",
  "deathYear": 1930,
  "deathPlace": "Brasil",
- "father": {
-  "id": "P83Z-QX1",
-  "name": "Saraivas do Crato",
-  "slug": "saraivas-do-crato",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
- },
+ "father": null,
  "mother": null,
  "spouses": [
   {
@@ -31,6 +26,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-nonato-saraiva-1820/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

@@ -12,23 +12,12 @@
  "deathDate": null,
  "deathYear": null,
  "deathPlace": null,
- "father": {
-  "id": "PW84-17Z",
-  "name": "Saraivas da Silva no Nordeste",
-  "slug": "saraivas-da-silva-no-nordeste",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-da-silva-no-nordeste/"
- },
+ "father": null,
  "mother": null,
  "spouses": [
   {
    "id": "PXH7-JKY",
    "name": "Antônio Francisco de Magalhães",
-   "slug": "antonio-francisco-de-magalhaes-pxh7-jky",
-   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-francisco-de-magalhaes-pxh7-jky/"
-  },
-  {
-   "id": "GRQZ-12L",
-   "name": "Antonio Francisco de Magalhães",
    "slug": "antonio-francisco-de-magalhaes",
    "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-francisco-de-magalhaes/"
   }
@@ -37,6 +26,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-silva-grq8-9hb/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }
