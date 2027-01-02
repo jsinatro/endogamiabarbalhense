@@ -9,10 +9,10 @@
  "sex": "F",
  "birthDate": "aproximadamente 1750",
  "birthYear": 1750,
- "birthPlace": "São João do Cariri, Paraíba, Brazil",
+ "birthPlace": "São João do Cariri, Paraíba, Brasil",
  "deathDate": "20 de janeiro de 1801",
  "deathYear": 1801,
- "deathPlace": "São João do Cariri, Paraíba, Brazil",
+ "deathPlace": "São João do Cariri, Paraíba, Brasil",
  "father": {
   "id": "EB-EXT-21480",
   "name": "Antônio de Barros Leira",
@@ -50,6 +50,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-batista-do-sacramento/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

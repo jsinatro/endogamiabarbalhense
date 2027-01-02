@@ -8,16 +8,11 @@
  "sex": "M",
  "birthDate": "1831",
  "birthYear": 1831,
- "birthPlace": "Crato, Ceara, Brasil",
+ "birthPlace": "Crato, Ceará, Brasil",
  "deathDate": "1899",
  "deathYear": 1899,
  "deathPlace": "Crato, Ceará, Brasil",
- "father": {
-  "id": "P83Z-QX1",
-  "name": "Saraivas do Crato",
-  "slug": "saraivas-do-crato",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
- },
+ "father": null,
  "mother": null,
  "spouses": [
   {
@@ -37,6 +32,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-saraiva-da-silva-1831/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

@@ -11,10 +11,10 @@
  "sex": "F",
  "birthDate": "aproximadamente 1850",
  "birthYear": 1850,
- "birthPlace": "Barbalha, Ceara, Brasil",
+ "birthPlace": "Barbalha, Ceará, Brasil",
  "deathDate": "5 de novembro de 1936",
  "deathYear": 1936,
- "deathPlace": "Barbalha, Ceara, Brasil",
+ "deathPlace": "Barbalha, Ceará, Brasil",
  "father": {
   "id": "EB-102",
   "name": "Marcos José da Silva",
@@ -88,6 +88,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }
