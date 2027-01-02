@@ -58,7 +58,7 @@ Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximada
 
 **Raymundo Alves de Sousa** nasceu em 12 de janeiro de 1868, em Barbalha, Ceará, filho do Capitão Reinaldo Alves de Sousa e de Sebastiana Maria da Conceição.
 
-No meu catálogo, Raymundo casou-se com Ana Vidal de Lima. São 15 filhos registrados no catálogo público: Maria de Sousa Lima, Reinaldo de Sousa Lima, Antônio de Sousa Lima, José de Sousa Lima, Raimundo de Sousa Lima, Sizino de Sousa Lima, Francisco de Sousa Lima, Lídio de Sousa Lima, João de Sousa Lima, Sebastião de Sousa Lima, Sebastiana de Sousa Lima, João de Sousa Lima, Antônia de Sousa Lima, Severo de Sousa Lima e Maria de Sousa Lima.
+No meu catálogo, Raymundo casou-se com Ana Vidal de Lima. São 14 filhos registrados no catálogo público: Maria de Sousa Lima, Reinaldo de Sousa Lima, Antônio de Sousa Lima, José de Sousa Lima, Raimundo de Sousa Lima, Sizino de Sousa Lima, Francisco de Sousa Lima, Lídio de Sousa Lima, João de Sousa Lima, Sebastião de Sousa Lima, Sebastiana de Sousa Lima, João de Sousa Lima, Antônia de Sousa Lima e Severo de Sousa Lima.
 
 Faleceu em 1924, em Barbalha, Ceará.
 
@@ -277,7 +277,7 @@ Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximada
 
 Também aparece no catálogo como João e João Vidal de Lima.
 
-No meu catálogo, João casou-se com Maria do Carmo de Sousa. São 10 filhos registrados no catálogo público: José de Sousa Lima, Mariana de Sousa Lima, Francisco de Assis de Sousa, Pedro de Sousa Lima, Antônio de Sousa Lima, José de Sousa Lima Sobrinho, Raimundo Apolinário de Sousa, Maria Lourdes de Sousa, Maria das Dores de Sousa e Maria de Lourdes de Sousa.
+No meu catálogo, João casou-se com Maria do Carmo de Sousa. São 9 filhos registrados no catálogo público: José de Sousa Lima, Mariana de Sousa Lima, Francisco de Assis de Sousa, Pedro de Sousa Lima, Antônio de Sousa Lima, José de Sousa Lima Sobrinho, Raimundo Apolinário de Sousa, Maria Lourdes de Sousa e Maria das Dores de Sousa.
 
 Faleceu em 13 de setembro de 1984, em Barbalha, Ceará.
 
@@ -319,7 +319,7 @@ Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximada
 
 Também aparece no catálogo como Senhor e Benjamin.
 
-No meu catálogo, Severino casou-se com Maria de Sousa Lima. São 11 filhos registrados no catálogo público: Maria Saraiva de Sousa, José Severino de Sousa, Reinaldo Severino de Sousa, Francisco Severino de Sousa, Miguel Severino de Sousa, Gerônimo Severino de Sousa, Manuel Severino de Sousa, Raimundo Severino de Sousa, Frei Murilo Antônio Severino de Sousa, João Severino de Sousa e Manoel Severino de Sousa.
+No meu catálogo, Severino casou-se com Maria de Sousa Lima. São 10 filhos registrados no catálogo público: Maria Saraiva de Sousa, José Severino de Sousa, Reinaldo Severino de Sousa, Francisco Severino de Sousa, Miguel Severino de Sousa, Gerônimo Severino de Sousa, Manuel Severino de Sousa, Raimundo Severino de Sousa, Frei Murilo Antônio Severino de Sousa e João Severino de Sousa.
 
 Aparece na galeria do acervo: Severino Saraiva de Sousa.
 
@@ -365,7 +365,7 @@ Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximada
 
 Também aparece no catálogo como Maria, Maria Saraiva de Sousa e Mãe Maria.
 
-No meu catálogo, Maria casou-se com Severino Saraiva de Sousa. São 11 filhos registrados no catálogo público: José Severino de Sousa, Raimundo Severino de Sousa, Gerônimo Severino de Sousa, Frei Murilo Antônio Severino de Sousa, João Severino de Sousa, Miguel Severino de Sousa, Francisco Severino de Sousa, Reinaldo Severino de Sousa, Maria Saraiva de Sousa, Manuel Severino de Sousa e Manoel Severino de Sousa.
+No meu catálogo, Maria casou-se com Severino Saraiva de Sousa. São 10 filhos registrados no catálogo público: José Severino de Sousa, Raimundo Severino de Sousa, Gerônimo Severino de Sousa, Frei Murilo Antônio Severino de Sousa, João Severino de Sousa, Miguel Severino de Sousa, Francisco Severino de Sousa, Reinaldo Severino de Sousa, Maria Saraiva de Sousa e Manuel Severino de Sousa.
 
 Faleceu em 8 de agosto de 1996, em Barbalha, Ceará.
 
@@ -537,7 +537,7 @@ Esta biografia resume o que o catálogo público sustenta hoje. Datas aproximada
 
 **Maria do Carmo de Sousa** nasceu em 29 de outubro de 1911, em Barbalha, Ceará, filha de João da Silva Caldas e Maria Mimosa de Sousa. É bisneta do Capitão Reinaldo Alves de Sousa por Maria Mimosa de Sousa.
 
-No meu catálogo, Maria casou-se com João de Sousa Lima. São 10 filhos registrados no catálogo público: José de Sousa Lima, Mariana de Sousa Lima, Francisco de Assis de Sousa, Pedro de Sousa Lima, Antônio de Sousa Lima, José de Sousa Lima Sobrinho, Raimundo Apolinário de Sousa, Maria Lourdes de Sousa, Maria das Dores de Sousa, Maria de Lourdes de Sousa.
+No meu catálogo, Maria casou-se com João de Sousa Lima. São 9 filhos registrados no catálogo público: José de Sousa Lima, Mariana de Sousa Lima, Francisco de Assis de Sousa, Pedro de Sousa Lima, Antônio de Sousa Lima, José de Sousa Lima Sobrinho, Raimundo Apolinário de Sousa, Maria Lourdes de Sousa e Maria das Dores de Sousa.
 
 Faleceu em 28 de dezembro de 1996, em Barbalha, Ceará.
 
