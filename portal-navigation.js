@@ -12,7 +12,7 @@
     for(const a of document.querySelectorAll('a[href$="#meu-ramo"]')){const s=a.querySelector('span');if(s&&s.textContent.trim()==='Meu ramo')s.textContent='Encontre seu ramo'}
     for(const a of document.querySelectorAll('.eb-footer-actions a')){try{if(new URL(a.href,location.href).pathname.replace(/\/+$/,'')==='/nta')a.textContent='Ferramentas NTA — projeto irmão →'}catch{}}
     // Apoio: só a chave e o botão de copiar, sem valores nem pedido.
-    if(!document.querySelector('.eb-support')){const about=document.querySelector('.eb-footer-about');if(about){const d=document.createElement('details');d.className='eb-support';d.id='apoio-projeto';d.innerHTML='<summary>☕ Gostou? Me pague um café.</summary><div class="eb-support-body"><p>Este acervo é gratuito e aberto para quem procura a própria história. Um café pelo Pix <code class="eb-support-key">aojotronasi@gmail.com</code> faz a pesquisa continuar. Sem compromisso — e, se não der, use do mesmo jeito.</p></div>';about.append(d)}}
+    if(!document.querySelector('.eb-support')){const about=document.querySelector('.eb-footer-about');if(about){const d=document.createElement('details');d.className='eb-support';d.id='apoio-projeto';d.innerHTML='<summary>☕ Gostou? Me pague um café.</summary><div class="eb-support-body"><p>Este acervo é gratuito e aberto para quem procura a própria história. O seu apoio faz a pesquisa continuar: chave pix: <code class="eb-support-key">aojotronasi@gmail.com</code></p></div>';about.append(d)}}
     const supportBody=document.querySelector('.eb-support-body');
     if(supportBody&&!supportBody.querySelector('[data-copy-pix]')){
       const key='aojotronasi@gmail.com';
