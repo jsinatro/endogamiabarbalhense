@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
 from blog_editorial import render_blog
+from conteudo_assinatura import catalog_stats, locality_of, render_extra, surname_of
 
 BASE=Path(__file__).resolve().parent
 ORIGIN='https://endogamiabarbalhense.com.br'
@@ -196,11 +197,14 @@ def render_sosa(people):
 
 def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     year=datetime.date.today().year
-    people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p,year)}
+    people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p)}
     if '0' not in people:raise ValueError('Catálogo público sem registro elegível do Capitão Reinaldo.')
     aliases=db.get('legacyIds',{})
     bios={aliases.get(i,i):b for i,b in parse_bios(bio_text).items() if b and aliases.get(i,i) in people}
     slugs=assign_slugs(people)
+    stats=catalog_stats(people)
+    surname_pages={sn:sorted(ids,key=lambda i:(norm(people[i]['name']),i)) for sn,ids in stats['surnames'].items() if len(ids)>=10}
+    place_pages={loc:sorted(stats['born'][loc]|stats['died'][loc],key=lambda i:(norm(people[i]['name']),i)) for loc in set(stats['born'])|set(stats['died']) if len(stats['born'][loc]|stats['died'][loc])>=10}
     lastmod=str(db.get('meta',{}).get('generatedAt') or datetime.date.today().isoformat())[:10]
     def url_person(i):return '/pessoas/'+slugs[i]+'/'
     files={};canon=['','arvore.html','galeria.html','ramo-do-autor/','dossies/']
@@ -224,7 +228,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         files[filename]=s.encode('utf-8');canon.append(path)
     def redirect(path,target):
         assert target.startswith('/')
-        files[path+'index.html']=f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Página transferida | Endogamia Barbalhense</title><link rel="canonical" href="{esc(ORIGIN+target)}"><meta http-equiv="refresh" content="0; url={esc(target)}"></head><body><p>Esta página mudou de endereço. <a href="{esc(target)}">Acessar conteúdo</a>.</p></body></html>'.encode()
+        files[path+'index.html']=f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Página transferida | Endogamia Barbalhense</title><link rel="canonical" href="{esc(ORIGIN+target)}"><meta http-equiv="refresh" content="0; url={esc(target)}"></head><body><p>Esta página mudou de endereço. <a href="{esc(target)}">Acessar conteúdo</a>.</p></body></html>'.encode()
     def person_link(i):
         if i not in people:return ''
         p=people[i];name=esc(p['name']);date=esc(years(p))
@@ -279,6 +283,12 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         for label,ids in [('Pais',[p.get('fatherId'),p.get('motherId')]),('Cônjuges',p.get('spouseIds',[])),('Filhos no catálogo histórico',p.get('childrenIds',[]))]:
             links=[person_link(j) for j in ids if j in people]
             if links:body+=f'<h2>{label}</h2><ul class="seo-list">'+''.join('<li>'+x+'</li>' for x in links)+'</ul>'
+        explore=[]
+        sn=surname_of(name)
+        if sn in surname_pages: explore.append(f'<a href="/sobrenomes/{slugify(sn)}/">Outras pessoas {esc(sn)} no acervo</a>')
+        for loc in dict.fromkeys([locality_of(p.get('birthPlace')),locality_of(p.get('deathPlace'))]):
+            if loc in place_pages: explore.append(f'<a href="/lugares/{slugify(loc)}/">Pessoas ligadas a {esc(loc)}</a>')
+        if explore: body+='<h2>Continue explorando</h2><p>'+' · '.join(explore)+'</p>'
         body+=f'<p><a class="seo-button" href="{url_atlas(i)}">Abrir ficha e árvore no Atlas</a></p>'+note()  # o botão Como citar e o ID visível entram pela navegação do portal
         def ref(j):
             return {'@type':'Person','name':people[j]['name'],'url':ORIGIN+url_person(j)}
@@ -312,9 +322,10 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
             body+='<h2>Memória fotográfica da família Viardo</h2><p>A pesquisa e o álbum histórico do projeto preservam a memória da família Viardo. As fotografias de Raimundo Francisco Viardo e de outros integrantes estão disponíveis no acervo fotográfico; os vínculos com o catálogo ainda precisam de confirmação.</p><p><a href="/galeria.html">Consultar os retratos do acervo →</a></p>'
         body+='<p><a href="/arvore.html">Investigue os vínculos no Atlas →</a></p>'+note()
         page(url,'Família '+name,desc,body);fcards.append(card('/'+url,'Família '+name,f'{len(ids)} registros públicos com esse sobrenome'))
-    page('familias/','Famílias e linhagens','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias e linhagens','Explore os sobrenomes presentes na pesquisa familiar.')+f'<p>As contagens são do catálogo público atualizado em {lastmod}, com {len(people):,} pessoas com falecimento registrado. Meu acervo de pesquisa é maior: pessoas vivas e registros protegidos ficam fora daqui.</p>'.replace(',','.')+grid(fcards)+note())
+    page('familias/','Famílias e linhagens','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias e linhagens','Explore os sobrenomes presentes na pesquisa familiar.')+f'<p>As contagens são do catálogo público atualizado em {lastmod}, com {len(people):,} pessoas com falecimento registrado. Meu acervo de pesquisa é maior: pessoas vivas e registros protegidos ficam fora daqui.</p>'.replace(',','.')+grid(fcards)+'<p><a href="/sobrenomes/">Sobrenomes mais frequentes</a> · <a href="/lugares/">Lugares do acervo</a> · <a href="/endogamia-em-numeros/">Endogamia em números</a></p>'+note())
+    render_extra({'people':people,'page':page,'intro':intro,'card':card,'grid':grid,'note':note,'person_link':person_link,'slugify':slugify,'lastmod':lastmod,'stats':stats,'surname_pages':surname_pages,'place_pages':place_pages})
     render_blog(ARTICLES,base,page,files,post_overrides)
-    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
+    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Fontes e números</h2><p>Detalhei os tipos de fonte e onde pesquisar na página <a href="/fontes-do-cariri/">Fontes do Cariri</a>, e o que o catálogo revela sobre casamentos entre parentes em <a href="/endogamia-em-numeros/">Endogamia em números</a>.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/ramo-do-autor/');redirect('livro-2/','/ramo-do-autor/')
     redirect('arvore/','/arvore.html')
     redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/ramo-do-autor/')
