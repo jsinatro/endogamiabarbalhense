@@ -6,8 +6,10 @@ import datetime, html, json, re, unicodedata
 from pathlib import Path
 from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
-from blog_editorial import render_blog
-from conteudo_assinatura import catalog_stats, locality_of, render_extra, surname_of
+from blog_editorial import load_posts, render_blog
+from conteudo_assinatura import bar_rows, catalog_stats, fmt, locality_of, render_extra, surname_of
+from collections import Counter
+from email.utils import format_datetime
 
 BASE=Path(__file__).resolve().parent
 ORIGIN='https://endogamiabarbalhense.com.br'
@@ -195,6 +197,32 @@ def render_sosa(people):
             body+=f'<details class="sosa-generation" id="sosa-{g}"'+(' open' if g==3 else '')+f'><summary>{heading} <small>{count} registros públicos</small></summary>'+inner+'</details>'
     return body+'</div>'+"<p class=\"seo-note\">Apenas fichas elegíveis do catálogo público são exibidas. Uma posição sem ficha pode corresponder a um registro protegido, ausente ou ainda não confirmado. Divergências de filiação entre a numeração do livro e o catálogo são sinalizadas, sem fusão automática.</p><p><a class=\"seo-button\" href=\"/#parentesco\">Investigar um parentesco</a> <a class=\"seo-button\" href=\"/arvore.html\">Pesquisar um antepassado</a></p>"
 
+def ficha_seal(p,people):
+    """Selo de completude declarada: conta 6 campos do catálogo público.
+    Não é selo de fonte: o catálogo não traz fonte por fato."""
+    checks=[('data de nascimento',bool(p.get('birthDate'))),
+            ('local de nascimento',bool(p.get('birthPlace'))),
+            ('data de falecimento',bool(p.get('deathDate'))),
+            ('local de falecimento',bool(p.get('deathPlace'))),
+            ('pai identificado',p.get('fatherId') in people),
+            ('mãe identificada',p.get('motherId') in people)]
+    score=sum(ok for _,ok in checks)
+    label='Ficha completa' if score>=5 else 'Ficha parcial' if score>=3 else 'Ficha em construção'
+    return label,score,checks
+
+def ficha_seal(p,people):
+    """Selo de completude declarada: conta 6 campos do catálogo público.
+    Não é selo de fonte: o catálogo não traz fonte por fato."""
+    checks=[('data de nascimento',bool(p.get('birthDate'))),
+            ('local de nascimento',bool(p.get('birthPlace'))),
+            ('data de falecimento',bool(p.get('deathDate'))),
+            ('local de falecimento',bool(p.get('deathPlace'))),
+            ('pai identificado',p.get('fatherId') in people),
+            ('mãe identificada',p.get('motherId') in people)]
+    score=sum(ok for _,ok in checks)
+    label='Ficha completa' if score>=5 else 'Ficha parcial' if score>=3 else 'Ficha em construção'
+    return label,score,checks
+
 def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     year=datetime.date.today().year
     people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p)}
@@ -270,7 +298,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
             portrait_file=next((g['file'] for g in relevant if g.get('portrait') is True and re.fullmatch(r'[^/\\]+\.(?:webp|jpe?g|png|avif)',str(g.get('file','')),re.I)),None)
         if portrait_file:
             body+=f'<figure><img class="seo-photo" src="/galeria/{quote(portrait_file)}" alt="{esc(title)}" loading="lazy"><figcaption>Acervo fotográfico · <a href="/galeria.html">Galeria</a></figcaption></figure>'
-        if i in bios:body+='<article>'+markdown_safe(bios[i])+'</article>'
+        if i in bios:body+='<article id="biografia">'+markdown_safe(bios[i])+'</article>'
         birth_text,birth_iso=parse_date(p.get('birthDate') or (str(p['birthYear']) if p.get('birthYear') else ''))
         death_text,death_iso=parse_date(p.get('deathDate') or (str(p['deathYear']) if p.get('deathYear') else ''))
         body+='<h2>Registro histórico</h2><dl>'
@@ -283,6 +311,46 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         for label,ids in [('Pais',[p.get('fatherId'),p.get('motherId')]),('Cônjuges',p.get('spouseIds',[])),('Filhos no catálogo histórico',p.get('childrenIds',[]))]:
             links=[person_link(j) for j in ids if j in people]
             if links:body+=f'<h2>{label}</h2><ul class="seo-list">'+''.join('<li>'+x+'</li>' for x in links)+'</ul>'
+        # Como sei disso: completude declarada, sem fingir fonte por fato.
+        seal,score,checks=ficha_seal(p,people)
+        have=[label for label,ok in checks if ok]
+        missing=[label for label,ok in checks if not ok]
+        body+='<h2>Como sei disso</h2>'
+        body+=f'<p><span class="seo-seal">{seal}</span> {score} de 6 campos principais preenchidos no catálogo público: '+(', '.join(have) if have else 'nenhum ainda')+'.</p>'
+        if missing:
+            body+='<p>Ainda falta: '+', '.join(missing)+'.</p>'
+        # Gancho para fontes: se o catálogo um dia trouxer p['sources'], elas aparecem aqui.
+        sources=p.get('sources') or []
+        if sources:
+            body+='<p>Fontes registradas para esta ficha:</p><ul class="seo-list">'+''.join('<li>'+esc(s)+'</li>' for s in sources)+'</ul>'
+        else:
+            body+='<p>O catálogo público ainda não traz a fonte de cada fato desta ficha — as fontes ficam na minha pesquisa e entram aqui conforme eu as publico. O selo acima mede completude da ficha, não prova documental. Veja o critério na <a href="/metodologia.html">metodologia</a> e os tipos de fonte em <a href="/fontes-do-cariri/">Fontes do Cariri</a>.</p>'
+        if i in bios:
+            body+='<p>Há um <a href="#biografia">texto biográfico</a> sobre esta pessoa nesta página, escrito a partir do acervo.</p>'
+        if p.get('familySearchId'):
+            body+=f'<p><a href="https://www.familysearch.org/tree/person/details/{quote(str(p["familySearchId"]),safe="-")}" target="_blank" rel="noopener noreferrer">Ver no FamilySearch</a> — o perfil correspondente na árvore colaborativa, onde parte dos registros pode ser conferida.</p>'
+        wa_text=quote(f'Olá, João! Quero sugerir uma correção na ficha de {name} (ID {i}) no Endogamia Barbalhense. A correção é: ___ . A fonte é: ___',safe='')
+        body+=f'<p>Encontrou erro ou tem documento que completa esta ficha? <a href="https://wa.me/5511996495465?text={wa_text}" target="_blank" rel="noopener noreferrer">Sugerir correção</a> — me diga a fonte, que é ela que faz a correção entrar.</p>'
+        # Como sei disso: completude declarada, sem fingir fonte por fato.
+        seal,score,checks=ficha_seal(p,people)
+        have=[label for label,ok in checks if ok]
+        missing=[label for label,ok in checks if not ok]
+        body+='<h2>Como sei disso</h2>'
+        body+=f'<p><span class="seo-seal">{seal}</span> {score} de 6 campos principais preenchidos no catálogo público: '+(', '.join(have) if have else 'nenhum ainda')+'.</p>'
+        if missing:
+            body+='<p>Ainda falta: '+', '.join(missing)+'.</p>'
+        # Gancho para fontes: se o catálogo um dia trouxer p['sources'], elas aparecem aqui.
+        sources=p.get('sources') or []
+        if sources:
+            body+='<p>Fontes registradas para esta ficha:</p><ul class="seo-list">'+''.join('<li>'+esc(s)+'</li>' for s in sources)+'</ul>'
+        else:
+            body+='<p>O catálogo público ainda não traz a fonte de cada fato desta ficha — as fontes ficam na minha pesquisa e entram aqui conforme eu as publico. O selo acima mede completude da ficha, não prova documental. Veja o critério na <a href="/metodologia.html">metodologia</a> e os tipos de fonte em <a href="/fontes-do-cariri/">Fontes do Cariri</a>.</p>'
+        if i in bios:
+            body+='<p>Há um <a href="#biografia">texto biográfico</a> sobre esta pessoa nesta página, escrito a partir do acervo.</p>'
+        if p.get('familySearchId'):
+            body+=f'<p><a href="https://www.familysearch.org/tree/person/details/{quote(str(p["familySearchId"]),safe="-")}" target="_blank" rel="noopener noreferrer">Ver no FamilySearch</a> — o perfil correspondente na árvore colaborativa, onde parte dos registros pode ser conferida.</p>'
+        wa_text=quote(f'Olá, João! Quero sugerir uma correção na ficha de {name} (ID {i}) no Endogamia Barbalhense. A correção é: ___ . A fonte é: ___',safe='')
+        body+=f'<p>Encontrou erro ou tem documento que completa esta ficha? <a href="https://wa.me/5511996495465?text={wa_text}" target="_blank" rel="noopener noreferrer">Sugerir correção</a> — me diga a fonte, que é ela que faz a correção entrar.</p>'
         explore=[]
         sn=surname_of(name)
         if sn in surname_pages: explore.append(f'<a href="/sobrenomes/{slugify(sn)}/">Outras pessoas {esc(sn)} no acervo</a>')
@@ -376,7 +444,199 @@ fetch('/data/neste-dia.json').then(r=>r.json()).then(data=>{
     dados_body+=f'<h2>Como citar</h2><p>Endogamia Barbalhense. Catálogo público de pessoas falecidas de Barbalha e do Cariri, versão de {lastmod}. Disponível em https://endogamiabarbalhense.com.br/dados-abertos/. Acesso em [data da sua consulta].</p>'
     dados_body+='<p>Se você encontrar erro nos dados, me avise pela seção <a href="/#colabore">Colabore</a> — correção com fonte melhora o catálogo para todo mundo.</p>'
     page('dados-abertos/','Dados abertos','Baixe o catálogo público do Endogamia Barbalhense em JSON, com licença de uso com atribuição e como citar.',dados_body+note())
-    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Fontes e números</h2><p>Detalhei os tipos de fonte e onde pesquisar na página <a href="/fontes-do-cariri/">Fontes do Cariri</a>, e o que o catálogo revela sobre casamentos entre parentes em <a href="/endogamia-em-numeros/">Endogamia em números</a>.</p><p>As dúvidas mais comuns estão nas <a href="/perguntas-frequentes/">Perguntas frequentes</a>, e o catálogo público pode ser baixado em <a href="/dados-abertos/">Dados abertos</a>.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
+    # Sobre o autor: sem foto, só fatos já publicados no site.
+    autor_body=intro('Sobre o autor','Quem pesquisa, escreve e mantém este acervo.')
+    autor_body+='''
+<p>Meu nome é <strong>João Sinatro de Sousa</strong>. Pesquiso genealogia desde
+2006, e este projeto, o Endogamia Barbalhense, nasceu em 2021 a partir da
+minha família Alves de Sousa e dos vínculos dela com as famílias de Barbalha e
+do Cariri. Sou genealogista e engenheiro — as duas coisas aparecem aqui: o
+cuidado com o documento e o gosto por organizar o acervo para qualquer pessoa
+conseguir usar.</p>
+<h2>Como eu trabalho</h2>
+<p>Pesquisa antes de narrativa. Cada nome entra por um registro — batismo,
+casamento, óbito, inventário, dispensa matrimonial — ou fica marcado como
+dúvida até o documento aparecer. Leio o termo inteiro, não só o índice;
+comparo homônimos por filiação, cônjuge, datas e lugares; e quando duas fontes
+discordam, mostro a divergência em vez de escolher a mais bonita. O método está
+detalhado na <a href="/metodologia.html">metodologia</a> e nas
+<a href="/fontes-do-cariri/">Fontes do Cariri</a>.</p>
+<h2>O que eu faço — e o que não faço</h2>
+<p>Mantenho este acervo gratuito e aberto, com as pessoas falecidas do catálogo
+público, e trabalho sob encomenda com
+<a href="/dossies/">dossiês familiares documentados e sites de família</a>.
+Não publico dados de pessoas vivas, não junto fichas por semelhança de nome e
+não prometo encontrar o que o arquivo não guardou: quando a busca não dá
+resultado, eu digo onde procurei.</p>
+<p>Se você reconheceu um antepassado aqui, tem uma fotografia ou quer corrigir
+uma ficha, fale comigo pela seção <a href="/#colabore">Colabore</a>. Correção
+com fonte é o que faz este acervo crescer certo.</p>
+<p><em>João Sinatro — Genealogista, engenheiro e criador do acervo Endogamia Barbalhense</em></p>
+'''
+    page('sobre-o-autor/','Sobre o autor','João Sinatro de Sousa, genealogista e criador do Endogamia Barbalhense: trajetória, método e limites da pesquisa.',autor_body+note())
+    # Origens e linha do tempo, contados do catálogo.
+    born_places={}
+    for i,p in people.items():
+        loc=locality_of(p.get('birthPlace'))
+        if loc:born_places.setdefault(loc,[]).append(i)
+    top_places=sorted(born_places.items(),key=lambda kv:(-len(kv[1]),norm(kv[0])))[:12]
+    origens_body=intro('Origens e linha do tempo','De onde vieram as pessoas deste acervo, e em que séculos elas viveram.')
+    origens_body+=f'<p>Conto aqui os lugares de nascimento registrados no catálogo público atualizado em {lastmod}. Nem toda ficha tem local de nascimento — são {fmt(sum(len(v) for v in born_places.values()))} de {fmt(len(people))} pessoas —, então isto é o mapa do que já documentei, não o censo de Barbalha.</p>'
+    origens_body+='<h2>Onde nasceram</h2>'+bar_rows([(loc,len(ids)) for loc,ids in top_places])
+    origens_body+='<ul class="seo-list">'
+    for loc,ids in top_places:
+        ys=[people[i]['birthYear'] for i in ids if people[i].get('birthYear')]
+        period=f' · nascimentos de {min(ys)} a {max(ys)}' if ys else ''
+        link=f'<a href="/lugares/{slugify(loc)}/">{esc(loc)}</a>' if loc in place_pages else esc(loc)
+        origens_body+=f'<li>{link} — {len(ids)} pessoas{period}</li>'
+    origens_body+='</ul>'
+    origens_body+='<p>Barbalha é o centro, mas a história vem de fora: Sousa, na Paraíba, Portugal e até Briatico, na Itália, aparecem nas fichas. Cada lugar com página própria está em <a href="/lugares/">Lugares do acervo</a>.</p>'
+    def decade_rows(key):
+        counts=Counter()
+        for p in people.values():
+            y=p.get(key)
+            if y:counts['antes de 1800' if y<1800 else f'{y//10*10}']+=1
+        order=['antes de 1800']+[str(d) for d in range(1800,2030,10)]
+        return [(f'década de {d}' if d!='antes de 1800' else d,counts[d]) for d in order if counts[d]]
+    origens_body+='<h2>Nascimentos por década</h2><p>Ano de nascimento registrado na ficha, quando conhecido.</p>'+bar_rows(decade_rows('birthYear'))
+    origens_body+='<h2>Falecimentos por década</h2><p>Ano de falecimento registrado na ficha, quando conhecido. O acervo só reúne pessoas falecidas, e as décadas recentes pesam porque é delas que sobrou mais documento — e mais memória.</p>'+bar_rows(decade_rows('deathYear'))
+    origens_body+='<p>Veja também <a href="/endogamia-em-numeros/">Endogamia em números</a> e <a href="/neste-dia/">Neste dia</a>.</p>'
+    page('origens/','Origens e linha do tempo','Lugares de nascimento e décadas de nascimento e falecimento das pessoas do catálogo público do Endogamia Barbalhense.',origens_body+note())
+    # Novidades, RSS e seguir uma família.
+    try:
+        dated_posts=sorted(load_posts(base,ARTICLES,post_overrides),key=lambda p:p['date'],reverse=True)
+    except Exception:
+        dated_posts=[]
+    nov_body=intro('Novidades do acervo','O que entrou de novo na pesquisa — e como acompanhar sem depender de rede social.')
+    nov_body+=f'<p>O catálogo público foi atualizado em {lastmod}, com {fmt(len(people))} pessoas. As páginas de pessoa, sobrenome e lugar são refeitas a cada atualização do catálogo.</p>'
+    if dated_posts:
+        nov_body+='<h2>Artigos recentes</h2><ul class="seo-list">'+''.join(
+            f'<li><a href="/{esc(p["path"])}">{esc(p["title"])}</a> · {p["date"].strftime("%d/%m/%Y")}</li>' for p in dated_posts)+'</ul>'
+    nov_body+='<h2>Páginas novas do acervo</h2><ul class="seo-list">'
+    for href,label in [('/origens/','Origens e linha do tempo'),('/sobre-o-autor/','Sobre o autor'),('/neste-dia/','Neste dia'),('/perguntas-frequentes/','Perguntas frequentes'),('/dados-abertos/','Dados abertos'),('/fontes-do-cariri/','Fontes do Cariri'),('/endogamia-em-numeros/','Endogamia em números')]:
+        nov_body+=f'<li><a href="{href}">{label}</a></li>'
+    nov_body+='</ul>'
+    nov_body+='<h2>Acompanhar por RSS</h2><p>Sem cadastro e sem algoritmo: assine o <a href="/blog/rss.xml">RSS do blog Entre gerações</a> no seu leitor de feeds e receba cada artigo novo.</p>'
+    nov_body+='<h2>Seguir uma família</h2><p>Para os sobrenomes com mais pessoas no acervo, gero um RSS próprio: quando uma pessoa nova daquele sobrenome entrar no catálogo, ela aparece no seu leitor. É a forma mais simples e honesta que tenho hoje — não peço seu e-mail nem prometo aviso que não consigo mandar.</p><ul class="seo-list">'
+    for sn in sorted(surname_pages,key=lambda x:(-len(surname_pages[x]),norm(x))):
+        nov_body+=f'<li><a href="/sobrenomes/{slugify(sn)}/">{esc(sn)}</a> ({len(surname_pages[sn])} pessoas) · <a href="/sobrenomes/{slugify(sn)}/rss.xml">RSS</a></li>'
+    nov_body+='</ul>'
+    page('novidades/','Novidades do acervo','Artigos e páginas recentes do Endogamia Barbalhense, RSS do blog e RSS por sobrenome para seguir uma família.',nov_body+note())
+    # RSS por sobrenome: um item por pessoa do sobrenome, refeito a cada geração.
+    try:
+        pub=format_datetime(datetime.datetime.combine(datetime.date.fromisoformat(lastmod),datetime.time(),tzinfo=datetime.timezone.utc))
+    except Exception:
+        pub=''
+    for sn,ids in surname_pages.items():
+        items=[]
+        for i in ids:
+            p=people[i];url=ORIGIN+url_person(i)
+            desc=years(p)+((' · '+p['birthPlace']) if p.get('birthPlace') else '')
+            items.append('<item><title>'+xml_escape(p['name'])+'</title><link>'+xml_escape(url)+'</link><guid isPermaLink="true">'+xml_escape(url)+'</guid><description>'+xml_escape(desc)+'</description>'+(f'<pubDate>{pub}</pubDate>' if pub else '')+'</item>')
+        feed=('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+              '<title>Sobrenome '+xml_escape(sn)+' — Endogamia Barbalhense</title>'
+              '<link>'+ORIGIN+'/sobrenomes/'+slugify(sn)+'/</link>'
+              '<description>Pessoas com o sobrenome '+xml_escape(sn)+' no catálogo público. Novas fichas aparecem aqui a cada atualização.</description>'
+              '<language>pt-BR</language><atom:link href="'+ORIGIN+'/sobrenomes/'+slugify(sn)+'/rss.xml" rel="self" type="application/rss+xml"/>'
+              +''.join(items)+'</channel></rss>\n')
+        files['sobrenomes/'+slugify(sn)+'/rss.xml']=feed.encode()
+    # Sobre o autor: sem foto, só fatos já publicados no site.
+    autor_body=intro('Sobre o autor','Quem pesquisa, escreve e mantém este acervo.')
+    autor_body+='''
+<p>Meu nome é <strong>João Sinatro de Sousa</strong>. Pesquiso genealogia desde
+2006, e este projeto, o Endogamia Barbalhense, nasceu em 2021 a partir da
+minha família Alves de Sousa e dos vínculos dela com as famílias de Barbalha e
+do Cariri. Sou genealogista e engenheiro — as duas coisas aparecem aqui: o
+cuidado com o documento e o gosto por organizar o acervo para qualquer pessoa
+conseguir usar.</p>
+<h2>Como eu trabalho</h2>
+<p>Pesquisa antes de narrativa. Cada nome entra por um registro — batismo,
+casamento, óbito, inventário, dispensa matrimonial — ou fica marcado como
+dúvida até o documento aparecer. Leio o termo inteiro, não só o índice;
+comparo homônimos por filiação, cônjuge, datas e lugares; e quando duas fontes
+discordam, mostro a divergência em vez de escolher a mais bonita. O método está
+detalhado na <a href="/metodologia.html">metodologia</a> e nas
+<a href="/fontes-do-cariri/">Fontes do Cariri</a>.</p>
+<h2>O que eu faço — e o que não faço</h2>
+<p>Mantenho este acervo gratuito e aberto, com as pessoas falecidas do catálogo
+público, e trabalho sob encomenda com
+<a href="/dossies/">dossiês familiares documentados e sites de família</a>.
+Não publico dados de pessoas vivas, não junto fichas por semelhança de nome e
+não prometo encontrar o que o arquivo não guardou: quando a busca não dá
+resultado, eu digo onde procurei.</p>
+<p>Se você reconheceu um antepassado aqui, tem uma fotografia ou quer corrigir
+uma ficha, fale comigo pela seção <a href="/#colabore">Colabore</a>. Correção
+com fonte é o que faz este acervo crescer certo.</p>
+<p><em>João Sinatro — Genealogista, engenheiro e criador do acervo Endogamia Barbalhense</em></p>
+'''
+    page('sobre-o-autor/','Sobre o autor','João Sinatro de Sousa, genealogista e criador do Endogamia Barbalhense: trajetória, método e limites da pesquisa.',autor_body+note())
+    # Origens e linha do tempo, contados do catálogo.
+    born_places={}
+    for i,p in people.items():
+        loc=locality_of(p.get('birthPlace'))
+        if loc:born_places.setdefault(loc,[]).append(i)
+    top_places=sorted(born_places.items(),key=lambda kv:(-len(kv[1]),norm(kv[0])))[:12]
+    origens_body=intro('Origens e linha do tempo','De onde vieram as pessoas deste acervo, e em que séculos elas viveram.')
+    origens_body+=f'<p>Conto aqui os lugares de nascimento registrados no catálogo público atualizado em {lastmod}. Nem toda ficha tem local de nascimento — são {fmt(sum(len(v) for v in born_places.values()))} de {fmt(len(people))} pessoas —, então isto é o mapa do que já documentei, não o censo de Barbalha.</p>'
+    origens_body+='<h2>Onde nasceram</h2>'+bar_rows([(loc,len(ids)) for loc,ids in top_places])
+    origens_body+='<ul class="seo-list">'
+    for loc,ids in top_places:
+        ys=[people[i]['birthYear'] for i in ids if people[i].get('birthYear')]
+        period=f' · nascimentos de {min(ys)} a {max(ys)}' if ys else ''
+        link=f'<a href="/lugares/{slugify(loc)}/">{esc(loc)}</a>' if loc in place_pages else esc(loc)
+        origens_body+=f'<li>{link} — {len(ids)} pessoas{period}</li>'
+    origens_body+='</ul>'
+    origens_body+='<p>Barbalha é o centro, mas a história vem de fora: Sousa, na Paraíba, Portugal e até Briatico, na Itália, aparecem nas fichas. Cada lugar com página própria está em <a href="/lugares/">Lugares do acervo</a>.</p>'
+    def decade_rows(key):
+        counts=Counter()
+        for p in people.values():
+            y=p.get(key)
+            if y:counts['antes de 1800' if y<1800 else f'{y//10*10}']+=1
+        order=['antes de 1800']+[str(d) for d in range(1800,2030,10)]
+        return [(f'década de {d}' if d!='antes de 1800' else d,counts[d]) for d in order if counts[d]]
+    origens_body+='<h2>Nascimentos por década</h2><p>Ano de nascimento registrado na ficha, quando conhecido.</p>'+bar_rows(decade_rows('birthYear'))
+    origens_body+='<h2>Falecimentos por década</h2><p>Ano de falecimento registrado na ficha, quando conhecido. O acervo só reúne pessoas falecidas, e as décadas recentes pesam porque é delas que sobrou mais documento — e mais memória.</p>'+bar_rows(decade_rows('deathYear'))
+    origens_body+='<p>Veja também <a href="/endogamia-em-numeros/">Endogamia em números</a> e <a href="/neste-dia/">Neste dia</a>.</p>'
+    page('origens/','Origens e linha do tempo','Lugares de nascimento e décadas de nascimento e falecimento das pessoas do catálogo público do Endogamia Barbalhense.',origens_body+note())
+    # Novidades, RSS e seguir uma família.
+    try:
+        dated_posts=sorted(load_posts(base,ARTICLES,post_overrides),key=lambda p:p['date'],reverse=True)
+    except Exception:
+        dated_posts=[]
+    nov_body=intro('Novidades do acervo','O que entrou de novo na pesquisa — e como acompanhar sem depender de rede social.')
+    nov_body+=f'<p>O catálogo público foi atualizado em {lastmod}, com {fmt(len(people))} pessoas. As páginas de pessoa, sobrenome e lugar são refeitas a cada atualização do catálogo.</p>'
+    if dated_posts:
+        nov_body+='<h2>Artigos recentes</h2><ul class="seo-list">'+''.join(
+            f'<li><a href="/{esc(p["path"])}">{esc(p["title"])}</a> · {p["date"].strftime("%d/%m/%Y")}</li>' for p in dated_posts)+'</ul>'
+    nov_body+='<h2>Páginas novas do acervo</h2><ul class="seo-list">'
+    for href,label in [('/origens/','Origens e linha do tempo'),('/sobre-o-autor/','Sobre o autor'),('/neste-dia/','Neste dia'),('/perguntas-frequentes/','Perguntas frequentes'),('/dados-abertos/','Dados abertos'),('/fontes-do-cariri/','Fontes do Cariri'),('/endogamia-em-numeros/','Endogamia em números')]:
+        nov_body+=f'<li><a href="{href}">{label}</a></li>'
+    nov_body+='</ul>'
+    nov_body+='<h2>Acompanhar por RSS</h2><p>Sem cadastro e sem algoritmo: assine o <a href="/blog/rss.xml">RSS do blog Entre gerações</a> no seu leitor de feeds e receba cada artigo novo.</p>'
+    nov_body+='<h2>Seguir uma família</h2><p>Para os sobrenomes com mais pessoas no acervo, gero um RSS próprio: quando uma pessoa nova daquele sobrenome entrar no catálogo, ela aparece no seu leitor. É a forma mais simples e honesta que tenho hoje — não peço seu e-mail nem prometo aviso que não consigo mandar.</p><ul class="seo-list">'
+    for sn in sorted(surname_pages,key=lambda x:(-len(surname_pages[x]),norm(x))):
+        nov_body+=f'<li><a href="/sobrenomes/{slugify(sn)}/">{esc(sn)}</a> ({len(surname_pages[sn])} pessoas) · <a href="/sobrenomes/{slugify(sn)}/rss.xml">RSS</a></li>'
+    nov_body+='</ul>'
+    page('novidades/','Novidades do acervo','Artigos e páginas recentes do Endogamia Barbalhense, RSS do blog e RSS por sobrenome para seguir uma família.',nov_body+note())
+    # RSS por sobrenome: um item por pessoa do sobrenome, refeito a cada geração.
+    try:
+        pub=format_datetime(datetime.datetime.combine(datetime.date.fromisoformat(lastmod),datetime.time(),tzinfo=datetime.timezone.utc))
+    except Exception:
+        pub=''
+    for sn,ids in surname_pages.items():
+        items=[]
+        for i in ids:
+            p=people[i];url=ORIGIN+url_person(i)
+            desc=years(p)+((' · '+p['birthPlace']) if p.get('birthPlace') else '')
+            items.append('<item><title>'+xml_escape(p['name'])+'</title><link>'+xml_escape(url)+'</link><guid isPermaLink="true">'+xml_escape(url)+'</guid><description>'+xml_escape(desc)+'</description>'+(f'<pubDate>{pub}</pubDate>' if pub else '')+'</item>')
+        feed=('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+              '<title>Sobrenome '+xml_escape(sn)+' — Endogamia Barbalhense</title>'
+              '<link>'+ORIGIN+'/sobrenomes/'+slugify(sn)+'/</link>'
+              '<description>Pessoas com o sobrenome '+xml_escape(sn)+' no catálogo público. Novas fichas aparecem aqui a cada atualização.</description>'
+              '<language>pt-BR</language><atom:link href="'+ORIGIN+'/sobrenomes/'+slugify(sn)+'/rss.xml" rel="self" type="application/rss+xml"/>'
+              +''.join(items)+'</channel></rss>\n')
+        files['sobrenomes/'+slugify(sn)+'/rss.xml']=feed.encode()
+    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Fontes e números</h2><p>Detalhei os tipos de fonte e onde pesquisar na página <a href="/fontes-do-cariri/">Fontes do Cariri</a>, e o que o catálogo revela sobre casamentos entre parentes em <a href="/endogamia-em-numeros/">Endogamia em números</a>.</p><p>As dúvidas mais comuns estão nas <a href="/perguntas-frequentes/">Perguntas frequentes</a>, e o catálogo público pode ser baixado em <a href="/dados-abertos/">Dados abertos</a>.</p><h2>O selo de completude das fichas</h2><p>Cada página de pessoa mostra um selo — <strong>ficha completa</strong>, <strong>ficha parcial</strong> ou <strong>ficha em construção</strong> — contando quantos destes seis campos estão preenchidos no catálogo público: data e local de nascimento, data e local de falecimento, pai identificado e mãe identificada. Completa é 5 ou 6 campos; parcial, 3 ou 4; em construção, 0 a 2. O selo mede completude, não prova: o catálogo público ainda não traz a fonte de cada fato, e eu não vou fingir que traz. As fontes ficam na minha pesquisa e entram nas fichas conforme eu as publico; enquanto isso, o bloco “Como sei disso” de cada página diz o que a ficha tem, o que falta e onde conferir.</p><h2>O selo de completude das fichas</h2><p>Cada página de pessoa mostra um selo — <strong>ficha completa</strong>, <strong>ficha parcial</strong> ou <strong>ficha em construção</strong> — contando quantos destes seis campos estão preenchidos no catálogo público: data e local de nascimento, data e local de falecimento, pai identificado e mãe identificada. Completa é 5 ou 6 campos; parcial, 3 ou 4; em construção, 0 a 2. O selo mede completude, não prova: o catálogo público ainda não traz a fonte de cada fato, e eu não vou fingir que traz. As fontes ficam na minha pesquisa e entram nas fichas conforme eu as publico; enquanto isso, o bloco “Como sei disso” de cada página diz o que a ficha tem, o que falta e onde conferir.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/ramo-do-autor/');redirect('livro-2/','/ramo-do-autor/')
     redirect('arvore/','/arvore.html')
     redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/ramo-do-autor/')

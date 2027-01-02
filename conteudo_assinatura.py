@@ -207,7 +207,7 @@ def render_extra(ctx):
             body += '<h2>Onde nasceram</h2>' + bar_rows(places.most_common(8))
         body += ('<h2>Pessoas</h2><ul class="seo-list">'
                  + ''.join('<li>' + person_link(i) + '</li>' for i in ids) + '</ul>')
-        body += '<p><a href="/sobrenomes/">Todos os sobrenomes</a> · <a href="/familias/">Famílias e linhagens</a></p>' + note()
+        body += f'<p><a href="/sobrenomes/{slug}/rss.xml">Seguir este sobrenome por RSS</a> · <a href="/sobrenomes/">Todos os sobrenomes</a> · <a href="/familias/">Famílias e linhagens</a></p>' + note()
         page('sobrenomes/' + slug + '/', 'Sobrenome ' + sn, desc, body)
         surname_cards.append(card('/sobrenomes/' + slug + '/', sn, f'{len(ids)} pessoas'))
     page('sobrenomes/', 'Sobrenomes do acervo',
@@ -330,7 +330,7 @@ def render_extra(ctx):
              'mas a história começa antes e fora: Sousa, na Paraíba, Portugal e até '
              'Briatico, na Itália, aparecem nas fichas.</p>')
     body += bar_rows(top_born)
-    body += '<p><a href="/lugares/">Ver todos os lugares</a></p>'
+    body += '<p><a href="/lugares/">Ver todos os lugares</a> · <a href="/origens/">Origens e linha do tempo</a></p>'
 
     if desc_reinaldo:
         body += '<h2>O tamanho de um ramo</h2>'
