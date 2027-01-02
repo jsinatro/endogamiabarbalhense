@@ -1,0 +1,34 @@
+{
+ "id": "GDKY-WWN",
+ "slug": "jose-alves-de-sousa-1942",
+ "name": "José Alves de Sousa",
+ "alternateNames": [
+  "Zuca"
+ ],
+ "sex": "M",
+ "birthDate": "3 de dezembro de 1942",
+ "birthYear": 1942,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "28 de março de 2021",
+ "deathYear": 2021,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "GDWY-K2Q",
+  "name": "Sabino Firmino de Sousa",
+  "slug": "sabino-firmino-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sabino-firmino-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-DGN",
+  "name": "Maria Ana de Jesus",
+  "slug": "maria-ana-de-jesus-1921",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ana-de-jesus-1921/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GDKY-WWN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1942/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

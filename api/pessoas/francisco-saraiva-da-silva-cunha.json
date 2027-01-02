@@ -1,0 +1,34 @@
+{
+ "id": "P8GQ-3H5",
+ "slug": "francisco-saraiva-da-silva-cunha",
+ "name": "Francisco Saraiva da Silva Cunha",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1825",
+ "birthYear": 1825,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PWCR-KGS",
+   "name": "Theodoria Maria da Conceição",
+   "slug": "theodoria-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/theodoria-maria-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-da-silva-cunha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

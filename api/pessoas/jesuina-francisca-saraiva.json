@@ -1,0 +1,34 @@
+{
+ "id": "GGQ7-J2R",
+ "slug": "jesuina-francisca-saraiva",
+ "name": "Jesuina Francisca Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1835",
+ "birthYear": 1835,
+ "birthPlace": null,
+ "deathDate": "aproximadamente 1873",
+ "deathYear": 1873,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GGQQ-45Y",
+   "name": "José Bezerra Laranjal",
+   "slug": "jose-bezerra-laranjal",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bezerra-laranjal/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jesuina-francisca-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

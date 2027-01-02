@@ -1,0 +1,29 @@
+{
+ "id": "EB-26-27-1-6",
+ "slug": "joao-evilacio-pereira-1949",
+ "name": "João Evilácio Pereira",
+ "alternateNames": [
+  "João de Sousa"
+ ],
+ "sex": "M",
+ "birthDate": "20 de setembro de 1949",
+ "birthYear": 1949,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "30 de julho de 2022",
+ "deathYear": 2022,
+ "deathPlace": null,
+ "father": {
+  "id": "GDLM-86C",
+  "name": "Severo de Sousa Lima",
+  "slug": "severo-de-sousa-lima-1903",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+ },
+ "mother": null,
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-evilacio-pereira-1949/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

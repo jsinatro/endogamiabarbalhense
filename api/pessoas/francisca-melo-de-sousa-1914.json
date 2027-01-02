@@ -1,0 +1,29 @@
+{
+ "id": "GRHF-W52",
+ "slug": "francisca-melo-de-sousa-1914",
+ "name": "Francisca Melo de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "20 de novembro de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Aparecida, Paraíba, Brasil",
+ "deathDate": "29 de agosto de 2012",
+ "deathYear": 2012,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRHX-RG9",
+   "name": "Laurindo Apolinário de Sousa",
+   "slug": "laurindo-apolinario-de-sousa-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/laurindo-apolinario-de-sousa-1914/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GRHF-W52",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-melo-de-sousa-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

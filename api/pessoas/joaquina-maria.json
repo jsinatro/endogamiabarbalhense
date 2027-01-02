@@ -1,0 +1,29 @@
+{
+ "id": "P8CH-782",
+ "slug": "joaquina-maria",
+ "name": "Joaquina Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1820",
+ "birthYear": 1820,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P8CH-8T9",
+   "name": "Lorenço Monteiro Saraiva",
+   "slug": "lorenco-monteiro-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lorenco-monteiro-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-maria/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

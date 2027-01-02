@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21415",
+ "slug": "joaquina-da-cruz-neves-1876",
+ "name": "Joaquina da Cruz Neves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1876",
+ "birthYear": 1876,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21355",
+   "name": "João Cordeiro Neves",
+   "slug": "joao-cordeiro-neves-1877",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1877/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-da-cruz-neves-1876/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

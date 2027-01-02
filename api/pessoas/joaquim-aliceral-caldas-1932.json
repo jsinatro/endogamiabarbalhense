@@ -1,0 +1,41 @@
+{
+ "id": "GG4Y-X4K",
+ "slug": "joaquim-aliceral-caldas-1932",
+ "name": "Joaquim Aliceral Caldas",
+ "alternateNames": [
+  "Joaquim Alves Caldas"
+ ],
+ "sex": "M",
+ "birthDate": "18 de janeiro de 1932",
+ "birthYear": 1932,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [
+  {
+   "id": "EB-30-31-9-C2",
+   "name": "Francisca Saraiva das Neves",
+   "slug": "francisca-saraiva-das-neves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-saraiva-das-neves/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GG4Y-X4K",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-aliceral-caldas-1932/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

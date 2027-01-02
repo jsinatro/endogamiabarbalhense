@@ -1,0 +1,54 @@
+{
+ "id": "EB-EXT-21352",
+ "slug": "geraldo-gomes-de-souza-1785",
+ "name": "Geraldo Gomes de Souza",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1785",
+ "birthYear": 1785,
+ "birthPlace": null,
+ "deathDate": "depois de 1842",
+ "deathYear": 1842,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21350",
+   "name": "Cosma Maria da Conceição",
+   "slug": "cosma-maria-da-conceicao-1785",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cosma-maria-da-conceicao-1785/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21371",
+   "name": "José Geraldo de Sousa",
+   "slug": "jose-geraldo-de-sousa-1810",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-geraldo-de-sousa-1810/"
+  },
+  {
+   "id": "EB-EXT-21364",
+   "name": "Geraldo Gomes de Sousa",
+   "slug": "geraldo-gomes-de-sousa-1824",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-gomes-de-sousa-1824/"
+  },
+  {
+   "id": "EB-EXT-21349",
+   "name": "João Geraldo de Souza",
+   "slug": "joao-geraldo-de-souza-1817",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-geraldo-de-souza-1817/"
+  },
+  {
+   "id": "EB-EXT-21369",
+   "name": "Ana Francisca da Conceição",
+   "slug": "ana-francisca-da-conceicao-1819",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-francisca-da-conceicao-1819/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-gomes-de-souza-1785/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21360",
+ "slug": "joao-alves-de-sousa-1925",
+ "name": "João Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1925",
+ "birthYear": 1925,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21338",
+  "name": "Manoel Alves De Souza",
+  "slug": "manoel-alves-de-souza-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-souza-1884/"
+ },
+ "mother": {
+  "id": "EB-EXT-21336",
+  "name": "Maria Joaquina De Jesus",
+  "slug": "maria-joaquina-de-jesus-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1893/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21411",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1924/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1925/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "PX27-HXZ",
+ "slug": "francisco-saraiva-de-souza",
+ "name": "Francisco Saraiva de Souza",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": null,
+ "deathDate": "aproximadamente 1854",
+ "deathYear": 1854,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXVG-46R",
+   "name": "Ignácia Francisca Saraiva",
+   "slug": "ignacia-francisca-saraiva-pxvg-46r",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ignacia-francisca-saraiva-pxvg-46r/"
+  },
+  {
+   "id": "PX2Q-174",
+   "name": "Ignácia Francisca Saraiva",
+   "slug": "ignacia-francisca-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ignacia-francisca-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-souza/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

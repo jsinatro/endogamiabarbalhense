@@ -1,0 +1,108 @@
+{
+ "id": "LBQT-LWF",
+ "slug": "jose-bernardino-carvalho-leite-1871",
+ "name": "José Bernardino Carvalho Leite",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "15 de maio de 1871",
+ "birthYear": 1871,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "6 de março de 1969",
+ "deathYear": 1969,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LDF2-7DZ",
+   "name": "Antônia Alves de Carvalho Leite",
+   "slug": "antonia-alves-de-carvalho-leite",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+  },
+  {
+   "id": "P48W-553",
+   "name": "Antônia Alves de Carvalho Leite",
+   "slug": "antonia-alves-de-carvalho-leite-p48w-553",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite-p48w-553/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GXS3-CBH",
+   "name": "Beatriz Carvalho Leite",
+   "slug": "beatriz-carvalho-leite-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/beatriz-carvalho-leite-1902/"
+  },
+  {
+   "id": "LBQB-HZK",
+   "name": "Papírio Carleial",
+   "slug": "papirio-carleial-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/papirio-carleial-1916/"
+  },
+  {
+   "id": "KLGC-8W4",
+   "name": "Reinaldo Carleial",
+   "slug": "reinaldo-carleial-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-carleial-1910/"
+  },
+  {
+   "id": "KLGC-89P",
+   "name": "Maria Belmar Carleial",
+   "slug": "maria-belmar-carleial-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-belmar-carleial-1917/"
+  },
+  {
+   "id": "KLGC-87G",
+   "name": "Beathiz Carleal Segunda",
+   "slug": "beathiz-carleal-segunda-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/beathiz-carleal-segunda-1909/"
+  },
+  {
+   "id": "KLGC-83H",
+   "name": "Guiomar Carleial",
+   "slug": "guiomar-carleial-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/guiomar-carleial-1914/"
+  },
+  {
+   "id": "LBQT-JD6",
+   "name": "Hermes Carleial",
+   "slug": "hermes-carleial-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-carleial-1904/"
+  },
+  {
+   "id": "LBQB-WLL",
+   "name": "Papiniano Carleial",
+   "slug": "papiniano-carleial-1922",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/papiniano-carleial-1922/"
+  },
+  {
+   "id": "KLGC-8MJ",
+   "name": "Oceano Carleial",
+   "slug": "oceano-carleial-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/oceano-carleial-1906/"
+  },
+  {
+   "id": "KLGC-ZY1",
+   "name": "Moeres Carleial",
+   "slug": "moeres-carleial-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/moeres-carleial-1907/"
+  },
+  {
+   "id": "KLGC-ZB1",
+   "name": "Nilo Carleial",
+   "slug": "nilo-carleial-1891",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/nilo-carleial-1891/"
+  },
+  {
+   "id": "LBQY-PTK",
+   "name": "Mirian Carleial",
+   "slug": "mirian-carleial-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mirian-carleial-1919/"
+  }
+ ],
+ "familySearchId": "LBQT-LWF",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/LBQT-LWF--jose-bernardino-carvalho-leite.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

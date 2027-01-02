@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21396",
+ "slug": "joao-lopes-ribeiro-1870",
+ "name": "Joao Lopes Ribeiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1870",
+ "birthYear": 1870,
+ "birthPlace": "Barbalha, CE, Brasil",
+ "deathDate": "1970",
+ "deathYear": 1970,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21390",
+   "name": "Joaquina Alves De Souza",
+   "slug": "joaquina-alves-de-souza-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-alves-de-souza-1887/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lopes-ribeiro-1870/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

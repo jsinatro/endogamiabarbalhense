@@ -1,0 +1,39 @@
+{
+ "id": "9KMN-BVP",
+ "slug": "jose-reinaldo-apolinario",
+ "name": "José Reinaldo Apolinário",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1890",
+ "birthYear": 1890,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "15 de janeiro de 1951",
+ "deathYear": 1951,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-8BX",
+  "name": "Raymundo Apolinário de Luna",
+  "slug": "raymundo-apolinario-de-luna-1861",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/"
+ },
+ "mother": {
+  "id": "KLGC-DM9",
+  "name": "Maria Sebastiana da Conceição",
+  "slug": "maria-sebastiana-da-conceicao-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-CRH",
+   "name": "Alderora de Sousa Lima",
+   "slug": "alderora-de-sousa-lima-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alderora-de-sousa-lima-1911/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "9KMN-BVP",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-reinaldo-apolinario/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

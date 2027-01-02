@@ -1,0 +1,49 @@
+{
+ "id": "EB-EXT-21479",
+ "slug": "isabel-rodrigues-de-oliveira",
+ "name": "Isabel Rodrigues de Oliveira",
+ "alternateNames": [
+  "Isabel Rodrigues de Faria",
+  "Isabel Bezerra"
+ ],
+ "sex": "F",
+ "birthDate": "entre 1713 e 1714",
+ "birthYear": 1713,
+ "birthPlace": "São João do Cariri, Paraíba, Brasil",
+ "deathDate": "início da década de 1750",
+ "deathYear": 1750,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21484",
+  "name": "Domingos de Farias Castro",
+  "slug": "domingos-de-farias-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-de-farias-castro/"
+ },
+ "mother": {
+  "id": "EB-EXT-21485",
+  "name": "Isabel Rodrigues de Oliveira",
+  "slug": "isabel-rodrigues-de-oliveira-eb-ext-21485",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira-eb-ext-21485/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21478",
+   "name": "José da Costa Romeu",
+   "slug": "jose-da-costa-romeu",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-da-costa-romeu/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21472",
+   "name": "Theresa Maria de Jesus",
+   "slug": "theresa-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/theresa-maria-de-jesus/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "EB-EXT-21473",
+ "slug": "joao-baptista-correia-de-queiroz-1745",
+ "name": "João Baptista Correia de Queiroz",
+ "alternateNames": [
+  "João Batista Correia de Queiroz",
+  "Joao Batista Correia"
+ ],
+ "sex": "M",
+ "birthDate": "1745",
+ "birthYear": 1745,
+ "birthPlace": "Nossa Senhora da Luz, São Lourenço da Mata, Pernambuco, Brasil",
+ "deathDate": "15 de outubro de 1802",
+ "deathYear": 1802,
+ "deathPlace": "Paraíba, Brazil",
+ "father": {
+  "id": "EB-EXT-21474",
+  "name": "Caitano Correia de Amorim",
+  "slug": "caitano-correia-de-amorim-1700",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/caitano-correia-de-amorim-1700/"
+ },
+ "mother": {
+  "id": "EB-EXT-21481",
+  "name": "Cosma de Oliveira Queiroz",
+  "slug": "cosma-de-oliveira-queiroz",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cosma-de-oliveira-queiroz/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21470",
+   "name": "Joana Batista do Sacramento",
+   "slug": "joana-batista-do-sacramento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joana-batista-do-sacramento/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21466",
+   "name": "Caetano Correia de Queiroz",
+   "slug": "caetano-correia-de-queiroz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/caetano-correia-de-queiroz/"
+  },
+  {
+   "id": "EB-EXT-21467",
+   "name": "Estevão Correia de Queiroz",
+   "slug": "estevao-correia-de-queiroz-1780",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/estevao-correia-de-queiroz-1780/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-baptista-correia-de-queiroz-1745/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "P6BQ-9LY",
+ "slug": "jose-das-cruz-neves",
+ "name": "José das Cruz Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6B3-S2B",
+   "name": "Felicia Maria do Sacramento",
+   "slug": "felicia-maria-do-sacramento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-maria-do-sacramento/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-das-cruz-neves/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

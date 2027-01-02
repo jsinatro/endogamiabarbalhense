@@ -1,0 +1,29 @@
+{
+ "id": "EB-8-9-2-1-C1",
+ "slug": "jose-bonifacio-da-cunha",
+ "name": "José Bonifácio da Cunha",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G2CK-WRC",
+   "name": "Francisca Melo",
+   "slug": "francisca-melo-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-melo-1938/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bonifacio-da-cunha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "PXDX-S7R",
+ "slug": "jose-saraiva-da-silva-1868",
+ "name": "José Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1868",
+ "birthYear": 1868,
+ "birthPlace": "Missão Velha, Missão Velha, Ceará, Brasil",
+ "deathDate": "1936",
+ "deathYear": 1936,
+ "deathPlace": "Missão Velha, Missão Velha, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXDF-7L4",
+   "name": "Izabel Maria da Cruz",
+   "slug": "izabel-maria-da-cruz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-maria-da-cruz/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva-1868/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

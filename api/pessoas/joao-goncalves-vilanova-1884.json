@@ -1,0 +1,31 @@
+{
+ "id": "G1KG-PZL",
+ "slug": "joao-goncalves-vilanova-1884",
+ "name": "João Gonçalves Vilanova",
+ "alternateNames": [
+  "JOÃO GONÇALVES SOBREIRA"
+ ],
+ "sex": "M",
+ "birthDate": "28 de setembro de 1884",
+ "birthYear": 1884,
+ "birthPlace": null,
+ "deathDate": "1944",
+ "deathYear": 1944,
+ "deathPlace": "Manaus, Amazonas, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6FB-CFT",
+   "name": "Deolinda Saraiva da Silva",
+   "slug": "deolinda-saraiva-da-silva-1880",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/deolinda-saraiva-da-silva-1880/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-goncalves-vilanova-1884/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

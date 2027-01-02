@@ -1,0 +1,54 @@
+{
+ "id": "EB-EXT-21485",
+ "slug": "isabel-rodrigues-de-oliveira-eb-ext-21485",
+ "name": "Isabel Rodrigues de Oliveira",
+ "alternateNames": [
+  "Rodrigues de Oliveira"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1689",
+ "birthYear": 1689,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": "1742",
+ "deathYear": 1742,
+ "deathPlace": "Cabaceiras, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21495",
+  "name": "Pascácio de Oliveira Lêdo",
+  "slug": "pascacio-de-oliveira-ledo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pascacio-de-oliveira-ledo/"
+ },
+ "mother": {
+  "id": "EB-EXT-21498",
+  "name": "Isabel Rodrigues",
+  "slug": "isabel-rodrigues",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21484",
+   "name": "Domingos de Farias Castro",
+   "slug": "domingos-de-farias-castro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-de-farias-castro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21479",
+   "name": "Isabel Rodrigues de Oliveira",
+   "slug": "isabel-rodrigues-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira/"
+  },
+  {
+   "id": "EB-EXT-21477",
+   "name": "Anna de Farias Castro",
+   "slug": "anna-de-farias-castro-1715",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-farias-castro-1715/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira-eb-ext-21485/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "27NK-BQQ",
+ "slug": "francisco-antonio-da-silveira-1897",
+ "name": "Francisco Antônio da Silveira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "3 de junho de 1897",
+ "birthYear": 1897,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "30 de outubro de 1958",
+ "deathYear": 1958,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPB3-YCK",
+   "name": "Raquel Casemiro da Silveira",
+   "slug": "raquel-casemiro-da-silveira-1901",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-casemiro-da-silveira-1901/"
+  },
+  {
+   "id": "P7FD-DD3",
+   "name": "Izabel Maria da Silva",
+   "slug": "izabel-maria-da-silva-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-maria-da-silva-1906/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "27NK-BQQ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-antonio-da-silveira-1897/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

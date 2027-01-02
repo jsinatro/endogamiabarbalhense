@@ -1,0 +1,39 @@
+{
+ "id": "GKMP-KJY",
+ "slug": "jose-de-sousa-lima-sobrinho-1941",
+ "name": "José de Sousa Lima Sobrinho",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "29 de março de 1941",
+ "birthYear": 1941,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "6 de julho de 2025",
+ "deathYear": 2025,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDHQ-X5H",
+  "name": "João de Sousa Lima",
+  "slug": "joao-de-sousa-lima-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1907/"
+ },
+ "mother": {
+  "id": "GDHQ-NT3",
+  "name": "Maria do Carmo de Sousa",
+  "slug": "maria-do-carmo-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
+ },
+ "spouses": [],
+ "children": [
+  {
+   "id": "PSN1-Y3G",
+   "name": "Fabriano Saraiva de Lima",
+   "slug": "fabriano-saraiva-de-lima-1970",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/fabriano-saraiva-de-lima-1970/"
+  }
+ ],
+ "familySearchId": "GKMP-KJY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-lima-sobrinho-1941/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

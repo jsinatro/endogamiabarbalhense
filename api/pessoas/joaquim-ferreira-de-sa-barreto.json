@@ -1,0 +1,29 @@
+{
+ "id": "PCWC-W61",
+ "slug": "joaquim-ferreira-de-sa-barreto",
+ "name": "Joaquim Ferreira de Sá Barreto",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPVH-NBX",
+   "name": "Brazilina Maria de Jesus",
+   "slug": "brazilina-maria-de-jesus-1863",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/brazilina-maria-de-jesus-1863/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-ferreira-de-sa-barreto/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

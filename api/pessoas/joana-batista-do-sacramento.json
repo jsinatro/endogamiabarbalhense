@@ -1,0 +1,55 @@
+{
+ "id": "EB-EXT-21470",
+ "slug": "joana-batista-do-sacramento",
+ "name": "Joana Batista do Sacramento",
+ "alternateNames": [
+  "Joana de Barros",
+  "Diana Baptista"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1750",
+ "birthYear": 1750,
+ "birthPlace": "São João do Cariri, Paraíba, Brazil",
+ "deathDate": "20 de janeiro de 1801",
+ "deathYear": 1801,
+ "deathPlace": "São João do Cariri, Paraíba, Brazil",
+ "father": {
+  "id": "EB-EXT-21480",
+  "name": "Antônio de Barros Leira",
+  "slug": "antonio-de-barros-leira",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-barros-leira/"
+ },
+ "mother": {
+  "id": "EB-EXT-21477",
+  "name": "Anna de Farias Castro",
+  "slug": "anna-de-farias-castro-1715",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-farias-castro-1715/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21473",
+   "name": "João Baptista Correia de Queiroz",
+   "slug": "joao-baptista-correia-de-queiroz-1745",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-baptista-correia-de-queiroz-1745/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21466",
+   "name": "Caetano Correia de Queiroz",
+   "slug": "caetano-correia-de-queiroz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/caetano-correia-de-queiroz/"
+  },
+  {
+   "id": "EB-EXT-21467",
+   "name": "Estevão Correia de Queiroz",
+   "slug": "estevao-correia-de-queiroz-1780",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/estevao-correia-de-queiroz-1780/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joana-batista-do-sacramento/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

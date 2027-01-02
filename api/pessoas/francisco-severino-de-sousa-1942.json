@@ -1,0 +1,32 @@
+{
+ "id": "GDRR-D78",
+ "slug": "francisco-severino-de-sousa-1942",
+ "name": "Francisco Severino de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "14 de novembro de 1942",
+ "birthYear": 1942,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "26 de janeiro de 1978",
+ "deathYear": 1978,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-F1L",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GDRR-D78",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-severino-de-sousa-1942/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

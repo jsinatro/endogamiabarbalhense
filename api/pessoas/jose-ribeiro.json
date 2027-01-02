@@ -1,0 +1,29 @@
+{
+ "id": "PZ8M-V7X",
+ "slug": "jose-ribeiro",
+ "name": "José Ribeiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1770",
+ "birthYear": 1770,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GTCB-QCG",
+   "name": "Ana Viardo",
+   "slug": "ana-viardo-1778",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-viardo-1778/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-ribeiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

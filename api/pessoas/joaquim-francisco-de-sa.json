@@ -1,0 +1,29 @@
+{
+ "id": "GT3P-BF2",
+ "slug": "joaquim-francisco-de-sa",
+ "name": "Joaquim Francisco de Sá",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1913",
+ "birthYear": 1913,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GT3P-H5R",
+   "name": "Idelzuith Alves da Silva",
+   "slug": "idelzuith-alves-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/idelzuith-alves-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GT3P-BF2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-de-sa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

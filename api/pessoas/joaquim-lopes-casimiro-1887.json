@@ -1,0 +1,48 @@
+{
+ "id": "27FB-JG1",
+ "slug": "joaquim-lopes-casimiro-1887",
+ "name": "Joaquim Lopes Casimiro",
+ "alternateNames": [
+  "Joaquim Lopes Cazimiro",
+  "Joaquim Lopes Cassimiro"
+ ],
+ "sex": "M",
+ "birthDate": "21 de janeiro de 1887",
+ "birthYear": 1887,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "entre 1952 e 1962",
+ "deathYear": 1952,
+ "deathPlace": "Senador Pompeu, Ceará, Brasil",
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "LYV3-C2Y",
+   "name": "Leocádia Olindina de Sousa Nóbrega",
+   "slug": "leocadia-olindina-de-sousa-nobrega-1876",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/leocadia-olindina-de-sousa-nobrega-1876/"
+  },
+  {
+   "id": "PHLW-GP6",
+   "name": "Joaquina Vieira da Silva",
+   "slug": "joaquina-vieira-da-silva-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-vieira-da-silva-1899/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "27FB-JG1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-lopes-casimiro-1887/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

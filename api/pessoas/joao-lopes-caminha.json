@@ -1,0 +1,29 @@
+{
+ "id": "P8H6-1PD",
+ "slug": "joao-lopes-caminha",
+ "name": "João Lopes Caminha",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PX99-3TZ",
+   "name": "Quitéria Maria da Conceição",
+   "slug": "quiteria-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/quiteria-maria-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lopes-caminha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

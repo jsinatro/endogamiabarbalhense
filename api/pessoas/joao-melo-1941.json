@@ -1,0 +1,32 @@
+{
+ "id": "EB-8-9-2-3",
+ "slug": "joao-melo-1941",
+ "name": "João Melo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "11 de junho de 1941",
+ "birthYear": 1941,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2R-NR1",
+  "name": "Manoel José de Melo",
+  "slug": "manoel-jose-de-melo-1904",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-jose-de-melo-1904/"
+ },
+ "mother": {
+  "id": "GD2R-CZV",
+  "name": "Maria Glória da Conceição",
+  "slug": "maria-gloria-da-conceicao-1908",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gloria-da-conceicao-1908/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-melo-1941/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

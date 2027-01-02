@@ -1,0 +1,41 @@
+{
+ "id": "GP62-ZTZ",
+ "slug": "joaquim-francisco-viardo-gp62-ztz",
+ "name": "Joaquim Francisco Viardo",
+ "alternateNames": [
+  "Joaquim José Viardo"
+ ],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Jardim, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GP62-ZTK",
+  "name": "João José Viardo",
+  "slug": "joao-jose-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-jose-viardo/"
+ },
+ "mother": {
+  "id": "GP62-1N4",
+  "name": "Luisa Joana de Lima",
+  "slug": "luisa-joana-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luisa-joana-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "GLNY-5FS",
+   "name": "Justina Maria de Jesus",
+   "slug": "justina-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/justina-maria-de-jesus/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo-gp62-ztz/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

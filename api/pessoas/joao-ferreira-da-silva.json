@@ -1,0 +1,45 @@
+{
+ "id": "LBDL-8B1",
+ "slug": "joao-ferreira-da-silva",
+ "name": "João Ferreira da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Vairão, Vila do Conde, Porto, Portugal",
+ "deathDate": "5 de fevereiro de 1788",
+ "deathYear": 1788,
+ "deathPlace": "Portalegre, Rio Grande do Norte, Brasil",
+ "father": {
+  "id": "PNDZ-KKY",
+  "name": "Manuel Lourenço de Seixas",
+  "slug": "manuel-lourenco-de-seixas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-lourenco-de-seixas/"
+ },
+ "mother": {
+  "id": "LTDC-5FN",
+  "name": "Faustina de Araújo",
+  "slug": "faustina-de-araujo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/faustina-de-araujo/"
+ },
+ "spouses": [
+  {
+   "id": "GMXQ-X9K",
+   "name": "Rosa Maria De Mendonça",
+   "slug": "rosa-maria-de-mendonca",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-maria-de-mendonca/"
+  },
+  {
+   "id": "PWZY-P9X",
+   "name": "Brites Maria de Mello",
+   "slug": "brites-maria-de-mello-1750",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/brites-maria-de-mello-1750/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-ferreira-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

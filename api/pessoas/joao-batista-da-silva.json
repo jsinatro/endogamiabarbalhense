@@ -1,0 +1,72 @@
+{
+ "id": "G7JZ-RK8",
+ "slug": "joao-batista-da-silva",
+ "name": "João Batista da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1874",
+ "birthYear": 1874,
+ "birthPlace": "Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "MSPF-YDF",
+   "name": "Maria Izabel da Conceição",
+   "slug": "maria-izabel-da-conceicao-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1874/"
+  },
+  {
+   "id": "GWHB-LNW",
+   "name": "Maria da Conceição da Silva",
+   "slug": "maria-da-conceicao-da-silva-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-conceicao-da-silva-1869/"
+  }
+ ],
+ "children": [
+  {
+   "id": "LY1K-BPV",
+   "name": "José Batista Casimiro",
+   "slug": "jose-batista-casimiro-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/"
+  },
+  {
+   "id": "GK7D-QH6",
+   "name": "Antônio Batista da Silva",
+   "slug": "antonio-batista-da-silva-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-batista-da-silva-1893/"
+  },
+  {
+   "id": "GNGJ-1M5",
+   "name": "Raimundo Cassimiro da Silva",
+   "slug": "raimundo-cassimiro-da-silva-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-cassimiro-da-silva-1897/"
+  },
+  {
+   "id": "P43D-FQM",
+   "name": "Maria Izabel da Conceição",
+   "slug": "maria-izabel-da-conceicao-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1895/"
+  },
+  {
+   "id": "G17Q-8DT",
+   "name": "José Batista da Silva",
+   "slug": "jose-batista-da-silva-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-da-silva-1904/"
+  },
+  {
+   "id": "P4SC-LKN",
+   "name": "Amarina Batista da Silva",
+   "slug": "amarina-batista-da-silva-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/amarina-batista-da-silva-1905/"
+  }
+ ],
+ "familySearchId": "G7JZ-RK8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

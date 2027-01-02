@@ -1,0 +1,64 @@
+{
+ "id": "GDK3-1LL",
+ "slug": "jose-firmino-de-sousa-1907",
+ "name": "José Firmino de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "13 de maio de 1907",
+ "birthYear": 1907,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "13 de abril de 1991",
+ "deathYear": 1991,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-L4Q",
+  "name": "Firmino Joaquim de Sousa",
+  "slug": "firmino-joaquim-de-sousa-1882",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/firmino-joaquim-de-sousa-1882/"
+ },
+ "mother": {
+  "id": "GDK3-P1D",
+  "name": "Maria da Glória Alves",
+  "slug": "maria-da-gloria-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
+ },
+ "spouses": [
+  {
+   "id": "EB-8-9-1-C2",
+   "name": "Etelvina Maria da Conceição",
+   "slug": "etelvina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/etelvina-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PFDK-TRM",
+   "name": "Maria de Fátima",
+   "slug": "maria-de-fatima-1953",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-1953/"
+  },
+  {
+   "id": "GPCP-M2B",
+   "name": "Francisco Firmino de Sousa",
+   "slug": "francisco-firmino-de-sousa-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-firmino-de-sousa-1950/"
+  },
+  {
+   "id": "GPCG-1DC",
+   "name": "Maria de Sousa",
+   "slug": "maria-de-sousa-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-1945/"
+  },
+  {
+   "id": "GPCP-4H7",
+   "name": "Francisca Firmina de Sousa",
+   "slug": "francisca-firmina-de-sousa-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-firmina-de-sousa-1947/"
+  }
+ ],
+ "familySearchId": "GDK3-1LL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-firmino-de-sousa-1907/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

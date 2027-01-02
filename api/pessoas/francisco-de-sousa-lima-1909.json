@@ -1,0 +1,32 @@
+{
+ "id": "GD2J-TCT",
+ "slug": "francisco-de-sousa-lima-1909",
+ "name": "Francisco de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "8 de julho de 1909",
+ "birthYear": 1909,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "26 de novembro de 1910",
+ "deathYear": 1910,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GD2J-TCT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-sousa-lima-1909/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "G2HD-6LJ",
+ "slug": "isabel-silva-freyre-1645",
+ "name": "Isabel Silva Freyre",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1645",
+ "birthYear": 1645,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G2CP-YBD",
+  "name": "José Silva Freyre",
+  "slug": "jose-silva-freyre",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-silva-freyre/"
+ },
+ "mother": {
+  "id": "G2CP-TC2",
+  "name": "Maria Luiza",
+  "slug": "maria-luiza-1625",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-luiza-1625/"
+ },
+ "spouses": [
+  {
+   "id": "G2HD-161",
+   "name": "João Lourenço de Seixas",
+   "slug": "joao-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-lourenco-de-seixas/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PNDZ-KKY",
+   "name": "Manuel Lourenço de Seixas",
+   "slug": "manuel-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-lourenco-de-seixas/"
+  },
+  {
+   "id": "GKW5-DB4",
+   "name": "Amélia Lourenço de Seixas",
+   "slug": "amelia-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/amelia-lourenco-de-seixas/"
+  },
+  {
+   "id": "GKWP-21S",
+   "name": "Caetano Lourenço de Seixas",
+   "slug": "caetano-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/caetano-lourenco-de-seixas/"
+  },
+  {
+   "id": "GKW5-98F",
+   "name": "Laura Adelaide Lourenço de Seixas",
+   "slug": "laura-adelaide-lourenco-de-seixas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/laura-adelaide-lourenco-de-seixas/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-silva-freyre-1645/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

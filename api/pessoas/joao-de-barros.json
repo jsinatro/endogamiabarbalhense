@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21488",
+ "slug": "joao-de-barros",
+ "name": "João de Barros",
+ "alternateNames": [
+  "João"
+ ],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Carviol, Arcebispado de Leiria, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21497",
+  "name": "João de Barros",
+  "slug": "joao-de-barros-1654",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros-1654/"
+ },
+ "mother": {
+  "id": "EB-EXT-21502",
+  "name": "Maria Rodrigues",
+  "slug": "maria-rodrigues-1625",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rodrigues-1625/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21487",
+   "name": "Domingas João",
+   "slug": "domingas-joao-1675",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domingas-joao-1675/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21480",
+   "name": "Antônio de Barros Leira",
+   "slug": "antonio-de-barros-leira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-barros-leira/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

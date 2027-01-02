@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21367",
+ "slug": "francisco-freire-da-silva",
+ "name": "Francisco Freire da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Riacho de Santana, Bahia, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21353",
+  "name": "João Freire da Silva",
+  "slug": "joao-freire-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-freire-da-silva/"
+ },
+ "mother": {
+  "id": "EB-EXT-21351",
+  "name": "Joaquina Maria de Jesus",
+  "slug": "joaquina-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21402",
+   "name": "Belarmina Maria de Jesus",
+   "slug": "belarmina-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/belarmina-maria-de-jesus/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-freire-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

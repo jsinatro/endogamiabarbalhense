@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21327",
+ "slug": "jose-alves-de-sousa-1921",
+ "name": "José Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "24 de março de 1921",
+ "birthYear": 1921,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "17 de maio de 1977",
+ "deathYear": 1977,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21338",
+  "name": "Manoel Alves De Souza",
+  "slug": "manoel-alves-de-souza-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-souza-1884/"
+ },
+ "mother": {
+  "id": "EB-EXT-21336",
+  "name": "Maria Joaquina De Jesus",
+  "slug": "maria-joaquina-de-jesus-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1893/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21329",
+   "name": "Maria Lopes Ribeiro",
+   "slug": "maria-lopes-ribeiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-ribeiro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21330",
+   "name": "Zenaide Lopes de Souza",
+   "slug": "zenaide-lopes-de-souza",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/zenaide-lopes-de-souza/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1921/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

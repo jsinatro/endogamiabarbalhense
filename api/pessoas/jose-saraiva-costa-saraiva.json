@@ -1,0 +1,34 @@
+{
+ "id": "L5R2-JR6",
+ "slug": "jose-saraiva-costa-saraiva",
+ "name": "José Saraiva Costa Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1855",
+ "birthYear": 1855,
+ "birthPlace": "Crato, Crato, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G36G-4H3",
+   "name": "Maria Saraiva Costa",
+   "slug": "maria-saraiva-costa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-costa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-costa-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

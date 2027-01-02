@@ -1,0 +1,39 @@
+{
+ "id": "GDGB-SJ6",
+ "slug": "jose-dantas-casimiro",
+ "name": "José Dantas Casimiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "13 de junho de 1993",
+ "deathYear": 1993,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": {
+  "id": "27F2-XW9",
+  "name": "Ildefonso Alves Casimiro",
+  "slug": "ildefonso-alves-casimiro-1888",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ildefonso-alves-casimiro-1888/"
+ },
+ "mother": {
+  "id": "GDGB-6TL",
+  "name": "Maria Cândida de Sá",
+  "slug": "maria-candida-de-sa-1899",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-de-sa-1899/"
+ },
+ "spouses": [
+  {
+   "id": "GDGB-DWL",
+   "name": "Maria de Sousa Dantas",
+   "slug": "maria-de-sousa-dantas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-dantas/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDGB-SJ6",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-dantas-casimiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

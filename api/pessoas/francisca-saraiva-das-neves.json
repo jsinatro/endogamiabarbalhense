@@ -1,0 +1,29 @@
+{
+ "id": "EB-30-31-9-C2",
+ "slug": "francisca-saraiva-das-neves",
+ "name": "Francisca Saraiva das Neves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG4Y-X4K",
+   "name": "Joaquim Aliceral Caldas",
+   "slug": "joaquim-aliceral-caldas-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-aliceral-caldas-1932/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-saraiva-das-neves/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

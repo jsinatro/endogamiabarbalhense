@@ -1,0 +1,29 @@
+{
+ "id": "PZGZ-P93",
+ "slug": "idalina-antonia-da-conceicao",
+ "name": "Idalina Antonia da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1845",
+ "birthYear": 1845,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "28 de janeiro de 1915",
+ "deathYear": 1915,
+ "deathPlace": "Missão Velha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GTC1-N9F",
+   "name": "João Francisco Viardo",
+   "slug": "joao-francisco-viardo-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-francisco-viardo-1873/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/idalina-antonia-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

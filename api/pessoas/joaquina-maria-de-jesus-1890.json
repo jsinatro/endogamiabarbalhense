@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21406",
+ "slug": "joaquina-maria-de-jesus-1890",
+ "name": "Joaquina Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "6 de janeiro de 1890",
+ "birthYear": 1890,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21381",
+   "name": "José Alves de Souza",
+   "slug": "jose-alves-de-souza-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-souza-1889/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-maria-de-jesus-1890/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "P6BQ-FBH",
+ "slug": "jose-nogueira-de-luna",
+ "name": "José Nogueira de Luna",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G2ZX-R3G",
+   "name": "Maria Duarte Saraiva",
+   "slug": "maria-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-nogueira-de-luna/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

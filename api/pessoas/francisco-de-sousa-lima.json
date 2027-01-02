@@ -1,0 +1,29 @@
+{
+ "id": "GBT5-5PL",
+ "slug": "francisco-de-sousa-lima",
+ "name": "Francisco de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPZ4-P39",
+   "name": "Maria de Sousa Lima",
+   "slug": "maria-de-sousa-lima-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1945/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GBT5-5PL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-sousa-lima/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

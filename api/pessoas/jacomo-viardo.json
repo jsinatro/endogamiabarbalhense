@@ -1,0 +1,84 @@
+{
+ "id": "GTCB-QH8",
+ "slug": "jacomo-viardo",
+ "name": "Jacomo Viardo",
+ "alternateNames": [
+  "Giacomo Viardo"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1750",
+ "birthYear": 1750,
+ "birthPlace": "Genova, Genova, Liguria, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Lisboa, Portugal",
+ "father": {
+  "id": "G1X1-B1R",
+  "name": "José Viardo",
+  "slug": "jose-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo/"
+ },
+ "mother": {
+  "id": "G1F9-JWL",
+  "name": "Catherina Montada",
+  "slug": "catherina-montada",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/catherina-montada/"
+ },
+ "spouses": [
+  {
+   "id": "GTCY-YWF",
+   "name": "Maria da Assumpção",
+   "slug": "maria-da-assumpcao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-assumpcao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GTCB-CMG",
+   "name": "João Batista Viardo",
+   "slug": "joao-batista-viardo-1782",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-viardo-1782/"
+  },
+  {
+   "id": "GTCB-QCG",
+   "name": "Ana Viardo",
+   "slug": "ana-viardo-1778",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-viardo-1778/"
+  },
+  {
+   "id": "GTCB-7Y3",
+   "name": "Joaquim Viardo",
+   "slug": "joaquim-viardo-1790",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-viardo-1790/"
+  },
+  {
+   "id": "GTCB-QTT",
+   "name": "José Viardo",
+   "slug": "jose-viardo-1777",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-1777/"
+  },
+  {
+   "id": "GTCB-7RY",
+   "name": "Domingos Viardo",
+   "slug": "domingos-viardo-1771",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-viardo-1771/"
+  },
+  {
+   "id": "GTCB-QCS",
+   "name": "Gertrudes Viardo",
+   "slug": "gertrudes-viardo-1773",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gertrudes-viardo-1773/"
+  },
+  {
+   "id": "GTCB-SK4",
+   "name": "Antônio Viardo",
+   "slug": "antonio-viardo-1785",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-viardo-1785/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jacomo-viardo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

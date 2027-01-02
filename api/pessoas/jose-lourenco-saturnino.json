@@ -1,0 +1,39 @@
+{
+ "id": "PNM7-3PT",
+ "slug": "jose-lourenco-saturnino",
+ "name": "José Lourenço Saturnino",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1850",
+ "birthYear": 1850,
+ "birthPlace": null,
+ "deathDate": "antes de 1900",
+ "deathYear": 1900,
+ "deathPlace": null,
+ "father": {
+  "id": "G6F3-CVK",
+  "name": "Saturnino Gomes Duarte",
+  "slug": "saturnino-gomes-duarte-1802",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+ },
+ "mother": {
+  "id": "GFBH-37K",
+  "name": "Ana Rita do Espírito Santo",
+  "slug": "ana-rita-do-espirito-santo-1795",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+ },
+ "spouses": [
+  {
+   "id": "PNM7-W1K",
+   "name": "Maria Francisca da Conceição",
+   "slug": "maria-francisca-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-lourenco-saturnino/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

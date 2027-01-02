@@ -1,0 +1,69 @@
+{
+ "id": "27F2-XW9",
+ "slug": "ildefonso-alves-casimiro-1888",
+ "name": "Ildefonso Alves Casimiro",
+ "alternateNames": [
+  "Ildefonso Alves Lopes Casimiro",
+  "Ildefonso Lopes Casimiro",
+  "Ildefonço Alves Casimiro",
+  "Antônio Ildefonço Alves Casimiro"
+ ],
+ "sex": "M",
+ "birthDate": "17 de fevereiro de 1888",
+ "birthYear": 1888,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "GDGB-6TL",
+   "name": "Maria Cândida de Sá",
+   "slug": "maria-candida-de-sa-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-candida-de-sa-1899/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDGB-SJ6",
+   "name": "José Dantas Casimiro",
+   "slug": "jose-dantas-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-dantas-casimiro/"
+  },
+  {
+   "id": "GDGB-7CL",
+   "name": "Elisa Dantas Casimiro",
+   "slug": "elisa-dantas-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/elisa-dantas-casimiro/"
+  },
+  {
+   "id": "GDGB-H9S",
+   "name": "Maria Raquel de Sá",
+   "slug": "maria-raquel-de-sa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raquel-de-sa/"
+  },
+  {
+   "id": "GDGB-7RP",
+   "name": "Maria Dantas Casimiro",
+   "slug": "maria-dantas-casimiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dantas-casimiro/"
+  }
+ ],
+ "familySearchId": "27F2-XW9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/ildefonso-alves-casimiro-1888/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "GTC1-N9F",
+ "slug": "joao-francisco-viardo-1873",
+ "name": "João Francisco Viardo",
+ "alternateNames": [
+  "João José Viardo"
+ ],
+ "sex": "M",
+ "birthDate": "3 de janeiro de 1873",
+ "birthYear": 1873,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "antes de 1915",
+ "deathYear": 1915,
+ "deathPlace": "Ceará, Brasil",
+ "father": {
+  "id": "GP62-ZTK",
+  "name": "João José Viardo",
+  "slug": "joao-jose-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-jose-viardo/"
+ },
+ "mother": {
+  "id": "GG5L-HN4",
+  "name": "Francisca Maria do Espírito Santo",
+  "slug": "francisca-maria-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-maria-do-espirito-santo/"
+ },
+ "spouses": [
+  {
+   "id": "PZGZ-P93",
+   "name": "Idalina Antonia da Conceição",
+   "slug": "idalina-antonia-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/idalina-antonia-da-conceicao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-francisco-viardo-1873/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

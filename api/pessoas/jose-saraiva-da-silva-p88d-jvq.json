@@ -1,0 +1,34 @@
+{
+ "id": "P88D-JVQ",
+ "slug": "jose-saraiva-da-silva-p88d-jvq",
+ "name": "José Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1802",
+ "birthYear": 1802,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "aproximadamente 1875",
+ "deathYear": 1875,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P886-568",
+   "name": "Joaquina Florentina do Amor Divino",
+   "slug": "joaquina-florentina-do-amor-divino-1807",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-florentina-do-amor-divino-1807/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-da-silva-p88d-jvq/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

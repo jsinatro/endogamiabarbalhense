@@ -1,0 +1,34 @@
+{
+ "id": "PF99-ZY8",
+ "slug": "francisco-saraiva-de-mello",
+ "name": "Francisco Saraiva de Mello",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PF99-YB9",
+   "name": "Maria Quitéria",
+   "slug": "maria-quiteria",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-quiteria/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-mello/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

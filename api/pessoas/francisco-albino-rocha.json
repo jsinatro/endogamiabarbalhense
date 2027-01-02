@@ -1,0 +1,29 @@
+{
+ "id": "EB-36-F10-C2-C1",
+ "slug": "francisco-albino-rocha",
+ "name": "Francisco Albino Rocha",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "antes de 1881",
+ "deathYear": 1881,
+ "deathPlace": "Lavras da Mangabeira, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "MQRB-PNR",
+   "name": "Joana Maria Lina da Anunciação",
+   "slug": "joana-maria-lina-da-anunciacao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joana-maria-lina-da-anunciacao/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-albino-rocha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

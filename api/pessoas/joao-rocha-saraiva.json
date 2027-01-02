@@ -1,0 +1,37 @@
+{
+ "id": "GPRF-T3N",
+ "slug": "joao-rocha-saraiva",
+ "name": "João Rocha Saraiva",
+ "alternateNames": [
+  "João Coelho Rocha"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1903",
+ "birthYear": 1903,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GLLS-C97",
+   "name": "Maria de Sousa Rocha",
+   "slug": "maria-de-sousa-rocha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-rocha/"
+  },
+  {
+   "id": "KLGC-C2F",
+   "name": "Maria do Rosário de Sousa",
+   "slug": "maria-do-rosario-de-sousa-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-rosario-de-sousa-1905/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPRF-T3N",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-rocha-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

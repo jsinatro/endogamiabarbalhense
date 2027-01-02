@@ -1,0 +1,55 @@
+{
+ "id": "EB-EXT-21512",
+ "slug": "jose-maria-correa-de-queiros",
+ "name": "José Maria Corrêa de Queirós",
+ "alternateNames": [
+  "JOSÉ CORREA I",
+  "José Correa de Queiroz"
+ ],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Taperoá, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21462",
+  "name": "Manoel Corrêa de Queirós",
+  "slug": "manoel-correa-de-queiros",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-correa-de-queiros/"
+ },
+ "mother": {
+  "id": "EB-EXT-21463",
+  "name": "Joanna Maria Baptista do Espírito Santo",
+  "slug": "joanna-maria-baptista-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joanna-maria-baptista-do-espirito-santo/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21513",
+   "name": "Anna Maria do Espírito Santo",
+   "slug": "anna-maria-do-espirito-santo-1855",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-do-espirito-santo-1855/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E011",
+   "name": "Maria José da Conceição",
+   "slug": "maria-jose-da-conceicao-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-conceicao-1874/"
+  },
+  {
+   "id": "EB-1-2-E008",
+   "name": "José Correia Filho",
+   "slug": "jose-correia-filho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-filho/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-maria-correa-de-queiros/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "G2RF-3YK",
+ "slug": "joaquim-vicente-nogueira",
+ "name": "Joaquim Vicente Nogueira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": "Brasil",
+ "deathDate": "antes de maio de 1910",
+ "deathYear": 1910,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXDD-MSF",
+   "name": "Quitéria Florentina de Sena",
+   "slug": "quiteria-florentina-de-sena-1835",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/quiteria-florentina-de-sena-1835/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-vicente-nogueira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "EB-EXT-21349",
+ "slug": "joao-geraldo-de-souza-1817",
+ "name": "João Geraldo de Souza",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1817",
+ "birthYear": 1817,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "10 de novembro de 1865",
+ "deathYear": 1865,
+ "deathPlace": "Caldas, Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21352",
+  "name": "Geraldo Gomes de Souza",
+  "slug": "geraldo-gomes-de-souza-1785",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-gomes-de-souza-1785/"
+ },
+ "mother": {
+  "id": "EB-EXT-21350",
+  "name": "Cosma Maria da Conceição",
+  "slug": "cosma-maria-da-conceicao-1785",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cosma-maria-da-conceicao-1785/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21346",
+   "name": "Thereza Maria de Jesus",
+   "slug": "thereza-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-maria-de-jesus/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21366",
+   "name": "Manoel Geraldo de Souza",
+   "slug": "manoel-geraldo-de-souza",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-geraldo-de-souza/"
+  },
+  {
+   "id": "EB-EXT-21368",
+   "name": "Josefa Maria de Jesus",
+   "slug": "josefa-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-de-jesus/"
+  },
+  {
+   "id": "EB-EXT-21375",
+   "name": "Henriqueta Maria de Jesus",
+   "slug": "henriqueta-maria-de-jesus-1859",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/henriqueta-maria-de-jesus-1859/"
+  },
+  {
+   "id": "EB-EXT-21344",
+   "name": "Alexandrina Maria de Jesus",
+   "slug": "alexandrina-maria-de-jesus-1843",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-de-jesus-1843/"
+  },
+  {
+   "id": "EB-EXT-21378",
+   "name": "João",
+   "slug": "joao-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-1842/"
+  },
+  {
+   "id": "EB-EXT-21391",
+   "name": "Maria Thereza de Jesus",
+   "slug": "maria-thereza-de-jesus-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-thereza-de-jesus-1862/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-geraldo-de-souza-1817/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

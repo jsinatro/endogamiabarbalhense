@@ -1,0 +1,32 @@
+{
+ "id": "GDC3-86D",
+ "slug": "joao-severino-de-sousa-1938",
+ "name": "João Severino de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "30 de agosto de 1938",
+ "birthYear": 1938,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "3 de setembro de 1972",
+ "deathYear": 1972,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "EB-13",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GDC3-86D",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/sem-id--joao-severino.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-severino-de-sousa-1938/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

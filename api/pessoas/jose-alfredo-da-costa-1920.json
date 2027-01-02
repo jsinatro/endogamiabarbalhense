@@ -1,0 +1,29 @@
+{
+ "id": "GSTT-1FG",
+ "slug": "jose-alfredo-da-costa-1920",
+ "name": "José Alfredo da Costa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1 de maio de 1920",
+ "birthYear": 1920,
+ "birthPlace": null,
+ "deathDate": "9 de fevereiro de 1986",
+ "deathYear": 1986,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GSTY-QFD",
+   "name": "Maria Zaíra Couto",
+   "slug": "maria-zaira-couto-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-zaira-couto-1920/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GSTT-1FG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alfredo-da-costa-1920/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

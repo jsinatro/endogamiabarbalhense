@@ -1,0 +1,36 @@
+{
+ "id": "PW4P-PSD",
+ "slug": "jose-moreira-carneiro-1814",
+ "name": "José Moreira Carneiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "15 de agosto de 1814",
+ "birthYear": 1814,
+ "birthPlace": "Freguesia de Gandra - Província do Minho - Portugal",
+ "deathDate": "11 de novembro de 1896",
+ "deathYear": 1896,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PW45-JR4",
+   "name": "Maria Do Carmo Lucena Novaes",
+   "slug": "maria-do-carmo-lucena-novaes-1814",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-lucena-novaes-1814/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GWZZ-2JM",
+   "name": "Margarida Carneiro",
+   "slug": "margarida-carneiro-1620",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/margarida-carneiro-1620/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-moreira-carneiro-1814/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

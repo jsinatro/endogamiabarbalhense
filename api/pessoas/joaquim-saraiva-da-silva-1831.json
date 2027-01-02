@@ -1,0 +1,42 @@
+{
+ "id": "9Z6C-8J2",
+ "slug": "joaquim-saraiva-da-silva-1831",
+ "name": "Joaquim Saraiva da Silva",
+ "alternateNames": [
+  "Joaquim Saraiva Monteiro"
+ ],
+ "sex": "M",
+ "birthDate": "1831",
+ "birthYear": 1831,
+ "birthPlace": "Crato, Ceara, Brasil",
+ "deathDate": "1899",
+ "deathYear": 1899,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "9Z6C-8JG",
+   "name": "Francisca Carolina de Souza",
+   "slug": "francisca-carolina-de-souza-1837",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-carolina-de-souza-1837/"
+  },
+  {
+   "id": "G28X-J13",
+   "name": "Raimunda Canuta Saraiva",
+   "slug": "raimunda-canuta-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-canuta-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-saraiva-da-silva-1831/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

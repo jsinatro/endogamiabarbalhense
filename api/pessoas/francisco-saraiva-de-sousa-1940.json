@@ -1,0 +1,41 @@
+{
+ "id": "GK65-KZL",
+ "slug": "francisco-saraiva-de-sousa-1940",
+ "name": "Francisco Saraiva de Sousa",
+ "alternateNames": [
+  "Assis"
+ ],
+ "sex": "M",
+ "birthDate": "1 de junho de 1940",
+ "birthYear": 1940,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "13 de abril de 2022",
+ "deathYear": 2022,
+ "deathPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "father": {
+  "id": "GDCS-81Y",
+  "name": "Venâncio Saraiva de Sousa",
+  "slug": "venancio-saraiva-de-sousa-1912",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/venancio-saraiva-de-sousa-1912/"
+ },
+ "mother": {
+  "id": "GDV6-D15",
+  "name": "Edith de Sousa Lima",
+  "slug": "edith-de-sousa-lima-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/edith-de-sousa-lima-1914/"
+ },
+ "spouses": [
+  {
+   "id": "GPPC-FKM",
+   "name": "Maria Dolores Cavalcante",
+   "slug": "maria-dolores-cavalcante-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dolores-cavalcante-1925/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GK65-KZL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-sousa-1940/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

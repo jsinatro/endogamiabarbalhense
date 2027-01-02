@@ -1,0 +1,29 @@
+{
+ "id": "EB-8-9-3-C1",
+ "slug": "jose-joaquim-dos-santos-1928",
+ "name": "José Joaquim dos Santos",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1928",
+ "birthYear": 1928,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDK3-5CY",
+   "name": "Altina Alves de Sousa",
+   "slug": "altina-alves-de-sousa-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/altina-alves-de-sousa-1909/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-joaquim-dos-santos-1928/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

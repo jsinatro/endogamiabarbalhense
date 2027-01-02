@@ -1,0 +1,48 @@
+{
+ "id": "EB-36-F9-C1",
+ "slug": "joao-paz-de-sousa",
+ "name": "João Paz de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PFM9-5CX",
+   "name": "Luzia Maria da Conceição",
+   "slug": "luzia-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luzia-maria-da-conceicao/"
+  },
+  {
+   "id": "GGVK-P2R",
+   "name": "Cândida Maria da Conceição",
+   "slug": "candida-maria-da-conceicao-1841",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-maria-da-conceicao-1841/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PFM9-KC1",
+   "name": "Gregorio",
+   "slug": "gregorio-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gregorio-1883/"
+  },
+  {
+   "id": "PJVC-7YD",
+   "name": "José Paz de Sousa",
+   "slug": "jose-paz-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-paz-de-sousa/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-paz-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

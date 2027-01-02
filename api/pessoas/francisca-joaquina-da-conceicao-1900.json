@@ -1,0 +1,29 @@
+{
+ "id": "GXCB-LSS",
+ "slug": "francisca-joaquina-da-conceicao-1900",
+ "name": "Francisca Joaquina da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "31 de janeiro de 1900",
+ "birthYear": 1900,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "22 de junho de 1967",
+ "deathYear": 1967,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GNGJ-1M5",
+   "name": "Raimundo Cassimiro da Silva",
+   "slug": "raimundo-cassimiro-da-silva-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-cassimiro-da-silva-1897/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GXCB-LSS",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-joaquina-da-conceicao-1900/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

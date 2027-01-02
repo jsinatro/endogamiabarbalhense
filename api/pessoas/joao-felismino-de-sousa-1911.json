@@ -1,0 +1,38 @@
+{
+ "id": "GT35-GRL",
+ "slug": "joao-felismino-de-sousa-1911",
+ "name": "João Felismino de Sousa",
+ "alternateNames": [
+  "João Felismino Alves"
+ ],
+ "sex": "M",
+ "birthDate": "22 de maio de 1911",
+ "birthYear": 1911,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GT35-X3S",
+   "name": "Eulália Alves de Sousa",
+   "slug": "eulalia-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eulalia-alves-de-sousa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PFX8-J3K",
+   "name": "Afonso Alves de Sousa",
+   "slug": "afonso-alves-de-sousa-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/afonso-alves-de-sousa-1937/"
+  }
+ ],
+ "familySearchId": "GT35-GRL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-felismino-de-sousa-1911/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

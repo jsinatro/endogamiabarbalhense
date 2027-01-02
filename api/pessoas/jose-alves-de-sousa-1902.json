@@ -1,0 +1,32 @@
+{
+ "id": "PSKY-4NS",
+ "slug": "jose-alves-de-sousa-1902",
+ "name": "José Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "14 de fevereiro de 1902",
+ "birthYear": 1902,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "23 de maio de 1902",
+ "deathYear": 1902,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-D7W",
+  "name": "Benício Alves de Sousa",
+  "slug": "benicio-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/benicio-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "9QR5-PBG",
+  "name": "Maria Joaquina da Conceição",
+  "slug": "maria-joaquina-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-da-conceicao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PSKY-4NS",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1902/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "GDCS-7TJ",
+ "slug": "jeronimo-alves-de-sousa-1885",
+ "name": "Jerônimo Alves de Sousa",
+ "alternateNames": [
+  "Jerônimo Alves de Souza"
+ ],
+ "sex": "M",
+ "birthDate": "30 de outubro de 1885",
+ "birthYear": 1885,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "27 de junho de 1917",
+ "deathYear": 1917,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "KLGC-ZW9",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "KLQW-QQ2",
+   "name": "Raimunda Saraiva da Silva",
+   "slug": "raimunda-saraiva-da-silva-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-saraiva-da-silva-1887/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDCS-81Y",
+   "name": "Venâncio Saraiva de Sousa",
+   "slug": "venancio-saraiva-de-sousa-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/venancio-saraiva-de-sousa-1912/"
+  },
+  {
+   "id": "GDWY-L7B",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+  }
+ ],
+ "familySearchId": "GDCS-7TJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jeronimo-alves-de-sousa-1885/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

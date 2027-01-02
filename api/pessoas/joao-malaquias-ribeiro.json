@@ -1,0 +1,50 @@
+{
+ "id": "EB-1-2-E010",
+ "slug": "joao-malaquias-ribeiro",
+ "name": "João Malaquias Ribeiro",
+ "alternateNames": [
+  "João Evangelista Ribeiro",
+  "João Malaquias (Velho)",
+  "João Maria Evangelista Ribeiro"
+ ],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21461",
+  "name": "Francisco Malaquias Ribeiro",
+  "slug": "francisco-malaquias-ribeiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-malaquias-ribeiro/"
+ },
+ "mother": {
+  "id": "EB-EXT-21460",
+  "name": "Maria Flora de Queiroz",
+  "slug": "maria-flora-de-queiroz",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-flora-de-queiroz/"
+ },
+ "spouses": [
+  {
+   "id": "EB-1-2-E011",
+   "name": "Maria José da Conceição",
+   "slug": "maria-jose-da-conceicao-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-conceicao-1874/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E006",
+   "name": "Rita Malaquias de Queiroz",
+   "slug": "rita-malaquias-de-queiroz-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita-malaquias-de-queiroz-1918/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-malaquias-ribeiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

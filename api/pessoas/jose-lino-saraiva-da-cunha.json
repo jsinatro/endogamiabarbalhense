@@ -1,0 +1,34 @@
+{
+ "id": "PFT4-3J3",
+ "slug": "jose-lino-saraiva-da-cunha",
+ "name": "José Lino Saraiva da Cunha",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1854",
+ "birthYear": 1854,
+ "birthPlace": "Brasil",
+ "deathDate": "aproximadamente 1879",
+ "deathYear": 1879,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PFTW-14Y",
+   "name": "Ana Maria do Espírito Santo",
+   "slug": "ana-maria-do-espirito-santo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-do-espirito-santo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-lino-saraiva-da-cunha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

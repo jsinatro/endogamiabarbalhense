@@ -1,0 +1,33 @@
+{
+ "id": "P6Y1-RSJ",
+ "slug": "joaquina-saraiva-de-luna-1883",
+ "name": "Joaquina Saraiva de Luna",
+ "alternateNames": [
+  "Joaquina Saraiva",
+  "Joaquina Saraiva Duarte",
+  "Joaquina Saraiva da Silva"
+ ],
+ "sex": "F",
+ "birthDate": "7 de outubro de 1883",
+ "birthYear": 1883,
+ "birthPlace": null,
+ "deathDate": "10 de maio de 1942",
+ "deathYear": 1942,
+ "deathPlace": "Exu, Exu, Pernambuco, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GZD8-GRW",
+   "name": "Manoel Saraiva da Silva",
+   "slug": "manoel-saraiva-da-silva-1859",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-saraiva-da-silva-1859/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-saraiva-de-luna-1883/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21464",
+ "slug": "hilario-maria-correia-de-queiroz-1805",
+ "name": "Hilário Maria Correia de Queiroz",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1805",
+ "birthYear": 1805,
+ "birthPlace": "Cabaceiras, Paraíba, Brasil",
+ "deathDate": "1870",
+ "deathYear": 1870,
+ "deathPlace": "Cabaceiras, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21466",
+  "name": "Caetano Correia de Queiroz",
+  "slug": "caetano-correia-de-queiroz",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/caetano-correia-de-queiroz/"
+ },
+ "mother": {
+  "id": "EB-EXT-21468",
+  "name": "Anna José da Soledade",
+  "slug": "anna-jose-da-soledade-1770",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anna-jose-da-soledade-1770/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21465",
+   "name": "Manuela Maria de Queiroz",
+   "slug": "manuela-maria-de-queiroz-1814",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuela-maria-de-queiroz-1814/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21513",
+   "name": "Anna Maria do Espírito Santo",
+   "slug": "anna-maria-do-espirito-santo-1855",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-do-espirito-santo-1855/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/hilario-maria-correia-de-queiroz-1805/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

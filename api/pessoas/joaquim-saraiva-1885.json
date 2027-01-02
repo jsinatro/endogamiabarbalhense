@@ -1,0 +1,34 @@
+{
+ "id": "P6N1-BZC",
+ "slug": "joaquim-saraiva-1885",
+ "name": "Joaquim Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1885",
+ "birthYear": 1885,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "1941",
+ "deathYear": 1941,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P6N1-V6T",
+   "name": "Izabel Saraiva",
+   "slug": "izabel-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-saraiva-1885/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

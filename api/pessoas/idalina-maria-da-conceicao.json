@@ -1,0 +1,29 @@
+{
+ "id": "PJ7M-QMR",
+ "slug": "idalina-maria-da-conceicao",
+ "name": "Idalina Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P61M-R5J",
+   "name": "Saturnino Gomes Duarte Júnior",
+   "slug": "saturnino-gomes-duarte-junior",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-junior/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/idalina-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

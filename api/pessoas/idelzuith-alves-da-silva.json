@@ -1,0 +1,41 @@
+{
+ "id": "GT3P-H5R",
+ "slug": "idelzuith-alves-da-silva",
+ "name": "Idelzuith Alves da Silva",
+ "alternateNames": [
+  "dé"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1914",
+ "birthYear": 1914,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [
+  {
+   "id": "GT3P-BF2",
+   "name": "Joaquim Francisco de Sá",
+   "slug": "joaquim-francisco-de-sa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-de-sa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GT3P-H5R",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/idelzuith-alves-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

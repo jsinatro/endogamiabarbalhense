@@ -1,0 +1,31 @@
+{
+ "id": "9VLL-1RD",
+ "slug": "joaquim-manuel-da-cruz",
+ "name": "Joaquim Manuel da Cruz",
+ "alternateNames": [
+  "Quinco Manuel"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1843",
+ "birthYear": 1843,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KJVC-BRZ",
+   "name": "Izabel Saraiva da Silva",
+   "slug": "izabel-saraiva-da-silva-1839",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-saraiva-da-silva-1839/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-manuel-da-cruz/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

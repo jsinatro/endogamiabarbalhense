@@ -1,0 +1,32 @@
+{
+ "id": "G18Y-XG8",
+ "slug": "jose-de-sousa-1948",
+ "name": "José de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "18 de maio de 1948",
+ "birthYear": 1948,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLQW-SV4",
+  "name": "Vicente Apolinário de Sousa",
+  "slug": "vicente-apolinario-de-sousa-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+ },
+ "mother": {
+  "id": "EB-53-F2-C2-D3",
+  "name": "Maria Garcia de Sousa",
+  "slug": "maria-garcia-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-garcia-de-sousa/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G18Y-XG8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-1948/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

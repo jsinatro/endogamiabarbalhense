@@ -1,0 +1,66 @@
+{
+ "id": "EB-50",
+ "slug": "joaquim-francisco-viardo",
+ "name": "Joaquim Francisco Viardo",
+ "alternateNames": [
+  "Joaquim Francisco Saraiva"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1869",
+ "birthYear": 1869,
+ "birthPlace": "Barbalha, Ceara, Brasil",
+ "deathDate": "12 de julho de 1950",
+ "deathYear": 1950,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-100",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo-1834",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+ },
+ "mother": {
+  "id": "EB-101",
+  "name": "Ana Rita Saraiva",
+  "slug": "ana-rita-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "EB-51",
+   "name": "Joaquina Jovelina da Silva",
+   "slug": "joaquina-jovelina-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/"
+  },
+  {
+   "id": "PZGZ-GQV",
+   "name": "Sandra Maria Da Conceição",
+   "slug": "sandra-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sandra-maria-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KLQW-QQ2",
+   "name": "Raimunda Saraiva da Silva",
+   "slug": "raimunda-saraiva-da-silva-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-saraiva-da-silva-1887/"
+  },
+  {
+   "id": "GLNT-LJN",
+   "name": "Maria Saraiva das Dores",
+   "slug": "maria-saraiva-das-dores-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-das-dores-1892/"
+  },
+  {
+   "id": "GPWW-TYS",
+   "name": "Maria Saraiva da Silva",
+   "slug": "maria-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-silva/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

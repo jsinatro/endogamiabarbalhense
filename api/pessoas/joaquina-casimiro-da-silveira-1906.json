@@ -1,0 +1,29 @@
+{
+ "id": "GZZP-DRZ",
+ "slug": "joaquina-casimiro-da-silveira-1906",
+ "name": "Joaquina Casimiro da Silveira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "8 de outubro de 1906",
+ "birthYear": 1906,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "11 de agosto de 1994",
+ "deathYear": 1994,
+ "deathPlace": "São Francisco, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GZZP-QYK",
+   "name": "Antônio Casimiro da Silva",
+   "slug": "antonio-casimiro-da-silva-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-casimiro-da-silva-1889/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GZZP-DRZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-casimiro-da-silveira-1906/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

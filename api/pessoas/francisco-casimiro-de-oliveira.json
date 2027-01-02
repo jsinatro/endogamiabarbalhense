@@ -1,0 +1,32 @@
+{
+ "id": "PZ3G-HXK",
+ "slug": "francisco-casimiro-de-oliveira",
+ "name": "Francisco Casimiro de Oliveira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GZCJ-SGN",
+  "name": "Josué Alves Casimiro",
+  "slug": "josue-alves-casimiro-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/"
+ },
+ "mother": {
+  "id": "GZCJ-C51",
+  "name": "Joaquina Constância de Andrade",
+  "slug": "joaquina-constancia-de-andrade-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-constancia-de-andrade-1898/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PZ3G-HXK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-casimiro-de-oliveira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

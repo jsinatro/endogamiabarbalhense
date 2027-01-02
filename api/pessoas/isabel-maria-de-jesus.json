@@ -1,0 +1,29 @@
+{
+ "id": "G558-CHY",
+ "slug": "isabel-maria-de-jesus",
+ "name": "Isabel Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1849",
+ "birthYear": 1849,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "27 de outubro de 1868",
+ "deathYear": 1868,
+ "deathPlace": "Jardim, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G5LM-KHS",
+   "name": "Pedro Francisco Viardo",
+   "slug": "pedro-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-francisco-viardo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "LBQT-JD6",
+ "slug": "hermes-carleial-1904",
+ "name": "Hermes Carleial",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "30 de março de 1904",
+ "birthYear": 1904,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "6 de junho de 1954",
+ "deathYear": 1954,
+ "deathPlace": "Fortaleza, Ceará, Brasil",
+ "father": {
+  "id": "LBQT-LWF",
+  "name": "José Bernardino Carvalho Leite",
+  "slug": "jose-bernardino-carvalho-leite-1871",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/"
+ },
+ "mother": {
+  "id": "LDF2-7DZ",
+  "name": "Antônia Alves de Carvalho Leite",
+  "slug": "antonia-alves-de-carvalho-leite",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+ },
+ "spouses": [
+  {
+   "id": "LBQT-LLY",
+   "name": "Maria do Carmo Mendes Frota",
+   "slug": "maria-do-carmo-mendes-frota-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-mendes-frota-1914/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "LBQT-JD6",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-carleial-1904/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

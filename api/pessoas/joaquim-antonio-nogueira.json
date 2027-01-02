@@ -1,0 +1,29 @@
+{
+ "id": "PJP3-F7S",
+ "slug": "joaquim-antonio-nogueira",
+ "name": "Joaquim Antônio Nogueira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJP3-PD2",
+   "name": "Maria Saraiva",
+   "slug": "maria-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-antonio-nogueira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

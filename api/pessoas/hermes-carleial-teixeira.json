@@ -1,0 +1,32 @@
+{
+ "id": "GBV3-71D",
+ "slug": "hermes-carleial-teixeira",
+ "name": "Hermes Carleial Teixeira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "1983",
+ "deathYear": 1983,
+ "deathPlace": "Brasília, Distrito Federal, Brasil",
+ "father": {
+  "id": "LBQB-721",
+  "name": "Vicente Teixeira de Macêdo",
+  "slug": "vicente-teixeira-de-macedo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-teixeira-de-macedo/"
+ },
+ "mother": {
+  "id": "LBQY-PTK",
+  "name": "Mirian Carleial",
+  "slug": "mirian-carleial-1919",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mirian-carleial-1919/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GBV3-71D",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-carleial-teixeira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

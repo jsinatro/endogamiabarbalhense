@@ -1,0 +1,76 @@
+{
+ "id": "PZMB-KYD",
+ "slug": "jose-alves-de-sousa-pzmb-kyd",
+ "name": "José Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1846",
+ "birthYear": 1846,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "10 de fevereiro de 1905",
+ "deathYear": 1905,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [
+  {
+   "id": "LDNG-S3D",
+   "name": "Damiana Maria da Conceição",
+   "slug": "damiana-maria-da-conceicao-1852",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/damiana-maria-da-conceicao-1852/"
+  },
+  {
+   "id": "PZM1-88W",
+   "name": "Anna Izabel da Conceição",
+   "slug": "anna-izabel-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-izabel-da-conceicao/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PCBG-VMS",
+   "name": "Joaquim Antônio de Sousa",
+   "slug": "joaquim-antonio-de-sousa-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-antonio-de-sousa-1883/"
+  },
+  {
+   "id": "LDNG-S6F",
+   "name": "João Alves de Sousa",
+   "slug": "joao-alves-de-sousa-1888",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1888/"
+  },
+  {
+   "id": "GDK3-P1D",
+   "name": "Maria da Glória Alves",
+   "slug": "maria-da-gloria-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
+  },
+  {
+   "id": "GLV4-YLQ",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1885-glv4-ylq",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1885-glv4-ylq/"
+  },
+  {
+   "id": "GLV4-G7F",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1885/"
+  }
+ ],
+ "familySearchId": "PZMB-KYD",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-pzmb-kyd/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
