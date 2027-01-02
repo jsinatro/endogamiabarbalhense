@@ -11,13 +11,13 @@
     // "Meu ramo" virou "Encontre seu ramo"; o endereço antigo continua valendo.
     for(const a of document.querySelectorAll('a[href$="#meu-ramo"]')){const s=a.querySelector('span');if(s&&s.textContent.trim()==='Meu ramo')s.textContent='Encontre seu ramo'}
     for(const a of document.querySelectorAll('.eb-footer-actions a')){try{if(new URL(a.href,location.href).pathname.replace(/\/+$/,'')==='/nta')a.textContent='Ferramentas NTA — projeto irmão →'}catch{}}
-    // Apoio: copiar a chave, valores sugeridos e destino do apoio.
-    if(!document.querySelector('.eb-support')){const about=document.querySelector('.eb-footer-about');if(about){const d=document.createElement('details');d.className='eb-support';d.id='apoio-projeto';d.innerHTML='<summary>☕ Apoio à pesquisa</summary><div class="eb-support-body"><p>Contribuições espontâneas ajudam a preservar o acervo, ampliar a pesquisa documental e manter o Endogamia Barbalhense independente.</p><p><strong>Pix (e-mail):</strong> <code class="eb-support-key">aojotronasi@gmail.com</code></p></div>';about.append(d)}}
+    // Apoio: só a chave e o botão de copiar, sem valores nem pedido.
+    if(!document.querySelector('.eb-support')){const about=document.querySelector('.eb-footer-about');if(about){const d=document.createElement('details');d.className='eb-support';d.id='apoio-projeto';d.innerHTML='<summary>☕ Gostou? Apoie o projeto.</summary><div class="eb-support-body"><p>Cada ficha deste acervo nasceu de horas folheando livro paroquial, conferindo termo e desfazendo homônimo. Tudo fica aberto para quem procura a própria história — sem cadastro, sem paywall, sem pressa. Se o Endogamia Barbalhense te ajudou a encontrar um antepassado ou a entender de onde você veio, você pode retribuir apoiando o projeto pelo Pix <code class="eb-support-key">aojotronasi@gmail.com</code>. É um gesto livre, no seu tempo e do seu tamanho. E se não der, use do mesmo jeito: o acervo é para ser usado.</p></div>';about.append(d)}}
     const supportBody=document.querySelector('.eb-support-body');
     if(supportBody&&!supportBody.querySelector('[data-copy-pix]')){
       const key='aojotronasi@gmail.com';
       const extra=document.createElement('div');
-      extra.innerHTML='<p>Se quiser, um café de R$ 10, R$ 25 ou R$ 50 já ajuda — ou outro valor, sem compromisso. O apoio vai para manter o site no ar, preservar fotos e documentos e seguir pesquisando nos arquivos.</p><p><button type="button" class="eb-copy-pix" data-copy-pix>Copiar chave Pix</button> <span role="status" data-pix-feedback></span></p>';
+      extra.innerHTML='<p><button type="button" class="eb-copy-pix" data-copy-pix>Copiar chave Pix</button> <span role="status" data-pix-feedback></span></p>';
       supportBody.append(extra);
       extra.querySelector('[data-copy-pix]').addEventListener('click',async()=>{
         const fb=extra.querySelector('[data-pix-feedback]');
