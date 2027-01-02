@@ -1,0 +1,32 @@
+{
+ "id": "PD7C-DDQ",
+ "slug": "leonel-duarte-saraiva",
+ "name": "Leonel Duarte Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G6F3-CVK",
+  "name": "Saturnino Gomes Duarte",
+  "slug": "saturnino-gomes-duarte-1802",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+ },
+ "mother": {
+  "id": "GFBH-37K",
+  "name": "Ana Rita do Espírito Santo",
+  "slug": "ana-rita-do-espirito-santo-1795",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/leonel-duarte-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

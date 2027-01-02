@@ -1,0 +1,29 @@
+{
+ "id": "P6NH-JRQ",
+ "slug": "manoela-maria-1857",
+ "name": "Manoela Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1857",
+ "birthYear": 1857,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "18 de novembro de 1876",
+ "deathYear": 1876,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG8M-Y2B",
+   "name": "Diolino Saraiva da Silva",
+   "slug": "diolino-saraiva-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/diolino-saraiva-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoela-maria-1857/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

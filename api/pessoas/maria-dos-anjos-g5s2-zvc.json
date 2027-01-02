@@ -1,0 +1,56 @@
+{
+ "id": "G5S2-ZVC",
+ "slug": "maria-dos-anjos-g5s2-zvc",
+ "name": "Maria dos Anjos",
+ "alternateNames": [
+  "Maria dos Anjos da Silva"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1890",
+ "birthYear": 1890,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": "31 de agosto de 1953",
+ "deathYear": 1953,
+ "deathPlace": "Cajazeiras, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GK7D-QH6",
+   "name": "Antônio Batista da Silva",
+   "slug": "antonio-batista-da-silva-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-batista-da-silva-1893/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G5S2-QG7",
+   "name": "Maria dos Anjos",
+   "slug": "maria-dos-anjos",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dos-anjos/"
+  },
+  {
+   "id": "G5S2-8L5",
+   "name": "Tereza da Silva",
+   "slug": "tereza-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/tereza-da-silva/"
+  },
+  {
+   "id": "G5S2-HXH",
+   "name": "Francisco Batista da Silva",
+   "slug": "francisco-batista-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-batista-da-silva/"
+  },
+  {
+   "id": "G5S2-CGZ",
+   "name": "Julieta",
+   "slug": "julieta-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julieta-1935/"
+  }
+ ],
+ "familySearchId": "G5S2-ZVC",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dos-anjos-g5s2-zvc/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

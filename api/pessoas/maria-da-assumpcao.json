@@ -1,0 +1,82 @@
+{
+ "id": "GTCY-YWF",
+ "slug": "maria-da-assumpcao",
+ "name": "Maria da Assumpção",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1750",
+ "birthYear": 1750,
+ "birthPlace": "Lisboa, Lisboa, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Lisboa, Lisboa, Portugal",
+ "father": {
+  "id": "G1FM-VZR",
+  "name": "Francisco da Silva",
+  "slug": "francisco-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-da-silva/"
+ },
+ "mother": {
+  "id": "G1FM-G5N",
+  "name": "Senhorinha Maria",
+  "slug": "senhorinha-maria",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/senhorinha-maria/"
+ },
+ "spouses": [
+  {
+   "id": "GTCB-QH8",
+   "name": "Jacomo Viardo",
+   "slug": "jacomo-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jacomo-viardo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GTCB-CMG",
+   "name": "João Batista Viardo",
+   "slug": "joao-batista-viardo-1782",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-viardo-1782/"
+  },
+  {
+   "id": "GTCB-QCG",
+   "name": "Ana Viardo",
+   "slug": "ana-viardo-1778",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-viardo-1778/"
+  },
+  {
+   "id": "GTCB-7Y3",
+   "name": "Joaquim Viardo",
+   "slug": "joaquim-viardo-1790",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-viardo-1790/"
+  },
+  {
+   "id": "GTCB-QTT",
+   "name": "José Viardo",
+   "slug": "jose-viardo-1777",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-1777/"
+  },
+  {
+   "id": "GTCB-7RY",
+   "name": "Domingos Viardo",
+   "slug": "domingos-viardo-1771",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-viardo-1771/"
+  },
+  {
+   "id": "GTCB-QCS",
+   "name": "Gertrudes Viardo",
+   "slug": "gertrudes-viardo-1773",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/gertrudes-viardo-1773/"
+  },
+  {
+   "id": "GTCB-SK4",
+   "name": "Antônio Viardo",
+   "slug": "antonio-viardo-1785",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-viardo-1785/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-assumpcao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

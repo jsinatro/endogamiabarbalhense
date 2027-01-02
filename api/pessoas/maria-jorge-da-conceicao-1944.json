@@ -1,0 +1,42 @@
+{
+ "id": "GPG5-3TJ",
+ "slug": "maria-jorge-da-conceicao-1944",
+ "name": "Maria Jorge da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "10 de janeiro de 1944",
+ "birthYear": 1944,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "4 de março de 2017",
+ "deathYear": 2017,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDCS-JTW",
+   "name": "Gerônimo Severino de Sousa",
+   "slug": "geronimo-severino-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geronimo-severino-de-sousa-1936/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPG5-237",
+   "name": "Lindimar de Sousa Neto",
+   "slug": "lindimar-de-sousa-neto-1975",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lindimar-de-sousa-neto-1975/"
+  },
+  {
+   "id": "GP1H-ZK9",
+   "name": "Lidiane de Sousa Neto",
+   "slug": "lidiane-de-sousa-neto",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lidiane-de-sousa-neto/"
+  }
+ ],
+ "familySearchId": "GPG5-3TJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jorge-da-conceicao-1944/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

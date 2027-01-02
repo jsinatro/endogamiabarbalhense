@@ -1,0 +1,32 @@
+{
+ "id": "GK8X-2R5",
+ "slug": "maria-viardo-1868",
+ "name": "Maria Viardo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "2 de setembro de 1868",
+ "birthYear": 1868,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-100",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo-1834",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+ },
+ "mother": {
+  "id": "EB-101",
+  "name": "Ana Rita Saraiva",
+  "slug": "ana-rita-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-viardo-1868/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

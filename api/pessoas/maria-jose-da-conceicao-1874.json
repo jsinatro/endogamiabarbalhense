@@ -1,0 +1,48 @@
+{
+ "id": "EB-1-2-E011",
+ "slug": "maria-jose-da-conceicao-1874",
+ "name": "Maria José da Conceição",
+ "alternateNames": [
+  "MARIA CORRÊIA"
+ ],
+ "sex": "F",
+ "birthDate": "1874",
+ "birthYear": 1874,
+ "birthPlace": "Taperoá, Paraíba, Brasil",
+ "deathDate": "4 de maio de 1950",
+ "deathYear": 1950,
+ "deathPlace": "Parari, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21512",
+  "name": "José Maria Corrêa de Queirós",
+  "slug": "jose-maria-correa-de-queiros",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-maria-correa-de-queiros/"
+ },
+ "mother": {
+  "id": "EB-EXT-21513",
+  "name": "Anna Maria do Espírito Santo",
+  "slug": "anna-maria-do-espirito-santo-1855",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anna-maria-do-espirito-santo-1855/"
+ },
+ "spouses": [
+  {
+   "id": "EB-1-2-E010",
+   "name": "João Malaquias Ribeiro",
+   "slug": "joao-malaquias-ribeiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-malaquias-ribeiro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E006",
+   "name": "Rita Malaquias de Queiroz",
+   "slug": "rita-malaquias-de-queiroz-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita-malaquias-de-queiroz-1918/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-conceicao-1874/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

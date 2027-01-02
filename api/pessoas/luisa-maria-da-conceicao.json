@@ -1,0 +1,29 @@
+{
+ "id": "PCDT-BMK",
+ "slug": "luisa-maria-da-conceicao",
+ "name": "Luísa Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PCDY-M3Z",
+   "name": "Gonçalo José Saraiva",
+   "slug": "goncalo-jose-saraiva-1810",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/goncalo-jose-saraiva-1810/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/luisa-maria-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21502",
+ "slug": "maria-rodrigues-1625",
+ "name": "Maria Rodrigues",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1625",
+ "birthYear": 1625,
+ "birthPlace": "Ansião, Leiria, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21508",
+  "name": "João de Barros",
+  "slug": "joao-de-barros-1605",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros-1605/"
+ },
+ "mother": {
+  "id": "EB-EXT-21506",
+  "name": "Joana Maria do Barros Mas Fregueze",
+  "slug": "joana-maria-do-barros-mas-fregueze-1605",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-maria-do-barros-mas-fregueze-1605/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21497",
+   "name": "João de Barros",
+   "slug": "joao-de-barros-1654",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros-1654/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21488",
+   "name": "João de Barros",
+   "slug": "joao-de-barros",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-barros/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rodrigues-1625/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

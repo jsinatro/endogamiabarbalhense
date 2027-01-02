@@ -1,0 +1,32 @@
+{
+ "id": "G18T-RDW",
+ "slug": "maria-de-sousa-1936",
+ "name": "Maria de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "8 de outubro de 1936",
+ "birthYear": 1936,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KLQW-SV4",
+  "name": "Vicente Apolinário de Sousa",
+  "slug": "vicente-apolinario-de-sousa-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+ },
+ "mother": {
+  "id": "GG32-BSG",
+  "name": "Maria Raimunda da Conceição",
+  "slug": "maria-raimunda-da-conceicao-1906",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1906/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G18T-RDW",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-1936/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "P83H-2XR",
+ "slug": "manoel-saraiva-da-silva",
+ "name": "Manoel Saraiva da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1807",
+ "birthYear": 1807,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXLJ-KJ4",
+   "name": "Rosa",
+   "slug": "rosa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosa/"
+  },
+  {
+   "id": "PCDT-NVB",
+   "name": "Marianna Joaquina de San José",
+   "slug": "marianna-joaquina-de-san-jose",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/marianna-joaquina-de-san-jose/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-saraiva-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

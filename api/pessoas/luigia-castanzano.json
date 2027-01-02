@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21453",
+ "slug": "luigia-castanzano",
+ "name": "Luigia Castanzano",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1840",
+ "birthYear": 1840,
+ "birthPlace": "Piemonte, Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21451",
+   "name": "Luigi Celoria",
+   "slug": "luigi-celoria",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luigi-celoria/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21443",
+   "name": "Dorina Celoria",
+   "slug": "dorina-celoria-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dorina-celoria-1868/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/luigia-castanzano/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

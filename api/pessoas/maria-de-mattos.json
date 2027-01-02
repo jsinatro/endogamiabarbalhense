@@ -1,0 +1,72 @@
+{
+ "id": "GFBH-7C4",
+ "slug": "maria-de-mattos",
+ "name": "Maria de Mattos",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1780",
+ "birthYear": 1780,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GFBH-ZVF",
+   "name": "José Gomes Duarte",
+   "slug": "jose-gomes-duarte",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-gomes-duarte/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PJQB-Y6F",
+   "name": "Rita Duarte Coutinho",
+   "slug": "rita-duarte-coutinho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita-duarte-coutinho/"
+  },
+  {
+   "id": "G6F3-CVK",
+   "name": "Saturnino Gomes Duarte",
+   "slug": "saturnino-gomes-duarte-1802",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+  },
+  {
+   "id": "PJJ3-6H9",
+   "name": "Agostinho Duarte Coutinho",
+   "slug": "agostinho-duarte-coutinho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/agostinho-duarte-coutinho/"
+  },
+  {
+   "id": "PF15-28L",
+   "name": "Deonizio Duarte Coitinho",
+   "slug": "deonizio-duarte-coitinho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/deonizio-duarte-coitinho/"
+  },
+  {
+   "id": "P619-KRF",
+   "name": "Valentino Duarte Coutinho",
+   "slug": "valentino-duarte-coutinho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/valentino-duarte-coutinho/"
+  },
+  {
+   "id": "P61M-QBB",
+   "name": "Raimundo Duarte Coutinho",
+   "slug": "raimundo-duarte-coutinho-1825",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-duarte-coutinho-1825/"
+  },
+  {
+   "id": "PF1T-Y31",
+   "name": "Manoel Duarte Coitinho",
+   "slug": "manoel-duarte-coitinho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-duarte-coitinho/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-mattos/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

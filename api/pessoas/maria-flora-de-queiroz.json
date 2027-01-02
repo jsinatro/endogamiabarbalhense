@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21460",
+ "slug": "maria-flora-de-queiroz",
+ "name": "Maria Flora de Queiroz",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21461",
+   "name": "Francisco Malaquias Ribeiro",
+   "slug": "francisco-malaquias-ribeiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-malaquias-ribeiro/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E010",
+   "name": "João Malaquias Ribeiro",
+   "slug": "joao-malaquias-ribeiro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-malaquias-ribeiro/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-flora-de-queiroz/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

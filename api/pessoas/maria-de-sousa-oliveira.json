@@ -1,0 +1,29 @@
+{
+ "id": "PZ33-K8Q",
+ "slug": "maria-de-sousa-oliveira",
+ "name": "Maria de Sousa Oliveira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GL83-YRF",
+   "name": "Manoel Casimiro de Oliveira",
+   "slug": "manoel-casimiro-de-oliveira-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-casimiro-de-oliveira-1929/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PZ33-K8Q",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-oliveira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

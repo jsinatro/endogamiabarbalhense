@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21403",
+ "slug": "maria-joaquina-do-espirito-santo-1842",
+ "name": "Maria Joaquina do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1842",
+ "birthYear": 1842,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21361",
+   "name": "João Cordeiro Neves",
+   "slug": "joao-cordeiro-neves-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1840/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-do-espirito-santo-1842/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

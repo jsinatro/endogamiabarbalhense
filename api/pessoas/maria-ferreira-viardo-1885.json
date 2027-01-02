@@ -1,0 +1,33 @@
+{
+ "id": "GPW4-QWQ",
+ "slug": "maria-ferreira-viardo-1885",
+ "name": "Maria Ferreira Viardo",
+ "alternateNames": [
+  "Maria da Conceiçao de Jesus",
+  "Maria Theresa Viardo",
+  "Maria Ferreira Saraiva"
+ ],
+ "sex": "F",
+ "birthDate": "8 de maio de 1885",
+ "birthYear": 1885,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GV5V-WTC",
+   "name": "Raimundo Francisco Viardo",
+   "slug": "raimundo-francisco-viardo-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": "https://endogamiabarbalhense.com.br/galeria/sem-id--maria-ferreira-viardo.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ferreira-viardo-1885/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

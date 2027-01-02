@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21408",
+ "slug": "maria-joaquina-do-espirito-santo-eb-ext-21408",
+ "name": "Maria Joaquina do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21364",
+   "name": "Geraldo Gomes de Sousa",
+   "slug": "geraldo-gomes-de-sousa-1824",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-gomes-de-sousa-1824/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-do-espirito-santo-eb-ext-21408/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

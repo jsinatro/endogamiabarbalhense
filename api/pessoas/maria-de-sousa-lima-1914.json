@@ -1,0 +1,66 @@
+{
+ "id": "EB-13",
+ "slug": "maria-de-sousa-lima-1914",
+ "name": "Maria de Sousa Lima",
+ "alternateNames": [
+  "Mãe Maria"
+ ],
+ "sex": "F",
+ "birthDate": "2 de maio de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "1994",
+ "deathYear": 1994,
+ "deathPlace": null,
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GDWY-L7B",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDWY-KS2",
+   "name": "Raimundo Severino de Sousa",
+   "slug": "raimundo-severino-de-sousa-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-severino-de-sousa-1935/"
+  },
+  {
+   "id": "EB-12-13-4",
+   "name": "Frei Murilo Antônio Severino de Sousa",
+   "slug": "frei-murilo-antonio-severino-de-sousa-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/frei-murilo-antonio-severino-de-sousa-1937/"
+  },
+  {
+   "id": "GDC3-86D",
+   "name": "João Severino de Sousa",
+   "slug": "joao-severino-de-sousa-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-severino-de-sousa-1938/"
+  },
+  {
+   "id": "EB-12-13-10",
+   "name": "Manoel Severino de Sousa",
+   "slug": "manoel-severino-de-sousa-1949",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-severino-de-sousa-1949/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

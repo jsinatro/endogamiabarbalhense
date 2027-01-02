@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21433",
+ "slug": "maria-evangelina-camargo",
+ "name": "Maria Evangelina Camargo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21431",
+   "name": "João de Oliveira Machado",
+   "slug": "joao-de-oliveira-machado-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-oliveira-machado-1904/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E007",
+   "name": "João dos Reis Machado",
+   "slug": "joao-dos-reis-machado-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-dos-reis-machado-1904/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-evangelina-camargo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

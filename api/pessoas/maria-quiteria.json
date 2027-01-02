@@ -1,0 +1,29 @@
+{
+ "id": "PF99-YB9",
+ "slug": "maria-quiteria",
+ "name": "Maria Quitéria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PF99-ZY8",
+   "name": "Francisco Saraiva de Mello",
+   "slug": "francisco-saraiva-de-mello",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-mello/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-quiteria/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

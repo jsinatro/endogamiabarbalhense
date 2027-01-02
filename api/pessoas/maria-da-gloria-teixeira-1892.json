@@ -1,0 +1,29 @@
+{
+ "id": "PCB5-7SF",
+ "slug": "maria-da-gloria-teixeira-1892",
+ "name": "Maria da Glória Teixeira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1892",
+ "birthYear": 1892,
+ "birthPlace": "Lavras da Mangabeira, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PCBP-8X6",
+   "name": "Antônio Duarte de Sousa",
+   "slug": "antonio-duarte-de-sousa-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-duarte-de-sousa-1882/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PCB5-7SF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-teixeira-1892/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

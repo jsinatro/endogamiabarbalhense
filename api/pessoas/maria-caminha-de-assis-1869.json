@@ -1,0 +1,44 @@
+{
+ "id": "GLKS-7YF",
+ "slug": "maria-caminha-de-assis-1869",
+ "name": "Maria Caminha de Assis",
+ "alternateNames": [
+  "Maria Jovelina da Silva",
+  "Maria de Assis Saraiva",
+  "Maria Raimunda de Assis",
+  "Maria De Assis Viardo"
+ ],
+ "sex": "F",
+ "birthDate": "4 de janeiro de 1869",
+ "birthYear": 1869,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "aproximadamente 1902",
+ "deathYear": 1902,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GLKS-LQ7",
+  "name": "Manoel Lopes Caminha",
+  "slug": "manoel-lopes-caminha",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-lopes-caminha/"
+ },
+ "mother": {
+  "id": "EB-51",
+  "name": "Joaquina Jovelina da Silva",
+  "slug": "joaquina-jovelina-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/"
+ },
+ "spouses": [
+  {
+   "id": "GV5V-WTC",
+   "name": "Raimundo Francisco Viardo",
+   "slug": "raimundo-francisco-viardo-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

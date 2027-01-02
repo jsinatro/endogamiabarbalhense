@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21435",
+ "slug": "kiyoshi-tino-1899",
+ "name": "Kiyoshi Tino",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1 de abril de 1899",
+ "birthYear": 1899,
+ "birthPlace": "Nagano-ken, Japão",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Brasil",
+ "father": {
+  "id": "EB-EXT-21438",
+  "name": "Kojiro Tino",
+  "slug": "kojiro-tino",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/kojiro-tino/"
+ },
+ "mother": {
+  "id": "EB-EXT-21449",
+  "name": "UME TINO",
+  "slug": "ume-tino",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ume-tino/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21436",
+   "name": "Tiyo Tino",
+   "slug": "tiyo-tino-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/tiyo-tino-1898/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21429",
+   "name": "Toshiko Tino",
+   "slug": "toshiko-tino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/toshiko-tino/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/kiyoshi-tino-1899/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "GFTZ-TJ4",
+ "slug": "maria-zuila-couto-gondim-1917",
+ "name": "Maria Zuila Couto Gondim",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "20 de maio de 1917",
+ "birthYear": 1917,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2 de novembro de 2018",
+ "deathYear": 2018,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "LDNL-1BF",
+  "name": "Claudio Alves Couto Filho",
+  "slug": "claudio-alves-couto-filho-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/claudio-alves-couto-filho-1893/"
+ },
+ "mother": {
+  "id": "G6MD-VQH",
+  "name": "Josefa Alves de Sousa",
+  "slug": "josefa-alves-de-sousa-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-alves-de-sousa-1890/"
+ },
+ "spouses": [
+  {
+   "id": "GFTZ-Y7S",
+   "name": "Antônio Gondim Sampaio",
+   "slug": "antonio-gondim-sampaio-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-gondim-sampaio-1913/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GFTZ-TJ4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-zuila-couto-gondim-1917/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

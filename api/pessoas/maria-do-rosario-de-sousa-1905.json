@@ -1,0 +1,60 @@
+{
+ "id": "KLGC-C2F",
+ "slug": "maria-do-rosario-de-sousa-1905",
+ "name": "Maria do Rosário de Sousa",
+ "alternateNames": [
+  "Maria Amélia de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "14 de fevereiro de 1905",
+ "birthYear": 1905,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "28 de dezembro de 1971",
+ "deathYear": 1971,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-CJR",
+  "name": "Joaquim Alves de Sousa",
+  "slug": "joaquim-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "KLGC-CVL",
+  "name": "Antônia Vidal de Lima",
+  "slug": "antonia-vidal-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "G6MX-Y36",
+   "name": "Napoleão de Sousa Lima",
+   "slug": "napoleao-de-sousa-lima-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/napoleao-de-sousa-lima-1900/"
+  },
+  {
+   "id": "GPRF-T3N",
+   "name": "João Rocha Saraiva",
+   "slug": "joao-rocha-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-rocha-saraiva/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GRNY-YD3",
+   "name": "Antônio de Sousa Lima",
+   "slug": "antonio-de-sousa-lima-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1937/"
+  },
+  {
+   "id": "GP8K-9LM",
+   "name": "Francisco de Sousa Lima",
+   "slug": "francisco-de-sousa-lima-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-sousa-lima-1939/"
+  }
+ ],
+ "familySearchId": "KLGC-C2F",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-rosario-de-sousa-1905/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

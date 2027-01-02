@@ -1,0 +1,29 @@
+{
+ "id": "GKFY-4H5",
+ "slug": "maria-francisca-da-conceicao-1923",
+ "name": "Maria Francisca da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "5 de novembro de 1923",
+ "birthYear": 1923,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GHXV-LL1",
+   "name": "Antônio Casimiro de Sousa",
+   "slug": "antonio-casimiro-de-sousa-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-casimiro-de-sousa-1915/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GKFY-4H5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao-1923/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

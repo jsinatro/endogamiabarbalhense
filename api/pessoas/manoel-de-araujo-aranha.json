@@ -1,0 +1,88 @@
+{
+ "id": "GWZZ-29P",
+ "slug": "manoel-de-araujo-aranha",
+ "name": "Manoel de Araújo Aranha",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1620",
+ "birthYear": 1620,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GDZP-7DC",
+  "name": "Sebastião de Araújo Pereira",
+  "slug": "sebastiao-de-araujo-pereira-1609",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-de-araujo-pereira-1609/"
+ },
+ "mother": {
+  "id": "GDZG-TJ6",
+  "name": "Catarina Aranha",
+  "slug": "catarina-aranha",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/catarina-aranha/"
+ },
+ "spouses": [
+  {
+   "id": "GWZZ-2JM",
+   "name": "Margarida Carneiro",
+   "slug": "margarida-carneiro-1620",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/margarida-carneiro-1620/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G46Y-L2K",
+   "name": "Izabel de Araujo",
+   "slug": "izabel-de-araujo-1660",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-de-araujo-1660/"
+  },
+  {
+   "id": "G46Y-JD4",
+   "name": "Ana de Araujo",
+   "slug": "ana-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-de-araujo/"
+  },
+  {
+   "id": "G4DN-XSP",
+   "name": "Agueda de Araujo",
+   "slug": "agueda-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/agueda-de-araujo/"
+  },
+  {
+   "id": "G46Y-Z1J",
+   "name": "Antonio de Araujo",
+   "slug": "antonio-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-araujo/"
+  },
+  {
+   "id": "G4DN-81R",
+   "name": "Francisco de Araujo",
+   "slug": "francisco-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-de-araujo/"
+  },
+  {
+   "id": "G46Y-HTX",
+   "name": "Maria de Araujo",
+   "slug": "maria-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-araujo/"
+  },
+  {
+   "id": "GDZP-GRH",
+   "name": "João Carneiro",
+   "slug": "joao-carneiro-1647",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-carneiro-1647/"
+  },
+  {
+   "id": "G335-4XP",
+   "name": "Escolástica de Araújo",
+   "slug": "escolastica-de-araujo-1659",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/escolastica-de-araujo-1659/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-de-araujo-aranha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

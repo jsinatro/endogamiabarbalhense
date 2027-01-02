@@ -1,0 +1,42 @@
+{
+ "id": "GG3Y-WHT",
+ "slug": "maria-pereira-ramalho",
+ "name": "Maria Pereira Ramalho",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDLM-86C",
+   "name": "Severo de Sousa Lima",
+   "slug": "severo-de-sousa-lima-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GG3Y-2NL",
+   "name": "Carlos Benício",
+   "slug": "carlos-benicio",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlos-benicio/"
+  },
+  {
+   "id": "GG3Y-JH7",
+   "name": "Socorro",
+   "slug": "socorro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/socorro/"
+  }
+ ],
+ "familySearchId": "GG3Y-WHT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pereira-ramalho/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

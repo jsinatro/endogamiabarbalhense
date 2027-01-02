@@ -1,0 +1,29 @@
+{
+ "id": "PX5F-KZG",
+ "slug": "maria-olimpia-da-silveira-1900",
+ "name": "Maria Olímpia da Silveira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1900",
+ "birthYear": 1900,
+ "birthPlace": null,
+ "deathDate": "1957",
+ "deathYear": 1957,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "27NK-BQ7",
+   "name": "Antônio Soares da Silveira",
+   "slug": "antonio-soares-da-silveira-1864",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-soares-da-silveira-1864/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PX5F-KZG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olimpia-da-silveira-1900/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

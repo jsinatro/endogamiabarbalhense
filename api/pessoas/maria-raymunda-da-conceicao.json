@@ -1,0 +1,60 @@
+{
+ "id": "LDF2-94N",
+ "slug": "maria-raymunda-da-conceicao",
+ "name": "Maria Raymunda da Conceição",
+ "alternateNames": [
+  "Maria Raimunda da Conceição"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1872",
+ "birthYear": 1872,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "21 de outubro de 1896",
+ "deathYear": 1896,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-8V2",
+  "name": "Antônio Raymundo Alves",
+  "slug": "antonio-raymundo-alves-1846",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-raymundo-alves-1846/"
+ },
+ "mother": {
+  "id": "KLGC-ZW9",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-HYG",
+   "name": "Severo Alves de Sousa",
+   "slug": "severo-alves-de-sousa-1865",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GKDY-CTL",
+   "name": "Antônio Alves de Sousa",
+   "slug": "antonio-alves-de-sousa-1891",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1891/"
+  },
+  {
+   "id": "GRFJ-FLX",
+   "name": "José Severiano de Sousa",
+   "slug": "jose-severiano-de-sousa-1894",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-severiano-de-sousa-1894/"
+  },
+  {
+   "id": "GDH4-9C8",
+   "name": "Maria Mimosa de Sousa",
+   "slug": "maria-mimosa-de-sousa-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+  }
+ ],
+ "familySearchId": "LDF2-94N",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raymunda-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

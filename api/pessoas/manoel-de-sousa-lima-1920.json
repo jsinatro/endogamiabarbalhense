@@ -1,0 +1,32 @@
+{
+ "id": "EB-30-31-6",
+ "slug": "manoel-de-sousa-lima-1920",
+ "name": "Manoel de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "10 de setembro de 1920",
+ "birthYear": 1920,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-de-sousa-lima-1920/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

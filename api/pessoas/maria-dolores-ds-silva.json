@@ -1,0 +1,29 @@
+{
+ "id": "EB-36-F5-F1-F1-F1-C2",
+ "slug": "maria-dolores-ds-silva",
+ "name": "Maria Dolores Ds Silva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G6CP-SJH",
+   "name": "Francisco Nóbrega de Queiroga",
+   "slug": "francisco-nobrega-de-queiroga",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-nobrega-de-queiroga/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dolores-ds-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

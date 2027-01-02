@@ -1,0 +1,85 @@
+{
+ "id": "GDWY-F1L",
+ "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+ "name": "Maria de Sousa Lima",
+ "alternateNames": [
+  "Maria",
+  "Maria Saraiva de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "2 de maio de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "8 de agosto de 1996",
+ "deathYear": 1996,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GDWY-L7B",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-12-13-9",
+   "name": "Maria Saraiva de Sousa",
+   "slug": "maria-saraiva-de-sousa-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-de-sousa-1947/"
+  },
+  {
+   "id": "GDKP-JJC",
+   "name": "José Severino de Sousa",
+   "slug": "jose-severino-de-sousa-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-severino-de-sousa-1933/"
+  },
+  {
+   "id": "GDCS-D1D",
+   "name": "Reinaldo Severino de Sousa",
+   "slug": "reinaldo-severino-de-sousa-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-severino-de-sousa-1945/"
+  },
+  {
+   "id": "GDRR-D78",
+   "name": "Francisco Severino de Sousa",
+   "slug": "francisco-severino-de-sousa-1942",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-severino-de-sousa-1942/"
+  },
+  {
+   "id": "GDCS-6FB",
+   "name": "Miguel Severino de Sousa",
+   "slug": "miguel-severino-de-sousa-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-severino-de-sousa-1939/"
+  },
+  {
+   "id": "GDCS-JTW",
+   "name": "Gerônimo Severino de Sousa",
+   "slug": "geronimo-severino-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geronimo-severino-de-sousa-1936/"
+  },
+  {
+   "id": "GDCS-N72",
+   "name": "Manuel Severino de Sousa",
+   "slug": "manuel-severino-de-sousa-1949",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-severino-de-sousa-1949/"
+  }
+ ],
+ "familySearchId": "GDWY-F1L",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "PNM7-W1K",
+ "slug": "maria-francisca-da-conceicao",
+ "name": "Maria Francisca da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PNM7-3PT",
+   "name": "José Lourenço Saturnino",
+   "slug": "jose-lourenco-saturnino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-lourenco-saturnino/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

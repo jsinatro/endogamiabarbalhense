@@ -1,0 +1,36 @@
+{
+ "id": "G8BJ-LL7",
+ "slug": "manuel-alvares-carneiro",
+ "name": "Manuel Alvares Carneiro",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1832",
+ "birthYear": 1832,
+ "birthPlace": "Jovim, Gondomar, Porto, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G8BJ-765",
+   "name": "Maria Benta",
+   "slug": "maria-benta",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-benta/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GWZZ-2JM",
+   "name": "Margarida Carneiro",
+   "slug": "margarida-carneiro-1620",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/margarida-carneiro-1620/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-alvares-carneiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

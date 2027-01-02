@@ -1,0 +1,54 @@
+{
+ "id": "EB-EXT-21345",
+ "slug": "maria-francisca-da-conceicao-1860",
+ "name": "Maria Francisca Da Conceicao",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1860",
+ "birthYear": 1860,
+ "birthPlace": "Barbalha, CE, Brasil",
+ "deathDate": "1959",
+ "deathYear": 1959,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21340",
+   "name": "Joao Alves De Souza",
+   "slug": "joao-alves-de-souza-1855",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-souza-1855/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21338",
+   "name": "Manoel Alves De Souza",
+   "slug": "manoel-alves-de-souza-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-souza-1884/"
+  },
+  {
+   "id": "EB-EXT-21379",
+   "name": "Maria Alves de Souza",
+   "slug": "maria-alves-de-souza-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-souza-1924/"
+  },
+  {
+   "id": "EB-EXT-21381",
+   "name": "José Alves de Souza",
+   "slug": "jose-alves-de-souza-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-souza-1889/"
+  },
+  {
+   "id": "EB-EXT-21390",
+   "name": "Joaquina Alves De Souza",
+   "slug": "joaquina-alves-de-souza-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-alves-de-souza-1887/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao-1860/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "GDRR-X7Z",
+ "slug": "maria-helena-de-sousa",
+ "name": "Maria Helena de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-24-25-2-2",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1938/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDRR-X7Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-helena-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

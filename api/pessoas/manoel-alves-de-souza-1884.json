@@ -1,0 +1,82 @@
+{
+ "id": "EB-EXT-21338",
+ "slug": "manoel-alves-de-souza-1884",
+ "name": "Manoel Alves De Souza",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "25 de junho de 1884",
+ "birthYear": 1884,
+ "birthPlace": "Barbalha, CE, Brasil",
+ "deathDate": "5 de março de 1945",
+ "deathYear": 1945,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21340",
+  "name": "Joao Alves De Souza",
+  "slug": "joao-alves-de-souza-1855",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-souza-1855/"
+ },
+ "mother": {
+  "id": "EB-EXT-21345",
+  "name": "Maria Francisca Da Conceicao",
+  "slug": "maria-francisca-da-conceicao-1860",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-da-conceicao-1860/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21336",
+   "name": "Maria Joaquina De Jesus",
+   "slug": "maria-joaquina-de-jesus-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1893/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21335",
+   "name": "Adelaide Alves de Sousa",
+   "slug": "adelaide-alves-de-sousa-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/adelaide-alves-de-sousa-1918/"
+  },
+  {
+   "id": "EB-EXT-21372",
+   "name": "Altina Alves de Souza",
+   "slug": "altina-alves-de-souza-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/altina-alves-de-souza-1914/"
+  },
+  {
+   "id": "EB-EXT-21376",
+   "name": "Julio Alves de Souza",
+   "slug": "julio-alves-de-souza-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julio-alves-de-souza-1912/"
+  },
+  {
+   "id": "EB-EXT-21327",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1921/"
+  },
+  {
+   "id": "EB-EXT-21384",
+   "name": "Maria Alves de Souza",
+   "slug": "maria-alves-de-souza-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-souza-1916/"
+  },
+  {
+   "id": "EB-EXT-21357",
+   "name": "Oceano Alves de Sousa",
+   "slug": "oceano-alves-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/oceano-alves-de-sousa/"
+  },
+  {
+   "id": "EB-EXT-21360",
+   "name": "João Alves de Sousa",
+   "slug": "joao-alves-de-sousa-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1925/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-alves-de-souza-1884/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

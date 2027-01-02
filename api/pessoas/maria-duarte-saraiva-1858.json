@@ -1,0 +1,43 @@
+{
+ "id": "GZDF-KRM",
+ "slug": "maria-duarte-saraiva-1858",
+ "name": "Maria Duarte Saraiva",
+ "alternateNames": [
+  "Maria Deolindo Saraiva",
+  "Maria Saraiva Deolindo",
+  "Maria Deolindo Luna",
+  "Maria Saraiva da Silva",
+  "Maria Saraiva Duarte",
+  "Maria Saraiva Luna",
+  "Maria Saraiva Silva"
+ ],
+ "sex": "F",
+ "birthDate": "1858",
+ "birthYear": 1858,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "14 de março de 1908",
+ "deathYear": 1908,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P8KX-PJK",
+   "name": "Deolindo Saraiva da Silva",
+   "slug": "deolindo-saraiva-da-silva-1838",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/deolindo-saraiva-da-silva-1838/"
+  },
+  {
+   "id": "GZD8-GRW",
+   "name": "Manoel Saraiva da Silva",
+   "slug": "manoel-saraiva-da-silva-1859",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-saraiva-da-silva-1859/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva-1858/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "GYRB-BRV",
+ "slug": "maria-rosa-de-oliveira-maciel-1833",
+ "name": "Maria Rosa de Oliveira Maciel",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1833",
+ "birthYear": 1833,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "21 de maio de 1863",
+ "deathYear": 1863,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P61M-R5J",
+   "name": "Saturnino Gomes Duarte Júnior",
+   "slug": "saturnino-gomes-duarte-junior",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-junior/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-de-oliveira-maciel-1833/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

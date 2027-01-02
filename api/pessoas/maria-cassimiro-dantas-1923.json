@@ -1,0 +1,39 @@
+{
+ "id": "GXZQ-638",
+ "slug": "maria-cassimiro-dantas-1923",
+ "name": "Maria Cassimiro Dantas",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "2 de janeiro de 1923",
+ "birthYear": 1923,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G8B7-14Y",
+  "name": "Pedro Lopes Casimiro",
+  "slug": "pedro-lopes-casimiro-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+ },
+ "mother": {
+  "id": "G8BW-9TR",
+  "name": "Raimunda Idalina Dantas",
+  "slug": "raimunda-idalina-dantas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/"
+ },
+ "spouses": [
+  {
+   "id": "GXZQ-Q1P",
+   "name": "Francisco Dantas de Sousa",
+   "slug": "francisco-dantas-de-sousa-1881",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-dantas-de-sousa-1881/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GXZQ-638",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-cassimiro-dantas-1923/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

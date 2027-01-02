@@ -1,0 +1,52 @@
+{
+ "id": "GP4J-VQH",
+ "slug": "maria-olindina-da-nobrega-1914",
+ "name": "Maria Olindina da Nóbrega",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1914",
+ "birthYear": 1914,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "20 de outubro de 1979",
+ "deathYear": 1979,
+ "deathPlace": "São Bernardo do Campo, São Paulo, Brasil",
+ "father": {
+  "id": "KNTS-F7H",
+  "name": "Euclides Ferreira de Sousa Nóbrega",
+  "slug": "euclides-ferreira-de-sousa-nobrega-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/euclides-ferreira-de-sousa-nobrega-1884/"
+ },
+ "mother": {
+  "id": "9SQH-SB5",
+  "name": "Cândida Olindina da Nóbrega",
+  "slug": "candida-olindina-da-nobrega-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/candida-olindina-da-nobrega-1880/"
+ },
+ "spouses": [
+  {
+   "id": "GP4J-LBM",
+   "name": "José Augusto da Silveira",
+   "slug": "jose-augusto-da-silveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-augusto-da-silveira/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GP4V-3J9",
+   "name": "José Nóbrega da Silveira",
+   "slug": "jose-nobrega-da-silveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-nobrega-da-silveira/"
+  },
+  {
+   "id": "PMWZ-85Z",
+   "name": "Zirlando Nóbrega da Silveira",
+   "slug": "zirlando-nobrega-da-silveira-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/zirlando-nobrega-da-silveira-1940/"
+  }
+ ],
+ "familySearchId": "GP4J-VQH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-olindina-da-nobrega-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

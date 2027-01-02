@@ -1,0 +1,29 @@
+{
+ "id": "P61S-9BB",
+ "slug": "maria-theresa-de-jesus",
+ "name": "Maria Theresa de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P619-KRF",
+   "name": "Valentino Duarte Coutinho",
+   "slug": "valentino-duarte-coutinho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/valentino-duarte-coutinho/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-theresa-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

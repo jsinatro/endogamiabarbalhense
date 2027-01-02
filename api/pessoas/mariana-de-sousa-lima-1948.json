@@ -1,0 +1,41 @@
+{
+ "id": "GK9Z-QPT",
+ "slug": "mariana-de-sousa-lima-1948",
+ "name": "Mariana de Sousa Lima",
+ "alternateNames": [
+  "Mariana de Sousa dos Santos"
+ ],
+ "sex": "F",
+ "birthDate": "1 de março de 1948",
+ "birthYear": 1948,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "20 de julho de 2016",
+ "deathYear": 2016,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDHQ-X5H",
+  "name": "João de Sousa Lima",
+  "slug": "joao-de-sousa-lima-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1907/"
+ },
+ "mother": {
+  "id": "GDHQ-NT3",
+  "name": "Maria do Carmo de Sousa",
+  "slug": "maria-do-carmo-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
+ },
+ "spouses": [
+  {
+   "id": "GLC8-T7M",
+   "name": "Raimundo Pereira dos Santos",
+   "slug": "raimundo-pereira-dos-santos-1949",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-pereira-dos-santos-1949/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GK9Z-QPT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-de-sousa-lima-1948/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "EB-53-F2-F2-C2",
+ "slug": "maria-sousa-elias",
+ "name": "Maria Sousa Elias",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G18Y-T4T",
+   "name": "Raimundo Vicente de Sousa",
+   "slug": "raimundo-vicente-de-sousa-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-vicente-de-sousa-1932/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sousa-elias/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

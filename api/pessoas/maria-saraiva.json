@@ -1,0 +1,40 @@
+{
+ "id": "PJP3-PD2",
+ "slug": "maria-saraiva",
+ "name": "Maria Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1840",
+ "birthYear": 1840,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJP3-LP1",
+   "name": "Nencelão Gonçalves",
+   "slug": "nencelao-goncalves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/nencelao-goncalves/"
+  },
+  {
+   "id": "PJP3-F7S",
+   "name": "Joaquim Antônio Nogueira",
+   "slug": "joaquim-antonio-nogueira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-antonio-nogueira/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

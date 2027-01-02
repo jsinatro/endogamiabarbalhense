@@ -1,0 +1,29 @@
+{
+ "id": "PJP3-DBF",
+ "slug": "maria-magdalena-do-espirito-santo",
+ "name": "Maria Magdalena do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXK1-Q5B",
+   "name": "Valdivino Saraiva de Alencar",
+   "slug": "valdivino-saraiva-de-alencar-1850",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/valdivino-saraiva-de-alencar-1850/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-magdalena-do-espirito-santo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

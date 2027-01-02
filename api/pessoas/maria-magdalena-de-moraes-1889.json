@@ -1,0 +1,31 @@
+{
+ "id": "GLVK-449",
+ "slug": "maria-magdalena-de-moraes-1889",
+ "name": "Maria Magdalena de Moraes",
+ "alternateNames": [
+  "Maria Magdalena Divina"
+ ],
+ "sex": "F",
+ "birthDate": "1889",
+ "birthYear": 1889,
+ "birthPlace": "Rio Grande do Norte, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GLVV-JG2",
+   "name": "Antônio Alves de Sousa",
+   "slug": "antonio-alves-de-sousa-1882",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1882/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GLVK-449",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-magdalena-de-moraes-1889/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

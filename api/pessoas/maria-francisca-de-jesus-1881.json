@@ -1,0 +1,96 @@
+{
+ "id": "EB-EXT-21339",
+ "slug": "maria-francisca-de-jesus-1881",
+ "name": "Maria Francisca de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1881",
+ "birthYear": 1881,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21337",
+   "name": "Pedro Cordeiro das Neves",
+   "slug": "pedro-cordeiro-das-neves-1873",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-cordeiro-das-neves-1873/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21393",
+   "name": "Joaquim",
+   "slug": "joaquim-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-1904/"
+  },
+  {
+   "id": "EB-EXT-21394",
+   "name": "Raimundo Cordeiro Neves",
+   "slug": "raimundo-cordeiro-neves-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-cordeiro-neves-1912/"
+  },
+  {
+   "id": "EB-EXT-21334",
+   "name": "Sebastião Cordeiro das Neves",
+   "slug": "sebastiao-cordeiro-das-neves-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-cordeiro-das-neves-1916/"
+  },
+  {
+   "id": "EB-EXT-21373",
+   "name": "Joaquim Cordeiro Neves",
+   "slug": "joaquim-cordeiro-neves-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-cordeiro-neves-1920/"
+  },
+  {
+   "id": "EB-EXT-21374",
+   "name": "João Cordeiro Neves",
+   "slug": "joao-cordeiro-neves-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cordeiro-neves-1900/"
+  },
+  {
+   "id": "EB-EXT-21377",
+   "name": "Antônio Cordeiro Neves",
+   "slug": "antonio-cordeiro-neves-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-cordeiro-neves-1897/"
+  },
+  {
+   "id": "EB-EXT-21383",
+   "name": "Maria",
+   "slug": "maria-1908",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1908/"
+  },
+  {
+   "id": "EB-EXT-21388",
+   "name": "Miguel Cordeiro das Neves",
+   "slug": "miguel-cordeiro-das-neves-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-cordeiro-das-neves-1923/"
+  },
+  {
+   "id": "EB-EXT-21358",
+   "name": "Josepha das Neves",
+   "slug": "josepha-das-neves-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josepha-das-neves-1924/"
+  },
+  {
+   "id": "EB-EXT-21359",
+   "name": "Daniel Cordeiro Neves",
+   "slug": "daniel-cordeiro-neves-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/daniel-cordeiro-neves-1902/"
+  },
+  {
+   "id": "EB-EXT-21370",
+   "name": "Maria",
+   "slug": "maria-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1907/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1881/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "GG32-BSG",
+ "slug": "maria-raimunda-da-conceicao-1906",
+ "name": "Maria Raimunda da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1906",
+ "birthYear": 1906,
+ "birthPlace": "Paraíba, Brasil",
+ "deathDate": "5 de abril de 1989",
+ "deathYear": 1989,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLQW-SV4",
+   "name": "Vicente Apolinário de Sousa",
+   "slug": "vicente-apolinario-de-sousa-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G18T-RDW",
+   "name": "Maria de Sousa",
+   "slug": "maria-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-1936/"
+  },
+  {
+   "id": "G18Y-T4T",
+   "name": "Raimundo Vicente de Sousa",
+   "slug": "raimundo-vicente-de-sousa-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-vicente-de-sousa-1932/"
+  },
+  {
+   "id": "G18T-RBY",
+   "name": "José Laerreiro de Sousa",
+   "slug": "jose-laerreiro-de-sousa-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-laerreiro-de-sousa-1934/"
+  },
+  {
+   "id": "PFCR-LL4",
+   "name": "Maria Apolinário de Sousa",
+   "slug": "maria-apolinario-de-sousa-1956",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-apolinario-de-sousa-1956/"
+  }
+ ],
+ "familySearchId": "GG32-BSG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1906/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

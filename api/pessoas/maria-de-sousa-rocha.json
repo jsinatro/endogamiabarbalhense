@@ -1,0 +1,42 @@
+{
+ "id": "GLLS-C97",
+ "slug": "maria-de-sousa-rocha",
+ "name": "Maria de Sousa Rocha",
+ "alternateNames": [
+  "Santa",
+  "Maria Amélia de Sousa Rocha"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1898",
+ "birthYear": 1898,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "5 de dezembro de 1949",
+ "deathYear": 1949,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-HYG",
+  "name": "Severo Alves de Sousa",
+  "slug": "severo-alves-de-sousa-1865",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+ },
+ "mother": {
+  "id": "KLGC-HB2",
+  "name": "Maria Vidal de Lima",
+  "slug": "maria-vidal-de-lima-1874",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vidal-de-lima-1874/"
+ },
+ "spouses": [
+  {
+   "id": "GPRF-T3N",
+   "name": "João Rocha Saraiva",
+   "slug": "joao-rocha-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-rocha-saraiva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GLLS-C97",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-rocha/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

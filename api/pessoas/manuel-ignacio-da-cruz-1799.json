@@ -1,0 +1,33 @@
+{
+ "id": "KP49-WR5",
+ "slug": "manuel-ignacio-da-cruz-1799",
+ "name": "Manuel Ignácio da Cruz",
+ "alternateNames": [
+  "Manoel Ignácio da Cruz",
+  "Manoel Da Cruz",
+  "Manoel Ignácio Da Cruz"
+ ],
+ "sex": "M",
+ "birthDate": "6 de novembro de 1799",
+ "birthYear": 1799,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "1873",
+ "deathYear": 1873,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LZG8-73G",
+   "name": "Josefa Maria do Espírito Santo",
+   "slug": "josefa-maria-do-espirito-santo-1800",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-maria-do-espirito-santo-1800/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manuel-ignacio-da-cruz-1799/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "EB-26-27-14-C2",
+ "slug": "maria-stela-vieira-1929",
+ "name": "Maria Stela Vieira",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "9 de fevereiro de 1929",
+ "birthYear": 1929,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GD2R-R9Y",
+   "name": "Raimundo de Sousa Lima",
+   "slug": "raimundo-de-sousa-lima-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-de-sousa-lima-1924/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPZ4-GW8",
+   "name": "Ana Helda de Sousa Lima",
+   "slug": "ana-helda-de-sousa-lima-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-helda-de-sousa-lima-1950/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-stela-vieira-1929/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

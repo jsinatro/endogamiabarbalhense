@@ -1,0 +1,39 @@
+{
+ "id": "GL83-YRF",
+ "slug": "manoel-casimiro-de-oliveira-1929",
+ "name": "Manoel Casimiro de Oliveira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1929",
+ "birthYear": 1929,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "10 de janeiro de 2004",
+ "deathYear": 2004,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": {
+  "id": "GZCJ-SGN",
+  "name": "Josué Alves Casimiro",
+  "slug": "josue-alves-casimiro-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/"
+ },
+ "mother": {
+  "id": "GZCJ-C51",
+  "name": "Joaquina Constância de Andrade",
+  "slug": "joaquina-constancia-de-andrade-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-constancia-de-andrade-1898/"
+ },
+ "spouses": [
+  {
+   "id": "PZ33-K8Q",
+   "name": "Maria de Sousa Oliveira",
+   "slug": "maria-de-sousa-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-oliveira/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GL83-YRF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-casimiro-de-oliveira-1929/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

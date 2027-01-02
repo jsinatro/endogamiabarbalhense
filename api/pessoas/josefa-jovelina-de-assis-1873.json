@@ -1,0 +1,41 @@
+{
+ "id": "GLK3-VQB",
+ "slug": "josefa-jovelina-de-assis-1873",
+ "name": "Josefa Jovelina De Assis",
+ "alternateNames": [
+  "Josefa Jovelina da Silva"
+ ],
+ "sex": "F",
+ "birthDate": "16 de agosto de 1873",
+ "birthYear": 1873,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GLKS-LQ7",
+  "name": "Manoel Lopes Caminha",
+  "slug": "manoel-lopes-caminha",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-lopes-caminha/"
+ },
+ "mother": {
+  "id": "EB-51",
+  "name": "Joaquina Jovelina da Silva",
+  "slug": "joaquina-jovelina-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/"
+ },
+ "spouses": [
+  {
+   "id": "PZG8-691",
+   "name": "Francisco Antônio Do Nascimento",
+   "slug": "francisco-antonio-do-nascimento",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-antonio-do-nascimento/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-jovelina-de-assis-1873/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

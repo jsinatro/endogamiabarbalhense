@@ -1,0 +1,31 @@
+{
+ "id": "GYKB-8ZR",
+ "slug": "maria-saraiva-da-cruz-1918",
+ "name": "Maria Saraiva da Cruz",
+ "alternateNames": [
+  "Maria Canuto da Silva"
+ ],
+ "sex": "F",
+ "birthDate": "1918",
+ "birthYear": 1918,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LDJ7-P3M",
+   "name": "Antônio Canuto da Silva",
+   "slug": "antonio-canuto-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-canuto-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GYKB-8ZR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-da-cruz-1918/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

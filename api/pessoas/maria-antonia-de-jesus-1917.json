@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21398",
+ "slug": "maria-antonia-de-jesus-1917",
+ "name": "Maria Antônia de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1917",
+ "birthYear": 1917,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21373",
+   "name": "Joaquim Cordeiro Neves",
+   "slug": "joaquim-cordeiro-neves-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-cordeiro-neves-1920/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-antonia-de-jesus-1917/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,96 @@
+{
+ "id": "GDH4-9C8",
+ "slug": "maria-mimosa-de-sousa-1892",
+ "name": "Maria Mimosa de Sousa",
+ "alternateNames": [
+  "Maria Alves de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "26 de outubro de 1892",
+ "birthYear": 1892,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "25 de janeiro de 1942",
+ "deathYear": 1942,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-HYG",
+  "name": "Severo Alves de Sousa",
+  "slug": "severo-alves-de-sousa-1865",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
+ },
+ "mother": {
+  "id": "LDF2-94N",
+  "name": "Maria Raymunda da Conceição",
+  "slug": "maria-raymunda-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raymunda-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "GDH4-WLF",
+   "name": "João da Silva Caldas",
+   "slug": "joao-da-silva-caldas-1884",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDHQ-NT3",
+   "name": "Maria do Carmo de Sousa",
+   "slug": "maria-do-carmo-de-sousa-1911",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
+  },
+  {
+   "id": "GT3P-H5R",
+   "name": "Idelzuith Alves da Silva",
+   "slug": "idelzuith-alves-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/idelzuith-alves-da-silva/"
+  },
+  {
+   "id": "G6MX-5T7",
+   "name": "Juvenil da Silva Caldas",
+   "slug": "juvenil-da-silva-caldas-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juvenil-da-silva-caldas-1914/"
+  },
+  {
+   "id": "EB-30-31-6",
+   "name": "Manoel de Sousa Lima",
+   "slug": "manoel-de-sousa-lima-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-de-sousa-lima-1920/"
+  },
+  {
+   "id": "GDDW-6DB",
+   "name": "Ana de Sousa Lima",
+   "slug": "ana-de-sousa-lima-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-de-sousa-lima-1924/"
+  },
+  {
+   "id": "G13Q-BJT",
+   "name": "Teresinha Sousa da Silva",
+   "slug": "teresinha-sousa-da-silva-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/teresinha-sousa-da-silva-1929/"
+  },
+  {
+   "id": "GG4Y-X4K",
+   "name": "Joaquim Aliceral Caldas",
+   "slug": "joaquim-aliceral-caldas-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-aliceral-caldas-1932/"
+  },
+  {
+   "id": "EB-30-31-10",
+   "name": "Severo Alves Caldas",
+   "slug": "severo-alves-caldas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-caldas/"
+  },
+  {
+   "id": "EB-30-31-5",
+   "name": "Juvenila de Sousa Lima",
+   "slug": "juvenila-de-sousa-lima-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/juvenila-de-sousa-lima-1918/"
+  }
+ ],
+ "familySearchId": "GDH4-9C8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

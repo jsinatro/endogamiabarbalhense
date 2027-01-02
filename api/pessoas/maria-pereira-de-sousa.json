@@ -1,0 +1,31 @@
+{
+ "id": "GPG5-WJL",
+ "slug": "maria-pereira-de-sousa",
+ "name": "Maria Pereira de Sousa",
+ "alternateNames": [
+  "Maria de Damião"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "8 de junho de 2012",
+ "deathYear": 2012,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDCS-JTW",
+   "name": "Gerônimo Severino de Sousa",
+   "slug": "geronimo-severino-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geronimo-severino-de-sousa-1936/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPG5-WJL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pereira-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

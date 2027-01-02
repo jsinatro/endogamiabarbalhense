@@ -1,0 +1,34 @@
+{
+ "id": "GG3Y-HZ6",
+ "slug": "manoel-sisino-de-sousa-lima-1933",
+ "name": "Manoel Sisino de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "25 de dezembro de 1933",
+ "birthYear": 1933,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GDLM-86C",
+  "name": "Severo de Sousa Lima",
+  "slug": "severo-de-sousa-lima-1903",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-26-27-1-5-C2",
+   "name": "Maria Josefa de Sousa",
+   "slug": "maria-josefa-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-josefa-de-sousa/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GG3Y-HZ6",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-sisino-de-sousa-lima-1933/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

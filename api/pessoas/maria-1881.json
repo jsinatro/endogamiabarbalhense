@@ -1,0 +1,32 @@
+{
+ "id": "PH7N-MFS",
+ "slug": "maria-1881",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1 de maio de 1881",
+ "birthYear": 1881,
+ "birthPlace": "Lavras da Mangabeira, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "MQRB-PFT",
+  "name": "Dario Alves de Sousa",
+  "slug": "dario-alves-de-sousa-1862",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/dario-alves-de-sousa-1862/"
+ },
+ "mother": {
+  "id": "MQRB-PNR",
+  "name": "Joana Maria Lina da Anunciação",
+  "slug": "joana-maria-lina-da-anunciacao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-maria-lina-da-anunciacao/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PH7N-MFS",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1881/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

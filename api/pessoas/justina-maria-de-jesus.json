@@ -1,0 +1,29 @@
+{
+ "id": "GLNY-5FS",
+ "slug": "justina-maria-de-jesus",
+ "name": "Justina Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1847",
+ "birthYear": 1847,
+ "birthPlace": "Jardim, Ceará, Brasil",
+ "deathDate": "26 de maio de 1877",
+ "deathYear": 1877,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GP62-ZTZ",
+   "name": "Joaquim Francisco Viardo",
+   "slug": "joaquim-francisco-viardo-gp62-ztz",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo-gp62-ztz/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/justina-maria-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

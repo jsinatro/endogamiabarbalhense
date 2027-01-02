@@ -1,0 +1,42 @@
+{
+ "id": "EB-102",
+ "slug": "marcos-jose-da-silva",
+ "name": "Marcos José da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1832",
+ "birthYear": 1832,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-103",
+   "name": "Josefa Saraiva de Jesus",
+   "slug": "josefa-saraiva-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-saraiva-de-jesus/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-51",
+   "name": "Joaquina Jovelina da Silva",
+   "slug": "joaquina-jovelina-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/"
+  },
+  {
+   "id": "GBRP-CNB",
+   "name": "Raimundo José da Silva",
+   "slug": "raimundo-jose-da-silva-1855",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-jose-da-silva-1855/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/marcos-jose-da-silva/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

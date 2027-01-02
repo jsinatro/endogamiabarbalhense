@@ -1,0 +1,36 @@
+{
+ "id": "GPPZ-BYJ",
+ "slug": "maria-vitorino-de-sousa-1923",
+ "name": "Maria Vitorino de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "30 de setembro de 1923",
+ "birthYear": 1923,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "13 de junho de 2021",
+ "deathYear": 2021,
+ "deathPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LB6Q-4PL",
+   "name": "Clóvis de Sousa Lima",
+   "slug": "clovis-de-sousa-lima-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/clovis-de-sousa-lima-1915/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P978-MJH",
+   "name": "Delano de Sousa Lima",
+   "slug": "delano-de-sousa-lima-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/delano-de-sousa-lima-1945/"
+  }
+ ],
+ "familySearchId": "GPPZ-BYJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vitorino-de-sousa-1923/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

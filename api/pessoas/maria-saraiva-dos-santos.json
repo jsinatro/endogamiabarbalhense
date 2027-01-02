@@ -1,0 +1,32 @@
+{
+ "id": "GBTT-WRB",
+ "slug": "maria-saraiva-dos-santos",
+ "name": "Maria Saraiva dos Santos",
+ "alternateNames": [
+  "Zuila",
+  "Maria Saraiva de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDKP-JJC",
+   "name": "José Severino de Sousa",
+   "slug": "jose-severino-de-sousa-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-severino-de-sousa-1933/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GBTT-WRB",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-dos-santos/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

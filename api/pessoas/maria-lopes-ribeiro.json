@@ -1,0 +1,38 @@
+{
+ "id": "EB-EXT-21329",
+ "slug": "maria-lopes-ribeiro",
+ "name": "Maria Lopes Ribeiro",
+ "alternateNames": [
+  "Maria Lopes de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21327",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1921/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21330",
+   "name": "Zenaide Lopes de Souza",
+   "slug": "zenaide-lopes-de-souza",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/zenaide-lopes-de-souza/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-ribeiro/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

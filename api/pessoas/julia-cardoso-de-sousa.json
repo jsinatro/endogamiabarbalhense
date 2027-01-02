@@ -1,0 +1,29 @@
+{
+ "id": "EB-53-F2-F3-C2",
+ "slug": "julia-cardoso-de-sousa",
+ "name": "Júlia Cardoso de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G18T-RBY",
+   "name": "José Laerreiro de Sousa",
+   "slug": "jose-laerreiro-de-sousa-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-laerreiro-de-sousa-1934/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/julia-cardoso-de-sousa/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

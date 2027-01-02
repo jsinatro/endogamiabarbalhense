@@ -1,0 +1,32 @@
+{
+ "id": "PFDK-C63",
+ "slug": "maria-1942",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1942",
+ "birthYear": 1942,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "8 de julho de 1943",
+ "deathYear": 1943,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2R-NR1",
+  "name": "Manoel José de Melo",
+  "slug": "manoel-jose-de-melo-1904",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-jose-de-melo-1904/"
+ },
+ "mother": {
+  "id": "GD2R-CZV",
+  "name": "Maria Glória da Conceição",
+  "slug": "maria-gloria-da-conceicao-1908",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-gloria-da-conceicao-1908/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PFDK-C63",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1942/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

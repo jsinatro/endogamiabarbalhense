@@ -1,0 +1,32 @@
+{
+ "id": "PSPQ-HW7",
+ "slug": "maria-1892",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "10 de setembro de 1892",
+ "birthYear": 1892,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-8BX",
+  "name": "Raymundo Apolinário de Luna",
+  "slug": "raymundo-apolinario-de-luna-1861",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/"
+ },
+ "mother": {
+  "id": "KLGC-DM9",
+  "name": "Maria Sebastiana da Conceição",
+  "slug": "maria-sebastiana-da-conceicao-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PSPQ-HW7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1892/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

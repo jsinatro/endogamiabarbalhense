@@ -1,0 +1,32 @@
+{
+ "id": "P6HD-WHX",
+ "slug": "maria-1930",
+ "name": "Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1930",
+ "birthYear": 1930,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "25 de fevereiro de 1933",
+ "deathYear": 1933,
+ "deathPlace": "Malta, Paraíba, Brasil",
+ "father": {
+  "id": "G8B7-14Y",
+  "name": "Pedro Lopes Casimiro",
+  "slug": "pedro-lopes-casimiro-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+ },
+ "mother": {
+  "id": "G8BW-9TR",
+  "name": "Raimunda Idalina Dantas",
+  "slug": "raimunda-idalina-dantas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "P6HD-WHX",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1930/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

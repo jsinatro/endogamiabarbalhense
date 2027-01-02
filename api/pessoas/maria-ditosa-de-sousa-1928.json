@@ -1,0 +1,42 @@
+{
+ "id": "GSCL-73L",
+ "slug": "maria-ditosa-de-sousa-1928",
+ "name": "Maria Ditosa de Sousa",
+ "alternateNames": [
+  "Maria Ditosa Mendes",
+  "Maria Casimiro de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "28 de fevereiro de 1928",
+ "birthYear": 1928,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "1 de julho de 2020",
+ "deathYear": 2020,
+ "deathPlace": "João Pessoa, Paraíba, Brasil",
+ "father": {
+  "id": "ML88-SHH",
+  "name": "Anísio Raimundo de Sousa",
+  "slug": "anisio-raimundo-de-sousa-1880",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/anisio-raimundo-de-sousa-1880/"
+ },
+ "mother": {
+  "id": "GHXV-FFM",
+  "name": "Francisca Casimiro de Sousa",
+  "slug": "francisca-casimiro-de-sousa-1879",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-casimiro-de-sousa-1879/"
+ },
+ "spouses": [
+  {
+   "id": "93P4-K9R",
+   "name": "Elias Mendes Leite",
+   "slug": "elias-mendes-leite-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/elias-mendes-leite-1919/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GSCL-73L",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ditosa-de-sousa-1928/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

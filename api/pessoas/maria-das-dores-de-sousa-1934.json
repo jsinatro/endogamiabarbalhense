@@ -1,0 +1,41 @@
+{
+ "id": "GDKT-VGB",
+ "slug": "maria-das-dores-de-sousa-1934",
+ "name": "Maria das Dores de Sousa",
+ "alternateNames": [
+  "Bil"
+ ],
+ "sex": "F",
+ "birthDate": "26 de julho de 1934",
+ "birthYear": 1934,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "9 de julho de 2014",
+ "deathYear": 2014,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDHQ-X5H",
+  "name": "João de Sousa Lima",
+  "slug": "joao-de-sousa-lima-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1907/"
+ },
+ "mother": {
+  "id": "GDHQ-NT3",
+  "name": "Maria do Carmo de Sousa",
+  "slug": "maria-do-carmo-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
+ },
+ "spouses": [
+  {
+   "id": "GDCS-JTW",
+   "name": "Gerônimo Severino de Sousa",
+   "slug": "geronimo-severino-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geronimo-severino-de-sousa-1936/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDKT-VGB",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-das-dores-de-sousa-1934/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

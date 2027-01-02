@@ -1,0 +1,32 @@
+{
+ "id": "GLNT-LJN",
+ "slug": "maria-saraiva-das-dores-1892",
+ "name": "Maria Saraiva das Dores",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "20 de novembro de 1892",
+ "birthYear": 1892,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "25 de dezembro de 1892",
+ "deathYear": 1892,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-50",
+  "name": "Joaquim Francisco Viardo",
+  "slug": "joaquim-francisco-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo/"
+ },
+ "mother": {
+  "id": "EB-51",
+  "name": "Joaquina Jovelina da Silva",
+  "slug": "joaquina-jovelina-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-jovelina-da-silva/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-das-dores-1892/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

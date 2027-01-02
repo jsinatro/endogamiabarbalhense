@@ -1,0 +1,36 @@
+{
+ "id": "G1X1-B1R",
+ "slug": "jose-viardo",
+ "name": "José Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Itália",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G1F9-JWL",
+   "name": "Catherina Montada",
+   "slug": "catherina-montada",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/catherina-montada/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GTCB-QH8",
+   "name": "Jacomo Viardo",
+   "slug": "jacomo-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jacomo-viardo/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

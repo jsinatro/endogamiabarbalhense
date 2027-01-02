@@ -1,0 +1,29 @@
+{
+ "id": "GG3Y-4Z3",
+ "slug": "julia-pinto",
+ "name": "Júlia Pinto",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GDLM-86C",
+   "name": "Severo de Sousa Lima",
+   "slug": "severo-de-sousa-lima-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GG3Y-4Z3",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/julia-pinto/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

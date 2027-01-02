@@ -1,0 +1,36 @@
+{
+ "id": "PH7N-7HT",
+ "slug": "maria-da-conceicao-de-menezes",
+ "name": "Maria da Conceição de Menezes",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Lavras da Mangabeira, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "MQRB-PFT",
+   "name": "Dario Alves de Sousa",
+   "slug": "dario-alves-de-sousa-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dario-alves-de-sousa-1862/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PX61-T1V",
+   "name": "Maria",
+   "slug": "maria-1901",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1901/"
+  }
+ ],
+ "familySearchId": "PH7N-7HT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-conceicao-de-menezes/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

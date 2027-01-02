@@ -1,0 +1,44 @@
+{
+ "id": "KLGC-DCT",
+ "slug": "maria-julia-de-jesus-1905",
+ "name": "Maria Júlia de Jesus",
+ "alternateNames": [
+  "Maria Júlia Alves"
+ ],
+ "sex": "F",
+ "birthDate": "20 de maio de 1905",
+ "birthYear": 1905,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "1 de junho de 1970",
+ "deathYear": 1970,
+ "deathPlace": "Volta Redonda, Rio de Janeiro, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G69W-M23",
+   "name": "Manoel Benício Alves",
+   "slug": "manoel-benicio-alves-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-benicio-alves-1900/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZDH-TY2",
+   "name": "Maria",
+   "slug": "maria-pzdh-ty2",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pzdh-ty2/"
+  },
+  {
+   "id": "PZDH-M14",
+   "name": "Oldyr Benício Alves",
+   "slug": "oldyr-benicio-alves-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/oldyr-benicio-alves-1933/"
+  }
+ ],
+ "familySearchId": "KLGC-DCT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-julia-de-jesus-1905/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

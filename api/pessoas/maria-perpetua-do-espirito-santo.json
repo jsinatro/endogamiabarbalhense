@@ -1,0 +1,39 @@
+{
+ "id": "P61M-1SG",
+ "slug": "maria-perpetua-do-espirito-santo",
+ "name": "Maria Perpétua do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1827",
+ "birthYear": 1827,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G6F3-CVK",
+  "name": "Saturnino Gomes Duarte",
+  "slug": "saturnino-gomes-duarte-1802",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+ },
+ "mother": {
+  "id": "GFBH-37K",
+  "name": "Ana Rita do Espírito Santo",
+  "slug": "ana-rita-do-espirito-santo-1795",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+ },
+ "spouses": [
+  {
+   "id": "P61M-QBB",
+   "name": "Raimundo Duarte Coutinho",
+   "slug": "raimundo-duarte-coutinho-1825",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-duarte-coutinho-1825/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-perpetua-do-espirito-santo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "LBQT-LLY",
+ "slug": "maria-do-carmo-mendes-frota-1914",
+ "name": "Maria do Carmo Mendes Frota",
+ "alternateNames": [
+  "Maria do Carmo Frota Carleial"
+ ],
+ "sex": "F",
+ "birthDate": "3 de junho de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Sobral, Ceará, Brasil",
+ "deathDate": "30 de outubro de 1990",
+ "deathYear": 1990,
+ "deathPlace": "Fortaleza, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LBQT-JD6",
+   "name": "Hermes Carleial",
+   "slug": "hermes-carleial-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-carleial-1904/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "LBQT-LLY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-mendes-frota-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

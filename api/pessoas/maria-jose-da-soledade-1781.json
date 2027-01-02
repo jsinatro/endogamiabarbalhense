@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21469",
+ "slug": "maria-jose-da-soledade-1781",
+ "name": "Maria José da Soledade",
+ "alternateNames": [
+  "Maria"
+ ],
+ "sex": "F",
+ "birthDate": "12 de dezembro de 1781",
+ "birthYear": 1781,
+ "birthPlace": "São João do Cariri, Paraíba, Brasil",
+ "deathDate": "28 de fevereiro de 1818",
+ "deathYear": 1818,
+ "deathPlace": "São João do Cariri, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21471",
+  "name": "Domingos da Costa Souto",
+  "slug": "domingos-da-costa-souto-1729",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-da-costa-souto-1729/"
+ },
+ "mother": {
+  "id": "EB-EXT-21472",
+  "name": "Theresa Maria de Jesus",
+  "slug": "theresa-maria-de-jesus",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/theresa-maria-de-jesus/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21467",
+   "name": "Estevão Correia de Queiroz",
+   "slug": "estevao-correia-de-queiroz-1780",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/estevao-correia-de-queiroz-1780/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21465",
+   "name": "Manuela Maria de Queiroz",
+   "slug": "manuela-maria-de-queiroz-1814",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manuela-maria-de-queiroz-1814/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-soledade-1781/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

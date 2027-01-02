@@ -1,0 +1,76 @@
+{
+ "id": "MSPF-YDF",
+ "slug": "maria-izabel-da-conceicao-1874",
+ "name": "Maria Izabel da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1874",
+ "birthYear": 1874,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-36-F5-C1",
+  "name": "Antônio Alves Cassimiro",
+  "slug": "antonio-alves-cassimiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-cassimiro/"
+ },
+ "mother": {
+  "id": "27F2-XW7",
+  "name": "Isabel Maria da Conceição",
+  "slug": "isabel-maria-da-conceicao-1850",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-da-conceicao-1850/"
+ },
+ "spouses": [
+  {
+   "id": "G7JZ-RK8",
+   "name": "João Batista da Silva",
+   "slug": "joao-batista-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-batista-da-silva/"
+  }
+ ],
+ "children": [
+  {
+   "id": "LY1K-BPV",
+   "name": "José Batista Casimiro",
+   "slug": "jose-batista-casimiro-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-casimiro-1895/"
+  },
+  {
+   "id": "GK7D-QH6",
+   "name": "Antônio Batista da Silva",
+   "slug": "antonio-batista-da-silva-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-batista-da-silva-1893/"
+  },
+  {
+   "id": "GNGJ-1M5",
+   "name": "Raimundo Cassimiro da Silva",
+   "slug": "raimundo-cassimiro-da-silva-1897",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-cassimiro-da-silva-1897/"
+  },
+  {
+   "id": "P43D-FQM",
+   "name": "Maria Izabel da Conceição",
+   "slug": "maria-izabel-da-conceicao-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1895/"
+  },
+  {
+   "id": "G17Q-8DT",
+   "name": "José Batista da Silva",
+   "slug": "jose-batista-da-silva-1904",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-batista-da-silva-1904/"
+  },
+  {
+   "id": "P4SC-LKN",
+   "name": "Amarina Batista da Silva",
+   "slug": "amarina-batista-da-silva-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/amarina-batista-da-silva-1905/"
+  }
+ ],
+ "familySearchId": "MSPF-YDF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/maria-izabel-da-conceicao-1874/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
