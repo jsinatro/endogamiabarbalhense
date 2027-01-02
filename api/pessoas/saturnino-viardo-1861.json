@@ -1,0 +1,32 @@
+{
+ "id": "GK8X-GDV",
+ "slug": "saturnino-viardo-1861",
+ "name": "Saturnino Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "28 de maio de 1861",
+ "birthYear": 1861,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-100",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo-1834",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+ },
+ "mother": {
+  "id": "EB-101",
+  "name": "Ana Rita Saraiva",
+  "slug": "ana-rita-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-viardo-1861/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "EB-EXT-21399",
+ "slug": "minervina-alves-de-souza-1914",
+ "name": "Minervina Alves de Souza",
+ "alternateNames": [
+  "Minervina Maria da Conceição",
+  "Minervina Petronilia de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1914",
+ "birthYear": 1914,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "25 de julho de 1981",
+ "deathYear": 1981,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21376",
+   "name": "Julio Alves de Souza",
+   "slug": "julio-alves-de-souza-1912",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julio-alves-de-souza-1912/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/minervina-alves-de-souza-1914/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

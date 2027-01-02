@@ -1,0 +1,31 @@
+{
+ "id": "GLC8-T7M",
+ "slug": "raimundo-pereira-dos-santos-1949",
+ "name": "Raimundo Pereira dos Santos",
+ "alternateNames": [
+  "Didi"
+ ],
+ "sex": "M",
+ "birthDate": "10 de abril de 1949",
+ "birthYear": 1949,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "14 de fevereiro de 2025",
+ "deathYear": 2025,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GK9Z-QPT",
+   "name": "Mariana de Sousa Lima",
+   "slug": "mariana-de-sousa-lima-1948",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-de-sousa-lima-1948/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GLC8-T7M",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-pereira-dos-santos-1949/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

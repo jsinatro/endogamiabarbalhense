@@ -1,0 +1,94 @@
+{
+ "id": "GDLM-86C",
+ "slug": "severo-de-sousa-lima-1903",
+ "name": "Severo de Sousa Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "12 de junho de 1903",
+ "birthYear": 1903,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "20 de agosto de 1978",
+ "deathYear": 1978,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GD2K-BY5",
+  "name": "Raymundo Alves de Sousa",
+  "slug": "raymundo-alves-de-sousa-1868",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-alves-de-sousa-1868/"
+ },
+ "mother": {
+  "id": "GD22-7NT",
+  "name": "Ana Vidal de Lima",
+  "slug": "ana-vidal-de-lima-1886",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-vidal-de-lima-1886/"
+ },
+ "spouses": [
+  {
+   "id": "GG3Y-WHT",
+   "name": "Maria Pereira Ramalho",
+   "slug": "maria-pereira-ramalho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pereira-ramalho/"
+  },
+  {
+   "id": "KLGC-ZQZ",
+   "name": "Maria Hermina de Jesus",
+   "slug": "maria-hermina-de-jesus-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/"
+  },
+  {
+   "id": "GG3Y-4Z3",
+   "name": "Júlia Pinto",
+   "slug": "julia-pinto",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julia-pinto/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GG3Y-2NL",
+   "name": "Carlos Benício",
+   "slug": "carlos-benicio",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlos-benicio/"
+  },
+  {
+   "id": "GG3Y-JH7",
+   "name": "Socorro",
+   "slug": "socorro",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/socorro/"
+  },
+  {
+   "id": "G63R-MG1",
+   "name": "José de Sousa Lima",
+   "slug": "jose-de-sousa-lima-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-lima-1931/"
+  },
+  {
+   "id": "G635-BKQ",
+   "name": "Maria Isa de Sousa Lima",
+   "slug": "maria-isa-de-sousa-lima-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-isa-de-sousa-lima-1932/"
+  },
+  {
+   "id": "G635-Y6Z",
+   "name": "Vicente de Sousa Lima",
+   "slug": "vicente-de-sousa-lima-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-de-sousa-lima-1935/"
+  },
+  {
+   "id": "GG3Y-HZ6",
+   "name": "Manoel Sisino de Sousa Lima",
+   "slug": "manoel-sisino-de-sousa-lima-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-sisino-de-sousa-lima-1933/"
+  },
+  {
+   "id": "EB-26-27-1-6",
+   "name": "João Evilácio Pereira",
+   "slug": "joao-evilacio-pereira-1949",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-evilacio-pereira-1949/"
+  }
+ ],
+ "familySearchId": "GDLM-86C",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

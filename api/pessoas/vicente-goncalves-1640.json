@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21493",
+ "slug": "vicente-goncalves-1640",
+ "name": "Vicente Gonçalves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1640",
+ "birthYear": 1640,
+ "birthPlace": "Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21499",
+   "name": "Francisca Gonçalves",
+   "slug": "francisca-goncalves-1645",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-goncalves-1645/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21491",
+   "name": "Maria Gonçalves",
+   "slug": "maria-goncalves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-goncalves/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-goncalves-1640/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

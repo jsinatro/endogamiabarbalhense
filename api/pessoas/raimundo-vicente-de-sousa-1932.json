@@ -1,0 +1,39 @@
+{
+ "id": "G18Y-T4T",
+ "slug": "raimundo-vicente-de-sousa-1932",
+ "name": "Raimundo Vicente de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "13 de novembro de 1932",
+ "birthYear": 1932,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "25 de janeiro de 2018",
+ "deathYear": 2018,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLQW-SV4",
+  "name": "Vicente Apolinário de Sousa",
+  "slug": "vicente-apolinario-de-sousa-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+ },
+ "mother": {
+  "id": "GG32-BSG",
+  "name": "Maria Raimunda da Conceição",
+  "slug": "maria-raimunda-da-conceicao-1906",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1906/"
+ },
+ "spouses": [
+  {
+   "id": "EB-53-F2-F2-C2",
+   "name": "Maria Sousa Elias",
+   "slug": "maria-sousa-elias",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sousa-elias/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G18Y-T4T",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-vicente-de-sousa-1932/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

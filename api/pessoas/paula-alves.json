@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21489",
+ "slug": "paula-alves",
+ "name": "Paula Alves",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1663",
+ "birthYear": 1663,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21492",
+  "name": "Domingos Inez",
+  "slug": "domingos-inez",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-inez/"
+ },
+ "mother": {
+  "id": "EB-EXT-21503",
+  "name": "Domingas Alvares",
+  "slug": "domingas-alvares",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingas-alvares/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21482",
+   "name": "João da Costa",
+   "slug": "joao-da-costa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-costa/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21475",
+   "name": "Joanna da Costa",
+   "slug": "joanna-da-costa-1692",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joanna-da-costa-1692/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/paula-alves/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21445",
+ "slug": "raffaele-montoro-1849",
+ "name": "Raffaele Montoro",
+ "alternateNames": [
+  "Raphael Montoro"
+ ],
+ "sex": "M",
+ "birthDate": "15 de abril de 1849",
+ "birthYear": 1849,
+ "birthPlace": "Catanzaro, Calabria, Itália",
+ "deathDate": "18 de agosto de 1936",
+ "deathYear": 1936,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "EB-EXT-21452",
+  "name": "Antonio Montoro",
+  "slug": "antonio-montoro-1811",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-montoro-1811/"
+ },
+ "mother": {
+  "id": "EB-EXT-21457",
+  "name": "Maria Rosa Zavaglia",
+  "slug": "maria-rosa-zavaglia",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-zavaglia/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21448",
+   "name": "Filomena Gallo",
+   "slug": "filomena-gallo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/filomena-gallo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21437",
+   "name": "Francesco Montoro",
+   "slug": "francesco-montoro-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-montoro-1883/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raffaele-montoro-1849/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

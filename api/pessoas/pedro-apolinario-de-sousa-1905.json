@@ -1,0 +1,39 @@
+{
+ "id": "GD8N-5YX",
+ "slug": "pedro-apolinario-de-sousa-1905",
+ "name": "Pedro Apolinário de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "15 de julho de 1905",
+ "birthYear": 1905,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "KGXT-8FN",
+  "name": "Apolinário Xavier de Sousa",
+  "slug": "apolinario-xavier-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/apolinario-xavier-de-sousa/"
+ },
+ "mother": {
+  "id": "KGXT-8FJ",
+  "name": "Raquel da Circuncisão do Senhor",
+  "slug": "raquel-da-circuncisao-do-senhor-1873",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raquel-da-circuncisao-do-senhor-1873/"
+ },
+ "spouses": [
+  {
+   "id": "GD8J-3XL",
+   "name": "Josina Casimiro de Sousa",
+   "slug": "josina-casimiro-de-sousa-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josina-casimiro-de-sousa-1918/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GD8N-5YX",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-apolinario-de-sousa-1905/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

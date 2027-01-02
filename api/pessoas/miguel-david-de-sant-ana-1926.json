@@ -1,0 +1,31 @@
+{
+ "id": "GPFQ-NCV",
+ "slug": "miguel-david-de-sant-ana-1926",
+ "name": "Miguel David de Sant'Ana",
+ "alternateNames": [
+  "Miguel David de Santana"
+ ],
+ "sex": "M",
+ "birthDate": "21 de outubro de 1926",
+ "birthYear": 1926,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "7 de fevereiro de 2017",
+ "deathYear": 2017,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G6MF-Q7K",
+   "name": "Sebastiana de Sousa Lima",
+   "slug": "sebastiana-de-sousa-lima-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-de-sousa-lima-1920/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GPFQ-NCV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-david-de-sant-ana-1926/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "PXDD-MSF",
+ "slug": "quiteria-florentina-de-sena-1835",
+ "name": "Quitéria Florentina de Sena",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1835",
+ "birthYear": 1835,
+ "birthPlace": null,
+ "deathDate": "20 de fevereiro de 1855",
+ "deathYear": 1855,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PX27-4P5",
+   "name": "Joaquim Suaris",
+   "slug": "joaquim-suaris",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-suaris/"
+  },
+  {
+   "id": "G2RF-3YK",
+   "name": "Joaquim Vicente Nogueira",
+   "slug": "joaquim-vicente-nogueira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-vicente-nogueira/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/quiteria-florentina-de-sena-1835/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

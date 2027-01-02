@@ -1,0 +1,54 @@
+{
+ "id": "LBQY-PTK",
+ "slug": "mirian-carleial-1919",
+ "name": "Mirian Carleial",
+ "alternateNames": [
+  "Mirian Carleial Teixeira de Macêdo"
+ ],
+ "sex": "F",
+ "birthDate": "10 de outubro de 1919",
+ "birthYear": 1919,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2008",
+ "deathYear": 2008,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "LBQT-LWF",
+  "name": "José Bernardino Carvalho Leite",
+  "slug": "jose-bernardino-carvalho-leite-1871",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/"
+ },
+ "mother": {
+  "id": "LDF2-7DZ",
+  "name": "Antônia Alves de Carvalho Leite",
+  "slug": "antonia-alves-de-carvalho-leite",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+ },
+ "spouses": [
+  {
+   "id": "LBQB-721",
+   "name": "Vicente Teixeira de Macêdo",
+   "slug": "vicente-teixeira-de-macedo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-teixeira-de-macedo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GBJ5-7NT",
+   "name": "Sebastião Breno Carleial Teixeira",
+   "slug": "sebastiao-breno-carleial-teixeira-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-breno-carleial-teixeira-1950/"
+  },
+  {
+   "id": "GBV3-71D",
+   "name": "Hermes Carleial Teixeira",
+   "slug": "hermes-carleial-teixeira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-carleial-teixeira/"
+  }
+ ],
+ "familySearchId": "LBQY-PTK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/mirian-carleial-1919/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

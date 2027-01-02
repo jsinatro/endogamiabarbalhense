@@ -1,0 +1,29 @@
+{
+ "id": "PS2X-MV5",
+ "slug": "raimundo-marcionilo-de-sousa-1927",
+ "name": "Raimundo Marcionilo de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1927",
+ "birthYear": 1927,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-36-F7-F8-D2",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1927/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PS2X-MV5",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-marcionilo-de-sousa-1927/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

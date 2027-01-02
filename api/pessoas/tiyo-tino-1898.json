@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21436",
+ "slug": "tiyo-tino-1898",
+ "name": "Tiyo Tino",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "10 de outubro de 1898",
+ "birthYear": 1898,
+ "birthPlace": "Nagano-ken, Japão",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Brasil",
+ "father": {
+  "id": "EB-EXT-21444",
+  "name": "Koitiro Yasawa",
+  "slug": "koitiro-yasawa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/koitiro-yasawa/"
+ },
+ "mother": {
+  "id": "EB-EXT-21439",
+  "name": "Sai Yasawa",
+  "slug": "sai-yasawa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sai-yasawa/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21435",
+   "name": "Kiyoshi Tino",
+   "slug": "kiyoshi-tino-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/kiyoshi-tino-1899/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21429",
+   "name": "Toshiko Tino",
+   "slug": "toshiko-tino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/toshiko-tino/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/tiyo-tino-1898/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

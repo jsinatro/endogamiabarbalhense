@@ -1,0 +1,29 @@
+{
+ "id": "GXZB-K7Y",
+ "slug": "rosa-de-castro-monteiro-saraiva-1828",
+ "name": "Rosa de Castro Monteiro Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "28 de outubro de 1828",
+ "birthYear": 1828,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "10 de maio de 1873",
+ "deathYear": 1873,
+ "deathPlace": "Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GXZB-5NC",
+   "name": "David Gomes Duarte",
+   "slug": "david-gomes-duarte-1824",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/david-gomes-duarte-1824/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-de-castro-monteiro-saraiva-1828/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

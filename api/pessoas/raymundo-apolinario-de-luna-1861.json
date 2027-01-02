@@ -1,0 +1,86 @@
+{
+ "id": "KLGC-8BX",
+ "slug": "raymundo-apolinario-de-luna-1861",
+ "name": "Raymundo Apolinário de Luna",
+ "alternateNames": [
+  "Raimundo Apolinário de Lima"
+ ],
+ "sex": "M",
+ "birthDate": "8 de novembro de 1861",
+ "birthYear": 1861,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "aproximadamente 1900",
+ "deathYear": 1900,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-DM9",
+   "name": "Maria Sebastiana da Conceição",
+   "slug": "maria-sebastiana-da-conceicao-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GGQS-N62",
+   "name": "Antônia Apolinário de Sousa",
+   "slug": "antonia-apolinario-de-sousa-1887",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-apolinario-de-sousa-1887/"
+  },
+  {
+   "id": "KLQW-SV4",
+   "name": "Vicente Apolinário de Sousa",
+   "slug": "vicente-apolinario-de-sousa-1898",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/"
+  },
+  {
+   "id": "9KMN-BVP",
+   "name": "José Reinaldo Apolinário",
+   "slug": "jose-reinaldo-apolinario",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-reinaldo-apolinario/"
+  },
+  {
+   "id": "KCLG-P1G",
+   "name": "Ana Apolinário de Sousa",
+   "slug": "ana-apolinario-de-sousa-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-apolinario-de-sousa-1890/"
+  },
+  {
+   "id": "LDJ7-G56",
+   "name": "Josefa Apolinária de Sousa",
+   "slug": "josefa-apolinaria-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josefa-apolinaria-de-sousa/"
+  },
+  {
+   "id": "GGSG-F6R",
+   "name": "Antônio Apolinário de Sousa",
+   "slug": "antonio-apolinario-de-sousa-1894",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-apolinario-de-sousa-1894/"
+  },
+  {
+   "id": "9QR5-YMQ",
+   "name": "Maria Apolinário de Sousa",
+   "slug": "maria-apolinario-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-apolinario-de-sousa/"
+  },
+  {
+   "id": "9NP7-V8Z",
+   "name": "Maria Apolinário de Sousa",
+   "slug": "maria-apolinario-de-sousa-1896",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-apolinario-de-sousa-1896/"
+  },
+  {
+   "id": "PSPQ-HW7",
+   "name": "Maria",
+   "slug": "maria-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1892/"
+  }
+ ],
+ "familySearchId": "KLGC-8BX",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

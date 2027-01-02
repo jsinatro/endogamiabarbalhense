@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21395",
+ "slug": "pedro-inacio-da-silva-1920",
+ "name": "Pedro Inacio da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1920",
+ "birthYear": 1920,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21384",
+   "name": "Maria Alves de Souza",
+   "slug": "maria-alves-de-souza-1916",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-souza-1916/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-inacio-da-silva-1920/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

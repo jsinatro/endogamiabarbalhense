@@ -1,0 +1,82 @@
+{
+ "id": "KLQW-SV4",
+ "slug": "vicente-apolinario-de-sousa-1898",
+ "name": "Vicente Apolinário de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "30 de agosto de 1898",
+ "birthYear": 1898,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "1990",
+ "deathYear": 1990,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KLGC-8BX",
+  "name": "Raymundo Apolinário de Luna",
+  "slug": "raymundo-apolinario-de-luna-1861",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-apolinario-de-luna-1861/"
+ },
+ "mother": {
+  "id": "KLGC-DM9",
+  "name": "Maria Sebastiana da Conceição",
+  "slug": "maria-sebastiana-da-conceicao-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
+ },
+ "spouses": [
+  {
+   "id": "EB-53-F2-C2-D3",
+   "name": "Maria Garcia de Sousa",
+   "slug": "maria-garcia-de-sousa",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-garcia-de-sousa/"
+  },
+  {
+   "id": "GG32-BSG",
+   "name": "Maria Raimunda da Conceição",
+   "slug": "maria-raimunda-da-conceicao-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1906/"
+  },
+  {
+   "id": "G18T-DW3",
+   "name": "Maria Pedro Gonçalves",
+   "slug": "maria-pedro-goncalves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-pedro-goncalves/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G18T-RDW",
+   "name": "Maria de Sousa",
+   "slug": "maria-de-sousa-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-1936/"
+  },
+  {
+   "id": "G18Y-T4T",
+   "name": "Raimundo Vicente de Sousa",
+   "slug": "raimundo-vicente-de-sousa-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-vicente-de-sousa-1932/"
+  },
+  {
+   "id": "G18T-RBY",
+   "name": "José Laerreiro de Sousa",
+   "slug": "jose-laerreiro-de-sousa-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-laerreiro-de-sousa-1934/"
+  },
+  {
+   "id": "PFCR-LL4",
+   "name": "Maria Apolinário de Sousa",
+   "slug": "maria-apolinario-de-sousa-1956",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-apolinario-de-sousa-1956/"
+  },
+  {
+   "id": "G18Y-XG8",
+   "name": "José de Sousa",
+   "slug": "jose-de-sousa-1948",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-de-sousa-1948/"
+  }
+ ],
+ "familySearchId": "KLQW-SV4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-apolinario-de-sousa-1898/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

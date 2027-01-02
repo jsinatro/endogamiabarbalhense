@@ -1,0 +1,46 @@
+{
+ "id": "EB-EXT-21334",
+ "slug": "sebastiao-cordeiro-das-neves-1916",
+ "name": "Sebastião Cordeiro das Neves",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1916",
+ "birthYear": 1916,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "1 de maio de 1977",
+ "deathYear": 1977,
+ "deathPlace": "Barbalha, Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21337",
+  "name": "Pedro Cordeiro das Neves",
+  "slug": "pedro-cordeiro-das-neves-1873",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-cordeiro-das-neves-1873/"
+ },
+ "mother": {
+  "id": "EB-EXT-21339",
+  "name": "Maria Francisca de Jesus",
+  "slug": "maria-francisca-de-jesus-1881",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-de-jesus-1881/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21335",
+   "name": "Adelaide Alves de Sousa",
+   "slug": "adelaide-alves-de-sousa-1918",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/adelaide-alves-de-sousa-1918/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21332",
+   "name": "Lúcia Daniel dos Santos",
+   "slug": "lucia-daniel-dos-santos-1957",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/lucia-daniel-dos-santos-1957/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-cordeiro-das-neves-1916/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

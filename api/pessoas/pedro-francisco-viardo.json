@@ -1,0 +1,47 @@
+{
+ "id": "G5LM-KHS",
+ "slug": "pedro-francisco-viardo",
+ "name": "Pedro Francisco Viardo",
+ "alternateNames": [
+  "Pedro José Viardo"
+ ],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GP62-ZTK",
+  "name": "João José Viardo",
+  "slug": "joao-jose-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-jose-viardo/"
+ },
+ "mother": {
+  "id": "GP62-1N4",
+  "name": "Luisa Joana de Lima",
+  "slug": "luisa-joana-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luisa-joana-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "G558-CHY",
+   "name": "Isabel Maria de Jesus",
+   "slug": "isabel-maria-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-maria-de-jesus/"
+  },
+  {
+   "id": "G5L9-MCS",
+   "name": "Isabel Joaquina de Santana",
+   "slug": "isabel-joaquina-de-santana",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-joaquina-de-santana/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-francisco-viardo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

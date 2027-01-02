@@ -1,0 +1,38 @@
+{
+ "id": "KLGC-Z4L",
+ "slug": "olivia-silva-de-sousa-1903",
+ "name": "Olivia Silva de Sousa",
+ "alternateNames": [
+  "Olivia Silva de Souza"
+ ],
+ "sex": "F",
+ "birthDate": "14 de junho de 1903",
+ "birthYear": 1903,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2007",
+ "deathYear": 2007,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-Z4Q",
+   "name": "Antônio Reinaldo Alves de Sousa",
+   "slug": "antonio-reinaldo-alves-de-sousa-1891",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-reinaldo-alves-de-sousa-1891/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPJC-J5Z",
+   "name": "Maria Nubia de Sousa",
+   "slug": "maria-nubia-de-sousa-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-nubia-de-sousa-1923/"
+  }
+ ],
+ "familySearchId": "KLGC-Z4L",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/olivia-silva-de-sousa-1903/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

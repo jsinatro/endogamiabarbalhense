@@ -1,0 +1,39 @@
+{
+ "id": "EB-EXT-21342",
+ "slug": "sebastiao-jose-da-gama-1850",
+ "name": "Sebastiao Jose Da Gama",
+ "alternateNames": [
+  "Sebastião Gama da Silva",
+  "Sebastião da Gama e Silva"
+ ],
+ "sex": "M",
+ "birthDate": "1850",
+ "birthYear": 1850,
+ "birthPlace": "Barbalha, CE, Brasil",
+ "deathDate": "22 de setembro de 1913",
+ "deathYear": 1913,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21343",
+   "name": "Maria Joaquina De Jesus",
+   "slug": "maria-joaquina-de-jesus-1860",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1860/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21336",
+   "name": "Maria Joaquina De Jesus",
+   "slug": "maria-joaquina-de-jesus-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-joaquina-de-jesus-1893/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-jose-da-gama-1850/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

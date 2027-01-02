@@ -1,0 +1,32 @@
+{
+ "id": "GDCS-D1D",
+ "slug": "reinaldo-severino-de-sousa-1945",
+ "name": "Reinaldo Severino de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1 de setembro de 1945",
+ "birthYear": 1945,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "19 de março de 2016",
+ "deathYear": 2016,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-F1L",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GDCS-D1D",
+ "photo": "https://endogamiabarbalhense.com.br/galeria/GDCS-D1D--reinaldo-severino.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-severino-de-sousa-1945/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

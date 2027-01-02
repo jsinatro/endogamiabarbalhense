@@ -1,0 +1,41 @@
+{
+ "id": "G13Q-BJT",
+ "slug": "teresinha-sousa-da-silva-1929",
+ "name": "Teresinha Sousa da Silva",
+ "alternateNames": [
+  "Tereza"
+ ],
+ "sex": "F",
+ "birthDate": "6 de junho de 1929",
+ "birthYear": 1929,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "28 de novembro de 1992",
+ "deathYear": 1992,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [
+  {
+   "id": "EB-30-31-8-C1",
+   "name": "Manoel Miguel da Silva",
+   "slug": "manoel-miguel-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-miguel-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G13Q-BJT",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/teresinha-sousa-da-silva-1929/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

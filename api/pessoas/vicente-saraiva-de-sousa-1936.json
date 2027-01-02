@@ -1,0 +1,39 @@
+{
+ "id": "GJ7T-Q32",
+ "slug": "vicente-saraiva-de-sousa-1936",
+ "name": "Vicente Saraiva de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "6 de julho de 1936",
+ "birthYear": 1936,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "12 de dezembro de 1992",
+ "deathYear": 1992,
+ "deathPlace": "Indaiatuba, São Paulo, Brasil",
+ "father": {
+  "id": "GDCS-81Y",
+  "name": "Venâncio Saraiva de Sousa",
+  "slug": "venancio-saraiva-de-sousa-1912",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/venancio-saraiva-de-sousa-1912/"
+ },
+ "mother": {
+  "id": "GDV6-D15",
+  "name": "Edith de Sousa Lima",
+  "slug": "edith-de-sousa-lima-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/edith-de-sousa-lima-1914/"
+ },
+ "spouses": [],
+ "children": [
+  {
+   "id": "PMQS-54N",
+   "name": "Reginaldo Aparecido de Sousa",
+   "slug": "reginaldo-aparecido-de-sousa-1963",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reginaldo-aparecido-de-sousa-1963/"
+  }
+ ],
+ "familySearchId": "GJ7T-Q32",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-saraiva-de-sousa-1936/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

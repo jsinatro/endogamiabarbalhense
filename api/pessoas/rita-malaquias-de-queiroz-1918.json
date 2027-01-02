@@ -1,0 +1,48 @@
+{
+ "id": "EB-1-2-E006",
+ "slug": "rita-malaquias-de-queiroz-1918",
+ "name": "Rita Malaquias de Queiroz",
+ "alternateNames": [
+  "Rita Malaquias de Queiroz Correia"
+ ],
+ "sex": "F",
+ "birthDate": "18 de janeiro de 1918",
+ "birthYear": 1918,
+ "birthPlace": "Taperoá, Paraíba, Brasil",
+ "deathDate": "25 de janeiro de 1978",
+ "deathYear": 1978,
+ "deathPlace": "São Paulo, São Paulo, Brasil",
+ "father": {
+  "id": "EB-1-2-E010",
+  "name": "João Malaquias Ribeiro",
+  "slug": "joao-malaquias-ribeiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-malaquias-ribeiro/"
+ },
+ "mother": {
+  "id": "EB-1-2-E011",
+  "name": "Maria José da Conceição",
+  "slug": "maria-jose-da-conceicao-1874",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-jose-da-conceicao-1874/"
+ },
+ "spouses": [
+  {
+   "id": "EB-1-2-E005",
+   "name": "José Correia Neto",
+   "slug": "jose-correia-neto-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-correia-neto-1919/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-1-2-E002",
+   "name": "Martin Queiroz Correia",
+   "slug": "martin-queiroz-correia-1954",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/martin-queiroz-correia-1954/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rita-malaquias-de-queiroz-1918/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "GDCS-6FB",
+ "slug": "miguel-severino-de-sousa-1939",
+ "name": "Miguel Severino de Sousa",
+ "alternateNames": [
+  "Louro"
+ ],
+ "sex": "M",
+ "birthDate": "30 de setembro de 1939",
+ "birthYear": 1939,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "4 de junho de 2001",
+ "deathYear": 2001,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-L7B",
+  "name": "Severino Saraiva de Sousa",
+  "slug": "severino-saraiva-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-F1L",
+  "name": "Maria de Sousa Lima",
+  "slug": "maria-de-sousa-lima-1914-gdwy-f1l",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-lima-1914-gdwy-f1l/"
+ },
+ "spouses": [
+  {
+   "id": "EB-12-13-6-C2",
+   "name": "Alzerina Alves de Sousa",
+   "slug": "alzerina-alves-de-sousa-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/alzerina-alves-de-sousa-1937/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDCS-6FB",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-severino-de-sousa-1939/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

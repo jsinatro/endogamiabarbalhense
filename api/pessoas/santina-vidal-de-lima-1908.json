@@ -1,0 +1,62 @@
+{
+ "id": "GRHC-TXV",
+ "slug": "santina-vidal-de-lima-1908",
+ "name": "Santina Vidal de Lima",
+ "alternateNames": [
+  "Santina Vidal de Sousa"
+ ],
+ "sex": "F",
+ "birthDate": "16 de setembro de 1908",
+ "birthYear": 1908,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Caldas, Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GRHC-26H",
+   "name": "João Alves de Sousa",
+   "slug": "joao-alves-de-sousa-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-alves-de-sousa-1907/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GT43-S5Z",
+   "name": "Vicente Alves de Sousa",
+   "slug": "vicente-alves-de-sousa-1944",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-alves-de-sousa-1944/"
+  },
+  {
+   "id": "GT4S-JVB",
+   "name": "Maria Alves de Sousa",
+   "slug": "maria-alves-de-sousa-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-sousa-1941/"
+  },
+  {
+   "id": "GRHC-J7W",
+   "name": "Paulo Edson de Sousa",
+   "slug": "paulo-edson-de-sousa-1953",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/paulo-edson-de-sousa-1953/"
+  },
+  {
+   "id": "GT4S-X81",
+   "name": "Mário Alves de Sousa",
+   "slug": "mario-alves-de-sousa-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mario-alves-de-sousa-1939/"
+  },
+  {
+   "id": "GJ5B-H8Y",
+   "name": "José Hélio de Sousa",
+   "slug": "jose-helio-de-sousa-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-helio-de-sousa-1937/"
+  }
+ ],
+ "familySearchId": "GRHC-TXV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/santina-vidal-de-lima-1908/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

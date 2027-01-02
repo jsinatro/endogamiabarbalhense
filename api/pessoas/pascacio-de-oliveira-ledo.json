@@ -1,0 +1,48 @@
+{
+ "id": "EB-EXT-21495",
+ "slug": "pascacio-de-oliveira-ledo",
+ "name": "Pascácio de Oliveira Lêdo",
+ "alternateNames": [
+  "Pascoal de Oliveira Ledo"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1650",
+ "birthYear": 1650,
+ "birthPlace": "Neópolis, Baixo Rio São Francisco, Capitânia da Baía de Todos os Santos, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Queimadas, Paraíba, Brasil",
+ "father": {
+  "id": "EB-EXT-21504",
+  "name": "Custódio de Oliveira Lêdo",
+  "slug": "custodio-de-oliveira-ledo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/custodio-de-oliveira-ledo/"
+ },
+ "mother": {
+  "id": "EB-EXT-21507",
+  "name": "Maria dos Anjos Sacramento",
+  "slug": "maria-dos-anjos-sacramento",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dos-anjos-sacramento/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21498",
+   "name": "Isabel Rodrigues",
+   "slug": "isabel-rodrigues",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21485",
+   "name": "Isabel Rodrigues de Oliveira",
+   "slug": "isabel-rodrigues-de-oliveira-eb-ext-21485",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isabel-rodrigues-de-oliveira-eb-ext-21485/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pascacio-de-oliveira-ledo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

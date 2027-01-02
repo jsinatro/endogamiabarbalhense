@@ -1,0 +1,29 @@
+{
+ "id": "PJGT-GYJ",
+ "slug": "raymundo-dias-maia",
+ "name": "Raymundo Dias Maia",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1800",
+ "birthYear": 1800,
+ "birthPlace": null,
+ "deathDate": "aproximadamente 1855",
+ "deathYear": 1855,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXKB-XPW",
+   "name": "Antônia Joaquina Saraiva de Freitas",
+   "slug": "antonia-joaquina-saraiva-de-freitas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-joaquina-saraiva-de-freitas/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raymundo-dias-maia/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

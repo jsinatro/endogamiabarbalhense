@@ -1,0 +1,32 @@
+{
+ "id": "EB-4-5-3",
+ "slug": "pedro-firmino-de-sousa-1949",
+ "name": "Pedro Firmino de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "21 de fevereiro de 1949",
+ "birthYear": 1949,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDWY-K2Q",
+  "name": "Sabino Firmino de Sousa",
+  "slug": "sabino-firmino-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sabino-firmino-de-sousa-1911/"
+ },
+ "mother": {
+  "id": "GDWY-DGN",
+  "name": "Maria Ana de Jesus",
+  "slug": "maria-ana-de-jesus-1921",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ana-de-jesus-1921/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-firmino-de-sousa-1949/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

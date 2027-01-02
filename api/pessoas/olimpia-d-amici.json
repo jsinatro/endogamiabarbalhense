@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21423",
+ "slug": "olimpia-d-amici",
+ "name": "Olimpia D'Amici",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "deathDate": "antes de 1819",
+ "deathYear": 1819,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21425",
+   "name": "Paolo Francica",
+   "slug": "paolo-francica-1769",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/paolo-francica-1769/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21416",
+   "name": "Francesco Francica",
+   "slug": "francesco-francica-1794",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francesco-francica-1794/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/olimpia-d-amici/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "G572-88R",
+ "slug": "miguel-mulato-de-sousa-1924",
+ "name": "Miguel Mulato de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1924",
+ "birthYear": 1924,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G5MP-GBX",
+   "name": "Maria Irine da Conceição",
+   "slug": "maria-irine-da-conceicao-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-irine-da-conceicao-1928/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "G572-88R",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-mulato-de-sousa-1924/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "LBQB-721",
+ "slug": "vicente-teixeira-de-macedo",
+ "name": "Vicente Teixeira de Macêdo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1911",
+ "birthYear": 1911,
+ "birthPlace": null,
+ "deathDate": "26 de fevereiro de 1987",
+ "deathYear": 1987,
+ "deathPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LBQY-PTK",
+   "name": "Mirian Carleial",
+   "slug": "mirian-carleial-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mirian-carleial-1919/"
+  },
+  {
+   "id": "GR1F-95P",
+   "name": "Francisca de Almeida Arraes",
+   "slug": "francisca-de-almeida-arraes-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-de-almeida-arraes-1931/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GBJ5-7NT",
+   "name": "Sebastião Breno Carleial Teixeira",
+   "slug": "sebastiao-breno-carleial-teixeira-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-breno-carleial-teixeira-1950/"
+  },
+  {
+   "id": "GBV3-71D",
+   "name": "Hermes Carleial Teixeira",
+   "slug": "hermes-carleial-teixeira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hermes-carleial-teixeira/"
+  }
+ ],
+ "familySearchId": "LBQB-721",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-teixeira-de-macedo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

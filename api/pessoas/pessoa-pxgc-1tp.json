@@ -1,0 +1,34 @@
+{
+ "id": "PXGC-1TP",
+ "slug": "pessoa-pxgc-1tp",
+ "name": ".",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1785",
+ "birthYear": 1785,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PXGC-TMK",
+   "name": ".",
+   "slug": "pessoa-pxgc-tmk",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pessoa-pxgc-tmk/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/pessoa-pxgc-1tp/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

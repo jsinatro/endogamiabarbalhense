@@ -1,0 +1,39 @@
+{
+ "id": "K2SW-YH8",
+ "slug": "vicente-duarte-saraiva-1835",
+ "name": "Vicente Duarte Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1835",
+ "birthYear": 1835,
+ "birthPlace": "Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G6F3-CVK",
+  "name": "Saturnino Gomes Duarte",
+  "slug": "saturnino-gomes-duarte-1802",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+ },
+ "mother": {
+  "id": "GFBH-37K",
+  "name": "Ana Rita do Espírito Santo",
+  "slug": "ana-rita-do-espirito-santo-1795",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+ },
+ "spouses": [
+  {
+   "id": "K2SW-YWF",
+   "name": "Inácia Maria Saraiva da Cruz",
+   "slug": "inacia-maria-saraiva-da-cruz-1842",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/inacia-maria-saraiva-da-cruz-1842/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-duarte-saraiva-1835/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

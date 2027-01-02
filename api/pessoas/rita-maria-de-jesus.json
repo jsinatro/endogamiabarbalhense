@@ -1,0 +1,31 @@
+{
+ "id": "G5GD-7W4",
+ "slug": "rita-maria-de-jesus",
+ "name": "Rita Maria de Jesus",
+ "alternateNames": [
+  "Maria Rita Sobreira"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1865",
+ "birthYear": 1865,
+ "birthPlace": "Ceará, Brasil",
+ "deathDate": "24 de maio de 1920",
+ "deathYear": 1920,
+ "deathPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G5G8-PTH",
+   "name": "Aureliano Francisco Viardo",
+   "slug": "aureliano-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rita-maria-de-jesus/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

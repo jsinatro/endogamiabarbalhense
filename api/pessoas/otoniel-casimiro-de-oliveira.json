@@ -1,0 +1,52 @@
+{
+ "id": "PZ3Q-4W9",
+ "slug": "otoniel-casimiro-de-oliveira",
+ "name": "Otoniel Casimiro de Oliveira",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GZCJ-SGN",
+  "name": "Josué Alves Casimiro",
+  "slug": "josue-alves-casimiro-1889",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/josue-alves-casimiro-1889/"
+ },
+ "mother": {
+  "id": "GZCJ-C51",
+  "name": "Joaquina Constância de Andrade",
+  "slug": "joaquina-constancia-de-andrade-1898",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joaquina-constancia-de-andrade-1898/"
+ },
+ "spouses": [
+  {
+   "id": "PZ37-PYZ",
+   "name": "Rita Alves de Oliveira",
+   "slug": "rita-alves-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rita-alves-de-oliveira/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZ37-BGF",
+   "name": "Francisco das Chagas Casimiro",
+   "slug": "francisco-das-chagas-casimiro-1955",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-das-chagas-casimiro-1955/"
+  },
+  {
+   "id": "PZ37-ZYT",
+   "name": "Raimundo Nonato Casimiro",
+   "slug": "raimundo-nonato-casimiro-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-nonato-casimiro-1947/"
+  }
+ ],
+ "familySearchId": "PZ3Q-4W9",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/otoniel-casimiro-de-oliveira/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "KLGC-8MJ",
+ "slug": "oceano-carleial-1906",
+ "name": "Oceano Carleial",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "7 de março de 1906",
+ "birthYear": 1906,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "2 de novembro de 1990",
+ "deathYear": 1990,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "LBQT-LWF",
+  "name": "José Bernardino Carvalho Leite",
+  "slug": "jose-bernardino-carvalho-leite-1871",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/"
+ },
+ "mother": {
+  "id": "LDF2-7DZ",
+  "name": "Antônia Alves de Carvalho Leite",
+  "slug": "antonia-alves-de-carvalho-leite",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "KLGC-8MJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/oceano-carleial-1906/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

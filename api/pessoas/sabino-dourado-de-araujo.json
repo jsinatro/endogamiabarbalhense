@@ -1,0 +1,29 @@
+{
+ "id": "GPVH-WM6",
+ "slug": "sabino-dourado-de-araujo",
+ "name": "Sabino Dourado de Araújo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1846",
+ "birthYear": 1846,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "antes de 1892",
+ "deathYear": 1892,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPVH-NBX",
+   "name": "Brazilina Maria de Jesus",
+   "slug": "brazilina-maria-de-jesus-1863",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/brazilina-maria-de-jesus-1863/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sabino-dourado-de-araujo/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

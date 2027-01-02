@@ -1,0 +1,32 @@
+{
+ "id": "LBQB-WLL",
+ "slug": "papiniano-carleial-1922",
+ "name": "Papiniano Carleial",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1 de fevereiro de 1922",
+ "birthYear": 1922,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "19 de abril de 2016",
+ "deathYear": 2016,
+ "deathPlace": "Maceió, Alagoas, Brasil",
+ "father": {
+  "id": "LBQT-LWF",
+  "name": "José Bernardino Carvalho Leite",
+  "slug": "jose-bernardino-carvalho-leite-1871",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/"
+ },
+ "mother": {
+  "id": "LDF2-7DZ",
+  "name": "Antônia Alves de Carvalho Leite",
+  "slug": "antonia-alves-de-carvalho-leite",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "LBQB-WLL",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/papiniano-carleial-1922/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

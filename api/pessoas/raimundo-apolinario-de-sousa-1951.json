@@ -1,0 +1,32 @@
+{
+ "id": "GLZP-CJC",
+ "slug": "raimundo-apolinario-de-sousa-1951",
+ "name": "Raimundo Apolinário de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "27 de julho de 1951",
+ "birthYear": 1951,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "10 de outubro de 2000",
+ "deathYear": 2000,
+ "deathPlace": null,
+ "father": {
+  "id": "GDHQ-X5H",
+  "name": "João de Sousa Lima",
+  "slug": "joao-de-sousa-lima-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-de-sousa-lima-1907/"
+ },
+ "mother": {
+  "id": "GDHQ-NT3",
+  "name": "Maria do Carmo de Sousa",
+  "slug": "maria-do-carmo-de-sousa-1911",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GLZP-CJC",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-apolinario-de-sousa-1951/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

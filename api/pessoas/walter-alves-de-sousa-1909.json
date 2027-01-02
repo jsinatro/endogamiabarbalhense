@@ -1,0 +1,32 @@
+{
+ "id": "G5DG-G98",
+ "slug": "walter-alves-de-sousa-1909",
+ "name": "Walter Alves de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "20 de novembro de 1909",
+ "birthYear": 1909,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "depois de 1979",
+ "deathYear": 1979,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GLNR-KVN",
+  "name": "André Alves de Sousa",
+  "slug": "andre-alves-de-sousa-1883",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/andre-alves-de-sousa-1883/"
+ },
+ "mother": {
+  "id": "GLNR-883",
+  "name": "Carmina Alves Pereira",
+  "slug": "carmina-alves-pereira",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/carmina-alves-pereira/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "G5DG-G98",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/walter-alves-de-sousa-1909/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

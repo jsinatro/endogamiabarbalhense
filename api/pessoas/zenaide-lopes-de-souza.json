@@ -1,0 +1,32 @@
+{
+ "id": "EB-EXT-21330",
+ "slug": "zenaide-lopes-de-souza",
+ "name": "Zenaide Lopes de Souza",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "31 de julho de 2002",
+ "deathYear": 2002,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "EB-EXT-21327",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa-1921",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1921/"
+ },
+ "mother": {
+  "id": "EB-EXT-21329",
+  "name": "Maria Lopes Ribeiro",
+  "slug": "maria-lopes-ribeiro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-ribeiro/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/zenaide-lopes-de-souza/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

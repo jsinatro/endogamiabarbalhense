@@ -1,0 +1,58 @@
+{
+ "id": "G8BW-9TR",
+ "slug": "raimunda-idalina-dantas",
+ "name": "Raimunda Idalina Dantas",
+ "alternateNames": [
+  "Maria Alves Cassimiro",
+  "Maria Idalina Dantas",
+  "Raymunda Idalina Dantas"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1894",
+ "birthYear": 1894,
+ "birthPlace": "Sousa, Paraíba, Brasil",
+ "deathDate": "14 de novembro de 1965",
+ "deathYear": 1965,
+ "deathPlace": "Sousa, Paraíba, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G8B7-14Y",
+   "name": "Pedro Lopes Casimiro",
+   "slug": "pedro-lopes-casimiro-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GXZQ-638",
+   "name": "Maria Cassimiro Dantas",
+   "slug": "maria-cassimiro-dantas-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-cassimiro-dantas-1923/"
+  },
+  {
+   "id": "P6HD-WHX",
+   "name": "Maria",
+   "slug": "maria-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1930/"
+  },
+  {
+   "id": "P6H8-HLD",
+   "name": "Amancio Casimiro Dantas",
+   "slug": "amancio-casimiro-dantas",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/amancio-casimiro-dantas/"
+  },
+  {
+   "id": "GXZQ-ZZV",
+   "name": "Inez Casimiro Dantas",
+   "slug": "inez-casimiro-dantas-1913",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/inez-casimiro-dantas-1913/"
+  }
+ ],
+ "familySearchId": "G8BW-9TR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

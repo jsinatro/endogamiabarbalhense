@@ -1,0 +1,57 @@
+{
+ "id": "P61M-R5J",
+ "slug": "saturnino-gomes-duarte-junior",
+ "name": "Saturnino Gomes Duarte Júnior",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1830",
+ "birthYear": 1830,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "G6F3-CVK",
+  "name": "Saturnino Gomes Duarte",
+  "slug": "saturnino-gomes-duarte-1802",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-1802/"
+ },
+ "mother": {
+  "id": "GFBH-37K",
+  "name": "Ana Rita do Espírito Santo",
+  "slug": "ana-rita-do-espirito-santo-1795",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-do-espirito-santo-1795/"
+ },
+ "spouses": [
+  {
+   "id": "PJ7M-QMR",
+   "name": "Idalina Maria da Conceição",
+   "slug": "idalina-maria-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/idalina-maria-da-conceicao/"
+  },
+  {
+   "id": "PF1R-33V",
+   "name": "Antônia Maria da Conceição",
+   "slug": "antonia-maria-da-conceicao-pf1r-33v",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-da-conceicao-pf1r-33v/"
+  },
+  {
+   "id": "GYRB-BRV",
+   "name": "Maria Rosa de Oliveira Maciel",
+   "slug": "maria-rosa-de-oliveira-maciel-1833",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-rosa-de-oliveira-maciel-1833/"
+  },
+  {
+   "id": "PJQ4-H71",
+   "name": "Izabel Brasilina do Amor Divino",
+   "slug": "izabel-brasilina-do-amor-divino-1840",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-brasilina-do-amor-divino-1840/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-gomes-duarte-junior/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "G1FM-G5N",
+ "slug": "senhorinha-maria",
+ "name": "Senhorinha Maria",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "São Sebastião da Pedreira, Lisboa, Lisboa, Portugal",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G1FM-VZR",
+   "name": "Francisco da Silva",
+   "slug": "francisco-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-da-silva/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GTCY-YWF",
+   "name": "Maria da Assumpção",
+   "slug": "maria-da-assumpcao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-assumpcao/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/senhorinha-maria/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

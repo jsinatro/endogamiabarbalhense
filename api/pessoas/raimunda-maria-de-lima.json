@@ -1,0 +1,29 @@
+{
+ "id": "P428-8RW",
+ "slug": "raimunda-maria-de-lima",
+ "name": "Raimunda Maria de Lima",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1908",
+ "birthYear": 1908,
+ "birthPlace": "Cedro, Pernambuco, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G6MX-LVK",
+   "name": "Antônio de Sousa Lima",
+   "slug": "antonio-de-sousa-lima-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1899/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "P428-8RW",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-maria-de-lima/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

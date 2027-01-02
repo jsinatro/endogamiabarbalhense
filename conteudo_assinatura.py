@@ -26,8 +26,24 @@ def surname_of(name):
     return ''
 
 
+# Grafias do mesmo lugar agrupadas numa forma só nas contagens e páginas.
+# O dado de origem no catálogo não muda; isto é só exibição/geração.
+LOCALITY_CANONICAL = {
+    'missao velha': 'Missão Velha', 'ceara': 'Ceará', 'paraiba': 'Paraíba',
+    'italia': 'Itália', 'sao paulo': 'São Paulo', 'sao francisco': 'São Francisco',
+    'japao': 'Japão', 'sao joao do cariri': 'São João do Cariri',
+    'sao sebastiao da pedreira': 'São Sebastião da Pedreira',
+    'sao bernardo do campo': 'São Bernardo do Campo',
+    'sitio chapada': 'Sítio Chapada', 'sitio cabiceira': 'Sítio Cabiceira',
+    'varzea alegre': 'Várzea Alegre', 'quixeramobim': 'Quixeramobim',
+}
+
+
 def locality_of(place):
-    return str(place).split(',')[0].strip() if place else ''
+    if not place:
+        return ''
+    first = str(place).split(',')[0].strip()
+    return LOCALITY_CANONICAL.get(norm(first), first)
 
 
 def catalog_stats(people):

@@ -1,0 +1,29 @@
+{
+ "id": "EB-EXT-21409",
+ "slug": "vicencia-carolina-da-conceicao-1888",
+ "name": "Vicência Carolina da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1888",
+ "birthYear": 1888,
+ "birthPlace": "Cajazeiras, Paraíba, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Caldas, Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21382",
+   "name": "José Cordeiro Neves",
+   "slug": "jose-cordeiro-neves-1889",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-cordeiro-neves-1889/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicencia-carolina-da-conceicao-1888/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

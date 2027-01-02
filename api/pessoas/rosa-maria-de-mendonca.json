@@ -1,0 +1,29 @@
+{
+ "id": "GMXQ-X9K",
+ "slug": "rosa-maria-de-mendonca",
+ "name": "Rosa Maria De Mendonça",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "antes de 1788",
+ "birthYear": 1788,
+ "birthPlace": "Brasil",
+ "deathDate": "antes de 1888",
+ "deathYear": 1888,
+ "deathPlace": "Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "LBDL-8B1",
+   "name": "João Ferreira da Silva",
+   "slug": "joao-ferreira-da-silva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-ferreira-da-silva/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-maria-de-mendonca/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

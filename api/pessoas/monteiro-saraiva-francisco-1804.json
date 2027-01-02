@@ -1,0 +1,45 @@
+{
+ "id": "GCRL-G6X",
+ "slug": "monteiro-saraiva-francisco-1804",
+ "name": "Monteiro Saraiva Francisco",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1804",
+ "birthYear": 1804,
+ "birthPlace": null,
+ "deathDate": "26 de novembro de 1866",
+ "deathYear": 1866,
+ "deathPlace": "Missão Velha, Missão Velha, Ceará, Brasil",
+ "father": {
+  "id": "GZF8-MK7",
+  "name": "Lourenço Saraiva da Silva",
+  "slug": "lourenco-saraiva-da-silva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/"
+ },
+ "mother": {
+  "id": "K23Z-RRH",
+  "name": "Rosa Francisca do Espírito Santo",
+  "slug": "rosa-francisca-do-espirito-santo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-francisca-do-espirito-santo/"
+ },
+ "spouses": [
+  {
+   "id": "K2SN-2LV",
+   "name": "Leocádia Pereira de Castro",
+   "slug": "leocadia-pereira-de-castro-1808",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/leocadia-pereira-de-castro-1808/"
+  },
+  {
+   "id": "GXZB-D94",
+   "name": "Rosa Saraiva de Jesus",
+   "slug": "rosa-saraiva-de-jesus-1810",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/rosa-saraiva-de-jesus-1810/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/monteiro-saraiva-francisco-1804/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

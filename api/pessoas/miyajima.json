@@ -1,0 +1,36 @@
+{
+ "id": "EB-EXT-21441",
+ "slug": "miyajima",
+ "name": "Miyajima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Japão",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Japão",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "EB-EXT-21446",
+   "name": "Miyajima",
+   "slug": "miyajima-eb-ext-21446",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miyajima-eb-ext-21446/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21434",
+   "name": "Mumeji Wakatsuki",
+   "slug": "mumeji-wakatsuki",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mumeji-wakatsuki/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/miyajima/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

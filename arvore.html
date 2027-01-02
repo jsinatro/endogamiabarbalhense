@@ -80,9 +80,9 @@ body{font:15px/1.65 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",
 #genealogical-tree.expanded .tree-workspace{display:flex;flex:1;min-height:180px}
 #genealogical-tree.expanded .tree-viewport{height:auto;min-height:180px;flex:1}
 #genealogical-tree .atlas-map-controls{position:absolute;right:10px;bottom:10px;display:grid;grid-template-columns:auto;justify-items:center;gap:2px;padding:4px;background:var(--panel);border:1px solid var(--border);border-radius:8px;z-index:10;box-shadow:0 3px 12px #0002;cursor:default;touch-action:manipulation;user-select:none}
-#genealogical-tree .atlas-map-controls button{display:grid;place-items:center;width:32px;height:32px;min-width:0;min-height:0;padding:0;margin:0;border:0;border-radius:5px;background:transparent;color:var(--ink);font:650 19px/1 system-ui;cursor:pointer}
+#genealogical-tree .atlas-map-controls button{display:grid;place-items:center;width:40px;height:40px;min-width:0;min-height:0;padding:0;margin:0;border:0;border-radius:5px;background:transparent;color:var(--ink);font:650 19px/1 system-ui;cursor:pointer}
 #genealogical-tree .atlas-map-controls button:hover{background:var(--surface);color:var(--accent)}
-#genealogical-tree .atlas-map-controls button.map-text-btn{width:auto;height:32px;padding:0 9px;font:650 12px/1 system-ui;white-space:nowrap}
+#genealogical-tree .atlas-map-controls button.map-text-btn{width:auto;height:40px;padding:0 9px;font:650 12px/1 system-ui;white-space:nowrap}
 #genealogical-tree .atlas-map-controls button.map-text-btn[hidden]{display:none}
 #genealogical-tree .atlas-map-controls button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 #genealogical-tree .atlas-map-controls .zoom-value{font:600 9px/1 system-ui;text-align:center;color:var(--muted);padding:4px 0}
@@ -122,13 +122,13 @@ body{font:15px/1.65 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",
 #genealogical-tree .tree-tabs,#genealogical-tree .tree-depth-control,#genealogical-tree .tree-controls{border:1px solid var(--border);border-radius:8px;background:var(--panel);box-shadow:0 3px 12px #0002}
 #genealogical-tree .tree-tabs,#genealogical-tree .tree-depth-control,#genealogical-tree .tree-controls>button{pointer-events:auto;touch-action:manipulation}
 #genealogical-tree .tree-tabs{display:flex;gap:2px;padding:3px;max-width:100%;flex-wrap:wrap}
-#genealogical-tree .tree-tab{min-height:34px;white-space:nowrap;padding:6px 9px;color:var(--ink)}
+#genealogical-tree .tree-tab{min-height:40px;white-space:nowrap;padding:6px 9px;color:var(--ink)}
 #genealogical-tree .tree-tab[aria-pressed=true]{background:var(--accent);color:var(--on-accent,#fff)}
 #genealogical-tree .tree-depth-control{display:flex;gap:6px;align-items:center;padding:3px 5px 3px 9px}
 #genealogical-tree .tree-depth-control label{margin:0;font-size:12px;color:var(--muted);white-space:nowrap}
-#genealogical-tree .tree-depth-control select{min-height:34px;padding:4px 6px}
+#genealogical-tree .tree-depth-control select{min-height:40px;padding:4px 6px}
 #genealogical-tree .tree-controls{padding:3px;gap:2px!important}
-#genealogical-tree .tree-controls .tool-btn{min-height:34px;border-color:transparent;padding:6px 8px;background:transparent;white-space:nowrap;color:var(--ink)}
+#genealogical-tree .tree-controls .tool-btn{min-height:40px;border-color:transparent;padding:6px 8px;background:transparent;white-space:nowrap;color:var(--ink)}
 #genealogical-tree .tree-controls .tool-btn:hover:not(:disabled){background:var(--surface);color:var(--accent)}
 #genealogical-tree .tree-controls .tool-btn:disabled{opacity:.5;cursor:default}
 #genealogical-tree .tree-controls [hidden]{display:none!important}
@@ -258,7 +258,7 @@ body.memorial-acervo .visitor-search-icon{position:absolute;left:11px;top:12px;p
 body.memorial-acervo .visitor-searchbar .visitor-results-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:7px 10px;margin:0;width:auto;flex:none;font-size:13px}
 body.memorial-acervo .visitor-searchbar .visitor-results[hidden]{display:none!important}
 body.memorial-acervo .visitor-searchbar.search-active .visitor-results:not([hidden]){display:block;position:absolute;top:calc(100% + 7px);right:0;width:min(440px,calc(100vw - 32px));background:#fff;border:1px solid #cddbd3;border-radius:9px;box-shadow:0 8px 26px #20382e24;padding:10px;z-index:20}
-body.memorial-acervo .visitor-searchbar .res-head{margin:0 0 4px;padding:6px 8px;font-size:11px;letter-spacing:0}
+body.memorial-acervo .visitor-searchbar .res-head{margin:0 0 4px;padding:6px 8px;font-size:12px;letter-spacing:0}
 body.memorial-acervo .visitor-searchbar .results{max-height:min(48vh,350px);overflow:auto;overscroll-behavior:contain}
 body.memorial-acervo .visitor-searchbar #more-results{width:100%;margin:6px 0 0;min-height:40px}
 body.memorial-acervo .visitor-search-history{position:relative;flex:none}
@@ -274,8 +274,8 @@ body.memorial-acervo .profile{padding-top:12px}
 @media(max-width:850px){body.memorial-acervo .visitor-searchbar{padding:10px 14px 0}body.memorial-acervo .visitor-search-field{flex:1 1 290px}body.memorial-acervo .visitor-search-field #search{font-size:16px;height:44px}body.memorial-acervo .visitor-searchbar .visitor-results-toggle,body.memorial-acervo .visitor-search-history summary{min-height:44px}body.memorial-acervo .visitor-searchbar.search-active .visitor-results:not([hidden]){left:0;right:auto;width:calc(100vw - 28px)}body.memorial-acervo .visitor-search-inner{gap:4px}body.memorial-acervo .visitor-search-history summary{padding-inline:5px}body.memorial-acervo .visitor-searchbar .visitor-results-toggle{padding-inline:8px}}
 body.memorial-acervo .visitor-search-hint{flex:1 1 100%;margin:2px 0 0;font-size:13px;color:#53635b}
 body.memorial-acervo .search-filters{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:2px 8px 8px}
-body.memorial-acervo .search-filters label{margin:0;font-size:11px;letter-spacing:0;text-transform:none;color:#53635b;display:grid;gap:3px}
-body.memorial-acervo .search-filters select{min-height:36px;border:1px solid #cddbd3;border-radius:6px;background:#fff;padding:5px 7px;font:400 13px system-ui,sans-serif;color:#26332c;width:100%}
+body.memorial-acervo .search-filters label{margin:0;font-size:12px;letter-spacing:0;text-transform:none;color:#53635b;display:grid;gap:3px}
+body.memorial-acervo .search-filters select{min-height:44px;border:1px solid #cddbd3;border-radius:6px;background:#fff;padding:5px 7px;font:400 13px system-ui,sans-serif;color:#26332c;width:100%}
 body.memorial-acervo .visitor-intro{margin:0 0 10px;font-size:14px;color:#3d6253}
 body.memorial-acervo .visitor-trail{margin:0 0 8px;font-size:13px;color:#53635b;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 body.memorial-acervo .visitor-trail button{border:0;background:none;padding:2px;color:#2f6b4f;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
@@ -294,15 +294,22 @@ const privatePerson=p=>!p||!p.name||/^(pessoa protegida|living|private|vivo|viva
 const isPublic=p=>p&&!privatePerson(p);
 let resultLimit=80;
 const alternateNames=p=>Array.isArray(p.alternateNames)?p.alternateNames:[];
-const variantAliases=Object.freeze({thereza:'teresa',reynaldo:'reinaldo',raymundo:'raimundo'});
+const variantAliases=Object.freeze({thereza:'teresa',reynaldo:'reinaldo',raymundo:'raimundo',souza:'sousa',queiroz:'queiros',manoel:'manuel',joze:'jose'});
 const searchBaseNorm=s=>norm(s).replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const variantNorm=s=>searchBaseNorm(s).split(/\s+/).map(token=>variantAliases[token]||token).join(' ');
 const searchNameRank=(p,q)=>{const query=searchBaseNorm(q),variant=variantNorm(q),primary=searchBaseNorm(p.name),aliases=alternateNames(p).map(searchBaseNorm),primaryVariant=variantNorm(p.name),aliasVariants=alternateNames(p).map(variantNorm);if(primary===query)return 0;if(aliases.includes(query))return 1;if(primary.startsWith(query))return 2;if(aliases.some(name=>name.startsWith(query)))return 3;if(primary.includes(query))return 4;if(aliases.some(name=>name.includes(query)))return 5;if(primaryVariant===variant)return 6;if(aliasVariants.includes(variant))return 7;if(primaryVariant.startsWith(variant))return 8;if(aliasVariants.some(name=>name.startsWith(variant)))return 9;if(primaryVariant.includes(variant))return 10;if(aliasVariants.some(name=>name.includes(variant)))return 11;return 12};
 let familyFilter=new URLSearchParams(location.search).get("familia")==="alves-sousa";
 const matchesAlves=p=>[p.name,...alternateNames(p)].some(x=>/\balves (?:de |e |da |do )?sou[sz]a\b/.test(norm(x)));
-const searchMatches=(p,q)=>{if(!q)return true;const terms=variantNorm(q).split(/\s+/).filter(Boolean),fields=[p.name,...alternateNames(p),p.id,p.bookId,p.familySearchId,p.birthYear,p.deathYear,p.place,p.birthPlace,p.deathPlace].map(variantNorm);return terms.every(term=>fields.some(field=>field.includes(term)))};
-const placeOf=p=>String(p.birthPlace||p.place||'').split(',')[0].trim();
-const centuryOf=p=>p.birthYear?Math.floor((Number(p.birthYear)-1)/100)+1:0;
+const editDistance=(a,b)=>{let prev=Array.from({length:b.length+1},(_,j)=>j);for(let i=1;i<=a.length;i++){const cur=[i];for(let j=1;j<=b.length;j++)cur.push(Math.min(cur[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1)));prev=cur}return prev[b.length]};
+// Grafia antiga ou ouvida de ouvido: nome longo quase igual também encontra (ex.: Alexsandro acha Alexlandrino).
+const termMatches=(term,fields)=>fields.some(field=>field.includes(term))||(term.length>=8&&fields.some(field=>field.split(/\s+/).some(token=>token.length>=8&&token.slice(0,4)===term.slice(0,4)&&editDistance(term,token)<=3)));
+const searchMatches=(p,q)=>{if(!q)return true;let terms=variantNorm(q).split(/\s+/).filter(Boolean);const content=terms.filter(t=>!['de','da','do','das','dos','e'].includes(t));if(content.length)terms=content;const fields=[p.name,...alternateNames(p),p.id,p.bookId,p.familySearchId,birthYearOf(p),deathYearOf(p),p.place,p.birthPlace,p.deathPlace].map(variantNorm);return terms.every(term=>termMatches(term,fields))};
+const yearFromDate=v=>{const m=String(v??'').match(/\b(1\d{3}|20\d{2})\b/);return m?Number(m[1]):0};
+const birthYearOf=p=>Number(p.birthYear)||yearFromDate(p.birthDate);
+const deathYearOf=p=>Number(p.deathYear)||yearFromDate(p.deathDate);
+const placeOf=p=>canonicalPlace(String(p.birthPlace||p.place||'').split(',')[0].trim());
+const canonicalPlace=place=>({'missao velha':'Missão Velha','ceara':'Ceará','paraiba':'Paraíba','italia':'Itália','sao paulo':'São Paulo','sao francisco':'São Francisco','japao':'Japão','sao joao do cariri':'São João do Cariri','sao sebastiao da pedreira':'São Sebastião da Pedreira'}[norm(place)]||place);
+const centuryOf=p=>birthYearOf(p)?Math.floor((birthYearOf(p)-1)/100)+1:0;
 const roman=n=>({16:'XVI',17:'XVII',18:'XVIII',19:'XIX',20:'XX',21:'XXI'}[n]||n);
 function resultKin(p){
  const names=ids=>[...new Set((ids||[]).filter(x=>x!=null).map(String))].map(id=>people[id]).filter(isPublic).map(x=>x.name);
@@ -323,7 +330,7 @@ function fillSearchFilters(){
 }
 function showResults(){
  const q=S.value.trim(),century=$('#filter-century')?.value||'',place=$('#filter-place')?.value||'',sort=$('#filter-sort')?.value||'';
- const year=p=>Number(p.birthYear)||0;
+ const year=p=>birthYearOf(p);
  const all=visiblePeople.filter(p=>(!familyFilter||matchesAlves(p))&&searchMatches(p,q)
    &&(!century||(century==='none'?!centuryOf(p):centuryOf(p)===Number(century)))
    &&(!place||(place==='none'?!placeOf(p):placeOf(p)===place)))
@@ -948,7 +955,7 @@ function atlasWrap(id){
  const relation=rootRelation(id);
  if(relation){
   const line=document.createElement('p');line.className='visitor-relation';line.textContent=relation+' ';
-  if(String(id)!=='0'){const a=document.createElement('a');a.href='./?raiz='+encodeURIComponent(id)+'#meu-ramo';a.textContent='Ver como se liga ao Capitão Reinaldo';line.append(a)}
+  if(String(id)!=='0'){const a=document.createElement('a');a.href='./?a='+encodeURIComponent(id)+'&b=0#parentesco';a.textContent='Ver como se liga ao Capitão Reinaldo';line.append(a)}
   identity.append(line);
  }
  if(treeHistory.length){const back=document.createElement('button');back.type='button';back.className='visitor-profile-back';back.textContent='← Ficha anterior';back.onclick=()=>{atlasTab='details';goPreviousPerson()};identity.append(back)}

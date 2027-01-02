@@ -1,0 +1,90 @@
+{
+ "id": "KLGC-HYG",
+ "slug": "severo-alves-de-sousa-1865",
+ "name": "Severo Alves de Sousa",
+ "alternateNames": [
+  "Severo Alves de Souza"
+ ],
+ "sex": "M",
+ "birthDate": "6 de novembro de 1865",
+ "birthYear": 1865,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "13 de maio de 1901",
+ "deathYear": 1901,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "0",
+  "name": "Reinaldo Alves de Sousa",
+  "slug": "reinaldo-alves-de-sousa-1840",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-alves-de-sousa-1840/"
+ },
+ "mother": {
+  "id": "KHVR-ZH9",
+  "name": "Sebastiana Maria da Conceição",
+  "slug": "sebastiana-maria-da-conceicao-1846",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-maria-da-conceicao-1846/"
+ },
+ "spouses": [
+  {
+   "id": "LDF2-94N",
+   "name": "Maria Raymunda da Conceição",
+   "slug": "maria-raymunda-da-conceicao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raymunda-da-conceicao/"
+  },
+  {
+   "id": "KLGC-HB2",
+   "name": "Maria Vidal de Lima",
+   "slug": "maria-vidal-de-lima-1874",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vidal-de-lima-1874/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GLLS-C97",
+   "name": "Maria de Sousa Rocha",
+   "slug": "maria-de-sousa-rocha",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-sousa-rocha/"
+  },
+  {
+   "id": "GGW7-V9F",
+   "name": "Sizino de Sousa Lima",
+   "slug": "sizino-de-sousa-lima-1901",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sizino-de-sousa-lima-1901/"
+  },
+  {
+   "id": "G6MX-LVK",
+   "name": "Antônio de Sousa Lima",
+   "slug": "antonio-de-sousa-lima-1899",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-de-sousa-lima-1899/"
+  },
+  {
+   "id": "G6MX-Y36",
+   "name": "Napoleão de Sousa Lima",
+   "slug": "napoleao-de-sousa-lima-1900",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/napoleao-de-sousa-lima-1900/"
+  },
+  {
+   "id": "GKDY-CTL",
+   "name": "Antônio Alves de Sousa",
+   "slug": "antonio-alves-de-sousa-1891",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1891/"
+  },
+  {
+   "id": "GRFJ-FLX",
+   "name": "José Severiano de Sousa",
+   "slug": "jose-severiano-de-sousa-1894",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-severiano-de-sousa-1894/"
+  },
+  {
+   "id": "GDH4-9C8",
+   "name": "Maria Mimosa de Sousa",
+   "slug": "maria-mimosa-de-sousa-1892",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+  }
+ ],
+ "familySearchId": "KLGC-HYG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

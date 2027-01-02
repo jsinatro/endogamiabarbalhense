@@ -1,0 +1,50 @@
+{
+ "id": "GV5V-WTC",
+ "slug": "raimundo-francisco-viardo-1862",
+ "name": "Raimundo Francisco Viardo",
+ "alternateNames": [
+  "Raymundo Francisco Veardo",
+  "Raimundo Saraiva",
+  "Raimundo Viardo Saraiva",
+  "Doca Saraiva"
+ ],
+ "sex": "M",
+ "birthDate": "1 de julho de 1862",
+ "birthYear": 1862,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "31 de maio de 1956",
+ "deathYear": 1956,
+ "deathPlace": "Crato, Ceará, Brasil",
+ "father": {
+  "id": "EB-100",
+  "name": "Aureliano Francisco Viardo",
+  "slug": "aureliano-francisco-viardo-1834",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834/"
+ },
+ "mother": {
+  "id": "EB-101",
+  "name": "Ana Rita Saraiva",
+  "slug": "ana-rita-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-rita-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "GLKS-7YF",
+   "name": "Maria Caminha de Assis",
+   "slug": "maria-caminha-de-assis-1869",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/"
+  },
+  {
+   "id": "GPW4-QWQ",
+   "name": "Maria Ferreira Viardo",
+   "slug": "maria-ferreira-viardo-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ferreira-viardo-1885/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": "https://endogamiabarbalhense.com.br/galeria/sem-id--raimundo-francisco-viardo.webp",
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

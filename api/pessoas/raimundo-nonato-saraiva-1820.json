@@ -1,0 +1,36 @@
+{
+ "id": "KV27-QSV",
+ "slug": "raimundo-nonato-saraiva-1820",
+ "name": "Raimundo Nonato Saraiva",
+ "alternateNames": [
+  "Mundinho da Gameleira"
+ ],
+ "sex": "M",
+ "birthDate": "aproximadamente 1820",
+ "birthYear": 1820,
+ "birthPlace": "Missao Velha, Ceara, Brasil",
+ "deathDate": "1930",
+ "deathYear": 1930,
+ "deathPlace": "Brasil",
+ "father": {
+  "id": "P83Z-QX1",
+  "name": "Saraivas do Crato",
+  "slug": "saraivas-do-crato",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
+ },
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KVG3-BCY",
+   "name": "Quitéria de Sales Landim",
+   "slug": "quiteria-de-sales-landim-1826",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/quiteria-de-sales-landim-1826/"
+  }
+ ],
+ "children": [],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-nonato-saraiva-1820/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "PS28-DCR",
+ "slug": "osmira-maria-de-jesus-1924",
+ "name": "Osmira Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "26 de dezembro de 1924",
+ "birthYear": 1924,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PS28-SCG",
+   "name": "Joaquim Benício de Sousa",
+   "slug": "joaquim-benicio-de-sousa-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-benicio-de-sousa-1924/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PS28-DCR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/osmira-maria-de-jesus-1924/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

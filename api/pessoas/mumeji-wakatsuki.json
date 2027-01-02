@@ -1,0 +1,49 @@
+{
+ "id": "EB-EXT-21434",
+ "slug": "mumeji-wakatsuki",
+ "name": "Mumeji Wakatsuki",
+ "alternateNames": [
+  "Mumeji Miyajima",
+  "Umeji Miyajima"
+ ],
+ "sex": "F",
+ "birthDate": "aproximadamente 1896",
+ "birthYear": 1896,
+ "birthPlace": "Nagano-ken, Japão",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "EB-EXT-21441",
+  "name": "Miyajima",
+  "slug": "miyajima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/miyajima/"
+ },
+ "mother": {
+  "id": "EB-EXT-21446",
+  "name": "Miyajima",
+  "slug": "miyajima-eb-ext-21446",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/miyajima-eb-ext-21446/"
+ },
+ "spouses": [
+  {
+   "id": "EB-EXT-21432",
+   "name": "Chiryo Wakatsuki",
+   "slug": "chiryo-wakatsuki",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/chiryo-wakatsuki/"
+  }
+ ],
+ "children": [
+  {
+   "id": "EB-EXT-21428",
+   "name": "João Wakatsuki",
+   "slug": "joao-wakatsuki",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-wakatsuki/"
+  }
+ ],
+ "familySearchId": null,
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/mumeji-wakatsuki/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

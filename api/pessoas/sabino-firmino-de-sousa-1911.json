@@ -1,0 +1,60 @@
+{
+ "id": "GDWY-K2Q",
+ "slug": "sabino-firmino-de-sousa-1911",
+ "name": "Sabino Firmino de Sousa",
+ "alternateNames": [
+  "Sabino Alves de Sousa"
+ ],
+ "sex": "M",
+ "birthDate": "30 de dezembro de 1911",
+ "birthYear": 1911,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "20 de abril de 1988",
+ "deathYear": 1988,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-L4Q",
+  "name": "Firmino Joaquim de Sousa",
+  "slug": "firmino-joaquim-de-sousa-1882",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/firmino-joaquim-de-sousa-1882/"
+ },
+ "mother": {
+  "id": "GDK3-P1D",
+  "name": "Maria da Glória Alves",
+  "slug": "maria-da-gloria-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
+ },
+ "spouses": [
+  {
+   "id": "GDWY-DGN",
+   "name": "Maria Ana de Jesus",
+   "slug": "maria-ana-de-jesus-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-ana-de-jesus-1921/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GDRP-X5N",
+   "name": "Francisco Firmino de Sousa",
+   "slug": "francisco-firmino-de-sousa-1945",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-firmino-de-sousa-1945/"
+  },
+  {
+   "id": "EB-4-5-3",
+   "name": "Pedro Firmino de Sousa",
+   "slug": "pedro-firmino-de-sousa-1949",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-firmino-de-sousa-1949/"
+  },
+  {
+   "id": "GDKY-WWN",
+   "name": "José Alves de Sousa",
+   "slug": "jose-alves-de-sousa-1942",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa-1942/"
+  }
+ ],
+ "familySearchId": "GDWY-K2Q",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/sabino-firmino-de-sousa-1911/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

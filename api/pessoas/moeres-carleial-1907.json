@@ -1,0 +1,32 @@
+{
+ "id": "KLGC-ZY1",
+ "slug": "moeres-carleial-1907",
+ "name": "Moeres Carleial",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1 de junho de 1907",
+ "birthYear": 1907,
+ "birthPlace": "Sítio Chapada, Barbalha, Ceará, Brasil",
+ "deathDate": "2007",
+ "deathYear": 2007,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "LBQT-LWF",
+  "name": "José Bernardino Carvalho Leite",
+  "slug": "jose-bernardino-carvalho-leite-1871",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-bernardino-carvalho-leite-1871/"
+ },
+ "mother": {
+  "id": "LDF2-7DZ",
+  "name": "Antônia Alves de Carvalho Leite",
+  "slug": "antonia-alves-de-carvalho-leite",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-alves-de-carvalho-leite/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "KLGC-ZY1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/moeres-carleial-1907/",
+ "catalogVersion": "2026-12-15",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
