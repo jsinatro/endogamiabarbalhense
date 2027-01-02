@@ -242,7 +242,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         if not initial.isalpha():initial='Outros'
         groups.setdefault(initial,[]).append(i)
     letters=sorted(groups,key=lambda x:(x=='Outros',x))
-    directory=f'<p><strong>{len(ordered)} pessoas com falecimento registrado.</strong> Cada nome tem página própria; procure pelo nome na Árvore ou percorra a lista por letra.</p><p><a class="seo-button" href="/arvore.html">Pesquisar na Árvore</a></p>'
+    directory=f'<p><strong>{len(ordered):,} pessoas com falecimento registrado</strong> no catálogo público atualizado em {lastmod}. Cada nome tem página própria; procure pelo nome na Árvore ou percorra a lista por letra. Meu acervo de pesquisa é maior: pessoas vivas e registros protegidos ficam fora daqui.</p>'.replace(',','.')+'<p><a class="seo-button" href="/arvore.html">Pesquisar na Árvore</a></p>'
     directory+=grid([card('/pessoas/letra-'+l.lower()+'/',l,f'{len(groups[l])} pessoas') for l in letters])
     page('pessoas/','Pessoas e fichas históricas','Lista de todas as pessoas falecidas no acervo genealógico do Endogamia Barbalhense, por letra.',intro('Pessoas e fichas históricas','Catálogo público completo, uma página para cada pessoa.')+directory+note())
     for l in letters:
@@ -270,7 +270,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         birth_text,birth_iso=parse_date(p.get('birthDate') or (str(p['birthYear']) if p.get('birthYear') else ''))
         death_text,death_iso=parse_date(p.get('deathDate') or (str(p['deathYear']) if p.get('deathYear') else ''))
         body+='<h2>Registro histórico</h2><dl>'
-        rows=[('Nome',name)]
+        rows=[('Nome',name),('ID',i)]
         if p.get('alternateNames'):rows.append(('Também registrado como',', '.join(p['alternateNames'])))
         rows+=[('Nascimento',birth_text),('Local de nascimento',p.get('birthPlace')),('Falecimento',death_text),('Local de falecimento',p.get('deathPlace'))]
         for label,value in rows:
@@ -279,7 +279,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         for label,ids in [('Pais',[p.get('fatherId'),p.get('motherId')]),('Cônjuges',p.get('spouseIds',[])),('Filhos no catálogo histórico',p.get('childrenIds',[]))]:
             links=[person_link(j) for j in ids if j in people]
             if links:body+=f'<h2>{label}</h2><ul class="seo-list">'+''.join('<li>'+x+'</li>' for x in links)+'</ul>'
-        body+=f'<p><a class="seo-button" href="{url_atlas(i)}">Abrir ficha e árvore no Atlas</a></p>'+note()
+        body+=f'<p><a class="seo-button" href="{url_atlas(i)}">Abrir ficha e árvore no Atlas</a></p>'+note()  # o botão Como citar e o ID visível entram pela navegação do portal
         def ref(j):
             return {'@type':'Person','name':people[j]['name'],'url':ORIGIN+url_person(j)}
         ld={'@context':'https://schema.org','@type':'Person','name':name,'url':ORIGIN+url_person(i)}
@@ -312,7 +312,7 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
             body+='<h2>Memória fotográfica da família Viardo</h2><p>A pesquisa e o álbum histórico do projeto preservam a memória da família Viardo. As fotografias de Raimundo Francisco Viardo e de outros integrantes estão disponíveis no acervo fotográfico; os vínculos com o catálogo ainda precisam de confirmação.</p><p><a href="/galeria.html">Consultar os retratos do acervo →</a></p>'
         body+='<p><a href="/arvore.html">Investigue os vínculos no Atlas →</a></p>'+note()
         page(url,'Família '+name,desc,body);fcards.append(card('/'+url,'Família '+name,f'{len(ids)} registros públicos com esse sobrenome'))
-    page('familias/','Famílias e linhagens','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias e linhagens','Explore os sobrenomes presentes na pesquisa familiar.')+grid(fcards)+note())
+    page('familias/','Famílias e linhagens','Pesquise sobrenomes e linhagens documentadas no portal genealógico.',intro('Famílias e linhagens','Explore os sobrenomes presentes na pesquisa familiar.')+f'<p>As contagens são do catálogo público atualizado em {lastmod}, com {len(people):,} pessoas com falecimento registrado. Meu acervo de pesquisa é maior: pessoas vivas e registros protegidos ficam fora daqui.</p>'.replace(',','.')+grid(fcards)+note())
     render_blog(ARTICLES,base,page,files,post_overrides)
     page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/ramo-do-autor/');redirect('livro-2/','/ramo-do-autor/')
@@ -325,6 +325,8 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         if i in people:redirect(slug+'/',url_person(i))
     redirect('tag/sosa-stradonitz/','/numeracao-de-sosa-stradonitz/')
     redirect('tag/viardo/','/familias/viardo/')
+    for slug,target in [('atlas','/arvore.html'),('ferramentas','/nta/'),('parentesco','/#parentesco'),('sobre','/#sobre'),('contato','/#contato'),('apoie','/#apoio-projeto'),('colabore','/#colabore'),('meu-ramo','/#meu-ramo'),('encontre-seu-ramo','/#meu-ramo')]:
+        redirect(slug+'/',target)
     # Mapa slug↔ID para a Árvore e usos futuros.
     files['data/pessoas-slugs.json']=(json.dumps({i:slugs[i] for i in ordered},ensure_ascii=False,indent=1,sort_keys=True)+'\n').encode()
     # O sitemap contém apenas URLs canônicos, não redirecionamentos.

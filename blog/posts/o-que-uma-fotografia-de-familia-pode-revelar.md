@@ -4,13 +4,13 @@ description: Antes que os rostos e as lembranças se percam, uma fotografia pode
 category: Fotografias e histórias
 date: 2026-12-13
 image: /galeria/GDLM-86C--mestre-sousa-procissao.webp
-alt: Fotografia histórica de uma procissão com Mestre Sousa Alexandre de sá Barreto (Seu A); Severo de Sousa Lima (Mestre Sousa); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
+alt: Fotografia histórica de uma procissão com Mestre Sousa Alexandre de sá Barreto (Seu A);  [Severo de Sousa Lima (Mestre Sousa)](/pessoas/severo-de-sousa-lima-1903/); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
 credit: Museu Padre Paulo
-caption: Fotografia histórica de uma procissão com Mestre Sousa Alexandre de sá Barreto (Seu A); Severo de Sousa Lima (Mestre Sousa); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
+caption: Fotografia histórica de uma procissão com Mestre Sousa Alexandre de sá Barreto (Seu A);  [Severo de Sousa Lima (Mestre Sousa)](/pessoas/severo-de-sousa-lima-1903/); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
 ---
 Uma fotografia guardada numa gaveta pode trazer de volta uma conversa inteira. Quem estava ali? Em que ocasião foi feita? Será que alguém da família ainda se lembra daquele dia?
 
-No Endogamia Barbalhense, as fotografias ajudam a aproximar os documentos das pessoas. O registro da procissão que abre este artigo faz parte do acervo fotográfico do projeto. Sabemos que, além de Mestre Sousa, também estão Identificados na fotografia Alexandre de sá Barreto (Seu A); Severo de Sousa Lima (Mestre Sousa); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
+No Endogamia Barbalhense, as fotografias ajudam a aproximar os documentos das pessoas. O registro da procissão que abre este artigo faz parte do acervo fotográfico do projeto. Sabemos que, além de Mestre Sousa, também estão Identificados na fotografia Alexandre de sá Barreto (Seu A);  [Severo de Sousa Lima (Mestre Sousa)](/pessoas/severo-de-sousa-lima-1903/); João Alves de Sousa, José Silton Luna Primo e Antonio Candido
 
 ## Comece com quem ainda se lembra
 

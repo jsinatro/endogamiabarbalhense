@@ -61,7 +61,7 @@ def load_posts(base,existing,overrides=None):
 def date_label(date):
     return date.strftime('%d/%m/%Y') if date else 'Do acervo'
 def meta(p):
-    return '<span class="blog-category">'+esc(p['category'])+'</span><span class="blog-date">'+esc(date_label(p['date']))+'</span>'
+    return '<span class="blog-category">'+esc(p['category'])+'</span><span class="blog-date">'+esc(date_label(p['date']))+'</span><span class="blog-author">por João Sinatro</span>'
 def figure(p,featured=False):
     if not p.get('image'):return ''
     cls='blog-feature-photo' if featured else 'blog-article-photo'

@@ -1,0 +1,15 @@
+{
+  "name": "Endogamia Barbalhense",
+  "short_name": "Endogamia",
+  "description": "Genealogia de Barbalha e do Cariri: famílias, árvore, fotografias e histórias.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6F7FB",
+  "theme_color": "#2D645C",
+  "icons": [
+    { "src": "/images/brasao-sousa-transparente.webp", "sizes": "320x320", "type": "image/webp", "purpose": "any" },
+    { "src": "/marca.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
