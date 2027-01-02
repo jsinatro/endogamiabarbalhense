@@ -222,6 +222,10 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     bios={aliases.get(i,i):b for i,b in parse_bios(bio_text).items() if b and aliases.get(i,i) in people}
     slugs=assign_slugs(people)
     stats=catalog_stats(people)
+    # Nome vazio ou só pontuação no catálogo (ex.: '.') vira 'Nome não registrado'
+    # na exibição pública. O dado de origem e o endereço atual não mudam:
+    # os slugs já foram calculados acima, a partir do nome original.
+    people={i:(dict(p,name='Nome não registrado') if not any(c.isalpha() for c in str(p.get('name') or '')) else p) for i,p in people.items()}
     surname_pages={sn:sorted(ids,key=lambda i:(norm(people[i]['name']),i)) for sn,ids in stats['surnames'].items() if len(ids)>=10}
     place_pages={loc:sorted(stats['born'][loc]|stats['died'][loc],key=lambda i:(norm(people[i]['name']),i)) for loc in set(stats['born'])|set(stats['died']) if len(stats['born'][loc]|stats['died'][loc])>=10}
     lastmod=str(db.get('meta',{}).get('generatedAt') or datetime.date.today().isoformat())[:10]
