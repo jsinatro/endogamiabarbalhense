@@ -137,3 +137,13 @@ e deixar Cândida e Anna como estão até conferir os casamentos. De quebra,
 notei outra possível duplicata que não decidi: José Zilton de Sousa
 aparece duas vezes como filho de Raimundo Severino de Sousa
 (`GDZH-P3Q` e `GDCS-YP1`).
+
+## Auditoria GEDCOM × FamilySearch — decisões aplicadas em 2027-01-02
+
+- Damiana e Maria da Glória fundidas nas fichas do FamilySearch (1852 e c.1882); Francisca Firmino de Sousa, sexto filho de Glória e Firmino, incluída.
+- Fichas-agrupamento Saraivas/Deolindos/OUTROS PROVÁVEIS FILHOS fora do catálogo público, sem manter como nota.
+- Isabel Saraiva da Cruz corrigida (1844–1927, Exu) e ligada aos pais preferidos.
+- Óbito de Nilo Carleial e anos "2007" sem documento retirados.
+- Margarida Carneiro, Agostinho Duarte Coutinho e ramo Maria Duarte: vínculos de geração impossível desligados, sem substituto inventado.
+- Delmira: filha adotiva na idade adulta, nascimento deduzido pelo óbito.
+- Gêmeas Maria Alves mantidas; gemelaridade consta no batismo anexado no FamilySearch.
