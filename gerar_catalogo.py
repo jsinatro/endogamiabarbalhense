@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera recorte público do GEDCOM oficial; não publica notas, fontes ou dados privados."""
-import argparse, datetime, json, re
+import argparse, datetime, hashlib, json, re
 from collections import defaultdict, deque
 from pathlib import Path
 from validar_publicacao import (PublicationIntegrityError, finding, require_catalog,
@@ -381,6 +381,180 @@ def build(source, previous=None, allow_historical_graph=False):
             raise PublicationIntegrityError(issues)
         return db
     return require_catalog(db)
+
+
+AUTHOR_FS = "GDWY-F4J"
+
+def build_merged(source, previous):
+    """Acervo já publicado + falecidos ligados ao autor no mestre novo.
+
+    Quem já está no site mantém ID, numeração e vínculos publicados; os dados
+    são atualizados pelo mestre quando a pessoa é localizada nele pelo ID
+    permanente (nunca pelo nome). Quem entra recebe o ID do FamilySearch como
+    ID estável; sem ele, um ID EB- derivado dos dados de identificação.
+    Vivos e fragmentos desconectados do mestre ficam fora.
+    """
+    allrecs = records(source)
+    notes = shared_notes(allrecs)
+    validate_source_identities(allrecs, notes)
+    previous = previous or {}
+    old = previous.get("individuals", {})
+    old_keys = {}
+    for key, person_old in old.items():
+        for value in (key, person_old.get("atlasId"), person_old.get("familySearchId")):
+            if value:
+                old_keys.setdefault(value, key)
+    for alias, key in previous.get("legacyIds", {}).items():
+        if key in old:
+            old_keys.setdefault(alias, key)
+    # Rede ligada ao autor, por famílias, sem olhar nomes.
+    adjacency = {}
+    family_lines = {}
+    for xref, tag, lines in allrecs:
+        if tag == "FAM":
+            members = [v for level, k, v in lines if level == 1 and k in ("HUSB", "WIFE", "CHIL")]
+            family_lines[xref] = lines
+            for member in members:
+                adjacency.setdefault(member, set()).update(members)
+    author = None
+    for xref, tag, lines in allrecs:
+        if tag == "INDI" and AUTHOR_FS in identity_values(lines, notes)[0]:
+            author = xref
+            break
+    if not author:
+        raise ValueError("Autor não localizado no GEDCOM mestre pelo ID permanente.")
+    connected = {author}
+    stack = [author]
+    while stack:
+        current = stack.pop()
+        for neighbour in adjacency.get(current, ()):
+            if neighbour not in connected:
+                connected.add(neighbour)
+                stack.append(neighbour)
+    people = {}
+    xrefs = {}
+    # 1) Acervo atual preservado.
+    for key, person_old in old.items():
+        people[key] = dict(person_old)
+    # 2) Falecidos ligados: atualiza quem já existe, inclui quem é novo.
+    for xref, tag, lines in allrecs:
+        if tag != "INDI" or xref not in connected:
+            continue
+        try:
+            candidate = person(xref, lines, notes)
+        except PublicIdentityError:
+            candidate = None
+            # Sem ID permanente: monta a ficha e dá ID estável derivado.
+            tags = defaultdict(list)
+            for level, k, v in lines:
+                if level == 1:
+                    tags[k].append(v)
+            name = re.sub(r"\s+", " ", next(iter(tags["NAME"]), "").replace("/", " ")).strip()
+            if name and tags["DEAT"]:
+                digest = hashlib.sha1((name + "|" + xref.strip("@")).encode()).hexdigest()[:10].upper()
+                candidate = dict(id="EB-NOVO-" + digest, gedcomId=xref.strip("@"), bookId="",
+                                 familySearchId="", name=name, alternateNames=[],
+                                 sex=next(iter(tags["SEX"]), "U"), birthYear=None, deathYear=None,
+                                 birthDate="", deathDate="", deathRecorded=True, isLiving=False,
+                                 birthPlace="", deathPlace="", place="",
+                                 fatherId=None, motherId=None, spouseIds=[], childrenIds=[])
+                # Datas e lugares pelos mesmos campos da projeção pública.
+                event = None
+                for level, k, v in lines:
+                    if level == 1:
+                        event = k if k in ("BIRT", "DEAT") else None
+                    elif level == 2 and event and v:
+                        if k == "DATE":
+                            candidate["birthDate" if event == "BIRT" else "deathDate"] = v
+                        elif k == "PLAC":
+                            candidate["birthPlace" if event == "BIRT" else "deathPlace"] = v
+                candidate["birthYear"] = year(candidate["birthDate"])
+                candidate["deathYear"] = year(candidate["deathDate"])
+                candidate["place"] = candidate["birthPlace"] or candidate["deathPlace"]
+        if not candidate:
+            continue
+        known = old_keys.get(candidate["id"]) or old_keys.get(candidate.get("familySearchId"))
+        if candidate.get("familySearchId") == ROOT_FS:
+            known = "0"
+        if known and known in people:
+            merged = dict(people[known])
+            for field in ("name", "alternateNames", "sex", "birthYear", "deathYear",
+                          "birthDate", "deathDate", "birthPlace", "deathPlace", "place"):
+                if candidate.get(field) not in (None, "", []):
+                    merged[field] = candidate[field]
+            merged["deathRecorded"] = True
+            merged["isLiving"] = False
+            people[known] = merged
+            xrefs[xref] = known
+        elif candidate["id"] not in people:
+            if candidate.get("familySearchId"):
+                candidate["id"] = candidate["familySearchId"]
+            people[candidate["id"]] = candidate
+            xrefs[xref] = candidate["id"]
+        else:
+            xrefs[xref] = candidate["id"]
+    if "0" not in people:
+        raise ValueError("Capitão Reinaldo não encontrado no recorte público.")
+    # 3) Relacionamentos do mestre entre pessoas publicadas, somados aos já
+    # publicados de quem não está no mestre novo.
+    for person_now in people.values():
+        person_now["spouseIds"] = [s for s in person_now.get("spouseIds", []) if s in people]
+        person_now["childrenIds"] = [c for c in person_now.get("childrenIds", []) if c in people]
+        if person_now.get("fatherId") not in people:
+            person_now["fatherId"] = None
+        if person_now.get("motherId") not in people:
+            person_now["motherId"] = None
+    def add(person_now, field, value):
+        if value and value != person_now["id"] and value not in person_now[field]:
+            person_now[field].append(value)
+    families = set()
+    for xref, lines in family_lines.items():
+        roles = defaultdict(list)
+        for level, k, v in lines:
+            if level == 1:
+                roles[k].append(v)
+        if any(private_mark(k, v) for _, k, v in lines):
+            continue
+        dad = xrefs.get(next(iter(roles["HUSB"]), None))
+        mom = xrefs.get(next(iter(roles["WIFE"]), None))
+        children = [xrefs[c] for c in roles["CHIL"] if c in xrefs]
+        if dad and mom and dad != mom:
+            families.add(tuple(sorted((dad, mom))))
+            add(people[dad], "spouseIds", mom)
+            add(people[mom], "spouseIds", dad)
+        for child in children:
+            if dad and not people[child].get("fatherId"):
+                people[child]["fatherId"] = dad
+            if mom and not people[child].get("motherId"):
+                people[child]["motherId"] = mom
+            for parent in (dad, mom):
+                if parent:
+                    add(people[parent], "childrenIds", child)
+    for person_now in people.values():
+        for spouse in person_now.get("spouseIds", []):
+            families.add(tuple(sorted((person_now["id"], spouse))))
+    aliases = {a: k for a, k in previous.get("legacyIds", {}).items() if k in people and a not in people}
+    for key, person_now in people.items():
+        fs = person_now.get("familySearchId")
+        if fs and fs != key and fs not in people:
+            aliases.setdefault(fs, key)
+    db = {"meta": {"familyName": "Acervo genealógico do Endogamia Barbalhense",
+                   "generatedAt": datetime.date.today().isoformat(),
+                   "totalIndividuals": len(people), "totalFamilies": len(families),
+                   "rootId": "0", "source": "GEDCOM mestre privado (recorte público)",
+                   "privacyPolicy": "Apenas pessoas com falecimento ou sepultamento registrado e sem marca de pessoa viva/protegida. Vivos e fragmentos desconectados do mestre ficam fora. IDs e endereços já publicados são preservados; quem entra recebe ID estável; 0 reservado ao Capitão Reinaldo."},
+          "legacyIds": aliases, "individuals": people}
+    # Validação dura: ninguém vivo, referências íntegras.
+    for key, person_now in people.items():
+        if person_now.get("isLiving") or not person_now.get("deathRecorded"):
+            raise ValueError(f"Pessoa sem falecimento registrado no recorte: {key}")
+        for field in ("fatherId", "motherId"):
+            if person_now.get(field) and person_now[field] not in people:
+                raise ValueError(f"Vínculo quebrado em {key}: {field}")
+        for field in ("spouseIds", "childrenIds"):
+            if any(ref not in people for ref in person_now.get(field, [])):
+                raise ValueError(f"Vínculo quebrado em {key}: {field}")
+    return db
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)

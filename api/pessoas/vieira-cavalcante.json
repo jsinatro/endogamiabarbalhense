@@ -1,0 +1,35 @@
+{
+ "id": "PXPL-G8Z",
+ "slug": "vieira-cavalcante",
+ "name": "Vieira Cavalcante",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [],
+ "children": [
+  {
+   "id": "P6YD-R58",
+   "name": "Mariana Vieira Cavalcante",
+   "slug": "mariana-vieira-cavalcante-1853",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+  },
+  {
+   "id": "GTT3-BR4",
+   "name": "José Vieira Cavalcante",
+   "slug": "jose-vieira-cavalcante",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vieira-cavalcante/"
+  }
+ ],
+ "familySearchId": "PXPL-G8Z",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vieira-cavalcante/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "PXNC-MSV",
+ "slug": "serafina",
+ "name": "Serafina",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": "1941",
+ "deathYear": 1941,
+ "deathPlace": null,
+ "father": {
+  "id": "PXNH-QSL",
+  "name": "Julio",
+  "slug": "julio-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/julio-1914/"
+ },
+ "mother": null,
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PXNC-MSV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/serafina/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

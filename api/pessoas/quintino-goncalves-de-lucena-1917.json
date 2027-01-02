@@ -1,0 +1,36 @@
+{
+ "id": "GWMW-G7C",
+ "slug": "quintino-goncalves-de-lucena-1917",
+ "name": "Quintino Gonçalves de Lucena",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1917",
+ "birthYear": 1917,
+ "birthPlace": null,
+ "deathDate": "1997",
+ "deathYear": 1997,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GWMW-G7J",
+   "name": "Maroly Viardo Saraiva",
+   "slug": "maroly-viardo-saraiva-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maroly-viardo-saraiva-1917/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P78K-JN5",
+   "name": "José Lamounier Gonçalves",
+   "slug": "jose-lamounier-goncalves-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-lamounier-goncalves-1947/"
+  }
+ ],
+ "familySearchId": "GWMW-G7C",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/quintino-goncalves-de-lucena-1917/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

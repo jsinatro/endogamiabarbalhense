@@ -1,0 +1,58 @@
+{
+ "id": "G24Z-RF7",
+ "slug": "severo-alves-caldas-g24z-rf7",
+ "name": "Severo Alves Caldas",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDH4-WLF",
+  "name": "João da Silva Caldas",
+  "slug": "joao-da-silva-caldas-1884",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-da-silva-caldas-1884/"
+ },
+ "mother": {
+  "id": "GDH4-9C8",
+  "name": "Maria Mimosa de Sousa",
+  "slug": "maria-mimosa-de-sousa-1892",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-mimosa-de-sousa-1892/"
+ },
+ "spouses": [
+  {
+   "id": "GL68-2N4",
+   "name": "Francisca Peixoto de Sá Barreto",
+   "slug": "francisca-peixoto-de-sa-barreto-1922",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-peixoto-de-sa-barreto-1922/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GL6F-199",
+   "name": "Vicente",
+   "slug": "vicente-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-1950/"
+  },
+  {
+   "id": "P3ZF-GZL",
+   "name": "Afonso Peixoto Silva",
+   "slug": "afonso-peixoto-silva-1951",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/afonso-peixoto-silva-1951/"
+  },
+  {
+   "id": "EB-NOVO-AE2C8DA8CD",
+   "name": "Vicente Alves Caldas",
+   "slug": "vicente-alves-caldas-1950-eb-novo-ae2c8da8cd",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-alves-caldas-1950-eb-novo-ae2c8da8cd/"
+  }
+ ],
+ "familySearchId": "G24Z-RF7",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-caldas-g24z-rf7/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

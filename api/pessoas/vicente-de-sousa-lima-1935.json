@@ -16,13 +16,24 @@
   "slug": "severo-de-sousa-lima-1903",
   "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
  },
- "mother": null,
+ "mother": {
+  "id": "KLGC-ZQZ",
+  "name": "Maria Hermina de Jesus",
+  "slug": "maria-hermina-de-jesus-1907",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/"
+ },
  "spouses": [
   {
    "id": "EB-26-27-1-3-C2",
    "name": "Maria do Socorro de Sousa",
    "slug": "maria-do-socorro-de-sousa",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-socorro-de-sousa/"
+  },
+  {
+   "id": "GKFT-3PN",
+   "name": "Maria do Socorro de Sousa",
+   "slug": "maria-do-socorro-de-sousa-gkft-3pn",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-socorro-de-sousa-gkft-3pn/"
   }
  ],
  "children": [],

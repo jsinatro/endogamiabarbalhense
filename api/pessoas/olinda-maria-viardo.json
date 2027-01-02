@@ -1,0 +1,42 @@
+{
+ "id": "G2CS-8TV",
+ "slug": "olinda-maria-viardo",
+ "name": "Olinda Maria Viardo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G2Q9-7WF",
+   "name": "Antônio Francisco Viardo",
+   "slug": "antonio-francisco-viardo-1920",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-francisco-viardo-1920/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G2CS-C26",
+   "name": "Cleonide Maria Viardo",
+   "slug": "cleonide-maria-viardo-1960",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cleonide-maria-viardo-1960/"
+  },
+  {
+   "id": "G26X-Z6M",
+   "name": "Eunice Maria Viardo",
+   "slug": "eunice-maria-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eunice-maria-viardo/"
+  }
+ ],
+ "familySearchId": "G2CS-8TV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/olinda-maria-viardo/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

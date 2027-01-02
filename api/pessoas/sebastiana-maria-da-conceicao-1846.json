@@ -11,12 +11,22 @@
  "sex": "F",
  "birthDate": "1846",
  "birthYear": 1846,
- "birthPlace": "Sítio Cabiceira, Barbalha, Ceará, Brasil",
+ "birthPlace": "Sítio, Tamboril, Ceará, Brasil",
  "deathDate": "15 de fevereiro de 1874",
  "deathYear": 1874,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GG1T-7F6",
+  "name": "Saturnino José de Mello",
+  "slug": "saturnino-jose-de-mello",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-jose-de-mello/"
+ },
+ "mother": {
+  "id": "GG1T-PD4",
+  "name": "Joana Bezerra de Mello",
+  "slug": "joana-bezerra-de-mello-1821",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joana-bezerra-de-mello-1821/"
+ },
  "spouses": [
   {
    "id": "0",
@@ -40,19 +50,19 @@
   },
   {
    "id": "KLGC-CJR",
-   "name": "Joaquim Alves de Sousa",
+   "name": "Joaquim Alves de Souza",
    "slug": "joaquim-alves-de-sousa",
    "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
   },
   {
    "id": "KLGC-HYG",
-   "name": "Severo Alves de Sousa",
+   "name": "Severo Alves de Souza",
    "slug": "severo-alves-de-sousa-1865",
    "url": "https://endogamiabarbalhense.com.br/pessoas/severo-alves-de-sousa-1865/"
   },
   {
    "id": "KLGC-DM9",
-   "name": "Maria Sebastiana da Conceição",
+   "name": "Maria Sebastiana de Sousa",
    "slug": "maria-sebastiana-da-conceicao-1869",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-sebastiana-da-conceicao-1869/"
   }

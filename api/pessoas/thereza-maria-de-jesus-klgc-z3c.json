@@ -1,0 +1,42 @@
+{
+ "id": "KLGC-Z3C",
+ "slug": "thereza-maria-de-jesus-klgc-z3c",
+ "name": "Thereza Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1867",
+ "birthYear": 1867,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "antes de 1998",
+ "deathYear": 1998,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "KLGC-ZS7",
+   "name": "José Vidal de Lima",
+   "slug": "jose-vidal-de-lima-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vidal-de-lima-1883/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GK1M-C8Q",
+   "name": "Júlio Vidal de Lima",
+   "slug": "julio-vidal-de-lima-1906",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/julio-vidal-de-lima-1906/"
+  },
+  {
+   "id": "KLGC-ZQZ",
+   "name": "Maria Hermina de Jesus",
+   "slug": "maria-hermina-de-jesus-1907",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-hermina-de-jesus-1907/"
+  }
+ ],
+ "familySearchId": "KLGC-Z3C",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/thereza-maria-de-jesus-klgc-z3c/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

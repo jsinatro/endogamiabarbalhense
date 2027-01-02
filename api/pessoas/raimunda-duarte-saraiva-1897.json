@@ -1,0 +1,101 @@
+{
+ "id": "GG36-J2H",
+ "slug": "raimunda-duarte-saraiva-1897",
+ "name": "Raimunda Duarte Saraiva",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1897",
+ "birthYear": 1897,
+ "birthPlace": null,
+ "deathDate": "1967",
+ "deathYear": 1967,
+ "deathPlace": null,
+ "father": null,
+ "mother": {
+  "id": "G2ZX-R3G",
+  "name": "Maria Duarte Saraiva",
+  "slug": "maria-duarte-saraiva",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+ },
+ "spouses": [
+  {
+   "id": "KHCB-BND",
+   "name": "Manoel Duarte Saraiva",
+   "slug": "manoel-duarte-saraiva-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-duarte-saraiva-1890/"
+  }
+ ],
+ "children": [
+  {
+   "id": "M5PM-7QD",
+   "name": "Antonio Duarte Saraiva",
+   "slug": "antonio-duarte-saraiva-1917",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-duarte-saraiva-1917/"
+  },
+  {
+   "id": "GG36-P2X",
+   "name": "Maria Duarte Saraiva",
+   "slug": "maria-duarte-saraiva-1919",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva-1919/"
+  },
+  {
+   "id": "GG36-YM6",
+   "name": "José Duarte Saraiva",
+   "slug": "jose-duarte-saraiva-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-duarte-saraiva-1921/"
+  },
+  {
+   "id": "M5PM-74G",
+   "name": "Epitacio Duarte Saraiva",
+   "slug": "epitacio-duarte-saraiva-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/epitacio-duarte-saraiva-1924/"
+  },
+  {
+   "id": "GG3X-3PS",
+   "name": "Francisco Duarte Saraiva",
+   "slug": "francisco-duarte-saraiva-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-duarte-saraiva-1925/"
+  },
+  {
+   "id": "PCRV-HGG",
+   "name": "Francisca Duarte Saraiva",
+   "slug": "francisca-duarte-saraiva-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-duarte-saraiva-1926/"
+  },
+  {
+   "id": "GG3X-WBQ",
+   "name": "Maria Lica Duarte Saraiva",
+   "slug": "maria-lica-duarte-saraiva-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lica-duarte-saraiva-1927/"
+  },
+  {
+   "id": "GG3X-9P3",
+   "name": "Isaura Duarte Saraiva",
+   "slug": "isaura-duarte-saraiva-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/isaura-duarte-saraiva-1930/"
+  },
+  {
+   "id": "GG3X-DPJ",
+   "name": "Maria Milica Duarte Saraiva",
+   "slug": "maria-milica-duarte-saraiva-1932",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-milica-duarte-saraiva-1932/"
+  },
+  {
+   "id": "GG3X-3PG",
+   "name": "Edelzuita Duarte Saraiva",
+   "slug": "edelzuita-duarte-saraiva-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/edelzuita-duarte-saraiva-1934/"
+  },
+  {
+   "id": "GG36-YP3",
+   "name": "Francisca Duarte Saraiva",
+   "slug": "francisca-duarte-saraiva-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-duarte-saraiva-1938/"
+  }
+ ],
+ "familySearchId": "GG36-J2H",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-duarte-saraiva-1897/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

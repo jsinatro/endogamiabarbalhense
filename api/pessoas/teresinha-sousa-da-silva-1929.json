@@ -1,7 +1,7 @@
 {
  "id": "G13Q-BJT",
  "slug": "teresinha-sousa-da-silva-1929",
- "name": "Teresinha Sousa da Silva",
+ "name": "Teresinha Souza da Silva",
  "alternateNames": [
   "Tereza"
  ],
@@ -30,9 +30,58 @@
    "name": "Manoel Miguel da Silva",
    "slug": "manoel-miguel-da-silva",
    "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-miguel-da-silva/"
+  },
+  {
+   "id": "G13Q-DKB",
+   "name": "Manoel Miguel da Silva",
+   "slug": "manoel-miguel-da-silva-g13q-dkb",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-miguel-da-silva-g13q-dkb/"
   }
  ],
- "children": [],
+ "children": [
+  {
+   "id": "G1GP-NQC",
+   "name": "Antônio",
+   "slug": "antonio",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio/"
+  },
+  {
+   "id": "G1GP-7QR",
+   "name": "Eliane",
+   "slug": "eliane",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eliane/"
+  },
+  {
+   "id": "G1GP-SZR",
+   "name": "José",
+   "slug": "jose",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose/"
+  },
+  {
+   "id": "G1GP-MQM",
+   "name": "Maria",
+   "slug": "maria-g1gp-mqm",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-g1gp-mqm/"
+  },
+  {
+   "id": "G1GP-M2L",
+   "name": "Sebastião",
+   "slug": "sebastiao",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao/"
+  },
+  {
+   "id": "G1GG-JGQ",
+   "name": "Severina",
+   "slug": "severina",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severina/"
+  },
+  {
+   "id": "G1GG-R43",
+   "name": "Socorro",
+   "slug": "socorro-g1gg-r43",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/socorro-g1gg-r43/"
+  }
+ ],
  "familySearchId": "G13Q-BJT",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/teresinha-sousa-da-silva-1929/",

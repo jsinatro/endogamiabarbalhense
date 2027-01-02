@@ -1,0 +1,66 @@
+{
+ "id": "GHLQ-JRW",
+ "slug": "vicente-lopes-machado-1904",
+ "name": "Vicente Lopes Machado",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1904",
+ "birthYear": 1904,
+ "birthPlace": null,
+ "deathDate": "1975",
+ "deathYear": 1975,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GJSX-WB3",
+   "name": "Maria Saraiva Carvalho",
+   "slug": "maria-saraiva-carvalho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-carvalho/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PZBC-2Y2",
+   "name": "Luis Lopes Neto",
+   "slug": "luis-lopes-neto-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/luis-lopes-neto-1924/"
+  },
+  {
+   "id": "GPRW-XX1",
+   "name": "Vicente Lopes Filho",
+   "slug": "vicente-lopes-filho-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lopes-filho-1926/"
+  },
+  {
+   "id": "GJSF-MKN",
+   "name": "Quintinho Lopes Saraiva",
+   "slug": "quintinho-lopes-saraiva-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/quintinho-lopes-saraiva-1931/"
+  },
+  {
+   "id": "GJSX-DST",
+   "name": "Terezinha Lopes Saraiva",
+   "slug": "terezinha-lopes-saraiva-1935",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/terezinha-lopes-saraiva-1935/"
+  },
+  {
+   "id": "GJSX-GY4",
+   "name": "Antonio Lopes Saraiva",
+   "slug": "antonio-lopes-saraiva-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-lopes-saraiva-1943/"
+  },
+  {
+   "id": "GJSX-2R8",
+   "name": "Francisco Lopes Saraiva",
+   "slug": "francisco-lopes-saraiva-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-lopes-saraiva-1947/"
+  }
+ ],
+ "familySearchId": "GHLQ-JRW",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lopes-machado-1904/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

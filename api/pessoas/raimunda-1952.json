@@ -1,0 +1,32 @@
+{
+ "id": "PFD2-T7P",
+ "slug": "raimunda-1952",
+ "name": "Raimunda",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1952",
+ "birthYear": 1952,
+ "birthPlace": null,
+ "deathDate": "1955",
+ "deathYear": 1955,
+ "deathPlace": null,
+ "father": {
+  "id": "GPX3-QPJ",
+  "name": "João Soares da Costa",
+  "slug": "joao-soares-da-costa-1914",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-da-costa-1914/"
+ },
+ "mother": {
+  "id": "GPX3-XNP",
+  "name": "Francisca Firmino de Sousa",
+  "slug": "francisca-firmino-de-sousa-1915",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-firmino-de-sousa-1915/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PFD2-T7P",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1952/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

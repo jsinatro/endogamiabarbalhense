@@ -1,0 +1,32 @@
+{
+ "id": "PMBP-KTD",
+ "slug": "terezio-saraiva-de-alencar-1928",
+ "name": "Terézio Saraiva de Alencar",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1928",
+ "birthYear": 1928,
+ "birthPlace": null,
+ "deathDate": "2006",
+ "deathYear": 2006,
+ "deathPlace": null,
+ "father": {
+  "id": "GPVH-2HR",
+  "name": "Antônio Saraiva de Araújo",
+  "slug": "antonio-saraiva-de-araujo-1888",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-araujo-1888/"
+ },
+ "mother": {
+  "id": "PXGD-ZYJ",
+  "name": "Olindina Saraiva de Araújo",
+  "slug": "olindina-saraiva-de-araujo-1902",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/olindina-saraiva-de-araujo-1902/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PMBP-KTD",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/terezio-saraiva-de-alencar-1928/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

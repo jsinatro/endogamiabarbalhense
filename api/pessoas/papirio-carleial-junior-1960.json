@@ -7,10 +7,15 @@
  "birthDate": "1960",
  "birthYear": 1960,
  "birthPlace": null,
- "deathDate": "25 de setembro de 1960",
+ "deathDate": "1960",
  "deathYear": 1960,
  "deathPlace": null,
- "father": null,
+ "father": {
+  "id": "LBQB-HZK",
+  "name": "Papírio Carleial",
+  "slug": "papirio-carleial-1916",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/papirio-carleial-1916/"
+ },
  "mother": null,
  "spouses": [],
  "children": [],

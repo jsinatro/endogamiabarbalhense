@@ -1,0 +1,32 @@
+{
+ "id": "PWTZ-34W",
+ "slug": "raimundo-1919",
+ "name": "Raimundo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1919",
+ "birthYear": 1919,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "27 de outubro de 1919",
+ "deathYear": 1919,
+ "deathPlace": "Missão Velha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-J9W",
+  "name": "João Manoel Alves",
+  "slug": "joao-manoel-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+ },
+ "mother": {
+  "id": "GDK3-XY7",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PWTZ-34W",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-1919/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

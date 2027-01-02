@@ -79,23 +79,29 @@ def years(p):
 def slugify(name):
     s=re.sub(r'[^a-z0-9]+','-',norm(name)).strip('-')
     return s or 'pessoa'
-def assign_slugs(people):
-    # Slug legível com ano de nascimento; colisão resolve com o ID, sempre igual entre execuções.
+def assign_slugs(people,previous=None):
+    # Endereço já publicado não muda. Quem entra ganha slug legível com ano;
+    # colisão resolve com o ID, sempre igual entre execuções.
+    slugs={}
+    taken=set()
+    for i,slug in (previous or {}).items():
+        if i in people and slug not in taken:
+            slugs[i]=slug; taken.add(slug)
     bases={}
     for i,p in people.items():
+        if i in slugs: continue
         base=slugify(p['name'])
         if base=='pessoa':base='pessoa-'+slugify(i)
         base+=(f"-{p['birthYear']}" if p.get('birthYear') else '')
         bases.setdefault(base,[]).append(i)
-    slugs={}
     for base,ids in bases.items():
-        for n,i in enumerate(sorted(ids)):
-            if n==0: slugs[i]=base
-            else:
+        for i in sorted(ids):
+            cand=base
+            if cand in taken:
                 cand=base+'-'+slugify(i)
                 k=2
-                while cand in slugs.values(): cand=f'{base}-{slugify(i)}-{k}';k+=1
-                slugs[i]=cand
+                while cand in taken: cand=f'{base}-{slugify(i)}-{k}';k+=1
+            slugs[i]=cand; taken.add(cand)
     assert len(set(slugs.values()))==len(slugs)
     return slugs
 
@@ -220,7 +226,12 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     if '0' not in people:raise ValueError('Catálogo público sem registro elegível do Capitão Reinaldo.')
     aliases=db.get('legacyIds',{})
     bios={aliases.get(i,i):b for i,b in parse_bios(bio_text).items() if b and aliases.get(i,i) in people}
-    slugs=assign_slugs(people)
+    previous_slugs={}
+    slugs_file=Path(base)/'data/pessoas-slugs.json'
+    if slugs_file.is_file():
+        try: previous_slugs=json.loads(slugs_file.read_text(encoding='utf-8'))
+        except Exception: previous_slugs={}
+    slugs=assign_slugs(people,previous_slugs)
     stats=catalog_stats(people)
     # Nome vazio ou só pontuação no catálogo (ex.: '.') vira 'Nome não registrado'
     # na exibição pública. O dado de origem e o endereço atual não mudam:

@@ -1,0 +1,46 @@
+{
+ "id": "GPRW-XX1",
+ "slug": "vicente-lopes-filho-1926",
+ "name": "Vicente Lopes Filho",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1926",
+ "birthYear": 1926,
+ "birthPlace": null,
+ "deathDate": "1968",
+ "deathYear": 1968,
+ "deathPlace": null,
+ "father": {
+  "id": "GHLQ-JRW",
+  "name": "Vicente Lopes Machado",
+  "slug": "vicente-lopes-machado-1904",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lopes-machado-1904/"
+ },
+ "mother": {
+  "id": "GJSX-WB3",
+  "name": "Maria Saraiva Carvalho",
+  "slug": "maria-saraiva-carvalho",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-carvalho/"
+ },
+ "spouses": [
+  {
+   "id": "GPRW-XP4",
+   "name": "Maria Lopes Filho",
+   "slug": "maria-lopes-filho",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-lopes-filho/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPRW-MX7",
+   "name": "Carlos Edilton Lopes",
+   "slug": "carlos-edilton-lopes-1963",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlos-edilton-lopes-1963/"
+  }
+ ],
+ "familySearchId": "GPRW-XX1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-lopes-filho-1926/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

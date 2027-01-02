@@ -32,13 +32,13 @@
  "spouses": [
   {
    "id": "GDCS-7TJ",
-   "name": "Jerônimo Alves de Sousa",
+   "name": "Jerônimo Alves de Souza",
    "slug": "jeronimo-alves-de-sousa-1885",
    "url": "https://endogamiabarbalhense.com.br/pessoas/jeronimo-alves-de-sousa-1885/"
   },
   {
    "id": "GLJW-XLF",
-   "name": "Benjamin Duarte Pinheiro",
+   "name": "Benjamin Saraiva da Silva",
    "slug": "benjamin-duarte-pinheiro",
    "url": "https://endogamiabarbalhense.com.br/pessoas/benjamin-duarte-pinheiro/"
   },
@@ -47,6 +47,12 @@
    "name": "Pedro Duarte Pinheiro",
    "slug": "pedro-duarte-pinheiro",
    "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-duarte-pinheiro/"
+  },
+  {
+   "id": "GTQP-L49",
+   "name": "Pedro Saraiva da Silva",
+   "slug": "pedro-saraiva-da-silva-gtqp-l49",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-saraiva-da-silva-gtqp-l49/"
   }
  ],
  "children": [

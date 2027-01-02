@@ -12,7 +12,7 @@
  "deathPlace": "Ceará, Brasil",
  "father": {
   "id": "MQRB-PFT",
-  "name": "Dario Alves de Sousa",
+  "name": "Dario Alves De Souza",
   "slug": "dario-alves-de-sousa-1862",
   "url": "https://endogamiabarbalhense.com.br/pessoas/dario-alves-de-sousa-1862/"
  },
@@ -25,7 +25,7 @@
  "spouses": [
   {
    "id": "KZDG-DXH",
-   "name": "Maria da Penha dos Anjos",
+   "name": "Maria da Penha",
    "slug": "maria-da-penha-dos-anjos-1892",
    "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-penha-dos-anjos-1892/"
   }
@@ -33,13 +33,13 @@
  "children": [
   {
    "id": "MQRB-RQ9",
-   "name": "Luiz Alves de Sousa",
+   "name": "Luiz",
    "slug": "luiz-alves-de-sousa-1913",
    "url": "https://endogamiabarbalhense.com.br/pessoas/luiz-alves-de-sousa-1913/"
   },
   {
    "id": "MQRB-R3W",
-   "name": "Emygdio Alves de Sousa",
+   "name": "Emygdio",
    "slug": "emygdio-alves-de-sousa-1912",
    "url": "https://endogamiabarbalhense.com.br/pessoas/emygdio-alves-de-sousa-1912/"
   }

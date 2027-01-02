@@ -10,8 +10,18 @@
  "deathDate": null,
  "deathYear": null,
  "deathPlace": null,
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GDJL-8DF",
+  "name": "Domingos Pereira",
+  "slug": "domingos-pereira",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/domingos-pereira/"
+ },
+ "mother": {
+  "id": "GDJL-GT4",
+  "name": "Catarina De Araujo",
+  "slug": "catarina-de-araujo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/catarina-de-araujo/"
+ },
  "spouses": [
   {
    "id": "GDZG-TJ6",
