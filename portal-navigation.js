@@ -64,6 +64,7 @@
   if(desktop&&!Array.from(desktop.querySelectorAll('a')).some(isBlogLink)){const a=makeBlogLink(),before=Array.from(desktop.querySelectorAll('a')).find(x=>x.hash==='#colabore');desktop.insertBefore(a,before?.closest('.eb-participate')||before||null)}
   if(sheet&&!Array.from(sheet.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(sheet.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/'));const link=makeBlogLink();sheet.insertBefore(link,book||null);if(book)book.querySelector('span').textContent='Minha árvore genealógica'}
   const footerLinks=document.querySelector('.eb-footer-actions');
+  if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(a=>a.pathname==='/sobre-o-autor/')){const a=document.createElement('a');a.href='/sobre-o-autor/';a.textContent='Sobre o autor →';footerLinks.append(a)}
   if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(isBlogLink)){const book=Array.from(footerLinks.querySelectorAll('a')).find(a=>a.pathname.endsWith('/livro-2/')),link=document.createElement('a');link.href=blogHref;link.textContent='Blog →';footerLinks.insertBefore(link,book||null);if(book)book.textContent='Minha árvore genealógica →'}
   const dossiersHref=new URL('/dossies/',location.origin).href;
   if(footerLinks&&!Array.from(footerLinks.querySelectorAll('a')).some(a=>a.href===dossiersHref)){const link=document.createElement('a');link.href=dossiersHref;link.textContent='Dossiês & Sites';footerLinks.insertBefore(link,footerLinks.querySelector('a'))}

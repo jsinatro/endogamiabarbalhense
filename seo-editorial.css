@@ -27,3 +27,5 @@
 .seo-bar{display:block;height:14px;background:#e3ece8;border-radius:7px;overflow:hidden}
 .seo-bar i{display:block;height:100%;background:#2d645c;border-radius:7px}
 .seo-bar-row b{text-align:right;color:#2d645c}
+
+.seo-seal{display:inline-block;background:#eaf2ee;border:1px solid #2d645c;color:#234f48;border-radius:999px;padding:2px 10px;font-weight:650;font-size:14px}
