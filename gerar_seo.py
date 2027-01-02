@@ -210,19 +210,6 @@ def ficha_seal(p,people):
     label='Ficha completa' if score>=5 else 'Ficha parcial' if score>=3 else 'Ficha em construção'
     return label,score,checks
 
-def ficha_seal(p,people):
-    """Selo de completude declarada: conta 6 campos do catálogo público.
-    Não é selo de fonte: o catálogo não traz fonte por fato."""
-    checks=[('data de nascimento',bool(p.get('birthDate'))),
-            ('local de nascimento',bool(p.get('birthPlace'))),
-            ('data de falecimento',bool(p.get('deathDate'))),
-            ('local de falecimento',bool(p.get('deathPlace'))),
-            ('pai identificado',p.get('fatherId') in people),
-            ('mãe identificada',p.get('motherId') in people)]
-    score=sum(ok for _,ok in checks)
-    label='Ficha completa' if score>=5 else 'Ficha parcial' if score>=3 else 'Ficha em construção'
-    return label,score,checks
-
 def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
     year=datetime.date.today().year
     people={str(i):p for i,p in db.get('individuals',{}).items() if re.fullmatch(r'[A-Za-z0-9-]+',str(i)) and eligible(p)}
@@ -311,26 +298,6 @@ def generate(db,bio_text,gallery,template,base=BASE,post_overrides=None):
         for label,ids in [('Pais',[p.get('fatherId'),p.get('motherId')]),('Cônjuges',p.get('spouseIds',[])),('Filhos no catálogo histórico',p.get('childrenIds',[]))]:
             links=[person_link(j) for j in ids if j in people]
             if links:body+=f'<h2>{label}</h2><ul class="seo-list">'+''.join('<li>'+x+'</li>' for x in links)+'</ul>'
-        # Como sei disso: completude declarada, sem fingir fonte por fato.
-        seal,score,checks=ficha_seal(p,people)
-        have=[label for label,ok in checks if ok]
-        missing=[label for label,ok in checks if not ok]
-        body+='<h2>Como sei disso</h2>'
-        body+=f'<p><span class="seo-seal">{seal}</span> {score} de 6 campos principais preenchidos no catálogo público: '+(', '.join(have) if have else 'nenhum ainda')+'.</p>'
-        if missing:
-            body+='<p>Ainda falta: '+', '.join(missing)+'.</p>'
-        # Gancho para fontes: se o catálogo um dia trouxer p['sources'], elas aparecem aqui.
-        sources=p.get('sources') or []
-        if sources:
-            body+='<p>Fontes registradas para esta ficha:</p><ul class="seo-list">'+''.join('<li>'+esc(s)+'</li>' for s in sources)+'</ul>'
-        else:
-            body+='<p>O catálogo público ainda não traz a fonte de cada fato desta ficha — as fontes ficam na minha pesquisa e entram aqui conforme eu as publico. O selo acima mede completude da ficha, não prova documental. Veja o critério na <a href="/metodologia.html">metodologia</a> e os tipos de fonte em <a href="/fontes-do-cariri/">Fontes do Cariri</a>.</p>'
-        if i in bios:
-            body+='<p>Há um <a href="#biografia">texto biográfico</a> sobre esta pessoa nesta página, escrito a partir do acervo.</p>'
-        if p.get('familySearchId'):
-            body+=f'<p><a href="https://www.familysearch.org/tree/person/details/{quote(str(p["familySearchId"]),safe="-")}" target="_blank" rel="noopener noreferrer">Ver no FamilySearch</a> — o perfil correspondente na árvore colaborativa, onde parte dos registros pode ser conferida.</p>'
-        wa_text=quote(f'Olá, João! Quero sugerir uma correção na ficha de {name} (ID {i}) no Endogamia Barbalhense. A correção é: ___ . A fonte é: ___',safe='')
-        body+=f'<p>Encontrou erro ou tem documento que completa esta ficha? <a href="https://wa.me/5511996495465?text={wa_text}" target="_blank" rel="noopener noreferrer">Sugerir correção</a> — me diga a fonte, que é ela que faz a correção entrar.</p>'
         # Como sei disso: completude declarada, sem fingir fonte por fato.
         seal,score,checks=ficha_seal(p,people)
         have=[label for label,ok in checks if ok]
@@ -636,7 +603,7 @@ com fonte é o que faz este acervo crescer certo.</p>
               '<language>pt-BR</language><atom:link href="'+ORIGIN+'/sobrenomes/'+slugify(sn)+'/rss.xml" rel="self" type="application/rss+xml"/>'
               +''.join(items)+'</channel></rss>\n')
         files['sobrenomes/'+slugify(sn)+'/rss.xml']=feed.encode()
-    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Fontes e números</h2><p>Detalhei os tipos de fonte e onde pesquisar na página <a href="/fontes-do-cariri/">Fontes do Cariri</a>, e o que o catálogo revela sobre casamentos entre parentes em <a href="/endogamia-em-numeros/">Endogamia em números</a>.</p><p>As dúvidas mais comuns estão nas <a href="/perguntas-frequentes/">Perguntas frequentes</a>, e o catálogo público pode ser baixado em <a href="/dados-abertos/">Dados abertos</a>.</p><h2>O selo de completude das fichas</h2><p>Cada página de pessoa mostra um selo — <strong>ficha completa</strong>, <strong>ficha parcial</strong> ou <strong>ficha em construção</strong> — contando quantos destes seis campos estão preenchidos no catálogo público: data e local de nascimento, data e local de falecimento, pai identificado e mãe identificada. Completa é 5 ou 6 campos; parcial, 3 ou 4; em construção, 0 a 2. O selo mede completude, não prova: o catálogo público ainda não traz a fonte de cada fato, e eu não vou fingir que traz. As fontes ficam na minha pesquisa e entram nas fichas conforme eu as publico; enquanto isso, o bloco “Como sei disso” de cada página diz o que a ficha tem, o que falta e onde conferir.</p><h2>O selo de completude das fichas</h2><p>Cada página de pessoa mostra um selo — <strong>ficha completa</strong>, <strong>ficha parcial</strong> ou <strong>ficha em construção</strong> — contando quantos destes seis campos estão preenchidos no catálogo público: data e local de nascimento, data e local de falecimento, pai identificado e mãe identificada. Completa é 5 ou 6 campos; parcial, 3 ou 4; em construção, 0 a 2. O selo mede completude, não prova: o catálogo público ainda não traz a fonte de cada fato, e eu não vou fingir que traz. As fontes ficam na minha pesquisa e entram nas fichas conforme eu as publico; enquanto isso, o bloco “Como sei disso” de cada página diz o que a ficha tem, o que falta e onde conferir.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
+    page('metodologia.html','Metodologia e fontes','Conheça os critérios documentais, a proteção do acervo e a identificação de parentescos.',intro('Metodologia e fontes','Como é organizada e validada a pesquisa histórica do Endogamia Barbalhense.')+'''<h2>Fontes documentais</h2><p>Registros eclesiásticos e civis, fotografias de família, documentos históricos e relatos são pistas para a investigação. A identificação deve considerar livro, folha, data, localidade e instituição de guarda, quando conhecidos.</p><h2>Validação de vínculos</h2><p>O catálogo público deriva do GEDCOM mestre mantido pelo pesquisador. O Atlas apresenta os vínculos registrados, que podem ser corrigidos diante de novas evidências. Homônimos e grafias divergentes exigem análise cuidadosa.</p><h2>Privacidade</h2><p>A edição pública contém apenas registros com falecimento ou sepultamento registrado. Pessoas vivas, protegidas ou sem comprovação de falecimento ficam fora do catálogo e de seus vínculos públicos. O arquivo GEDCOM mestre permanece privado.</p><h2>Como citar</h2><p>Indique Endogamia Barbalhense, título da ficha ou artigo, endereço permanente e data de consulta. Sempre que possível, cite a fonte documental original.</p><h2>Fontes e números</h2><p>Detalhei os tipos de fonte e onde pesquisar na página <a href="/fontes-do-cariri/">Fontes do Cariri</a>, e o que o catálogo revela sobre casamentos entre parentes em <a href="/endogamia-em-numeros/">Endogamia em números</a>.</p><p>As dúvidas mais comuns estão nas <a href="/perguntas-frequentes/">Perguntas frequentes</a>, e o catálogo público pode ser baixado em <a href="/dados-abertos/">Dados abertos</a>.</p><h2>O selo de completude das fichas</h2><p>Cada página de pessoa mostra um selo — <strong>ficha completa</strong>, <strong>ficha parcial</strong> ou <strong>ficha em construção</strong> — contando quantos destes seis campos estão preenchidos no catálogo público: data e local de nascimento, data e local de falecimento, pai identificado e mãe identificada. Completa é 5 ou 6 campos; parcial, 3 ou 4; em construção, 0 a 2. O selo mede completude, não prova: o catálogo público ainda não traz a fonte de cada fato, e eu não vou fingir que traz. As fontes ficam na minha pesquisa e entram nas fichas conforme eu as publico; enquanto isso, o bloco “Como sei disso” de cada página diz o que a ficha tem, o que falta e onde conferir.</p><h2>Colaboração</h2><p>Envie informações, fotografias ou correções com sua procedência e autorização quando necessária.</p><p><a class="seo-button" href="/#colabore">Colabore com a pesquisa</a></p>''')
     redirect('livro/','/ramo-do-autor/');redirect('livro-2/','/ramo-do-autor/')
     redirect('arvore/','/arvore.html')
     redirect('descobrindo-nossas-raizes-trisavos-e-tios-bisavos-maternos/','/ramo-do-autor/')
