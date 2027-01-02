@@ -1,14 +1,14 @@
 {
- "id": "PX2Q-174",
+ "id": "PXVG-46R",
  "slug": "ignacia-francisca-saraiva",
  "name": "Ignácia Francisca Saraiva",
  "alternateNames": [],
  "sex": "F",
- "birthDate": null,
- "birthYear": null,
+ "birthDate": "aproximadamente 1835",
+ "birthYear": 1835,
  "birthPlace": null,
- "deathDate": null,
- "deathYear": null,
+ "deathDate": "aproximadamente 1880",
+ "deathYear": 1880,
  "deathPlace": null,
  "father": null,
  "mother": null,
@@ -18,12 +18,18 @@
    "name": "Francisco Saraiva de Souza",
    "slug": "francisco-saraiva-de-souza",
    "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-souza/"
+  },
+  {
+   "id": "PXVG-Y5R",
+   "name": "Antônio Bezerra de Meneses",
+   "slug": "antonio-bezerra-de-meneses",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-bezerra-de-meneses/"
   }
  ],
  "children": [],
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/ignacia-francisca-saraiva/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

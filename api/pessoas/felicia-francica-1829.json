@@ -4,12 +4,12 @@
  "name": "Felicia Francica",
  "alternateNames": [],
  "sex": "F",
- "birthDate": "4 de febrero de 1829",
+ "birthDate": "4 de fevereiro de 1829",
  "birthYear": 1829,
- "birthPlace": "Briatico, Catanzaro, Calabria, Italia",
- "deathDate": "10 de junio de 1904",
+ "birthPlace": "Briatico, Catanzaro, Calabria, Itália",
+ "deathDate": "10 de junho de 1904",
  "deathYear": 1904,
- "deathPlace": "Briatico, Catanzaro, Calabria, Italia",
+ "deathPlace": "Briatico, Catanzaro, Calabria, Itália",
  "father": {
   "id": "EB-EXT-21416",
   "name": "Francesco Francica",
@@ -41,6 +41,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/felicia-francica-1829/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }
