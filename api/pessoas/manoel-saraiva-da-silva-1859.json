@@ -14,12 +14,7 @@
  "deathDate": "aproximadamente 1927",
  "deathYear": 1927,
  "deathPlace": "Exu, Pernambuco, Brasil",
- "father": {
-  "id": "P83Z-QX1",
-  "name": "Saraivas do Crato",
-  "slug": "saraivas-do-crato",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-crato/"
- },
+ "father": null,
  "mother": null,
  "spouses": [
   {
@@ -39,6 +34,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-saraiva-da-silva-1859/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

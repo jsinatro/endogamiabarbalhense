@@ -10,20 +10,9 @@
  "deathDate": "antes de 1845",
  "deathYear": 1845,
  "deathPlace": "Crato, Ceará, Brasil",
- "father": {
-  "id": "PZRP-5KH",
-  "name": "Saraivas do Rio Grande do Norte",
-  "slug": "saraivas-do-rio-grande-do-norte",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/saraivas-do-rio-grande-do-norte/"
- },
+ "father": null,
  "mother": null,
  "spouses": [
-  {
-   "id": "P8GS-SS1",
-   "name": "OUTROS PROVÁVEIS FILHOS DE LOURENÇO QUE AINDA NÃO FORAM CONFIRMADOS",
-   "slug": "outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados",
-   "url": "https://endogamiabarbalhense.com.br/pessoas/outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados/"
-  },
   {
    "id": "P8GS-H24",
    "name": "Brigida Pereira de Luna",
@@ -174,6 +163,6 @@
  "familySearchId": null,
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/lourenco-saraiva-da-silva/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }

@@ -16,12 +16,7 @@
   "slug": "joaquim-antonio-de-sousa-1883",
   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-antonio-de-sousa-1883/"
  },
- "mother": {
-  "id": "PCYW-CKZ",
-  "name": "Maria Duarte de Sousa",
-  "slug": "maria-duarte-de-sousa-1896",
-  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-de-sousa-1896/"
- },
+ "mother": null,
  "spouses": [
   {
    "id": "LCZB-HPX",
@@ -59,6 +54,6 @@
  "familySearchId": "GHTP-FZ5",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-joaquim-de-sousa-1897/",
- "catalogVersion": "2026-12-15",
+ "catalogVersion": "2027-01-02",
  "license": "CC BY 4.0 — cite Endogamia Barbalhense"
 }
