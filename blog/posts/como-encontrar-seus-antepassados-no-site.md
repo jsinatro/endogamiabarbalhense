@@ -16,7 +16,7 @@ Na ficha, a aba Pessoa e família mostra os dados e os vínculos disponíveis. A
 
 ## 3. Descubra como vocês se ligam
 
-Use Parentesco para comparar duas pessoas do catálogo ou explorar a ligação com o Capitão Reinaldo Alves de Sousa. O caminho exibido representa os vínculos já registrados na pesquisa, e pode haver conexões que ainda não foram documentadas.
+Use Parentesco para comparar duas pessoas do catálogo ou explorar a ligação com o [Capitão Reinaldo Alves de Sousa](/pessoas/reinaldo-alves-de-sousa-1840/). O caminho exibido representa os vínculos já registrados na pesquisa, e pode haver conexões que ainda não foram documentadas.
 
 ## 4. Compartilhe a descoberta
 

@@ -5,6 +5,57 @@
   // Um único service worker para todas as páginas, sem alternar a URL de registro.
   if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});
   const more=mobile.querySelector('details'), chrome=[header,mobile];
+  const onDossies=location.pathname.startsWith('/dossies/');
+  if(!onDossies){
+    if(!document.querySelector('link[rel="manifest"]')){const l=document.createElement('link');l.rel='manifest';l.href='/manifest.webmanifest';document.head.append(l)}
+    // "Meu ramo" virou "Encontre seu ramo"; o endereço antigo continua valendo.
+    for(const a of document.querySelectorAll('a[href$="#meu-ramo"]')){const s=a.querySelector('span');if(s&&s.textContent.trim()==='Meu ramo')s.textContent='Encontre seu ramo'}
+    for(const a of document.querySelectorAll('.eb-footer-actions a')){try{if(new URL(a.href,location.href).pathname.replace(/\/+$/,'')==='/nta')a.textContent='Ferramentas NTA — projeto irmão →'}catch{}}
+    // Apoio: copiar a chave, valores sugeridos e destino do apoio.
+    if(!document.querySelector('.eb-support')){const about=document.querySelector('.eb-footer-about');if(about){const d=document.createElement('details');d.className='eb-support';d.id='apoio-projeto';d.innerHTML='<summary>☕ Apoio à pesquisa</summary><div class="eb-support-body"><p>Contribuições espontâneas ajudam a preservar o acervo, ampliar a pesquisa documental e manter o Endogamia Barbalhense independente.</p><p><strong>Pix (e-mail):</strong> <code class="eb-support-key">aojotronasi@gmail.com</code></p></div>';about.append(d)}}
+    const supportBody=document.querySelector('.eb-support-body');
+    if(supportBody&&!supportBody.querySelector('[data-copy-pix]')){
+      const key='aojotronasi@gmail.com';
+      const extra=document.createElement('div');
+      extra.innerHTML='<p>Se quiser, um café de R$ 10, R$ 25 ou R$ 50 já ajuda — ou outro valor, sem compromisso. O apoio vai para manter o site no ar, preservar fotos e documentos e seguir pesquisando nos arquivos.</p><p><button type="button" class="eb-copy-pix" data-copy-pix>Copiar chave Pix</button> <span role="status" data-pix-feedback></span></p>';
+      supportBody.append(extra);
+      extra.querySelector('[data-copy-pix]').addEventListener('click',async()=>{
+        const fb=extra.querySelector('[data-pix-feedback]');
+        try{await navigator.clipboard.writeText(key);fb.textContent='Chave copiada. Obrigado!'}
+        catch{fb.textContent='Copie a chave: '+key}
+      });
+    }
+    // Como citar na página da pessoa, com o ID visível.
+    const personMatch=location.pathname.match(/^\/pessoas\/([^/]+)\/$/);
+    const ld=document.querySelector('script[type="application/ld+json"]');
+    if(personMatch&&ld){
+      try{
+        const data=JSON.parse(ld.textContent);
+        if(data['@type']==='Person'){
+          fetch('/data/pessoas-slugs.json').then(r=>r.ok?r.json():null).then(map=>{
+            const id=map?Object.keys(map).find(k=>map[k]===personMatch[1]):null;
+            const main=document.querySelector('main.seo-main')||document.querySelector('main');
+            const lede=main?.querySelector('.seo-lede');
+            if(!main||main.querySelector('[data-cite-person]'))return;
+            const years=[data.birthDate,data.deathDate].map(v=>String(v||'').slice(0,4)).filter(Boolean).join('–');
+            const box=document.createElement('p');box.className='eb-cite-box';
+            if(id)box.append(Object.assign(document.createElement('span'),{textContent:'ID '+id+' · '}));
+            const btn=document.createElement('button');btn.type='button';btn.className='eb-copy-pix';btn.dataset.citePerson='';btn.textContent='Como citar';
+            const fb=document.createElement('span');fb.setAttribute('role','status');
+            btn.addEventListener('click',async()=>{
+              const today=new Date().toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'});
+              const cite=data.name+(years?' ('+years+')':'')+'. Endogamia Barbalhense. '+location.origin+location.pathname+' Acesso em '+today+'.'+(id?' ID '+id+'.':'');
+              try{await navigator.clipboard.writeText(cite);fb.textContent=' Citação copiada.'}
+              catch{fb.textContent=' '+cite}
+            });
+            box.append(btn,fb);
+            if(lede)lede.after(box);else main.prepend(box);
+          }).catch(()=>{});
+        }
+      }catch{}
+    }
+  }
+
   // Blog em toda a navegação, inclusive páginas editoriais geradas anteriormente.
   const blogHref=new URL('/blog/',location.origin).href;
   const makeBlogLink=()=>{const a=document.createElement('a');a.href=blogHref;a.innerHTML="<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM4 17h15M8 8h7M8 12h7\"/></svg><span>Blog</span>";return a};
@@ -22,14 +73,13 @@
   const isNtaLink=a=>{try{const u=new URL(a.href,location.href);return u.origin===location.origin&&u.pathname.replace(/\/+$/,'')==='/nta'}catch{return false}};
   const makeNtaLink=(mobile=false)=>{
     const a=document.createElement('a');a.className='eb-independent-project';a.href=ntaHref;
-    a.setAttribute('aria-label','Abrir as ferramentas independentes do Núcleo de Tecnologia Ancestral');
-    a.title='Projeto independente: Núcleo de Tecnologia Ancestral';
-    a.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v4H4zM14 15h6v4h-6z"/></svg><span>'+(mobile?'Ferramentas NTA':'NTA')+'</span>';
+    a.setAttribute('aria-label','Abrir as ferramentas do NTA, projeto irmão do Endogamia Barbalhense');
+    a.title='Projeto irmão: Núcleo de Tecnologia Ancestral';
+    a.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v4H4zM14 15h6v4h-6z"/></svg><span>'+'Ferramentas NTA — projeto irmão'+'</span>';
     return a;
   };
   for(const container of [desktop,sheet])if(container)container.querySelectorAll('a').forEach(a=>{if(isNtaLink(a))a.remove()});
-  if(desktop){const a=makeNtaLink(),participate=desktop.querySelector('.eb-participate');desktop.insertBefore(a,participate||null)}
-  if(sheet){const a=makeNtaLink(true),participate=sheet.querySelector('.eb-participate');sheet.insertBefore(a,participate||null)}
+  for(const container of [desktop,sheet]){if(!container)continue;const menu=container.querySelector('.eb-participate-menu');const a=makeNtaLink(container===sheet);if(menu)menu.append(a);else container.append(a)}
 
   // Um único menu de participação, inclusive em páginas editoriais antigas.
   const participationHTML="<details class=\"eb-participate\"><summary><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z\"/></svg><span>Participe</span><svg class=\"eb-participate-chevron\" viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><div class=\"eb-participate-menu\"><a href=\"/#colabore\">Colabore com a pesquisa</a><a href=\"/dossies/\">Dossiês &amp; Sites Familiares</a><a href=\"/#apoio-projeto\">Apoie o projeto</a></div></details>";
@@ -85,7 +135,8 @@
   const home=body.classList.contains('memorial-home'), gallery=body.classList.contains('memorial-gallery'), authorBranch=body.classList.contains('eb-author-branch');
   const views=home?Array.from(document.querySelectorAll('main#inicio > section')):[];
   const keys=new Set(views.map(v=>v.dataset.view||v.id));
-  const route=()=>keys.has(location.hash.slice(1))?location.hash.slice(1):'inicio';
+  const aliases={'encontre-seu-ramo':'meu-ramo','raizes':'meu-ramo'};
+  const route=()=>{const h=aliases[location.hash.slice(1)]||location.hash.slice(1);return keys.has(h)?h:'inicio'};
   let current='';
   function select(key,reset){
     if(home){
@@ -94,7 +145,7 @@
       body.dataset.portalView=key;
       for(const a of document.querySelectorAll('.family-tabs a'))a.toggleAttribute('aria-current',a.hash==='#'+key);
     }
-    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Ramo do Autor',parentesco:'Parentesco',colabore:'Colabore com a pesquisa'}[key]||'Início')):authorBranch?'Ramo do Autor':gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
+    const label=home?(['familias','ramos','descendencia'].includes(key)?'Famílias':({'meu-ramo':'Encontre seu ramo',parentesco:'Parentesco',colabore:'Colabore com a pesquisa'}[key]||'Início')):authorBranch?'Ramo do Autor':gallery?'Galeria':body.classList.contains('memorial-acervo')?'Árvore':body.classList.contains('eb-blog')?'Blog':'';
     for(const a of document.querySelectorAll('.eb-nav a,.eb-mobile-nav a')){
       if(a.textContent.trim()===label||a.hash==='#apoio-projeto'&&location.hash==='#apoio-projeto')a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
@@ -112,7 +163,7 @@
       const a=e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
       const u=new URL(a.href),base=new URL('./',location.href);
       if(u.origin!==base.origin||![base.pathname,base.pathname+'index.html'].includes(u.pathname)||u.search!==''&&u.search!==location.search)return;
-      const key=u.hash.slice(1)||'inicio';if(!keys.has(key))return;
+      const key=aliases[u.hash.slice(1)]||u.hash.slice(1)||'inicio';if(!keys.has(key))return;
       e.preventDefault();
       if(key!==current||location.hash!==u.hash)history.pushState(null,'',u.pathname+u.search+u.hash);
       select(key,true);

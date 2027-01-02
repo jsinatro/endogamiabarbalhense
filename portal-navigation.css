@@ -496,3 +496,9 @@ body .eb-participate-chevron{display:inline-flex;align-items:center;flex:none;tr
 body .eb-header .eb-participate>summary{line-height:1.25;height:100%}
 body.memorial-home #ramo-result .actions,body.memorial-home #meu-ramo .actions{margin-top:12px;gap:8px}
 body.memorial-editorial.eb-blog .blog-share button,body.memorial-editorial.eb-blog .blog-share a{min-height:40px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;line-height:1.2}
+
+/* Site em si: apoio, citação e âncoras do rodapé */
+.eb-copy-pix{font:inherit;font-weight:650;cursor:pointer;border:1px solid currentColor;border-radius:999px;padding:6px 14px;background:transparent;color:inherit}
+.eb-copy-pix:hover{opacity:.85}
+.eb-cite-box{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 18px}
+#apoio-projeto,#sobre,#contato{scroll-margin-top:90px}
