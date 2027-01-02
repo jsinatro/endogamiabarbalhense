@@ -653,6 +653,13 @@ com fonte é o que faz este acervo crescer certo.</p>
     # Maria Alves de Sousa (1885) GLV4-YLQ e GLV4-G7F são gêmeas: sem redirecionamento, cada uma com sua página.
     for slug,i in [('manoel-severino-de-sousa-1949','GDCS-N72'),('maria-de-lourdes-de-sousa-1937','GDPY-YH7'),('joao-saraiva-do-monte-1871-pf18-n8k','P6FT-1D7'),('maria-alves-de-sousa-1924','EB-EXT-21379'),('jose-alves-de-sousa-1860','PZMB-KYD'),('antonio-severino-de-sousa-1965','GDKT-KDD'),('manoel-alves-de-sousa-1900','G69W-M23')]:
         if i in people:redirect('pessoas/'+slug+'/',url_person(i))
+    # Fichas antigas fora do catálogo (agrupamentos e removidos): endereço
+    # antigo não volta a responder como ficha; vai para a ficha certa quando
+    # ela existe, senão para o índice de pessoas.
+    for slug,i in [('antonio-francisco-de-magalhaes-pxh7-jky','PXH7-JKY'),('damiana-maria-da-conceicao-1857','LDNG-S3D'),('ignacia-francisca-saraiva-pxvg-46r','PXVG-46R')]:
+        if i in people:redirect('pessoas/'+slug+'/',url_person(i))
+    for slug in ('antonia-alves-de-carvalho-leite-p48w-553','deolindos-do-ceara','deolindos-do-crato','izabel-saraiva-da-silva-1839','maisa-macedo-sousa-2011','maria-da-gloria-alves-1891','outros-provaveis-filhos-de-lourenco-que-ainda-nao-foram-confirmados','saraivas-crateus','saraivas-da-paraiba','saraivas-da-paraiba-pzbp-rf7','saraivas-da-silva-no-nordeste','saraivas-de-barbalha','saraivas-de-baturite','saraivas-do-crato','saraivas-do-piaui','saraivas-do-rio-grande-do-norte','saraivas-exu','saraivas-itapiuna','saraivas-lavras','saraivas-missao-velha'):
+        redirect('pessoas/'+slug+'/','/pessoas/')
     redirect('tag/sosa-stradonitz/','/numeracao-de-sosa-stradonitz/')
     redirect('tag/viardo/','/familias/viardo/')
     for slug,target in [('atlas','/arvore.html'),('ferramentas','/nta/'),('parentesco','/#parentesco'),('sobre','/#sobre'),('contato','/#contato'),('apoie','/#apoio-projeto'),('colabore','/#colabore'),('meu-ramo','/#meu-ramo'),('encontre-seu-ramo','/#meu-ramo')]:
@@ -676,6 +683,19 @@ def changes(db,bio_text,gallery,base=BASE,post_overrides=None):
         if re.fullmatch(r'(?:pessoas/[A-Za-z0-9-]+|(?:josefa-alves-de-sousa|reinaldo-severino-de-sousa|severo-de-sousa-lima-mestre-sousa))/index\.html|api/pessoas/[A-Za-z0-9-]+\.json',rel):
             path=base/rel
             if path.is_file():result[path]=None
+    # Resíduo anterior ao manifesto: ficha em /pessoas/ ou JSON em /api/pessoas/
+    # que o catálogo atual não gera não pode continuar respondendo como ficha.
+    pessoas_dir=base/'pessoas'
+    if pessoas_dir.is_dir():
+        for child in sorted(pessoas_dir.iterdir()):
+            rel='pessoas/'+child.name+'/index.html'
+            if child.is_dir() and rel not in generated and (child/'index.html').is_file():
+                result[child/'index.html']=('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Página transferida | Endogamia Barbalhense</title><link rel="canonical" href="'+ORIGIN+'/pessoas/"><meta http-equiv="refresh" content="0; url=/pessoas/"></head><body><p>Esta página mudou de endereço. <a href="/pessoas/">Acessar conteúdo</a>.</p></body></html>').encode()
+    api_dir=base/'api'/'pessoas'
+    if api_dir.is_dir():
+        for child in sorted(api_dir.glob('*.json')):
+            if 'api/pessoas/'+child.name not in generated:
+                result[child]=None
     return result
 
 def apply(changeset):

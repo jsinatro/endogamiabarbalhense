@@ -26,7 +26,7 @@ NEW_PATH = re.compile(
 )
 SEO_DELETE = re.compile(
     r"(?:pessoas/[A-Za-z0-9-]+|josefa-alves-de-sousa|reinaldo-severino-de-sousa"
-    r"|severo-de-sousa-lima-mestre-sousa)/index\.html"
+    r"|severo-de-sousa-lima-mestre-sousa)/index\.html|api/pessoas/[A-Za-z0-9-]+\.json"
 )
 SEO_ROUTE = re.compile(r"(?:[A-Za-z0-9-]+/)+index\.html")
 
