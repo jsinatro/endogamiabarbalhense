@@ -1,0 +1,166 @@
+{
+ "id": "GPVH-2HR",
+ "slug": "antonio-saraiva-de-araujo-1888",
+ "name": "Antônio Saraiva de Araújo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1888",
+ "birthYear": 1888,
+ "birthPlace": null,
+ "deathDate": "1977",
+ "deathYear": 1977,
+ "deathPlace": null,
+ "father": {
+  "id": "GPVH-WM6",
+  "name": "Sabino Dourado de Araújo",
+  "slug": "sabino-dourado-de-araujo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sabino-dourado-de-araujo/"
+ },
+ "mother": {
+  "id": "GPVH-NBX",
+  "name": "Brazilina Maria de Jesus",
+  "slug": "brazilina-maria-de-jesus-1863",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/brazilina-maria-de-jesus-1863/"
+ },
+ "spouses": [
+  {
+   "id": "GTGF-HD1",
+   "name": "Maria Francelina da Conceição",
+   "slug": "maria-francelina-da-conceicao-1883",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francelina-da-conceicao-1883/"
+  },
+  {
+   "id": "P87Q-G6Z",
+   "name": "Maria Saraiva Duarte",
+   "slug": "maria-saraiva-duarte-1890",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-duarte-1890/"
+  },
+  {
+   "id": "PXGD-ZYJ",
+   "name": "Olindina Saraiva de Araújo",
+   "slug": "olindina-saraiva-de-araujo-1902",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/olindina-saraiva-de-araujo-1902/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PFKJ-6JN",
+   "name": "José Saraiva de Araújo",
+   "slug": "jose-saraiva-de-araujo-1910",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-araujo-1910/"
+  },
+  {
+   "id": "P3BC-BD6",
+   "name": "José Saraiva Duarte de Freitas",
+   "slug": "jose-saraiva-duarte-de-freitas-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-duarte-de-freitas-1914/"
+  },
+  {
+   "id": "G288-Q1V",
+   "name": "José Saraiva de Alencar",
+   "slug": "jose-saraiva-de-alencar-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-alencar-1925/"
+  },
+  {
+   "id": "G25F-FDH",
+   "name": "Geraldo Saraiva de Araújo",
+   "slug": "geraldo-saraiva-de-araujo-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-saraiva-de-araujo-1927/"
+  },
+  {
+   "id": "PMBP-KTD",
+   "name": "Terézio Saraiva de Alencar",
+   "slug": "terezio-saraiva-de-alencar-1928",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/terezio-saraiva-de-alencar-1928/"
+  },
+  {
+   "id": "G25F-YVN",
+   "name": "Ildelfonso Saraiva de Araújo",
+   "slug": "ildelfonso-saraiva-de-araujo-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ildelfonso-saraiva-de-araujo-1930/"
+  },
+  {
+   "id": "G25N-74L",
+   "name": "Olindina Saraiva de Alencar",
+   "slug": "olindina-saraiva-de-alencar-1930",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/olindina-saraiva-de-alencar-1930/"
+  },
+  {
+   "id": "G288-ZXN",
+   "name": "José Duarte de Araújo",
+   "slug": "jose-duarte-de-araujo-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-duarte-de-araujo-1931/"
+  },
+  {
+   "id": "G28D-948",
+   "name": "Dorgival Saraiva de Alencar",
+   "slug": "dorgival-saraiva-de-alencar-1933",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dorgival-saraiva-de-alencar-1933/"
+  },
+  {
+   "id": "GPNR-W9X",
+   "name": "Sebastião Saraiva de Araújo",
+   "slug": "sebastiao-saraiva-de-araujo-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-saraiva-de-araujo-1934/"
+  },
+  {
+   "id": "GG2F-1J3",
+   "name": "Raymunda Saraiva de Alencar",
+   "slug": "raymunda-saraiva-de-alencar-1936",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raymunda-saraiva-de-alencar-1936/"
+  },
+  {
+   "id": "GTD5-6QL",
+   "name": "Valdecir Saraiva de Alencar",
+   "slug": "valdecir-saraiva-de-alencar-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/valdecir-saraiva-de-alencar-1938/"
+  },
+  {
+   "id": "G1JL-BXM",
+   "name": "Jamiro Saraiva de Alencar",
+   "slug": "jamiro-saraiva-de-alencar-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jamiro-saraiva-de-alencar-1940/"
+  },
+  {
+   "id": "PXGD-L66",
+   "name": "Geraldo Saraiva de Araújo",
+   "slug": "geraldo-saraiva-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-saraiva-de-araujo/"
+  },
+  {
+   "id": "PXGD-63K",
+   "name": "Jamil Saraiva de Araújo",
+   "slug": "jamil-saraiva-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jamil-saraiva-de-araujo/"
+  },
+  {
+   "id": "PXG6-4X8",
+   "name": "Maria Saraiva de Araújo",
+   "slug": "maria-saraiva-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-saraiva-de-araujo/"
+  },
+  {
+   "id": "PXG6-XX2",
+   "name": "Terezio Saraiva de Araújo",
+   "slug": "terezio-saraiva-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/terezio-saraiva-de-araujo/"
+  },
+  {
+   "id": "GPNR-357",
+   "name": "Valdeci Saraiva de Araújo",
+   "slug": "valdeci-saraiva-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/valdeci-saraiva-de-araujo/"
+  },
+  {
+   "id": "PXG6-QL4",
+   "name": "Zefinha Saraiva de Araújo",
+   "slug": "zefinha-saraiva-de-araujo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/zefinha-saraiva-de-araujo/"
+  }
+ ],
+ "familySearchId": "GPVH-2HR",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-araujo-1888/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

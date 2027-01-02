@@ -1,0 +1,45 @@
+{
+ "id": "PC6X-HHX",
+ "slug": "francisco-furtado-de-sousa-pc6x-hhx",
+ "name": "Francisco Furtado de Sousa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "MQC4-NYD",
+  "name": "Juvelino Furtado de Medeiros",
+  "slug": "juvelino-furtado-de-medeiros-1885",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/juvelino-furtado-de-medeiros-1885/"
+ },
+ "mother": {
+  "id": "KCLG-P1G",
+  "name": "Ana Apolinário de Sousa",
+  "slug": "ana-apolinario-de-sousa-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-apolinario-de-sousa-1890/"
+ },
+ "spouses": [
+  {
+   "id": "PC6X-6PR",
+   "name": "Maria Aires da Costa",
+   "slug": "maria-aires-da-costa-pc6x-6pr",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-aires-da-costa-pc6x-6pr/"
+  },
+  {
+   "id": "EB-NOVO-7330C7D8C6",
+   "name": "Maria Aires Furtado",
+   "slug": "maria-aires-furtado-eb-novo-7330c7d8c6",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-aires-furtado-eb-novo-7330c7d8c6/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PC6X-HHX",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-furtado-de-sousa-pc6x-hhx/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

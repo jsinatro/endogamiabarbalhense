@@ -1,0 +1,42 @@
+{
+ "id": "GG1T-PD4",
+ "slug": "joana-bezerra-de-mello-1821",
+ "name": "Joana Bezerra de Mello",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1821",
+ "birthYear": 1821,
+ "birthPlace": null,
+ "deathDate": "1898",
+ "deathYear": 1898,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GG1T-7F6",
+   "name": "Saturnino José de Mello",
+   "slug": "saturnino-jose-de-mello",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-jose-de-mello/"
+  }
+ ],
+ "children": [
+  {
+   "id": "KHVR-ZH9",
+   "name": "Sebastiana Maria da Conceição",
+   "slug": "sebastiana-maria-da-conceicao-1846",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiana-maria-da-conceicao-1846/"
+  },
+  {
+   "id": "GG1T-KSZ",
+   "name": "Manoel",
+   "slug": "manoel-1850",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-1850/"
+  }
+ ],
+ "familySearchId": "GG1T-PD4",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joana-bezerra-de-mello-1821/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

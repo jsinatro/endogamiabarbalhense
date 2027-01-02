@@ -1,0 +1,36 @@
+{
+ "id": "GHMW-Q32",
+ "slug": "eugenia-maria-de-jesus-1933",
+ "name": "Eugênia Maria de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1933",
+ "birthYear": 1933,
+ "birthPlace": null,
+ "deathDate": "1975",
+ "deathYear": 1975,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G41R-GB5",
+   "name": "Raimundo Aurélio Chaves",
+   "slug": "raimundo-aurelio-chaves-1923",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-aurelio-chaves-1923/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G41B-F86",
+   "name": "José Ibirai de Figueiredo",
+   "slug": "jose-ibirai-de-figueiredo-1953",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-ibirai-de-figueiredo-1953/"
+  }
+ ],
+ "familySearchId": "GHMW-Q32",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eugenia-maria-de-jesus-1933/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

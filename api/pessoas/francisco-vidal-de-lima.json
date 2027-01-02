@@ -1,0 +1,52 @@
+{
+ "id": "KLGC-CMF",
+ "slug": "francisco-vidal-de-lima",
+ "name": "Francisco Vidal de Lima",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "aproximadamente 1882",
+ "birthYear": 1882,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GTT3-BH4",
+  "name": "Francisco José de Lima",
+  "slug": "francisco-jose-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/"
+ },
+ "mother": {
+  "id": "P6YD-R58",
+  "name": "Mariana Vieira Cavalcante",
+  "slug": "mariana-vieira-cavalcante-1853",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+ },
+ "spouses": [
+  {
+   "id": "KLGC-CSD",
+   "name": "Maria Vieira Cavalcante",
+   "slug": "maria-vieira-cavalcante-1885",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-vieira-cavalcante-1885/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GBDM-4QY",
+   "name": "Erotides Vieira Cavalcante",
+   "slug": "erotides-vieira-cavalcante-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/erotides-vieira-cavalcante-1914/"
+  },
+  {
+   "id": "GPPC-FKM",
+   "name": "Maria Dolores Cavalcante",
+   "slug": "maria-dolores-cavalcante-1925",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-dolores-cavalcante-1925/"
+  }
+ ],
+ "familySearchId": "KLGC-CMF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-vidal-de-lima/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

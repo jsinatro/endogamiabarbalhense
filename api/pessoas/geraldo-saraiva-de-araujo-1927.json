@@ -1,0 +1,46 @@
+{
+ "id": "G25F-FDH",
+ "slug": "geraldo-saraiva-de-araujo-1927",
+ "name": "Geraldo Saraiva de Araújo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1927",
+ "birthYear": 1927,
+ "birthPlace": null,
+ "deathDate": "2011",
+ "deathYear": 2011,
+ "deathPlace": null,
+ "father": {
+  "id": "GPVH-2HR",
+  "name": "Antônio Saraiva de Araújo",
+  "slug": "antonio-saraiva-de-araujo-1888",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-araujo-1888/"
+ },
+ "mother": {
+  "id": "PXGD-ZYJ",
+  "name": "Olindina Saraiva de Araújo",
+  "slug": "olindina-saraiva-de-araujo-1902",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/olindina-saraiva-de-araujo-1902/"
+ },
+ "spouses": [
+  {
+   "id": "G1JL-CG8",
+   "name": "Elvira Saraiva de Alencar",
+   "slug": "elvira-saraiva-de-alencar",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/elvira-saraiva-de-alencar/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G1JG-444",
+   "name": "Ana Liete Saraiva de Alencar",
+   "slug": "ana-liete-saraiva-de-alencar-1964",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-liete-saraiva-de-alencar-1964/"
+  }
+ ],
+ "familySearchId": "G25F-FDH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-saraiva-de-araujo-1927/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "GPX3-QPJ",
+ "slug": "joao-soares-da-costa-1914",
+ "name": "João Soares da Costa",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "12 de janeiro de 1914",
+ "birthYear": 1914,
+ "birthPlace": "Crato, Ceará, Brasil",
+ "deathDate": "3 de agosto de 1985",
+ "deathYear": 1985,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GPX3-XNP",
+   "name": "Francisca Firmino de Sousa",
+   "slug": "francisca-firmino-de-sousa-1915",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-firmino-de-sousa-1915/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPN4-PN3",
+   "name": "Maria",
+   "slug": "maria-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1937/"
+  },
+  {
+   "id": "PMF7-475",
+   "name": "Raimunda",
+   "slug": "raimunda-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1947/"
+  },
+  {
+   "id": "GRLJ-DHF",
+   "name": "Francisco",
+   "slug": "francisco-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-1950/"
+  },
+  {
+   "id": "PFD2-T7P",
+   "name": "Raimunda",
+   "slug": "raimunda-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1952/"
+  }
+ ],
+ "familySearchId": "GPX3-QPJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-da-costa-1914/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

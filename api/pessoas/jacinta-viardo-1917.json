@@ -1,0 +1,58 @@
+{
+ "id": "GK6Q-JBC",
+ "slug": "jacinta-viardo-1917",
+ "name": "Jacinta Viardo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1917",
+ "birthYear": 1917,
+ "birthPlace": null,
+ "deathDate": "2018",
+ "deathYear": 2018,
+ "deathPlace": null,
+ "father": {
+  "id": "GV95-HKR",
+  "name": "Cícero Francisco Viardo",
+  "slug": "cicero-francisco-viardo-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-francisco-viardo-1890/"
+ },
+ "mother": {
+  "id": "G235-HL6",
+  "name": "Antonia Maria de Jesus",
+  "slug": "antonia-maria-de-jesus-g235-hl6",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-de-jesus-g235-hl6/"
+ },
+ "spouses": [
+  {
+   "id": "GK63-1VK",
+   "name": "Adornirio Francisco Viardo",
+   "slug": "adornirio-francisco-viardo-1903",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/adornirio-francisco-viardo-1903/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G2Q9-6ZC",
+   "name": "Jandira Francisca Viardo",
+   "slug": "jandira-francisca-viardo-1938",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jandira-francisca-viardo-1938/"
+  },
+  {
+   "id": "G2QM-L9C",
+   "name": "José Francisco Viardo",
+   "slug": "jose-francisco-viardo-1943",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-francisco-viardo-1943/"
+  },
+  {
+   "id": "GK6Q-NHC",
+   "name": "João Francisco Viardo",
+   "slug": "joao-francisco-viardo-1944",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-francisco-viardo-1944/"
+  }
+ ],
+ "familySearchId": "GK6Q-JBC",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/jacinta-viardo-1917/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

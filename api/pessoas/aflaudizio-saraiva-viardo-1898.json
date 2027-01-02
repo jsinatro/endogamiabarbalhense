@@ -1,0 +1,58 @@
+{
+ "id": "G64K-6DV",
+ "slug": "aflaudizio-saraiva-viardo-1898",
+ "name": "Aflaudizio Saraiva Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1898",
+ "birthYear": 1898,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GV5V-WTC",
+  "name": "Raymundo Francisco Viardo",
+  "slug": "raimundo-francisco-viardo-1862",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
+ },
+ "mother": {
+  "id": "GLKS-7YF",
+  "name": "Maria Caminha de Assis",
+  "slug": "maria-caminha-de-assis-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/"
+ },
+ "spouses": [
+  {
+   "id": "G64Z-BXY",
+   "name": "Almerinda Alves de Souza",
+   "slug": "almerinda-alves-de-souza-1905",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/almerinda-alves-de-souza-1905/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G6WG-YVJ",
+   "name": "José Saraiva Viardo",
+   "slug": "jose-saraiva-viardo-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-viardo-1927/"
+  },
+  {
+   "id": "GP92-Z22",
+   "name": "Antônio Alves de Sousa",
+   "slug": "antonio-alves-de-sousa-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-alves-de-sousa-1929/"
+  },
+  {
+   "id": "G6CX-1N9",
+   "name": "Maria Alves de Souza",
+   "slug": "maria-alves-de-souza-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-alves-de-souza-1939/"
+  }
+ ],
+ "familySearchId": "G64K-6DV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/aflaudizio-saraiva-viardo-1898/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

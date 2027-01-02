@@ -12,13 +12,13 @@
  "deathPlace": "Barbalha, Ceará, Brasil",
  "father": {
   "id": "KLGC-CJR",
-  "name": "Joaquim Alves de Sousa",
+  "name": "Joaquim Alves de Souza",
   "slug": "joaquim-alves-de-sousa",
   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
  },
  "mother": {
   "id": "KLGC-CVL",
-  "name": "Antônia Vidal de Lima",
+  "name": "Antonia Vidal de Lima",
   "slug": "antonia-vidal-de-lima",
   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-vidal-de-lima/"
  },
@@ -60,6 +60,18 @@
    "name": "Vicente Saraiva de Sousa",
    "slug": "vicente-saraiva-de-sousa-1936",
    "url": "https://endogamiabarbalhense.com.br/pessoas/vicente-saraiva-de-sousa-1936/"
+  },
+  {
+   "id": "GDRR-CWN",
+   "name": "Severino Saraiva de Sousa",
+   "slug": "severino-saraiva-de-sousa-1938-gdrr-cwn",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/severino-saraiva-de-sousa-1938-gdrr-cwn/"
+  },
+  {
+   "id": "GK65-YTK",
+   "name": "José Maurício de Sousa",
+   "slug": "jose-mauricio-de-sousa-gk65-ytk",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-mauricio-de-sousa-gk65-ytk/"
   }
  ],
  "familySearchId": "GDV6-D15",

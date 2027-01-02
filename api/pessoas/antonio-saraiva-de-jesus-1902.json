@@ -1,0 +1,39 @@
+{
+ "id": "GV95-Q8V",
+ "slug": "antonio-saraiva-de-jesus-1902",
+ "name": "Antônio Saraiva de Jesus",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1902",
+ "birthYear": 1902,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": {
+  "id": "GV5V-WTC",
+  "name": "Raymundo Francisco Viardo",
+  "slug": "raimundo-francisco-viardo-1862",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
+ },
+ "mother": {
+  "id": "GLKS-7YF",
+  "name": "Maria Caminha de Assis",
+  "slug": "maria-caminha-de-assis-1869",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-caminha-de-assis-1869/"
+ },
+ "spouses": [
+  {
+   "id": "GB6R-LX2",
+   "name": "Maria Raimunda da Conceição",
+   "slug": "maria-raimunda-da-conceicao-1909",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-raimunda-da-conceicao-1909/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GV95-Q8V",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-saraiva-de-jesus-1902/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

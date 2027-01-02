@@ -13,8 +13,18 @@
  "deathDate": "15 de agosto de 1938",
  "deathYear": 1938,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GTT3-BH4",
+  "name": "Francisco José de Lima",
+  "slug": "francisco-jose-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/"
+ },
+ "mother": {
+  "id": "P6YD-R58",
+  "name": "Mariana Vieira Cavalcante",
+  "slug": "mariana-vieira-cavalcante-1853",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+ },
  "spouses": [
   {
    "id": "GD2K-BY5",
@@ -56,7 +66,7 @@
   },
   {
    "id": "G635-47L",
-   "name": "Sizino de Sousa Lima",
+   "name": "Sizino de Souza Lima",
    "slug": "sizino-de-sousa-lima-1911",
    "url": "https://endogamiabarbalhense.com.br/pessoas/sizino-de-sousa-lima-1911/"
   },
@@ -68,7 +78,7 @@
   },
   {
    "id": "GPCD-RV5",
-   "name": "Lídio de Sousa Lima",
+   "name": "Lidio de Sousa Lima",
    "slug": "lidio-de-sousa-lima-1912",
    "url": "https://endogamiabarbalhense.com.br/pessoas/lidio-de-sousa-lima-1912/"
   },
@@ -98,7 +108,7 @@
   },
   {
    "id": "GDRR-6L9",
-   "name": "Antônia de Sousa Lima",
+   "name": "Antonia de Sousa Lima",
    "slug": "antonia-de-sousa-lima-1904",
    "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-de-sousa-lima-1904/"
   },
@@ -107,6 +117,12 @@
    "name": "Severo de Sousa Lima",
    "slug": "severo-de-sousa-lima-1903",
    "url": "https://endogamiabarbalhense.com.br/pessoas/severo-de-sousa-lima-1903/"
+  },
+  {
+   "id": "GDLM-Z6S",
+   "name": "Reinaldo de Sousa Lima",
+   "slug": "reinaldo-de-sousa-lima-1917-gdlm-z6s",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/reinaldo-de-sousa-lima-1917-gdlm-z6s/"
   }
  ],
  "familySearchId": "GD22-7NT",

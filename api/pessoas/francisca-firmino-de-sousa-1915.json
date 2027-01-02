@@ -9,7 +9,7 @@
  "birthPlace": "Barbalha, Ceará, Brasil",
  "deathDate": null,
  "deathYear": null,
- "deathPlace": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
  "father": {
   "id": "GDK3-L4Q",
   "name": "Firmino Joaquim de Sousa",
@@ -18,12 +18,44 @@
  },
  "mother": {
   "id": "GDK3-P1D",
-  "name": "Maria da Glória Alves",
+  "name": "Maria da Gloria Alves",
   "slug": "maria-da-gloria-alves",
   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-da-gloria-alves/"
  },
- "spouses": [],
- "children": [],
+ "spouses": [
+  {
+   "id": "GPX3-QPJ",
+   "name": "João Soares da Costa",
+   "slug": "joao-soares-da-costa-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-soares-da-costa-1914/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GPN4-PN3",
+   "name": "Maria",
+   "slug": "maria-1937",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-1937/"
+  },
+  {
+   "id": "PMF7-475",
+   "name": "Raimunda",
+   "slug": "raimunda-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1947/"
+  },
+  {
+   "id": "GRLJ-DHF",
+   "name": "Francisco",
+   "slug": "francisco-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-1950/"
+  },
+  {
+   "id": "PFD2-T7P",
+   "name": "Raimunda",
+   "slug": "raimunda-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1952/"
+  }
+ ],
  "familySearchId": "GPX3-XNP",
  "photo": null,
  "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-firmino-de-sousa-1915/",

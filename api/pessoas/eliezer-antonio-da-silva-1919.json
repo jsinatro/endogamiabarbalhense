@@ -1,0 +1,42 @@
+{
+ "id": "G41M-KNJ",
+ "slug": "eliezer-antonio-da-silva-1919",
+ "name": "Eliezer Antonio da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1919",
+ "birthYear": 1919,
+ "birthPlace": null,
+ "deathDate": "2005",
+ "deathYear": 2005,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G41M-FC4",
+   "name": "Maria de Lourdes Soares",
+   "slug": "maria-de-lourdes-soares-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-soares-1924/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GX5Q-ZGL",
+   "name": "Augusto Elima de Figueiredo",
+   "slug": "augusto-elima-de-figueiredo-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/augusto-elima-de-figueiredo-1950/"
+  },
+  {
+   "id": "GB19-XRH",
+   "name": "Augusto de Figueiredo",
+   "slug": "augusto-de-figueiredo-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/augusto-de-figueiredo-1952/"
+  }
+ ],
+ "familySearchId": "G41M-KNJ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eliezer-antonio-da-silva-1919/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

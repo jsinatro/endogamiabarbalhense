@@ -1,0 +1,32 @@
+{
+ "id": "PFH2-YYK",
+ "slug": "francisco-1879",
+ "name": "Francisco",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "julho de 1879",
+ "birthYear": 1879,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "11 de dezembro de 1879",
+ "deathYear": 1879,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GTT3-BH4",
+  "name": "Francisco José de Lima",
+  "slug": "francisco-jose-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/"
+ },
+ "mother": {
+  "id": "P6YD-R58",
+  "name": "Mariana Vieira Cavalcante",
+  "slug": "mariana-vieira-cavalcante-1853",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PFH2-YYK",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-1879/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

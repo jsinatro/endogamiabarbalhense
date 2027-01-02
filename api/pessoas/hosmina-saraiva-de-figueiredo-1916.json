@@ -1,0 +1,42 @@
+{
+ "id": "G322-1DP",
+ "slug": "hosmina-saraiva-de-figueiredo-1916",
+ "name": "Hosmina Saraiva de Figueiredo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1916",
+ "birthYear": 1916,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G32L-SP9",
+   "name": "José Saraiva de Figueiredo",
+   "slug": "jose-saraiva-de-figueiredo-1893",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-figueiredo-1893/"
+  }
+ ],
+ "children": [
+  {
+   "id": "GH6R-FG8",
+   "name": "Dorgival Saraiva de Figueiredo",
+   "slug": "dorgival-saraiva-de-figueiredo-1929",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/dorgival-saraiva-de-figueiredo-1929/"
+  },
+  {
+   "id": "G32G-RM7",
+   "name": "Francisco Saraiva de Figueiredo",
+   "slug": "francisco-saraiva-de-figueiredo-1942",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-saraiva-de-figueiredo-1942/"
+  }
+ ],
+ "familySearchId": "G322-1DP",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/hosmina-saraiva-de-figueiredo-1916/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

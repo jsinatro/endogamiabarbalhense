@@ -1,7 +1,7 @@
 {
  "id": "GD1M-BD1",
  "slug": "antonio-de-sousa-lima-1945",
- "name": "Antônio de Sousa Lima",
+ "name": "Antonio de Sousa Lima",
  "alternateNames": [],
  "sex": "M",
  "birthDate": "10 de fevereiro de 1945",
@@ -22,7 +22,14 @@
   "slug": "maria-do-carmo-de-sousa-1911",
   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-do-carmo-de-sousa-1911/"
  },
- "spouses": [],
+ "spouses": [
+  {
+   "id": "GD1M-P3M",
+   "name": "Maria de Fátima de Sá Barreto",
+   "slug": "maria-de-fatima-de-sa-barreto-1953",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-fatima-de-sa-barreto-1953/"
+  }
+ ],
  "children": [
   {
    "id": "PWL9-P54",

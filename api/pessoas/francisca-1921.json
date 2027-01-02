@@ -1,0 +1,32 @@
+{
+ "id": "PVMX-4RP",
+ "slug": "francisca-1921",
+ "name": "Francisca",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1921",
+ "birthYear": 1921,
+ "birthPlace": null,
+ "deathDate": "2007",
+ "deathYear": 2007,
+ "deathPlace": null,
+ "father": {
+  "id": "G8B7-14Y",
+  "name": "Pedro Lopes",
+  "slug": "pedro-lopes-casimiro-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/pedro-lopes-casimiro-1890/"
+ },
+ "mother": {
+  "id": "G8BW-9TR",
+  "name": "Raimunda",
+  "slug": "raimunda-idalina-dantas",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-idalina-dantas/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PVMX-4RP",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-1921/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

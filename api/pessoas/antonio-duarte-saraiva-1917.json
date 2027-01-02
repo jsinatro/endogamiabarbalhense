@@ -1,0 +1,76 @@
+{
+ "id": "M5PM-7QD",
+ "slug": "antonio-duarte-saraiva-1917",
+ "name": "Antonio Duarte Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1917",
+ "birthYear": 1917,
+ "birthPlace": null,
+ "deathDate": "1970",
+ "deathYear": 1970,
+ "deathPlace": null,
+ "father": {
+  "id": "KHCB-BND",
+  "name": "Manoel Duarte Saraiva",
+  "slug": "manoel-duarte-saraiva-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-duarte-saraiva-1890/"
+ },
+ "mother": {
+  "id": "GG36-J2H",
+  "name": "Raimunda Duarte Saraiva",
+  "slug": "raimunda-duarte-saraiva-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-duarte-saraiva-1897/"
+ },
+ "spouses": [
+  {
+   "id": "LXS4-NZ6",
+   "name": "Maria Leite Saraiva",
+   "slug": "maria-leite-saraiva-1914",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-leite-saraiva-1914/"
+  }
+ ],
+ "children": [
+  {
+   "id": "M5PM-7SJ",
+   "name": "Agamenon",
+   "slug": "agamenon-1939",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/agamenon-1939/"
+  },
+  {
+   "id": "GHZW-HB4",
+   "name": "hagadêncio",
+   "slug": "hagadencio-1940",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/hagadencio-1940/"
+  },
+  {
+   "id": "M5PM-737",
+   "name": "Francisco Sousa neto",
+   "slug": "francisco-sousa-neto-1941",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-sousa-neto-1941/"
+  },
+  {
+   "id": "LXS4-XBB",
+   "name": "Raimundo",
+   "slug": "raimundo-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-1947/"
+  },
+  {
+   "id": "M5PM-73P",
+   "name": "Antonio",
+   "slug": "antonio-1956",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-1956/"
+  },
+  {
+   "id": "LXS4-XKM",
+   "name": "Antônio",
+   "slug": "antonio-1957",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-1957/"
+  }
+ ],
+ "familySearchId": "M5PM-7QD",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-duarte-saraiva-1917/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

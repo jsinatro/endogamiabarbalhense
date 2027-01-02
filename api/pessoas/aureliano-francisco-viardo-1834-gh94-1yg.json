@@ -1,0 +1,118 @@
+{
+ "id": "GH94-1YG",
+ "slug": "aureliano-francisco-viardo-1834-gh94-1yg",
+ "name": "Aureliano Francisco Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "30 de janeiro de 1834",
+ "birthYear": 1834,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "3 de fevereiro de 1894",
+ "deathYear": 1894,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GP62-ZTK",
+  "name": "João José Viardo",
+  "slug": "joao-jose-viardo",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-jose-viardo/"
+ },
+ "mother": {
+  "id": "GP62-1N4",
+  "name": "Luisa Joana de Lima",
+  "slug": "luisa-joana-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/luisa-joana-de-lima/"
+ },
+ "spouses": [
+  {
+   "id": "GVS8-MMF",
+   "name": "Anna Rita do Amor Divino",
+   "slug": "anna-rita-do-amor-divino",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-rita-do-amor-divino/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PJ3M-8GS",
+   "name": "Manoel",
+   "slug": "manoel-1857",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/manoel-1857/"
+  },
+  {
+   "id": "GK8X-GDV",
+   "name": "Saturnino Viardo",
+   "slug": "saturnino-viardo-1861",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/saturnino-viardo-1861/"
+  },
+  {
+   "id": "GV5V-WTC",
+   "name": "Raymundo Francisco Viardo",
+   "slug": "raimundo-francisco-viardo-1862",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-francisco-viardo-1862/"
+  },
+  {
+   "id": "GPVH-NBX",
+   "name": "Brazilina Maria de Jesus",
+   "slug": "brazilina-maria-de-jesus-1863",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/brazilina-maria-de-jesus-1863/"
+  },
+  {
+   "id": "GK8X-2R5",
+   "name": "Maria Viardo",
+   "slug": "maria-viardo-1868",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-viardo-1868/"
+  },
+  {
+   "id": "KLQW-QX5",
+   "name": "Joaquim Francisco Viardo",
+   "slug": "joaquim-francisco-viardo-klqw-qx5",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-francisco-viardo-klqw-qx5/"
+  },
+  {
+   "id": "G5G8-PTH",
+   "name": "Aureliano Francisco Viardo",
+   "slug": "aureliano-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo/"
+  },
+  {
+   "id": "GCM8-Q3N",
+   "name": "Antonia Saraiva de Jesus",
+   "slug": "antonia-saraiva-de-jesus",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-de-jesus/"
+  },
+  {
+   "id": "G2ZX-R3G",
+   "name": "Maria Duarte Saraiva",
+   "slug": "maria-duarte-saraiva",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-duarte-saraiva/"
+  },
+  {
+   "id": "GKZG-NHD",
+   "name": "José Viardo",
+   "slug": "jose-viardo-1870",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-1870/"
+  },
+  {
+   "id": "GKZ8-PBQ",
+   "name": "Anna",
+   "slug": "anna-1879",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/anna-1879/"
+  },
+  {
+   "id": "GLM6-7ST",
+   "name": "Apliroudisio Viardo",
+   "slug": "apliroudisio-viardo-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/apliroudisio-viardo-1895/"
+  },
+  {
+   "id": "GG9X-W3C",
+   "name": "Josué Francisco Viardo",
+   "slug": "josue-francisco-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/josue-francisco-viardo/"
+  }
+ ],
+ "familySearchId": "GH94-1YG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/aureliano-francisco-viardo-1834-gh94-1yg/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

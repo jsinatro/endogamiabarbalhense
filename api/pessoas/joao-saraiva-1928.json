@@ -1,0 +1,32 @@
+{
+ "id": "PZ5R-1YZ",
+ "slug": "joao-saraiva-1928",
+ "name": "João Saraiva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1928",
+ "birthYear": 1928,
+ "birthPlace": null,
+ "deathDate": "1946",
+ "deathYear": 1946,
+ "deathPlace": null,
+ "father": {
+  "id": "GGW2-2VC",
+  "name": "Sebastião Vidal de Lima",
+  "slug": "sebastiao-vidal-de-lima-1885",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/sebastiao-vidal-de-lima-1885/"
+ },
+ "mother": {
+  "id": "GXJM-M5V",
+  "name": "Antônia Saraiva de Sá Barreto",
+  "slug": "antonia-saraiva-de-sa-barreto-1896",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-saraiva-de-sa-barreto-1896/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "PZ5R-1YZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-saraiva-1928/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

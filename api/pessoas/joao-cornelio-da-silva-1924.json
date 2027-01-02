@@ -1,0 +1,42 @@
+{
+ "id": "GRLQ-9GY",
+ "slug": "joao-cornelio-da-silva-1924",
+ "name": "João Cornélio da Silva",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "22 de janeiro de 1924",
+ "birthYear": 1924,
+ "birthPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "deathDate": "1992",
+ "deathYear": 1992,
+ "deathPlace": "Rio de Janeiro, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "P3DX-HH6",
+   "name": "Jovelina Ana De Jesus",
+   "slug": "jovelina-ana-de-jesus-1926",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jovelina-ana-de-jesus-1926/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P3DF-DRQ",
+   "name": "Maria Francisca",
+   "slug": "maria-francisca-1952",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-francisca-1952/"
+  },
+  {
+   "id": "P3DF-WPG",
+   "name": "Maria Marlene",
+   "slug": "maria-marlene",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-marlene/"
+  }
+ ],
+ "familySearchId": "GRLQ-9GY",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-cornelio-da-silva-1924/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

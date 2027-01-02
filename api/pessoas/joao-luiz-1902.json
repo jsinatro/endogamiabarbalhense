@@ -1,0 +1,58 @@
+{
+ "id": "GV4Y-3HV",
+ "slug": "joao-luiz-1902",
+ "name": "João Luiz",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1902",
+ "birthYear": 1902,
+ "birthPlace": null,
+ "deathDate": "1969",
+ "deathYear": 1969,
+ "deathPlace": null,
+ "father": {
+  "id": "GG8M-BJV",
+  "name": "José Domingos de Mello",
+  "slug": "jose-domingos-de-mello",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-domingos-de-mello/"
+ },
+ "mother": {
+  "id": "GG89-451",
+  "name": "Avelina Maria da Conceição",
+  "slug": "avelina-maria-da-conceicao",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/avelina-maria-da-conceicao/"
+ },
+ "spouses": [
+  {
+   "id": "GV4Y-J8K",
+   "name": "Raimunda",
+   "slug": "raimunda-1901",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimunda-1901/"
+  }
+ ],
+ "children": [
+  {
+   "id": "PXNW-XJN",
+   "name": "Maria de Lourdes",
+   "slug": "maria-de-lourdes-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/maria-de-lourdes-1927/"
+  },
+  {
+   "id": "GV4Y-J8S",
+   "name": "Raimundo Luiz de Mello",
+   "slug": "raimundo-luiz-de-mello-1931",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/raimundo-luiz-de-mello-1931/"
+  },
+  {
+   "id": "GLJ7-N2G",
+   "name": "Elvira",
+   "slug": "elvira-1934",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/elvira-1934/"
+  }
+ ],
+ "familySearchId": "GV4Y-3HV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-luiz-1902/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

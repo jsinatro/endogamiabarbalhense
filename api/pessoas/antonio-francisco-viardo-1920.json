@@ -1,0 +1,52 @@
+{
+ "id": "G2Q9-7WF",
+ "slug": "antonio-francisco-viardo-1920",
+ "name": "Antônio Francisco Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1920",
+ "birthYear": 1920,
+ "birthPlace": null,
+ "deathDate": "2015",
+ "deathYear": 2015,
+ "deathPlace": null,
+ "father": {
+  "id": "GV95-HKR",
+  "name": "Cícero Francisco Viardo",
+  "slug": "cicero-francisco-viardo-1890",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/cicero-francisco-viardo-1890/"
+ },
+ "mother": {
+  "id": "G235-HL6",
+  "name": "Antonia Maria de Jesus",
+  "slug": "antonia-maria-de-jesus-g235-hl6",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-maria-de-jesus-g235-hl6/"
+ },
+ "spouses": [
+  {
+   "id": "G2CS-8TV",
+   "name": "Olinda Maria Viardo",
+   "slug": "olinda-maria-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/olinda-maria-viardo/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G2CS-C26",
+   "name": "Cleonide Maria Viardo",
+   "slug": "cleonide-maria-viardo-1960",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/cleonide-maria-viardo-1960/"
+  },
+  {
+   "id": "G26X-Z6M",
+   "name": "Eunice Maria Viardo",
+   "slug": "eunice-maria-viardo",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/eunice-maria-viardo/"
+  }
+ ],
+ "familySearchId": "G2Q9-7WF",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-francisco-viardo-1920/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

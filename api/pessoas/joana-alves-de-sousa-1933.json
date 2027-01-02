@@ -1,0 +1,39 @@
+{
+ "id": "GDLM-YYZ",
+ "slug": "joana-alves-de-sousa-1933",
+ "name": "Joana Alves de Sousa",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "13 de maio de 1933",
+ "birthYear": 1933,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "12 de junho de 2025",
+ "deathYear": 2025,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-J9W",
+  "name": "João Manoel Alves",
+  "slug": "joao-manoel-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+ },
+ "mother": {
+  "id": "GDK3-XY7",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+ },
+ "spouses": [
+  {
+   "id": "GR5X-8X6",
+   "name": "Antônio Joaquim Santos",
+   "slug": "antonio-joaquim-santos-1950",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/antonio-joaquim-santos-1950/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDLM-YYZ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joana-alves-de-sousa-1933/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

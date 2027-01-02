@@ -1,0 +1,36 @@
+{
+ "id": "G86D-BQ1",
+ "slug": "durvalino-francisco-viardo-1910",
+ "name": "Durvalino Francisco Viardo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1910",
+ "birthYear": 1910,
+ "birthPlace": null,
+ "deathDate": "1993",
+ "deathYear": 1993,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G86F-DWZ",
+   "name": "Izabel Antônia Veardo",
+   "slug": "izabel-antonia-veardo-1924",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/izabel-antonia-veardo-1924/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G2CS-M1J",
+   "name": "Carlinda Francisca Viardo",
+   "slug": "carlinda-francisca-viardo-1947",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/carlinda-francisca-viardo-1947/"
+  }
+ ],
+ "familySearchId": "G86D-BQ1",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/durvalino-francisco-viardo-1910/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

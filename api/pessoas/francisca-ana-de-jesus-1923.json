@@ -1,0 +1,39 @@
+{
+ "id": "GV47-XBN",
+ "slug": "francisca-ana-de-jesus-1923",
+ "name": "Francisca Ana de Jesus",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "11 de novembro de 1923",
+ "birthYear": 1923,
+ "birthPlace": "Missão Velha, Ceará, Brasil",
+ "deathDate": "3 de outubro de 2018",
+ "deathYear": 2018,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "GDK3-J9W",
+  "name": "João Manoel Alves",
+  "slug": "joao-manoel-alves",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/joao-manoel-alves/"
+ },
+ "mother": {
+  "id": "GDK3-XY7",
+  "name": "Ana Maria da Conceição",
+  "slug": "ana-maria-da-conceicao-1897",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/ana-maria-da-conceicao-1897/"
+ },
+ "spouses": [
+  {
+   "id": "GPX3-HTK",
+   "name": "José Soares da Costa",
+   "slug": "jose-soares-da-costa-1895",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-soares-da-costa-1895/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GV47-XBN",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/francisca-ana-de-jesus-1923/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

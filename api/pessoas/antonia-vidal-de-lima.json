@@ -1,7 +1,7 @@
 {
  "id": "KLGC-CVL",
  "slug": "antonia-vidal-de-lima",
- "name": "Antônia Vidal de Lima",
+ "name": "Antonia Vidal de Lima",
  "alternateNames": [
   "Antônia Vidal de Sousa"
  ],
@@ -12,12 +12,22 @@
  "deathDate": "10 de setembro de 1957",
  "deathYear": 1957,
  "deathPlace": "Barbalha, Ceará, Brasil",
- "father": null,
- "mother": null,
+ "father": {
+  "id": "GTT3-BH4",
+  "name": "Francisco José de Lima",
+  "slug": "francisco-jose-de-lima",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/francisco-jose-de-lima/"
+ },
+ "mother": {
+  "id": "P6YD-R58",
+  "name": "Mariana Vieira Cavalcante",
+  "slug": "mariana-vieira-cavalcante-1853",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/mariana-vieira-cavalcante-1853/"
+ },
  "spouses": [
   {
    "id": "KLGC-CJR",
-   "name": "Joaquim Alves de Sousa",
+   "name": "Joaquim Alves de Souza",
    "slug": "joaquim-alves-de-sousa",
    "url": "https://endogamiabarbalhense.com.br/pessoas/joaquim-alves-de-sousa/"
   }
@@ -37,7 +47,7 @@
   },
   {
    "id": "KLGC-CPG",
-   "name": "Anna de Sousa Lima",
+   "name": "Anna de Souza Lima",
    "slug": "anna-de-sousa-lima-1908",
    "url": "https://endogamiabarbalhense.com.br/pessoas/anna-de-sousa-lima-1908/"
   },

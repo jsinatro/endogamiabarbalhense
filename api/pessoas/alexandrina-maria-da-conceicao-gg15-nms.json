@@ -1,0 +1,39 @@
+{
+ "id": "GG15-NMS",
+ "slug": "alexandrina-maria-da-conceicao-gg15-nms",
+ "name": "Alexandrina Maria da Conceição",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [
+  {
+   "id": "GG15-KWH",
+   "name": "Job Vicente de Oliveira",
+   "slug": "job-vicente-de-oliveira",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/job-vicente-de-oliveira/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GG15-NMS",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/alexandrina-maria-da-conceicao-gg15-nms/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

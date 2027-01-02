@@ -1,0 +1,29 @@
+{
+ "id": "GDG5-9N2",
+ "slug": "eny-kalaf-1928",
+ "name": "Enÿ Kalaf",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "1928",
+ "birthYear": 1928,
+ "birthPlace": null,
+ "deathDate": "2003",
+ "deathYear": 2003,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GVRF-4S8",
+   "name": "José Viardo Saraiva",
+   "slug": "jose-viardo-saraiva-1921",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-viardo-saraiva-1921/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GDG5-9N2",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/eny-kalaf-1928/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "G1JL-CG8",
+ "slug": "elvira-saraiva-de-alencar",
+ "name": "Elvira Saraiva de Alencar",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "G25F-FDH",
+   "name": "Geraldo Saraiva de Araújo",
+   "slug": "geraldo-saraiva-de-araujo-1927",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/geraldo-saraiva-de-araujo-1927/"
+  }
+ ],
+ "children": [
+  {
+   "id": "G1JG-444",
+   "name": "Ana Liete Saraiva de Alencar",
+   "slug": "ana-liete-saraiva-de-alencar-1964",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/ana-liete-saraiva-de-alencar-1964/"
+  }
+ ],
+ "familySearchId": "G1JL-CG8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/elvira-saraiva-de-alencar/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

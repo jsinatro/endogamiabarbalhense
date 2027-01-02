@@ -1,0 +1,52 @@
+{
+ "id": "PJBY-LTQ",
+ "slug": "candida-maria-do-espirito-santo-1841",
+ "name": "Cândida Maria do Espírito Santo",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "28 de maio de 1841",
+ "birthYear": 1841,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "Dep 1908",
+ "deathYear": 1908,
+ "deathPlace": null,
+ "father": {
+  "id": "KDQP-R5F",
+  "name": "José Alves de Sousa",
+  "slug": "jose-alves-de-sousa",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-alves-de-sousa/"
+ },
+ "mother": {
+  "id": "LDF2-31G",
+  "name": "Maria Moreira de Castro",
+  "slug": "maria-moreira-de-castro",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/maria-moreira-de-castro/"
+ },
+ "spouses": [
+  {
+   "id": "GGV2-4PY",
+   "name": "Miguel de Freitas Cavalcante",
+   "slug": "miguel-de-freitas-cavalcante",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/miguel-de-freitas-cavalcante/"
+  },
+  {
+   "id": "PJBY-QZH",
+   "name": "João Paz de Souza",
+   "slug": "joao-paz-de-souza",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/joao-paz-de-souza/"
+  }
+ ],
+ "children": [
+  {
+   "id": "P3RT-GRT",
+   "name": "Olimpia",
+   "slug": "olimpia-1864",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/olimpia-1864/"
+  }
+ ],
+ "familySearchId": "PJBY-LTQ",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/candida-maria-do-espirito-santo-1841/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

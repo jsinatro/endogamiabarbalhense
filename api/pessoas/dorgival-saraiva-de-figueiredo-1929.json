@@ -1,0 +1,32 @@
+{
+ "id": "GH6R-FG8",
+ "slug": "dorgival-saraiva-de-figueiredo-1929",
+ "name": "Dorgival Saraiva de Figueiredo",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": "1929",
+ "birthYear": 1929,
+ "birthPlace": null,
+ "deathDate": "2019",
+ "deathYear": 2019,
+ "deathPlace": null,
+ "father": {
+  "id": "G32L-SP9",
+  "name": "José Saraiva de Figueiredo",
+  "slug": "jose-saraiva-de-figueiredo-1893",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/jose-saraiva-de-figueiredo-1893/"
+ },
+ "mother": {
+  "id": "G322-1DP",
+  "name": "Hosmina Saraiva de Figueiredo",
+  "slug": "hosmina-saraiva-de-figueiredo-1916",
+  "url": "https://endogamiabarbalhense.com.br/pessoas/hosmina-saraiva-de-figueiredo-1916/"
+ },
+ "spouses": [],
+ "children": [],
+ "familySearchId": "GH6R-FG8",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/dorgival-saraiva-de-figueiredo-1929/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

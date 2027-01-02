@@ -1,0 +1,29 @@
+{
+ "id": "PXLZ-7SG",
+ "slug": "amelia",
+ "name": "Amelia",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": null,
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": null,
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GLTG-3XF",
+   "name": "José Belo Alves",
+   "slug": "jose-belo-alves",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-belo-alves/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PXLZ-7SG",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/amelia/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

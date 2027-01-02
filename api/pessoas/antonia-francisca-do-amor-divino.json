@@ -1,0 +1,29 @@
+{
+ "id": "GTTQ-4NV",
+ "slug": "antonia-francisca-do-amor-divino",
+ "name": "Antônia Francisca do Amor Divino",
+ "alternateNames": [],
+ "sex": "F",
+ "birthDate": "aproximadamente 1871",
+ "birthYear": 1871,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": "aproximadamente 1951",
+ "deathYear": 1951,
+ "deathPlace": "Juazeiro do Norte, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "GTT3-BR4",
+   "name": "José Vieira Cavalcante",
+   "slug": "jose-vieira-cavalcante",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/jose-vieira-cavalcante/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "GTTQ-4NV",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/antonia-francisca-do-amor-divino/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}

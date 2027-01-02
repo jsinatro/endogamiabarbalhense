@@ -1,0 +1,29 @@
+{
+ "id": "PJBY-QZH",
+ "slug": "joao-paz-de-souza",
+ "name": "João Paz de Souza",
+ "alternateNames": [],
+ "sex": "M",
+ "birthDate": null,
+ "birthYear": null,
+ "birthPlace": "Barbalha, Ceará, Brasil",
+ "deathDate": null,
+ "deathYear": null,
+ "deathPlace": "Barbalha, Ceará, Brasil",
+ "father": null,
+ "mother": null,
+ "spouses": [
+  {
+   "id": "PJBY-LTQ",
+   "name": "Cândida Maria do Espírito Santo",
+   "slug": "candida-maria-do-espirito-santo-1841",
+   "url": "https://endogamiabarbalhense.com.br/pessoas/candida-maria-do-espirito-santo-1841/"
+  }
+ ],
+ "children": [],
+ "familySearchId": "PJBY-QZH",
+ "photo": null,
+ "url": "https://endogamiabarbalhense.com.br/pessoas/joao-paz-de-souza/",
+ "catalogVersion": "2027-01-02",
+ "license": "CC BY 4.0 — cite Endogamia Barbalhense"
+}
